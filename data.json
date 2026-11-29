@@ -13968,7 +13968,7 @@
 "2023-01"
 ],
 "check": "Check",
-"note": "Sellers confirm Galaxy A02s, Galaxy A02, Galaxy M02s, Galaxy M02, Galaxy F02s, Galaxy A03s, Galaxy A03; Galaxy A12, Galaxy A32 5G, Galaxy M12 (India), Galaxy F12, Galaxy M12, Galaxy A12 (India), Galaxy M32 5G, Galaxy A13 5G, Galaxy A04, Galaxy A04s, Galaxy A04e. The rest match on specs: test before swapping. Coyo, GOLKI COVERS and ADI Creations on Flipkart list all nine models on one glass, but these are generic grab-bag listings that also name A12/A13/A23, so likely not full-cover: test fit. Displex sells one glass for the Galaxy A02, Galaxy A02s, Galaxy A03 and Galaxy A03s (displex.com). POPIO sells one edge-to-edge glass for the Galaxy A02, Galaxy A02s, Galaxy F02s, Galaxy M02 and Galaxy M02s (popio.in). Selencia sells one glass for the Galaxy A02s, Galaxy A03 and Galaxy A03s (Smartphonehoesjes.nl). Alogy sells one glass for the Galaxy A02s and Galaxy A03s (alogy.pl). Many Flipkart sellers (VAlight, OVOG, Dashmesh, Amoha, Finaux, Matte Guard) sell one glass for A12, M12 and F12; Flipkart does not say which A12/M12 regional variant, and A12 Nacho is not named. Articona and Cellhelmet each sell one glass for the Galaxy A12 and A32 5G (OtterBox also sells an A12/A32 5G glass, seen in search only). Bizon sells one glass for the Galaxy A12 and Galaxy M12 (Homescreen.pl). Deltaco sells one glass for the Galaxy A04s, Galaxy A12, Galaxy A13 5G and Galaxy A32 5G (deltaco.eu). POPIO sells one edge-to-edge glass for the Galaxy A12, Galaxy A32 5G, Galaxy F12, Galaxy M12 and Galaxy M32 5G (popio.in). MyScreen sells its Diamond Glass privacy tempered glass for A32 5G/M32 5G as one product (seen in search title; page blocked). PanzerGlass sells one glass for the Galaxy A32 5G and Galaxy M12 (panzerglass.com). PanzerGlass sells one glass for the Galaxy A04s and Galaxy A13 5G (MP.cz). Nillkin sells one glass for the Galaxy A04, Galaxy A04e and Galaxy A04s (Homescreen.pl)",
+"note": "Sellers confirm Galaxy A02s, Galaxy A02, Galaxy M02s, Galaxy M02, Galaxy F02s, Galaxy A03s, Galaxy A03; Galaxy A12, Galaxy A32 5G, Galaxy M12 (India), Galaxy F12, Galaxy M12, Galaxy A12 Nacho, Galaxy A12 (India), Galaxy M32 5G, Galaxy A13 5G, Galaxy A04, Galaxy A04s, Galaxy A04e, Galaxy M04, Galaxy F04. The rest match on specs: test before swapping. Coyo, GOLKI COVERS and ADI Creations on Flipkart list all nine models on one glass, but these are generic grab-bag listings that also name A12/A13/A23, so likely not full-cover: test fit. Displex sells one glass for the Galaxy A02, Galaxy A02s, Galaxy A03 and Galaxy A03s (displex.com). POPIO sells one edge-to-edge glass for the Galaxy A02, Galaxy A02s, Galaxy F02s, Galaxy M02 and Galaxy M02s (popio.in). Selencia sells one glass for the Galaxy A02s, Galaxy A03 and Galaxy A03s (Smartphonehoesjes.nl). Alogy sells one glass for the Galaxy A02s and Galaxy A03s (alogy.pl). Many Flipkart sellers (VAlight, OVOG, Dashmesh, Amoha, Finaux, Matte Guard) sell one glass for A12, M12 and F12; Flipkart does not say which A12/M12 regional variant, and A12 Nacho is not named. Articona and Cellhelmet each sell one glass for the Galaxy A12 and A32 5G (OtterBox also sells an A12/A32 5G glass, seen in search only). Bizon sells one glass for the Galaxy A12 and Galaxy M12 (Homescreen.pl). Deltaco sells one glass for the Galaxy A04s, Galaxy A12, Galaxy A13 5G and Galaxy A32 5G (deltaco.eu). POPIO sells one edge-to-edge glass for the Galaxy A12, Galaxy A32 5G, Galaxy F12, Galaxy M12 and Galaxy M32 5G (popio.in). ArmorStandart sells one tempered glass for the Galaxy A12, Galaxy A12 Nacho and Galaxy M12. MyScreen sells its Diamond Glass privacy tempered glass for A32 5G/M32 5G as one product (seen in search title; page blocked). PanzerGlass sells one glass for the Galaxy A32 5G and Galaxy M12 (panzerglass.com). PanzerGlass sells one glass for the Galaxy A04s and Galaxy A13 5G (MP.cz). Nillkin sells one glass for the Galaxy A04, Galaxy A04e and Galaxy A04s (Homescreen.pl). ArmorStandart sells one tempered glass for the Galaxy A04, Galaxy A04e, Galaxy A04s, Galaxy F04 and Galaxy M04. 2E sells one tempered glass for the Galaxy A04 and Galaxy A04s",
 "device": "Phone",
 "sources": [
 [
@@ -14044,6 +14044,10 @@
 "https://www.popio.in/products/tempered-glass-for-samsung-galaxy-a12-m12-f12-a32-5g-m32-5g-black-edge-to-edge-pack-of-1"
 ],
 [
+"ArmorStandart: ArmorStandart Icon tempered glass for Samsung Galaxy A12/Galaxy M12/Galaxy A12 Nacho",
+"https://armorstandart.ua/icon-glass-6273"
+],
+[
 "MediaMarkt PL (MyScreen Diamond Glass AntiSpy A32 5G/M32 5G)",
 "https://mediamarkt.pl/pl/product/_szklo-hartowane-myscreen-prywatyzujace-do-samsung-galaxy-a32-5g-m32-5g-diamond-glass-antispy-przezroczysty-181733617.html"
 ],
@@ -14078,6 +14082,14 @@
 [
 "Homescreen.pl: Tempered glass Nillkin Amazing H Samsung Galaxy A04/A04S/A04e",
 "https://homescreen.pl/en/galaxy-a04s/52744-tempered-glass-nillkin-amazing-h-samsung-galaxy-a04-a04s-a04e-6902048257696.html"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Samsung Galaxy A04/Galaxy A04s/Galaxy A04e/Galaxy M04/Galaxy F04",
+"https://armorstandart.ua/icon-glass-4802"
+],
+[
+"2E: 2E Protective glasses for Samsung Galaxy A04/A04s",
+"https://2e-world.com/en/products/2e-protective-glasses-for-samsung-galaxy-a04-a04s-a045-a047-2-5d-fcfg-1-pack-black-border/"
 ]
 ],
 "codes": [
@@ -24805,7 +24817,7 @@
 "2022-03"
 ],
 "check": "Check",
-"note": "Sellers confirm Oppo A11, Oppo A15, Oppo A15s, Oppo A53s 5G, Oppo A16, Oppo A16s, Oppo A54s, Oppo A16K. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Oppo A11, Oppo A15, Oppo A15s, Oppo A16 and Oppo A16K (popio.in). Gelius sells one Pro 3D/4D tempered glass for the Oppo A15 and Oppo A15s. MyScreen sells one glass for the Oppo A53s 5G and Oppo A54s (Homescreen.pl). 3MK sells one glass for the Oppo A16 and Oppo A16s (Homescreen.pl). Rosso sells one glass for the Oppo A16, Oppo A16s and Oppo A54s (GSMpunt)",
+"note": "Sellers confirm Oppo A11, Oppo A15, Oppo A15s, Oppo A53s 5G, Oppo A16, Oppo A16s, Oppo A54s, Oppo A16K. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Oppo A11, Oppo A15, Oppo A15s, Oppo A16 and Oppo A16K (popio.in). Gelius sells one Pro 3D/4D tempered glass for the Oppo A15 and Oppo A15s. MyScreen sells one glass for the Oppo A53s 5G and Oppo A54s (Homescreen.pl). 3MK sells one glass for the Oppo A16 and Oppo A16s (Homescreen.pl). Rosso sells one glass for the Oppo A16, Oppo A16s and Oppo A54s (GSMpunt). ArmorStandart sells one tempered glass for the Oppo A16 and Oppo A54s",
 "device": "Phone",
 "sources": [
 [
@@ -24815,6 +24827,10 @@
 [
 "Gelius: Protective glass Gelius Pro 3D for Oppo A15/A15s",
 "https://gelius.ua/en/p/protective-glass-gelius-pro-3d-for-oppo-a15-a15s-black/"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Oppo A15/A15s",
+"https://armorstandart.ua/pro-glass-2550"
 ],
 [
 "Homescreen.pl: MyScreen Diamond Glass Edge Lite FG Oppo A54s/A53s 5G black Full Glue",
@@ -24847,6 +24863,10 @@
 [
 "Smartphonehoesjes.nl: Selencia Gehard Glas Screenprotector voor de Oppo A16(s) / A54s",
 "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-oppo-a16-s-a54s.html"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Oppo A16/A54s",
+"https://armorstandart.ua/pro-glass-6660"
 ]
 ],
 "codes": [
@@ -26646,6 +26666,10 @@
 [
 "Coolblue: Just In Case tempered glass for OPPO A38 4G / A18 4G",
 "https://www.coolblue.de/en/product/960886/just-in-case-tempered-glass-oppo-a38-4g-a18-4g-screen-protector.html"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Oppo A38 4G/A18 4G",
+"https://armorstandart.ua/pro-glass-9049"
 ]
 ],
 "codes": [
@@ -27820,8 +27844,14 @@
 "2024-08"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm Oppo A3x 4G, Oppo A3 4G. The rest match on specs: test before swapping. ArmorStandart sells one tempered glass for the Oppo A3 4G and Oppo A3x 4G",
 "device": "Phone",
+"sources": [
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Oppo A3x 4G/A3 4G/A40m 4G",
+"https://armorstandart.ua/pro-glass-4405"
+]
+],
 "codes": [
 "CPH2639, CPH2665",
 "CPH2641",
@@ -28078,9 +28108,15 @@
 "2024-12",
 "2025-03"
 ],
-"check": "Variant",
-"note": "Variants of one model (region, carrier, SIM or connectivity): test first",
+"check": "Confirmed",
+"note": "ArmorStandart sells one tempered glass for the Oppo A5 Pro and Oppo A5 Pro 4G",
 "device": "Phone",
+"sources": [
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Oppo A5 Pro 4G/A5 Pro 5G",
+"https://armorstandart.ua/pro-glass-748"
+]
+],
 "codes": [
 "CPH2695",
 "CPH2711"
@@ -28147,6 +28183,10 @@
 [
 "Homescreen.pl: 3MK FlexibleGlass Oppo Reno 13F 4G / 5G",
 "https://homescreen.pl/en/oppo-reno13-f-fs/118644-3mk-flexibleglass-oppo-reno-13f-4g-5g-5903108639286.html"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Oppo Reno13 F 5G/Reno13 F 4G/Reno13 FS 5G",
+"https://armorstandart.ua/pro-glass-8048"
 ]
 ],
 "codes": [
@@ -28462,7 +28502,7 @@
 "2026-04"
 ],
 "check": "Check",
-"note": "Sellers confirm Oppo A6 Pro, Oppo Reno15, Oppo Reno15 F, Oppo Reno15 FS. The rest match on specs: test before swapping. IMAK H-series glass (eBay listing) names A6 Pro 5G, F31 5G and F31 Pro 5G together; single marketplace listing, test fit. Bizon Glass Clear 2 lists Reno15, 15 F, 15 FS and A6 Pro 5G; 3MK lists Reno15 F/FS together. Flat-area glass, slightly smaller than the screen. 3MK sells one hybrid glass for the Oppo Reno15 F and Oppo Reno15 FS (Homescreen.pl)",
+"note": "Sellers confirm Oppo A6 Pro, Oppo Reno15, Oppo Reno15 F, Oppo Reno15 FS. The rest match on specs: test before swapping. IMAK H-series glass (eBay listing) names A6 Pro 5G, F31 5G and F31 Pro 5G together; single marketplace listing, test fit. Bizon Glass Clear 2 lists Reno15, 15 F, 15 FS and A6 Pro 5G; 3MK lists Reno15 F/FS together. Flat-area glass, slightly smaller than the screen. ArmorStandart sells one tempered glass for the Oppo Reno15, Oppo Reno15 F and Oppo Reno15 FS. 3MK sells one hybrid glass for the Oppo Reno15 F and Oppo Reno15 FS (Homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -28484,6 +28524,10 @@
 [
 "Home Screen (Bizon): Bizon Glass Clear Duo Oppo Reno 15 / 15 F / 15 FS / A6 Pro 5G [2 PACK]",
 "https://homescreen.pl/en/oppo-reno15/130468-bizon-glass-clear-duo-oppo-reno-15-15-f-15-fs-a6-pro-5g-2-pack-5900415735571.html"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Oppo Reno15 F 5G/Reno15 FS 5G/Reno15 5G",
+"https://armorstandart.ua/pro-glass-12753"
 ],
 [
 "Homescreen.pl: 3MK FlexibleGlass Oppo Reno 15 F 5G / Reno 15 FS 5G",
@@ -28756,12 +28800,16 @@
 "2026-04"
 ],
 "check": "Check",
-"note": "Sellers confirm Oppo A6x 4G, Oppo A6x 5G, Oppo A6s, Oppo A6 4G, Oppo A6, Oppo A6x; Oppo A6s 4G, Oppo A6k. The rest match on specs: test before swapping. Gelius sells one Pro 3D/4D tempered glass for the Oppo A6 and Oppo A6x 4G. Coolblue's Just in Case A6 (4G/5G) glass also lists the A6x; Thai retailer BNN's Hero Cat glass lists A6, A6x, A6t and A6s together. Accezz sells one glass for the Oppo A6x and Oppo A6x 5G (Smartphonehoesjes.nl). Coolblue sells a Just in Case glass for the OPPO A6/A6s. Gelius sells one Pro 3D/4D tempered glass for the Oppo A6k and Oppo A6s 4G. Panzer lists both",
+"note": "Sellers confirm Oppo A6x 4G, Oppo A6x 5G, Oppo A6s, Oppo A6 4G, Oppo A6, Oppo A6s 4G, Oppo A6x, Oppo A6k. The rest match on specs: test before swapping. Gelius sells one Pro 3D/4D tempered glass for the Oppo A6 and Oppo A6x 4G. ArmorStandart sells one tempered glass for the Oppo A6 4G, Oppo A6k, Oppo A6s 4G and Oppo A6x 4G. Coolblue's Just in Case A6 (4G/5G) glass also lists the A6x; Thai retailer BNN's Hero Cat glass lists A6, A6x, A6t and A6s together. Accezz sells one glass for the Oppo A6x and Oppo A6x 5G (Smartphonehoesjes.nl). Coolblue sells a Just in Case glass for the OPPO A6/A6s. Gelius sells one Pro 3D/4D tempered glass for the Oppo A6k and Oppo A6s 4G. Panzer lists both",
 "device": "Phone",
 "sources": [
 [
 "Gelius: Protective glass Gelius Pro 3D for OPPO A6/A6X 4G",
 "https://gelius.ua/en/p/protective-glass-gelius-pro-3d-for-oppo-a6-a6x-4g-black/"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Oppo A6X 4G/A6 4G/A6K 4G/A6S 4G",
+"https://armorstandart.ua/pro-glass-8739"
 ],
 [
 "Coolblue (Just in Case)",
@@ -57304,6 +57352,10 @@
 "https://homescreen.pl/en/moto-g62/56433-myscreen-diamond-glass-edge-fg-motorola-moto-g62-g32-black-full-glue-5904433210126.html"
 ],
 [
+"ArmorStandart: ArmorStandart Pro tempered glass for Motorola G32/G62 5G",
+"https://armorstandart.ua/pro-glass-1103"
+],
+[
 "POPIO: Tempered Glass for Motorola Moto G55 / G62 5G , Pack of 1 , Edge to Edge",
 "https://www.popio.in/products/tempered-glass-for-motorola-moto-g55-g62-5g-pack-of-1-edge-to-edge"
 ],
@@ -57362,6 +57414,10 @@
 [
 "Alza glass for Moto G54 / G54 Power",
 "https://www.alza.at/EN/reviews/tempered-glass-protector-for-motorola-moto-g54-g54-power-compatible-with-the-case-camera-glass-12347053.htm"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Motorola G54 Power/G54/G64 5G",
+"https://armorstandart.ua/pro-glass-9048"
 ],
 [
 "FIXED: Ochrann\u00e9 tvrzen\u00e9 sklo FIXED Full-Cover pro Motorola Moto G54 5G/G54 Power Edition/G64, \u010dern\u00e9",
@@ -61322,9 +61378,15 @@
 "released": [
 "2018-05"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "2E sells tempered glass for the Xiaomi Mi 8 SE alone",
 "device": "Phone",
+"sources": [
+[
+"2E: Protective Glass 2E Xiaomi Mi 8 SE",
+"https://2e-world.com/en/products/protective-glass-2e-xiaomi-mi-8-se-3d-black-border-fg/"
+]
+],
 "screens": [
 "5.88in"
 ],
@@ -63097,7 +63159,7 @@
 "2021-04"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi K40, Redmi K40 Pro, Redmi K40 Pro+, Redmi Note 10 Pro Max, Redmi Note 10 Pro, Poco F3, Black Shark 4, Black Shark 4 Pro, Xiaomi Mi 11i, Xiaomi Mi 11X. The rest match on specs: test before swapping. Ringke ID Glass Full Cover is sold for Mi 11i, Mi 11X, Poco F3, Redmi K40, K40 Pro and K40 Pro+ as one product; Mi 11X Pro not named. Supershieldz sells one tempered glass for the Black Shark 4, Black Shark 4 Pro, Poco F3, Redmi K40, Redmi K40 Pro and Redmi K40 Pro+. POPIO sells one edge-to-edge glass for the Poco F3, Redmi K40, Redmi K40 Pro, Redmi Note 10 Pro and Redmi Note 10 Pro Max (popio.in). PanzerGlass E2E Regular (case friendly) is sold for Redmi Note 10 Pro / 10 Pro Max / Mi 11i / Poco F3 as one product. Caliber sells one glass for the Poco F3 and Redmi Note 10 Pro (MP.cz)",
+"note": "Sellers confirm Redmi K40, Redmi K40 Pro, Redmi K40 Pro+, Redmi Note 10 Pro Max, Redmi Note 10 Pro, Poco F3, Black Shark 4, Black Shark 4 Pro, Xiaomi Mi 11i, Xiaomi Mi 11X. The rest match on specs: test before swapping. Ringke ID Glass Full Cover is sold for Mi 11i, Mi 11X, Poco F3, Redmi K40, K40 Pro and K40 Pro+ as one product; Mi 11X Pro not named. Supershieldz sells one tempered glass for the Black Shark 4, Black Shark 4 Pro, Poco F3, Redmi K40, Redmi K40 Pro and Redmi K40 Pro+. POPIO sells one edge-to-edge glass for the Poco F3, Redmi K40, Redmi K40 Pro, Redmi Note 10 Pro and Redmi Note 10 Pro Max (popio.in). PanzerGlass E2E Regular (case friendly) is sold for Redmi Note 10 Pro / 10 Pro Max / Mi 11i / Poco F3 as one product. Caliber sells one glass for the Poco F3 and Redmi Note 10 Pro (MP.cz). ArmorStandart sells one tempered glass for the Poco F3 and Xiaomi Mi 11i",
 "device": "Phone",
 "sources": [
 [
@@ -63119,6 +63181,10 @@
 [
 "MP.cz: Tvrzen\u00e9 sklo Caliber 2.5D, Xiaomi Redmi Note 10 Pro / POCO F3",
 "https://www.mp.cz/tvrzene-sklo-caliber-2-5d-cerne-xiaomi-redmi-note-10-pro-poco-f3-p-126603"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Poco F3/Mi 11i",
+"https://armorstandart.ua/icon-glass-3747"
 ]
 ],
 "codes": [
@@ -63300,6 +63366,10 @@
 "https://alogy.pl/pl/products/szklo-alogy-full-glue-cf-do-poco-m3-pro-5g-redmi-note-10-5g-czarne-45288.html"
 ],
 [
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi Note 10 5G/Poco M3 Pro 5G",
+"https://armorstandart.ua/icon-glass-2543"
+],
+[
 "Displex: Redmi 10 (2022)/Note 10 5G",
 "https://www.displex.com/en/panzerglas/xiaomi-redmi-10"
 ],
@@ -63326,6 +63396,10 @@
 [
 "MP.cz: Tvrzen\u00e9 sklo PanzerGlass Xiaomi Redmi 10/Redmi 10 2022",
 "https://www.mp.cz/tvrzene-sklo-panzerglass-xiaomi-redmi-10-redmi-10-2022-p-131357"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi 10/Redmi 10 (2022)",
+"https://armorstandart.ua/icon-glass-4541"
 ]
 ],
 "codes": [
@@ -64151,7 +64225,7 @@
 "2022-09"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi Note 11E, Redmi 10 5G. The rest match on specs: test before swapping. 3MK sells one hybrid glass for the Redmi 10 5G and Redmi Note 11E (Hurtel)",
+"note": "Sellers confirm Redmi Note 11E, Redmi 10 5G; Poco M4 5G, Redmi Note 11R. The rest match on specs: test before swapping. 3MK sells one hybrid glass for the Redmi 10 5G and Redmi Note 11E (Hurtel). ArmorStandart sells one tempered glass for the Poco M4 5G and Redmi Note 11R",
 "device": "Phone",
 "sources": [
 [
@@ -64165,6 +64239,14 @@
 [
 "3MK: Niet\u0142uk\u0105ce si\u0119 szk\u0142o na Xiaomi Redmi Note 11E 5G/Redmi 10 5G - 3mk FlexibleGlass Pro",
 "https://3mk.pl/p/nietlukace-sie-szklo-na-xiaomi-redmi-note-11e-5g-redmi-10-5g-3mk-flexibleglass-pro"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Xiaomi Poco M4 5G/Redmi Note 11R 5G",
+"https://armorstandart.ua/pro-glass-2277"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Poco M4 5G/Redmi Note 11R 5G",
+"https://armorstandart.ua/icon-glass-1098"
 ]
 ],
 "codes": [
@@ -64248,6 +64330,14 @@
 [
 "MP.cz: Tvrzen\u00e9 sklo PanzerGlass Xiaomi Redmi 10C/12C",
 "https://www.mp.cz/tvrzene-sklo-panzerglass-xiaomi-redmi-10c-12c-p-144944"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Xiaomi Redmi 10C/Redmi 12C",
+"https://armorstandart.ua/pro-glass-3757"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi 10C/Redmi 12C",
+"https://armorstandart.ua/icon-glass-4803"
 ],
 [
 "Proshop: Hurtel tempered glass for Xiaomi Redmi 11A / Poco C55 / Redmi 12C",
@@ -64698,7 +64788,7 @@
 "2023-04"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi A1, Redmi A2, Redmi A2+. The rest match on specs: test before swapping. Wozinsky sells one glass for the Redmi A1 and Redmi A2 (Hurtel). 3MK and MyScreen sell one glass for the Redmi A2 and Redmi A2+ (Homescreen.pl)",
+"note": "Sellers confirm Redmi A1, Redmi A1+, Poco C50, Redmi A2, Redmi A2+. The rest match on specs: test before swapping. Wozinsky sells one glass for the Redmi A1 and Redmi A2 (Hurtel). ArmorStandart sells one tempered glass for the Poco C50, Redmi A1 and Redmi A1+. 3MK and MyScreen sell one glass for the Redmi A2 and Redmi A2+ (Homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -64710,12 +64800,24 @@
 "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-xiaomi-redmi-a1-a2.html"
 ],
 [
+"ArmorStandart: ArmorStandart Pro tempered glass for Xiaomi Redmi A1/Redmi A1+/Poco C50",
+"https://armorstandart.ua/pro-glass-2832"
+],
+[
 "Homescreen.pl: MyScreen Diamond Glass Edge Lite FG Xiaomi Redmi A2/A2+ Full Glue black",
 "https://homescreen.pl/en/redmi-a2/63349-myscreen-diamond-glass-edge-lite-fg-xiaomi-redmi-a2-a2-full-glue-black-5904433219020.html"
 ],
 [
 "Homescreen.pl: 3MK FlexibleGlass Xiaomi Redmi A2/A2+",
 "https://homescreen.pl/en/redmi-a2/54386-3mk-flexibleglass-xiaomi-redmi-a2-a2-5903108520348.html"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Xiaomi Redmi A2/Redmi A2+",
+"https://armorstandart.ua/pro-glass-1108"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi A2/Redmi A2+",
+"https://armorstandart.ua/icon-glass-9888"
 ]
 ],
 "codes": [
@@ -64869,6 +64971,10 @@
 [
 "Home Screen (Bizon): Bizon Glass Edge 2 Redmi Note 12 Pro / 12 Pro+ 5G black",
 "https://homescreen.pl/en/redmi-note-12-pro-plus/95205-bizon-glass-edge-2-redmi-note-12-pro-12-pro-5g-black-5904665360880.html"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi Note 12 Pro 5G/Redmi Note 12 Pro+ 5G",
+"https://armorstandart.ua/icon-glass-2508"
 ],
 [
 "MP.cz: Tvrzen\u00e9 sklo PanzerGlass Xiaomi Redmi Note 12 Pro 5G/12 Pro+ 5G/POCO X5 Pro 5G",
@@ -65211,6 +65317,14 @@
 [
 "Gelius: Protective glass Gelius Pro 3D for Xiaomi Redmi 13 4G/Poco M6 4G",
 "https://gelius.ua/en/p/protective-glass-gelius-pro-3d-for-xiaomi-redmi-13-4g-black/"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Xiaomi Redmi 13 4G/Poco M6 4G",
+"https://armorstandart.ua/pro-glass-9180"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi 13 4G/Poco M6 4G",
+"https://armorstandart.ua/icon-glass-10380"
 ]
 ],
 "codes": [
@@ -65424,7 +65538,7 @@
 "2025-03"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi Note 13 Pro, Redmi K70E, Poco X6, Poco X6 Pro, Redmi Note 13, Redmi Note 13 Pro 4G, Poco M6 Pro 4G, Poco X7 Pro, Redmi Note 14S. The rest match on specs: test before swapping. Bizon Clear 2 and Edge 2 glass list Poco X6, Poco M6 Pro 4G, Redmi Note 13 5G, Note 13 Pro 4G/5G and Note 14S as one product; Displex pairs M6 Pro and Note 13 Pro 4G. PanzerGlass sells one glass for the Redmi Note 13 Pro 5G, Poco X6 and Poco X6 Pro. Bizon sells one glass for the Poco M6 Pro 4G, Poco X6, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 13 Pro 4G (Homescreen.pl). FIXED sells one glass for the Poco X6 and Redmi Note 13 Pro (FIXED). Displex sells one glass for the Redmi Note 13 and Redmi Note 13 Pro (displex.com). Hofi sells one glass for the Redmi Note 13, Redmi Note 13 Pro, Redmi Note 13 Pro 4G (Home Screen). Homescreen.pl sells one Nillkin CP+Pro glass for the Redmi K70E and Poco X6 Pro. Bizon Smart 2.5D, Clear Duo and Edge Duo glass are each sold for Poco X6 Pro / X7 Pro (cases differ). PanzerGlass sells one glass for the Redmi Note 13 and Redmi Note 13 Pro 4G (panzerglass.com). Gelius sells one Pro 3D/4D tempered glass for the Poco M6 Pro 4G, Redmi Note 13 Pro 4G and Redmi Note 14S",
+"note": "Sellers confirm Redmi Note 13 Pro, Redmi K70E, Poco X6, Poco X6 Pro, Redmi Note 13, Redmi Note 13 Pro 4G, Poco M6 Pro 4G, Poco X7 Pro, Redmi Note 14S. The rest match on specs: test before swapping. Bizon Clear 2 and Edge 2 glass list Poco X6, Poco M6 Pro 4G, Redmi Note 13 5G, Note 13 Pro 4G/5G and Note 14S as one product; Displex pairs M6 Pro and Note 13 Pro 4G. PanzerGlass sells one glass for the Redmi Note 13 Pro 5G, Poco X6 and Poco X6 Pro. Bizon sells one glass for the Poco M6 Pro 4G, Poco X6, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 13 Pro 4G (Homescreen.pl). FIXED sells one glass for the Poco X6 and Redmi Note 13 Pro (FIXED). Displex sells one glass for the Redmi Note 13 and Redmi Note 13 Pro (displex.com). Hofi sells one glass for the Redmi Note 13, Redmi Note 13 Pro, Redmi Note 13 Pro 4G (Home Screen). Homescreen.pl sells one Nillkin CP+Pro glass for the Redmi K70E and Poco X6 Pro. Bizon Smart 2.5D, Clear Duo and Edge Duo glass are each sold for Poco X6 Pro / X7 Pro (cases differ). PanzerGlass sells one glass for the Redmi Note 13 and Redmi Note 13 Pro 4G (panzerglass.com). ArmorStandart sells one tempered glass for the Poco M6 Pro 4G, Redmi Note 13 and Redmi Note 13 Pro 4G. Gelius sells one Pro 3D/4D tempered glass for the Poco M6 Pro 4G, Redmi Note 13 Pro 4G and Redmi Note 14S. ArmorStandart sells one tempered glass for the Poco M6 Pro 4G and Redmi Note 13 Pro 4G",
 "device": "Phone",
 "sources": [
 [
@@ -65520,12 +65634,24 @@
 "https://panzerglass.com/products/panzerglass%C2%AE-screen-protector-xiaomi-redmi-note13-5g-13-pro-4g-ultra-wide-fit"
 ],
 [
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi Note 13 5G/Redmi Note 13 Pro 4G/Poco M6 Pro 4G",
+"https://armorstandart.ua/icon-glass-13069"
+],
+[
 "Gelius: Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Xiaomi Redmi Note 13 Pro 4G / Note 14S / Poco M6 Pro 4G",
 "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-xiaomi-redmi-note-13-pro/"
 ],
 [
 "Gelius: Protective glass Gelius Pro 4D for Xiaomi Redmi Note 13 Pro 4G / Note 14S / Poco M6 Pro 4G",
 "https://gelius.ua/en/p/protective-glass-gelius-pro-4d-for-xiaomi-redmi-note-13-pro-4g-black/"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Xiaomi Redmi Note 13 Pro 4G/Poco M6 Pro 4G",
+"https://armorstandart.ua/pro-glass-6540"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi Note 13 Pro 4G/Poco M6 Pro 4G",
+"https://armorstandart.ua/icon-glass-265"
 ]
 ],
 "codes": [
@@ -66178,6 +66304,14 @@
 [
 "Lux-case: MOCOLO HD Xiaomi 14T / Xiaomi 14T Pro tempered glass screen protector",
 "https://lux-case.co.uk/products/mocolo-hd-xiaomi-14t-xiaomi-14t-pro-tempered-glass-screen-protector"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Xiaomi 14T/14T Pro",
+"https://armorstandart.ua/pro-glass-4080"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi 14T/14T Pro",
+"https://armorstandart.ua/icon-glass-5959"
 ]
 ],
 "codes": [
@@ -66351,6 +66485,14 @@
 [
 "Hurtel: 3mk HardGlass Max Lite Black Tempered Glass for Xiaomi Redmi 14C / Xiaomi Poco C75 / Xiaomi Redmi A4 5G",
 "https://hurtel.com/en/products/3mk-hardglass-max-lite-black-tempered-glass-for-xiaomi-redmi-14c-xiaomi-poco-c75-xiaomi-redmi-a4-5g-191658"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Xiaomi Redmi 14C 4G/Poco C75 4G/Redmi A4 5G",
+"https://armorstandart.ua/pro-glass-7714"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi 14C 4G/Poco C75 4G/Redmi A4 5G",
+"https://armorstandart.ua/icon-glass-5723"
 ],
 [
 "Gelius: Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Xiaomi Redmi 14c 4G/A4/Poco C71/Poco C75/Poco M7 5G",
@@ -67671,7 +67813,7 @@
 "2026-04"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi A7 Pro 4G, Poco C85x, Redmi 15a, Redmi A7 Pro, Poco C81. The rest match on specs: test before swapping. PanzerGlass sells one glass for Redmi A7 Pro 4G, A7 Pro 5G and Poco C81. Imak sells one tempered glass for the Poco C85x, Redmi A7 Pro 4G (Lux-case). Gelius sells one Ultra-Thin full-cover glass for the Redmi 15a and Redmi A7 Pro",
+"note": "Sellers confirm Redmi A7 Pro 4G, Poco C85x, Redmi 15a, Redmi A7 Pro, Poco C81, Poco C81 Pro. The rest match on specs: test before swapping. PanzerGlass sells one glass for Redmi A7 Pro 4G, A7 Pro 5G and Poco C81. Imak sells one tempered glass for the Poco C85x, Redmi A7 Pro 4G (Lux-case). ArmorStandart sells one tempered glass for the Poco C81 Pro and Redmi A7 Pro 4G. Gelius sells one Ultra-Thin full-cover glass for the Redmi 15a and Redmi A7 Pro",
 "device": "Phone",
 "sources": [
 [
@@ -67689,6 +67831,14 @@
 [
 "Lux-case: IMAK Pro+ Xiaomi Redmi A7 Pro 4G / Xiaomi Poco C85x tempered glass screen protector",
 "https://lux-case.co.uk/products/imak-pro-xiaomi-redmi-a7-pro-4g-xiaomi-poco-c85x-tempered-glass-screen-protector"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Xiaomi Redmi A7 Pro 4G/Poco C81 Pro 4G",
+"https://armorstandart.ua/pro-glass-12788"
+],
+[
+"ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi A7 Pro 4G/Poco C81 Pro 4G",
+"https://armorstandart.ua/icon-glass-12352"
 ],
 [
 "Gelius: Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Xiaomi Redmi 15C GL/Redmi A7 Pro/Redmi 15A 5G/POCO C85 GL",
@@ -88590,8 +88740,14 @@
 "2024-08"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm Realme 12+, Realme 12 4G. The rest match on specs: test before swapping. ArmorStandart sells one tempered glass for the Realme 12 4G and Realme 12+",
 "device": "Phone",
+"sources": [
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Realme 12+ 5G/12 4G",
+"https://armorstandart.ua/pro-glass-655"
+]
+],
 "codes": [
 "RMX3867",
 "RMX3871",
@@ -88637,7 +88793,7 @@
 "2024-08"
 ],
 "check": "Check",
-"note": "Sellers confirm Realme 12, Realme 12x, Realme 13; Realme C65 5G, Realme Narzo 70x, Realme Narzo N65. The rest match on specs: test before swapping. FIXED sells one glass for the Realme 12, Realme 12x and Realme 13 (FIXED). Bizon sells one glass for the Realme 12, Realme 12x (Home Screen). FIXED sells one glass for the Realme C65 5G, Realme Narzo 70x and Realme Narzo N65 (FIXED)",
+"note": "Sellers confirm Realme 12, Realme 12x, Realme C65 5G, Realme Narzo 70x, Realme Narzo N65, Realme 13. The rest match on specs: test before swapping. FIXED sells one glass for the Realme 12, Realme 12x and Realme 13 (FIXED). Bizon sells one glass for the Realme 12, Realme 12x (Home Screen). ArmorStandart sells one tempered glass for the Realme 12, Realme 13, Realme C65 5G and Realme Narzo 70x. FIXED sells one glass for the Realme C65 5G, Realme Narzo 70x and Realme Narzo N65 (FIXED)",
 "device": "Phone",
 "sources": [
 [
@@ -88655,6 +88811,10 @@
 [
 "Home Screen (Bizon): Bizon Glass Clear Duo Realme 12 / 12x [2 PACK]",
 "https://homescreen.pl/en/realme-12-series/119948-bizon-glass-clear-duo-realme-12-12x-2-pack-5900415718642.html"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Realme C65 5G/12 5G/Narzo 70x 5G/13 5G",
+"https://armorstandart.ua/pro-glass-5699"
 ],
 [
 "FIXED: Ochrann\u00e9 tvrzen\u00e9 sklo FIXED Full-Cover pro Realme C65 5G/Narzo N65 5G/70X 5G, \u010dern\u00e9",
@@ -88874,7 +89034,7 @@
 "2024-12"
 ],
 "check": "Check",
-"note": "Sellers confirm Realme C63, Realme C61, Realme Note 60. The rest match on specs: test before swapping. FIXED sells one glass for the Realme C61, Realme C63 and Realme Note 60 (FIXED). Gelius sells one Pro 3D/4D tempered glass for the Realme C61 and Realme C63",
+"note": "Sellers confirm Realme C63, Realme C61, Realme Note 60, Realme Note 60x. The rest match on specs: test before swapping. FIXED sells one glass for the Realme C61, Realme C63 and Realme Note 60 (FIXED). Gelius sells one Pro 3D/4D tempered glass for the Realme C61 and Realme C63. ArmorStandart sells one tempered glass for the Realme C61, Realme C63, Realme Note 60 and Realme Note 60x",
 "device": "Phone",
 "sources": [
 [
@@ -88884,6 +89044,14 @@
 [
 "Gelius: Protective glass Gelius Pro 4D for Realme C63/C61",
 "https://gelius.ua/en/p/protective-glass-gelius-pro-4d-for-realme-c63-black/"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Realme C63 4G/C61 4G",
+"https://armorstandart.ua/pro-glass-12543"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Realme C63 4G/C61 4G/Note 60 4G/Note 60X 4G",
+"https://armorstandart.ua/pro-glass-5945"
 ]
 ],
 "codes": [
@@ -89144,9 +89312,13 @@
 "2025-05"
 ],
 "check": "Check",
-"note": "Sellers confirm Oppo A5 5G, Oppo A5x, Oppo A5. The rest match on specs: test before swapping. 3MK FlexibleGlass (hybrid glass) lists Oppo A5 5G, A5x and A5M. Gelius sells one Pro 3D/4D tempered glass for the Oppo A5 and Oppo A5x. Blueshift lists both",
+"note": "Sellers confirm Oppo A5 4G, Oppo A5 5G, Oppo A5x, Oppo A5, Oppo A5x 4G. The rest match on specs: test before swapping. ArmorStandart sells one tempered glass for the Oppo A5 4G and Oppo A5 5G. 3MK FlexibleGlass (hybrid glass) lists Oppo A5 5G, A5x and A5M. Gelius sells one Pro 3D/4D tempered glass for the Oppo A5 and Oppo A5x. ArmorStandart sells one tempered glass for the Oppo A5x and Oppo A5x 4G. Blueshift lists both",
 "device": "Phone",
 "sources": [
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Oppo A5 4G/A5 5G/A5m 4G",
+"https://armorstandart.ua/pro-glass-12265"
+],
 [
 "3MK (homescreen.pl)",
 "https://homescreen.pl/en/other-oppo-a/119725-3mk-flexibleglass-oppo-a5-5g-a5x-a5m-5903108676427.html"
@@ -89158,6 +89330,10 @@
 [
 "Gelius: Protective glass Gelius Pro 3D for Oppo A5/A5X",
 "https://gelius.ua/en/p/protective-glass-gelius-pro-3d-for-oppo-a5-black/"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Oppo A5X 4G/A5X 5G",
+"https://armorstandart.ua/pro-glass-10934"
 ]
 ],
 "codes": [
@@ -89365,6 +89541,10 @@
 [
 "Home Screen (Bizon): Bizon Glass Clear 2 Realme 14 5G / 14T 5G",
 "https://homescreen.pl/en/realme-14/109191-bizon-glass-clear-2-realme-14-5g-14t-5g-5900415703181.html"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Realme 14 5G/14T 5G",
+"https://armorstandart.ua/pro-glass-11555"
 ]
 ],
 "codes": [
@@ -89643,8 +89823,14 @@
 "2026-03"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm Realme Note 70, Realme Note 80. The rest match on specs: test before swapping. ArmorStandart sells one tempered glass for the Realme Note 70 and Realme Note 80",
 "device": "Phone",
+"sources": [
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Realme Note 70 4G/Note 80 4G",
+"https://armorstandart.ua/pro-glass-7286"
+]
+],
 "codes": [
 "",
 "RMX5313",
@@ -103529,7 +103715,7 @@
 "2024-09"
 ],
 "check": "Check",
-"note": "Sellers confirm Honor X8 5G, Honor X6, Honor 70 Lite, Honor X6a, Honor X6b 4G. The rest match on specs: test before swapping. SAFE by PanzerGlass sells one glass for X6a, X6, X6b 4G, X8 5G and 70 Lite. PanzerGlass sells one glass for the Honor 70 Lite, Honor X6 and Honor X8 5G (MP.cz)",
+"note": "Sellers confirm Honor X8 5G, Honor X6, Honor 70 Lite, Honor X6a, Honor X6b 4G. The rest match on specs: test before swapping. SAFE by PanzerGlass sells one glass for X6a, X6, X6b 4G, X8 5G and 70 Lite. PanzerGlass sells one glass for the Honor 70 Lite, Honor X6 and Honor X8 5G (MP.cz). ArmorStandart sells one tempered glass for the Honor X6 and Honor X6a",
 "device": "Phone",
 "sources": [
 [
@@ -103543,6 +103729,10 @@
 [
 "MP.cz: Tvrzen\u00e9 sklo PanzerGlass Honor X6/X8 5G/70 Lite 5G",
 "https://www.mp.cz/tvrzene-sklo-panzerglass-honor-x6-x8-5g-70-lite-5g-p-183307"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Honor X6/X6a",
+"https://armorstandart.ua/pro-glass-1274"
 ]
 ],
 "codes": [
@@ -160749,6 +160939,10 @@
 [
 "Gelius: Protective glass Gelius Pro 3D for Infinix Hot 50i/Smart 9",
 "https://gelius.ua/en/p/protective-glass-gelius-pro-3d-for-infinix-hot-50i-smart-9-black/"
+],
+[
+"ArmorStandart: ArmorStandart Pro tempered glass for Infinix Hot 50i/Smart 9",
+"https://armorstandart.ua/pro-glass-5756"
 ]
 ],
 "codes": [
