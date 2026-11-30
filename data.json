@@ -11660,9 +11660,15 @@
 "released": [
 "2018-05"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Galaxy J8 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant full screen tempered glass for Samsung Galaxy J8",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-samsung-galaxy-j8-black-/"
+]
+],
 "codes": [
 "SM-J810G, SM-J810F, J810Y, SM-J810Y, SM-J810GF, SM-J810M"
 ],
@@ -13759,9 +13765,15 @@
 "2020-08",
 "2020-08"
 ],
-"check": "Variant",
-"note": "Variants of one model (region, carrier, SIM or connectivity): test first",
+"check": "Confirmed",
+"note": "Ksix sells one tempered glass for the Galaxy Note20 and Galaxy Note20 5G",
 "device": "Phone",
+"sources": [
+[
+"Ksix: Ksix tempered glass for Samsung Galaxy Note 20/Note 20 5G",
+"https://ksixmobile.com/es/tienda-de-carcasas-samsung-galaxy-note-20-protectores-pantalla/4715-b8657sc07n-protector-de-pantalla-para-samsung-galaxy-note-20-note-20-5g-vidrio-templado-grosor-033-mm-negro-b8657sc07n"
+]
+],
 "codes": [
 "SM-N980F, SM-N980F/DS",
 "SM-N981B, SM-N981B/DS, SM-N981U, SM-N981U1, SM-N981W, SM-N9810, SM-N981N"
@@ -16139,6 +16151,14 @@
 "https://homescreen.pl/en/tempered-glass-for-galaxy-a56/109011-tempered-glass-3mk-hardglass-max-for-samsung-galaxy-a36-a56-black-5903108628914.html"
 ],
 [
+"Ksix: Ksix tempered glass for Galaxy A36/A56",
+"https://ksixmobile.com/es/protector-de-pantallas-cristal-vidrio/7990-b8695sc07n-protector-de-pantalla-para-galaxy-a36-a56-vidrio-templado-resistencia-9h-grosor-03-mm-borde-negro-negro-b8695sc07n"
+],
+[
+"Teknikdelar: Tech-Protect Glass Fit+ Sk\u00e4rmskydd 2-pack till Samsung Galaxy A36/A56",
+"https://www.teknikdelar.se/produkt/tech-protect-glass-fit-plus-skarmskydd-2-pack-till-samsung-galaxy-a36a56"
+],
+[
 "GSMpunt: Spigen EZ Fit GLAS.tR Samsung A37 / A36 Screen Protector Transparant (1-Pack)",
 "https://www.gsmpunt.nl/screen-protectors/spigen-ez-fit-glastr-samsung-a37-a36-screen-protector-transparant-1-pack"
 ],
@@ -16205,6 +16225,10 @@
 [
 "Lux-case: HAT PRINCE 0.26mm Samsung Galaxy A57 / Samsung Galaxy A37 glass screen protector",
 "https://lux-case.co.uk/products/hat-prince-0-26mm-samsung-galaxy-a57-samsung-galaxy-a37-glass-screen-protector"
+],
+[
+"PowerPlant: PowerPlant full screen tempered glass for Samsung Galaxy A57/A37",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-samsung-galaxy-a57-a37/"
 ],
 [
 "Nevox: Nevox NEVOGLASS Samsung Galaxy A57 5g/S26 FE/S25 FE tempered glass",
@@ -16402,6 +16426,10 @@
 [
 "Kjell & Company: Linocell Elite Extreme Sk\u00e4rmskydd f\u00f6r Samsung A16, A17 och A26",
 "https://www.kjell.com/se/produkter/mobilt/skarmskydd/skarmskydd-till-samsung/skarmskydd-till-galaxy-a16/linocell-elite-extreme-skarmskydd-for-samsung-a16-a17-och-a26-p24498"
+],
+[
+"Teknikdelar: Tech-Protect Glass Fit+ Sk\u00e4rmskydd 2-pack till Samsung Galaxy A16/A26/A17",
+"https://www.teknikdelar.se/produkt/tech-protect-glass-fit-plus-skarmskydd-2-pack-till-samsung-galaxy-a16a26a17"
 ],
 [
 "Homescreen.pl: Bizon Glass Aplikator Shadow Samsung Galaxy A16 / A17",
@@ -26616,7 +26644,7 @@
 "2023-09"
 ],
 "check": "Check",
-"note": "Sellers confirm Oppo A57, Oppo A57 4G, Oppo A77, Oppo A57s, Oppo A57e, Oppo A17, Oppo A17k, Oppo A78, Oppo A38, Oppo A18; OnePlus Nord N20 SE, OnePlus Nord N300. The rest match on specs: test before swapping. 3MK FlexibleGlass Pro (hybrid glass) at digitec lists Oppo A57 5G, A57e and A57s. MyScreen sells one glass for the Oppo A57 and Oppo A57 4G (Homescreen.pl). 3MK sells one hybrid glass for the Oppo A57, Oppo A57 4G, Oppo A57e and Oppo A57s (3mk.pl). Selencia sells one glass for the Oppo A57, Oppo A57s, Oppo A77 and Oppo A78 (Smartphonehoesjes.nl). Hat Prince sells one tempered glass for the OnePlus Nord N20 SE, OnePlus Nord N300 (Lux-case). PanzerGlass and SAFE by PanzerGlass each sell one glass for the Oppo A57s, A17 and A17k. Selencia sells one glass for the Oppo A17, Oppo A18 and Oppo A38 (Smartphonehoesjes.nl). Just In Case sells one tempered glass for the Oppo A38 and A18. Press reports: Nord N300 is a rebranded Oppo A77 5G / K10 5G",
+"note": "Sellers confirm Oppo A57, Oppo A57 4G, Oppo A77, Oppo A57s, Oppo A57e, Oppo A17, Oppo A17k, Oppo A78, Oppo A38, Oppo A18; OnePlus Nord N20 SE, OnePlus Nord N300. The rest match on specs: test before swapping. 3MK FlexibleGlass Pro (hybrid glass) at digitec lists Oppo A57 5G, A57e and A57s. MyScreen sells one glass for the Oppo A57 and Oppo A57 4G (Homescreen.pl). 3MK sells one hybrid glass for the Oppo A57, Oppo A57 4G, Oppo A57e and Oppo A57s (3mk.pl). Selencia sells one glass for the Oppo A57, Oppo A57s, Oppo A77 and Oppo A78 (Smartphonehoesjes.nl). PowerPlant sells one tempered glass for the Oppo A57 and Oppo A57s. Hat Prince sells one tempered glass for the OnePlus Nord N20 SE, OnePlus Nord N300 (Lux-case). PanzerGlass and SAFE by PanzerGlass each sell one glass for the Oppo A57s, A17 and A17k. Selencia sells one glass for the Oppo A17, Oppo A18 and Oppo A38 (Smartphonehoesjes.nl). Just In Case sells one tempered glass for the Oppo A38 and A18. Press reports: Nord N300 is a rebranded Oppo A77 5G / K10 5G",
 "device": "Phone",
 "sources": [
 [
@@ -26646,6 +26674,10 @@
 [
 "Smartphonehoesjes.nl: Selencia Gehard Glas Screenprotector voor de Oppo A57(s) / A77 / A78 (5G)",
 "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-oppo-a57-s-a77-a78-5g.html"
+],
+[
+"PowerPlant: PowerPlant full screen tempered glass for Oppo A57/A57S",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-oppo-a57-a57s/"
 ],
 [
 "Lux-case: HAT PRINCE 0.26mm OnePlus Nord N20 SE / OnePlus Nord N300 glass screen protector",
@@ -31258,32 +31290,41 @@
 ],
 "models": [
 "OnePlus Ace 3",
-"OnePlus 12R"
+"OnePlus 12R",
+"OnePlus Ace 3 Pro"
 ],
 "released": [
 "2024-01",
-"2024-01"
+"2024-01",
+"2024-06"
 ],
 "check": "Confirmed",
-"note": "PanzerGlass sells one glass for the OnePlus 12R and Ace 3",
+"note": "PanzerGlass sells one glass for the OnePlus 12R and Ace 3. PowerPlant sells one tempered glass for the OnePlus 12R and OnePlus Ace 3 Pro",
 "device": "Phone",
 "sources": [
 [
 "SAFE. by PanzerGlass Ultra-Wide Fit (OnePlus 12R 5G, Ace 3 5G)",
 "https://shop.vb.net/en/PZGSAFE95732/mobile-phone-screen-protectors/panzerglass-safe-by-panzerglass-screen-protector-oneplus-12r-ultra-wide-fit"
+],
+[
+"PowerPlant: PowerPlant full screen tempered glass for OnePlus 12R / Ace 3 Pro",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-oneplus-ace-3-pro/"
 ]
 ],
 "codes": [
 "PJE110",
-"CPH2609, CPH2585, CPH2611"
+"CPH2609, CPH2585, CPH2611",
+"PJX110"
 ],
 "screens": [
+"6.78in",
 "6.78in",
 "6.78in"
 ],
 "dims": [
 "163.3 x 75.3 x 8.8 mm",
-"163.3 x 75.3 x 8.8 mm"
+"163.3 x 75.3 x 8.8 mm",
+"163.3 x 75.3 x 8.7 mm"
 ]
 },
 {
@@ -31354,31 +31395,6 @@
 "ONE"
 ],
 "models": [
-"OnePlus Ace 3 Pro"
-],
-"released": [
-"2024-06"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"PJX110"
-],
-"screens": [
-"6.78in"
-],
-"dims": [
-"163.3 x 75.3 x 8.7 mm"
-]
-},
-{
-"id": "ONE-1038",
-"brand": "OnePlus",
-"brands": [
-"ONE"
-],
-"models": [
 "OnePlus 13"
 ],
 "released": [
@@ -31411,7 +31427,7 @@
 ]
 },
 {
-"id": "ONE-1039",
+"id": "ONE-1038",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31472,7 +31488,7 @@
 ]
 },
 {
-"id": "ONE-1040",
+"id": "ONE-1039",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31508,7 +31524,7 @@
 ]
 },
 {
-"id": "ONE-1041",
+"id": "ONE-1040",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31586,7 +31602,7 @@
 ]
 },
 {
-"id": "ONE-1042",
+"id": "ONE-1041",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31622,7 +31638,7 @@
 ]
 },
 {
-"id": "ONE-1043",
+"id": "ONE-1042",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31664,7 +31680,7 @@
 ]
 },
 {
-"id": "ONE-1044",
+"id": "ONE-1043",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31722,7 +31738,7 @@
 ]
 },
 {
-"id": "ONE-1045",
+"id": "ONE-1044",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31750,7 +31766,7 @@
 ]
 },
 {
-"id": "ONE-1046",
+"id": "ONE-1045",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31772,7 +31788,7 @@
 ]
 },
 {
-"id": "ONE-1047",
+"id": "ONE-1046",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31804,7 +31820,7 @@
 ]
 },
 {
-"id": "ONE-1048",
+"id": "ONE-1047",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31820,7 +31836,7 @@
 "device": "Phone"
 },
 {
-"id": "ONE-1049",
+"id": "ONE-1048",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31842,7 +31858,7 @@
 ]
 },
 {
-"id": "ONE-1050",
+"id": "ONE-1049",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31864,7 +31880,7 @@
 ]
 },
 {
-"id": "ONE-1051",
+"id": "ONE-1050",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31892,7 +31908,7 @@
 ]
 },
 {
-"id": "ONE-1052",
+"id": "ONE-1051",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31908,7 +31924,7 @@
 "device": "Phone"
 },
 {
-"id": "ONE-1053",
+"id": "ONE-1052",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -31930,7 +31946,7 @@
 ]
 },
 {
-"id": "ONE-1054",
+"id": "ONE-1053",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34587,9 +34603,15 @@
 "released": [
 "2015-04"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Ksix sells a tempered glass for the ZTE Blade S6 Plus alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Ksix: Ksix tempered glass for ZTE Blade S6 Plus",
+"https://ksixmobile.com/es/tienda-de-carcasas-zte-blade-s6-plus-protectores-pantalla/5023-mfz5764sc07-protector-de-pantalla-para-zte-blade-s6-plus-vidrio-templado-grosor-033-mm-transparente-mfz5764sc07"
+]
+],
 "screens": [
 "5.5in"
 ],
@@ -35282,9 +35304,15 @@
 "released": [
 "2016-04"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the ZTE Blade A910 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for ZTE Blade A910",
+"https://powerplant.ua/protective-glass-powerplant-for-zte-blade-a910-/"
+]
+],
 "codes": [
 "BLADE A910, BA910"
 ],
@@ -36455,9 +36483,15 @@
 "released": [
 "2018-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the ZTE Blade V9 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for ZTE Blade V9",
+"https://powerplant.ua/protective-glass-powerplant-for-zte-blade-v9-/"
+]
+],
 "screens": [
 "5.7in"
 ],
@@ -36477,9 +36511,15 @@
 "released": [
 "2018-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the ZTE Blade V9 Vita alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for ZTE Blade V9 Vita",
+"https://powerplant.ua/protective-glass-powerplant-for-zte-blade-v9-vita-/"
+]
+],
 "codes": [
 "BLADE V0920, V0920"
 ],
@@ -36552,9 +36592,15 @@
 "released": [
 "2018-04"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the nubia Z18 mini alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for ZTE nubia Z18 mini",
+"https://powerplant.ua/protective-glass-powerplant-for-zte-nubia-z18-mini-/"
+]
+],
 "codes": [
 "NX611J"
 ],
@@ -43494,9 +43540,15 @@
 "released": [
 "2015-08"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Lenovo ZUK Z1 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Lenovo ZUK Z1",
+"https://powerplant.ua/protective-glass-powerplant-for-lenovo-zuk-z1-/"
+]
+],
 "codes": [
 "ZUK Z1"
 ],
@@ -44241,9 +44293,15 @@
 "released": [
 "2016-12"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Lenovo ZUK Edge alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Lenovo ZUK Edge",
+"https://powerplant.ua/protective-glass-powerplant-for-lenovo-zuk-edge-/"
+]
+],
 "codes": [
 "ZUK Z2151"
 ],
@@ -54264,9 +54322,15 @@
 "released": [
 "2015-07"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Moto X Style alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Motorola Moto X Style",
+"https://powerplant.ua/protective-glass-powerplant-for-motorola-moto-x-style-/"
+]
+],
 "codes": [
 "XT1572, XT1575"
 ],
@@ -54547,9 +54611,15 @@
 "released": [
 "2017-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Moto G5 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Motorola Moto G5",
+"https://powerplant.ua/protective-glass-powerplant-for-motorola-moto-g5-/"
+]
+],
 "codes": [
 "XT1672, XT1676"
 ],
@@ -60841,9 +60911,19 @@
 "released": [
 "2016-10"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Xiaomi Mi Mix alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant full screen tempered glass for Xiaomi Mi Mix",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-xiaomi-mi-mix-/"
+],
+[
+"PowerPlant: PowerPlant tempered glass for Xiaomi Mi Mix",
+"https://powerplant.ua/protective-glass-powerplant-for-xiaomi-mi-mix-/"
+]
+],
 "codes": [
 "MIX"
 ],
@@ -61043,9 +61123,15 @@
 "released": [
 "2017-05"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Xiaomi Mi Max 2 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Xiaomi Mi Max 2",
+"https://powerplant.ua/protective-glass-powerplant-for-xiaomi-mi-max-2-/"
+]
+],
 "codes": [
 "MDE40, MDI40"
 ],
@@ -61118,9 +61204,15 @@
 "released": [
 "2017-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Xiaomi Mi Note 3 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant full screen tempered glass for Xiaomi Mi Note 3",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-xiaomi-mi-note-3-/"
+]
+],
 "codes": [
 "MCE8"
 ],
@@ -61477,9 +61569,15 @@
 "released": [
 "2018-07"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Xiaomi Mi Max 3 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant full screen tempered glass for Xiaomi Mi Max 3",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-xiaomi-mi-max-3-/"
+]
+],
 "codes": [
 "M1804E4A"
 ],
@@ -62210,6 +62308,10 @@
 "https://deltaco.eu/scrn-redmi8"
 ],
 [
+"Ksix: Ksix tempered glass for Xiaomi Redmi 8/Redmi 8A",
+"https://ksixmobile.com/es/tienda-de-carcasas-xiaomi-redmi-8-xiaomi-redmi-8a-protectores-pantalla/4785-b9078sc07n-protector-de-pantalla-para-xiaomi-redmi-8-redmi-8a-vidrio-templado-negro-b9078sc07n"
+],
+[
 "POPIO: Tempered Glass for Redmi 8A Dual; Redmi 8A; Redmi 8 (Black) Edge to Edge , Pack of 1",
 "https://www.popio.in/products/tempered-glass-for-redmi-8a-dual-redmi-8a-redmi-8-black-edge-to-edge-pack-of-1"
 ]
@@ -62372,6 +62474,18 @@
 [
 "Gelius: Protective glass Gelius Pro 4D for Xiaomi Redmi Note 9 Pro / Note 9s",
 "https://gelius.ua/en/p/protective-glass-gelius-pro-4d-for-xiaomi-redmi-note-9-pro-note-9s-black/"
+],
+[
+"PowerPlant: PowerPlant full screen tempered glass for Xiaomi Redmi Note 9S/9 Pro",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-xiaomi-redmi-note-9s-9-pro-/"
+],
+[
+"Ksix: Ksix tempered glass for Xiaomi Redmi Note 9 Pro/Note 9S",
+"https://ksixmobile.com/es/tienda-de-carcasas-xiaomi-redmi-note-9s-xiaomi-redmi-note-9-pro-protectores-pantalla/4812-b9098sc32n-protector-de-pantalla-para-xiaomi-redmi-note-9-pro-note-9s-vidrio-templado-grosor-033-mm-negro-b9098sc32n"
+],
+[
+"Ksix: Ksix tempered glass for Xiaomi Redmi Note 9S/Note 9 Pro",
+"https://ksixmobile.com/es/tienda-de-carcasas-xiaomi-redmi-note-9s-xiaomi-redmi-note-9-pro-protectores-pantalla/4813-b9099sc32n-protector-de-pantalla-para-xiaomi-redmi-note-9s-note-9-pro-vidrio-templado-grosor-033-mm-negro-b9099sc32n"
 ]
 ],
 "codes": [
@@ -62760,6 +62874,10 @@
 "https://gelius.ua/en/p/protective-glass-gelius-pro-4d-for-xiaomi-redmi-9a-9c-black/"
 ],
 [
+"PowerPlant: PowerPlant tempered glass for Xiaomi Redmi 9A/9C",
+"https://powerplant.ua/protective-glass-powerplant-for-xiaomi-redmi-9a-9c/"
+],
+[
 "FIXED: Ochrann\u00e9 tvrzen\u00e9 sklo FIXED Full-Cover pro Xiaomi Redmi 9A/9A 2022/9C/9C NFC, \u010dern\u00e9",
 "https://fixed.zone/products/ochranne-tvrzene-sklo-fixed-full-cover-pro-xiaomi-redmi-9a-9a-2022-9c-9c-nfc-cerne"
 ],
@@ -62959,6 +63077,10 @@
 [
 "Home Screen (Bizon): Bizon Glass Clear Xiaomi Mi 10T 5G / Pro 5G",
 "https://homescreen.pl/en/mi-10tprolite/94290-bizon-glass-clear-xiaomi-mi-10t-5g-pro-5g-5903896180755.html"
+],
+[
+"PowerPlant: PowerPlant full screen tempered glass for Xiaomi Mi 10T / Mi 10T Pro",
+"https://powerplant.ua/protective-glass-3d-powerplant-for-xiaomi-mi-10t-mi-10t-pro-/"
 ]
 ],
 "codes": [
@@ -63298,6 +63420,10 @@
 [
 "Gelius: Protective glass Gelius Pro 4D for Xiaomi Redmi Note 10/10s",
 "https://gelius.ua/en/p/protective-glass-gelius-pro-4d-for-xiaomi-redmi-note-10-10s/"
+],
+[
+"Ksix: Ksix tempered glass for Xiaomi Redmi Note 10/10S",
+"https://ksixmobile.com/es/tienda-de-carcasas-xiaomi-redmi-note-10-protectores-pantalla/6025-b9145sc07n-protector-de-pantalla-para-xiaomi-redmi-note-10-10s-vidrio-templado-grosor-033-mm-transparente-b9145sc07n"
 ]
 ],
 "codes": [
@@ -66312,6 +66438,10 @@
 [
 "ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi 14T/14T Pro",
 "https://armorstandart.ua/icon-glass-5959"
+],
+[
+"PowerPlant: PowerPlant full screen tempered glass for Xiaomi 14T Pro/14T",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-xiaomi-14t-pro-14t/"
 ]
 ],
 "codes": [
@@ -68840,7 +68970,7 @@
 "2025-07"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi Pad Pro, Poco Pad, Poco Pad M1, Redmi Pad 2 Pro. The rest match on specs: test before swapping. FIXED sells one glass for the Poco Pad, Redmi Pad 2 Pro and Redmi Pad Pro (FIXED). Tech-Protect sells one tempered glass for the Redmi Pad Pro, Redmi Pad 2 Pro and Poco Pad M1 (Home Screen)",
+"note": "Sellers confirm Redmi Pad Pro, Poco Pad, Poco Pad M1, Redmi Pad 2 Pro. The rest match on specs: test before swapping. FIXED sells one glass for the Poco Pad, Redmi Pad 2 Pro and Redmi Pad Pro (FIXED). Tech-Protect sells one tempered glass for the Redmi Pad Pro, Redmi Pad 2 Pro and Poco Pad M1 (Home Screen). Tech-Protect sells one tempered glass for the Redmi Pad 2 Pro and Redmi Pad Pro",
 "device": "Tablet",
 "sources": [
 [
@@ -68850,6 +68980,10 @@
 [
 "Home Screen (Tech-Protect): Tech-Protect Glass Fit+ Xiaomi Redmi Pad Pro / 2 Pro 12.1 / POCO Pad M1",
 "https://homescreen.pl/en/redmi-pad/120491-tech-protect-glass-fit-xiaomi-redmi-pad-pro-2-pro-121-clear-2-pack-5906302335442.html"
+],
+[
+"Teknikdelar: Tech-Protect Glass Fit+ Sk\u00e4rmskydd 2-pack till Xiaomi Redmi Pad Pro/2 Pro",
+"https://www.teknikdelar.se/produkt/tech-protect-glass-fit-plus-skarmskydd-2-pack-till-xiaomi-redmi-pad-pro2-pro"
 ]
 ],
 "codes": [
@@ -68933,7 +69067,7 @@
 "2025-09"
 ],
 "check": "Check",
-"note": "Sellers confirm Xiaomi Pad 7, Xiaomi Pad 7 Pro, Xiaomi Pad 8, Xiaomi Pad 8 Pro. The rest match on specs: test before swapping. Tech-Protect sells one glass for Pad 7, 7 Pro, 8 and 8 Pro, and homescreen.pl files them in one category; Xiaomi's own Pad 7 glass does not name the Pad 8. Tech-Protect sells one glass for the Xiaomi Pad 7, Xiaomi Pad 8 and Xiaomi Pad 8 Pro (Homescreen.pl). 3MK sells one hybrid glass for the Xiaomi Pad 7 and Xiaomi Pad 7 Pro (Hurtel). 3MK sells one hybrid glass for the Xiaomi Pad 8 and Xiaomi Pad 8 Pro (Homescreen.pl)",
+"note": "Sellers confirm Xiaomi Pad 7, Xiaomi Pad 7 Pro, Xiaomi Pad 8, Xiaomi Pad 8 Pro. The rest match on specs: test before swapping. Tech-Protect sells one glass for Pad 7, 7 Pro, 8 and 8 Pro, and homescreen.pl files them in one category; Xiaomi's own Pad 7 glass does not name the Pad 8. Tech-Protect sells one glass for the Xiaomi Pad 7, Xiaomi Pad 8 and Xiaomi Pad 8 Pro (Homescreen.pl). 3MK sells one hybrid glass for the Xiaomi Pad 7 and Xiaomi Pad 7 Pro (Hurtel). Tech-Protect sells one tempered glass for the Xiaomi Pad 7, Xiaomi Pad 7 Pro and Xiaomi Pad 8. 3MK sells one hybrid glass for the Xiaomi Pad 8 and Xiaomi Pad 8 Pro (Homescreen.pl)",
 "device": "Tablet",
 "sources": [
 [
@@ -68963,6 +69097,10 @@
 [
 "Hurtel: Hybrid glass 3mk FlexibleGlass for Xiaomi Pad 7/7 Pro - up to 13\"",
 "https://hurtel.com/en/products/hybrid-glass-3mk-flexibleglass-for-xiaomi-pad-7-7-pro-up-to-13-quot-185250"
+],
+[
+"Teknikdelar: Tech-Protect Glass Fit+ Sk\u00e4rmskydd 2-pack till Xiaomi Pad 7/7 Pro/8/8 Pro 11.2\"",
+"https://www.teknikdelar.se/produkt/tech-protect-glass-fit-plus-skarmskydd-2-pack-till-xiaomi-pad-77-pro88-pro-112"
 ],
 [
 "Homescreen.pl: 3MK FlexibleGlass Xiaomi Pad 8 / Pad 8 Pro",
@@ -73649,9 +73787,15 @@
 "released": [
 "2014-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Nokia XL alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Nokia XL",
+"https://powerplant.ua/protective-glass-powerplant-for-nokia-xl-/"
+]
+],
 "screens": [
 "5.0in"
 ],
@@ -74033,9 +74177,15 @@
 "released": [
 "2018-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Nokia 1 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Nokia 1",
+"https://powerplant.ua/protective-glass-powerplant-for-nokia-1-/"
+]
+],
 "codes": [
 "TA-1047, TA-1060, TA-1056, TA-1079, TA-1066"
 ],
@@ -74114,9 +74264,15 @@
 "released": [
 "2018-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Nokia 8 Sirocco alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Nokia 8 Sirocco",
+"https://powerplant.ua/protective-glass-powerplant-for-nokia-8-sirocco-/"
+]
+],
 "codes": [
 "TA-1005"
 ],
@@ -74276,13 +74432,17 @@
 "released": [
 "2018-10"
 ],
-"check": "Check",
-"note": "Supershieldz sells glass for the Nokia 3.1 Plus titled as the US Cricket version: test fit on the global model",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Nokia 3.1 Plus alone, separate from its other models",
 "device": "Phone",
 "sources": [
 [
 "Supershieldz",
 "https://www.supershieldz.com/tg-n-3-1-plus-us-version-2p"
+],
+[
+"PowerPlant: PowerPlant tempered glass for Nokia 3.1 Plus",
+"https://powerplant.ua/protective-glass-powerplant-for-nokia-31-plus-/"
 ]
 ],
 "codes": [
@@ -79689,7 +79849,7 @@
 "2022-09"
 ],
 "check": "Check",
-"note": "Sellers confirm vivo iQOO Z3, vivo Y72 5G (India). The rest match on specs: test before swapping. Flipkart sellers Bodoma, AKSHUD, welldesign and Dashmesh sell one glass for iQOO Z3 and the Indian Y72 5G",
+"note": "Sellers confirm vivo iQOO Z3, vivo Y72 5G (India); vivo Y72 5G, vivo Y52 5G. The rest match on specs: test before swapping. Flipkart sellers Bodoma, AKSHUD, welldesign and Dashmesh sell one glass for iQOO Z3 and the Indian Y72 5G. PowerPlant sells one tempered glass for the vivo Y52 5G and vivo Y72 5G",
 "device": "Phone",
 "sources": [
 [
@@ -79707,6 +79867,10 @@
 [
 "Flipkart (Dashmesh Shopping)",
 "https://www.flipkart.com/dashmesh-shopping-edge-tempered-glass-vivo-y72-iqoo-z3/p/itm377045bfd9c1d?pid=ACCHE87FZH5XAVJW"
+],
+[
+"PowerPlant: PowerPlant full screen tempered glass for Vivo Y52 5G / Y72 5G",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-vivo-y52-5g-y72-5g/"
 ]
 ],
 "codes": [
@@ -93163,9 +93327,15 @@
 "released": [
 "2015-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Huawei Mate S alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Huawei Mate S",
+"https://powerplant.ua/protective-glass-powerplant-for-huawei-mate-s-/"
+]
+],
 "codes": [
 "CRR-UL00, CRR-L09, CRR-UL20"
 ],
@@ -93645,9 +93815,15 @@
 "released": [
 "2017-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Huawei P10 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Huawei P10",
+"https://powerplant.ua/protective-glass-powerplant-for-huawei-p10-/"
+]
+],
 "codes": [
 "VTR-L29, VTR-AL00, VTR-TL00, VTR-L09"
 ],
@@ -93760,9 +93936,15 @@
 "released": [
 "2017-05"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Huawei nova 2 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Huawei Nova 2",
+"https://powerplant.ua/protective-glass-powerplant-for-huawei-nova-2-/"
+]
+],
 "codes": [
 "PIC-AL00, PIC-TL00, PIC-LX9, HWV31"
 ],
@@ -93981,9 +94163,15 @@
 "released": [
 "2017-12"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Huawei nova 2s alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Huawei Nova 2S",
+"https://powerplant.ua/protective-glass-powerplant-for-huawei-nova-2s-/"
+]
+],
 "codes": [
 "HWI-AL00, HWI-TL00, HWI-L29"
 ],
@@ -94031,9 +94219,15 @@
 "released": [
 "2018-03"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Huawei Mate RS Porsche Design alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Huawei Mate RS Porsche Design",
+"https://powerplant.ua/protective-glass-powerplant-for-huawei-mate-rs-porsche-design-/"
+]
+],
 "codes": [
 "NEO-L29, NEO-AL00"
 ],
@@ -101974,9 +102168,15 @@
 "released": [
 "2017-10"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Honor 6C Pro alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Honor 6C Pro",
+"https://powerplant.ua/protective-glass-powerplant-for-honor-6c-pro-/"
+]
+],
 "codes": [
 "JMM-AL00, JMM-AL10, JMM-TL00, JMM-TL10, JMM-L22"
 ],
@@ -102034,9 +102234,19 @@
 "released": [
 "2017-12"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Honor 9 Lite alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Huawei Honor 9 Lite",
+"https://powerplant.ua/protective-glass-powerplant-for-huawei-honor-9-lite-/"
+],
+[
+"Ksix: Ksix tempered glass for Honor 9 Lite",
+"https://ksixmobile.com/es/tienda-de-carcasas-honor-9-lite-protectores-pantalla/4514-b0762sc07-protector-de-pantalla-para-honor-9-lite-vidrio-templado-grosor-033-mm-transparente-b0762sc07"
+]
+],
 "codes": [
 "LLD-AL00, LLD-AL10, LLD-TL10, LLD-L31, LLD-L21, LLD-L11"
 ],
@@ -119128,9 +119338,15 @@
 "released": [
 "2017-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the LG G6 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant full screen tempered glass for LG G6",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-lg-g6-/"
+]
+],
 "codes": [
 "H870, H870DS, H873, H870S, LGM-G600L, H872, H871, LS993, US997, vs988, VS988, LGM-G600K, LGM-G600S, AS993, LGUS997, H870AR, H872PR, H871S, H870I"
 ],
@@ -120069,9 +120285,15 @@
 "released": [
 "2019-08"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Ksix sells a tempered glass for the LG K40S alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Ksix: Ksix tempered glass for LG K40S",
+"https://ksixmobile.com/es/tienda-de-carcasas-lg-k40s-protectores-pantalla/5011-mfl4619sc07n-protector-de-pantalla-para-lg-k40s-vidrio-templado-grosor-033-mm-negro-mfl4619sc07n"
+]
+],
 "codes": [
 "LMX430HM, LM-X430"
 ],
@@ -125530,9 +125752,15 @@
 "released": [
 "2017-01"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the HTC U Play alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for HTC U Play",
+"https://powerplant.ua/protective-glass-powerplant-for-htc-u-play-/"
+]
+],
 "codes": [
 "U Play, U-2u, 2PZM3"
 ],
@@ -125555,9 +125783,15 @@
 "released": [
 "2017-01"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the HTC U Ultra alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for HTC U Ultra",
+"https://powerplant.ua/protective-glass-powerplant-for-htc-u-ultra-/"
+]
+],
 "codes": [
 "U Ultra, U-1u, 2PZF1"
 ],
@@ -125605,9 +125839,15 @@
 "released": [
 "2017-04"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the HTC One X10 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for HTC One X10",
+"https://powerplant.ua/protective-glass-powerplant-for-htc-one-x10-/"
+]
+],
 "codes": [
 "One X10, 2PXH3"
 ],
@@ -125730,9 +125970,15 @@
 "released": [
 "2018-03"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the HTC Desire 12+ alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for HTC Desire 12+",
+"https://powerplant.ua/protective-glass-powerplant-for-htc-desire-12-/3018/"
+]
+],
 "codes": [
 "Desire 12"
 ],
@@ -125755,9 +126001,15 @@
 "released": [
 "2018-03"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the HTC Desire 12 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for HTC Desire 12",
+"https://powerplant.ua/protective-glass-powerplant-for-htc-desire-12-/3019/"
+]
+],
 "screens": [
 "5.5in"
 ],
@@ -134011,9 +134263,15 @@
 "released": [
 "2017-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Blackview S8 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Blackview S8",
+"https://powerplant.ua/protective-glass-powerplant-for-blackview-s8-/"
+]
+],
 "screens": [
 "5.7in"
 ],
@@ -170135,9 +170393,15 @@
 "released": [
 "2016-10"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Meizu M5 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Meizu M5",
+"https://powerplant.ua/protective-glass-powerplant-for-meizu-m5-/"
+]
+],
 "codes": [
 "M5, MZ-MEIZU_M5, M611H"
 ],
@@ -170279,9 +170543,15 @@
 "released": [
 "2017-05"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Meizu M5c alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Meizu M5c",
+"https://powerplant.ua/protective-glass-powerplant-for-meizu-m5c-/"
+]
+],
 "codes": [
 "M5c, MZ-M5c"
 ],
@@ -170354,9 +170624,15 @@
 "released": [
 "2017-08"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Meizu M6 Note alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Meizu M6 Note",
+"https://powerplant.ua/protective-glass-powerplant-for-meizu-m6-note-/"
+]
+],
 "codes": [
 "M6 Note, MZ-M6 Note"
 ],
@@ -170429,9 +170705,19 @@
 "released": [
 "2018-03"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Meizu E3 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant full screen tempered glass for Meizu E3",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-meizu-e3-/"
+],
+[
+"PowerPlant: PowerPlant tempered glass for Meizu E3",
+"https://powerplant.ua/protective-glass-powerplant-for-meizu-e3-/"
+]
+],
 "screens": [
 "5.99in"
 ],
@@ -170498,9 +170784,19 @@
 "released": [
 "2018-04"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Meizu 15 Plus alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant full screen tempered glass for Meizu 15 Plus",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-meizu-15-plus-/"
+],
+[
+"PowerPlant: PowerPlant tempered glass for Meizu 15 Plus",
+"https://powerplant.ua/protective-glass-powerplant-for-meizu-15-plus-/"
+]
+],
 "screens": [
 "5.95in"
 ],
@@ -170551,9 +170847,15 @@
 "released": [
 "2018-05"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Meizu M8c alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Meizu M8c",
+"https://powerplant.ua/protective-glass-powerplant-for-meizu-m8c-/"
+]
+],
 "screens": [
 "5.45in"
 ],
@@ -212166,9 +212468,15 @@
 "released": [
 "2017-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Xperia XA1 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Sony Xperia XA1",
+"https://powerplant.ua/protective-glass-powerplant-for-sony-xperia-xa1-/"
+]
+],
 "codes": [
 "G3116, G3121, G3112, G3123, G3125"
 ],
@@ -212430,9 +212738,15 @@
 "released": [
 "2018-01"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Xperia XA2 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant tempered glass for Sony Xperia XA2",
+"https://powerplant.ua/protective-glass-powerplant-for-sony-xperia-xa2-/"
+]
+],
 "codes": [
 "H4113, H3113, H4133, H3123"
 ],
@@ -212523,9 +212837,19 @@
 "released": [
 "2018-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "PowerPlant sells a tempered glass for the Xperia XZ2 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"PowerPlant: PowerPlant full screen tempered glass for Sony Xperia XZ2",
+"https://powerplant.ua/protective-glass-full-screen-powerplant-for-sony-xperia-xz2-/"
+],
+[
+"PowerPlant: PowerPlant tempered glass for Sony Xperia XZ2",
+"https://powerplant.ua/protective-glass-powerplant-for-sony-xperia-xz2-/"
+]
+],
 "codes": [
 "H8266, H8216, H8296, H8276, 702SO, SOV37"
 ],
