@@ -10765,9 +10765,19 @@
 "released": [
 "2016-10"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Galaxy C9 Pro alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Galaxy C9 Pro Zore Ekran\u0131 Tam Kaplayan D\u00fcz Cam Koruyucu",
+"https://www.zoreaksesuar.com/galaxy-c9-pro-ekrani-tam-kaplayan-duz-cam-koruyucu"
+],
+[
+"Zore: Galaxy C9 Pro Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/galaxy-c9-pro-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "SM-C9000, SM-C900F, SM-C9008, SM-C900Y"
 ],
@@ -11225,9 +11235,15 @@
 "released": [
 "2017-06"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Galaxy J7 Max alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Galaxy J7 Max Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/galaxy-j7-max-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "SM-G615F, SM-G615FU"
 ],
@@ -11524,9 +11540,15 @@
 "released": [
 "2018-04"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Galaxy J7 Duo alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Galaxy J7 Duo Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/galaxy-j7-duo-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "SM-J720F, SM-J720F/DS, SM-J720M, SM-J720M/DS"
 ],
@@ -12173,7 +12195,7 @@
 "2020-11"
 ],
 "check": "Check",
-"note": "Sellers confirm Galaxy A30, Galaxy A50, Galaxy M30, Galaxy A50s, Galaxy A30s, Galaxy M30s, Galaxy M31, Galaxy M21, Galaxy F41, Galaxy M31 Prime. The rest match on specs: test before swapping. AIV TECH and SNPD on Flipkart sell one glass for A30 and A50. Nevox sells one NEVOGLASS tempered glass for the Galaxy A30, Galaxy A50, Galaxy A50s, Galaxy M30, Galaxy M30s and Galaxy M31. AIV TECH and ambera on Flipkart sell one glass for A50 and A50s. The A8s has a round punch hole in the top-left corner, while the A30/A50 have a notch (Infinity-U). Different front cut-out, so do not swap glass. 3MK sells one hybrid glass for the Galaxy A30s, Galaxy A50 and Galaxy A50s (Homescreen.pl). Rosso sells one glass for the Galaxy A50, Galaxy M21 and Galaxy M31 (GSMpunt). Accezz and Selencia sell one glass for the Galaxy A30s, Galaxy A50 and Galaxy M31 (Smartphonehoesjes.nl). Spigen sells one glass for the Galaxy M21, Galaxy M30 and Galaxy M30s (spigen.in). The A8s has a punch hole; the A30s has a notch. Different front cut-out, so not the same glass. EASYBIZZ, MUHAYMIN, HQ Protection and GORILLA FIVE on Flipkart sell one glass for M31, F41, M30s and M21; M21s not named. Selencia sells one glass for the Galaxy M21 and Galaxy M30s (Smartphonehoesjes.nl). Only HQ Protection on Flipkart names M31 Prime with M31/F41; M31 Prime is an M31 edition so likely identical, but single listing: test fit. 3MK sells one glass for the Galaxy M31 and Galaxy M31 Prime (Hurtel). POPIO sells one edge-to-edge glass for the Galaxy F41, Galaxy M21 and Galaxy M31 (popio.in)",
+"note": "Sellers confirm Galaxy A30, Galaxy A50, Galaxy M30, Galaxy A50s, Galaxy A30s, Galaxy M30s, Galaxy M31, Galaxy M21, Galaxy F41, Galaxy M31 Prime. The rest match on specs: test before swapping. AIV TECH and SNPD on Flipkart sell one glass for A30 and A50. Nevox sells one NEVOGLASS tempered glass for the Galaxy A30, Galaxy A50, Galaxy A50s, Galaxy M30, Galaxy M30s and Galaxy M31. AIV TECH and ambera on Flipkart sell one glass for A50 and A50s. The A8s has a round punch hole in the top-left corner, while the A30/A50 have a notch (Infinity-U). Different front cut-out, so do not swap glass. 3MK sells one hybrid glass for the Galaxy A30s, Galaxy A50 and Galaxy A50s (Homescreen.pl). Rosso sells one glass for the Galaxy A50, Galaxy M21 and Galaxy M31 (GSMpunt). Accezz and Selencia sell one glass for the Galaxy A30s, Galaxy A50 and Galaxy M31 (Smartphonehoesjes.nl). Haffner sells one tempered glass for the Galaxy A30s and Galaxy A50. Spigen sells one glass for the Galaxy M21, Galaxy M30 and Galaxy M30s (spigen.in). The A8s has a punch hole; the A30s has a notch. Different front cut-out, so not the same glass. EASYBIZZ, MUHAYMIN, HQ Protection and GORILLA FIVE on Flipkart sell one glass for M31, F41, M30s and M21; M21s not named. Selencia sells one glass for the Galaxy M21 and Galaxy M30s (Smartphonehoesjes.nl). Only HQ Protection on Flipkart names M31 Prime with M31/F41; M31 Prime is an M31 edition so likely identical, but single listing: test fit. 3MK sells one glass for the Galaxy M31 and Galaxy M31 Prime (Hurtel). POPIO sells one edge-to-edge glass for the Galaxy F41, Galaxy M21 and Galaxy M31 (popio.in)",
 "device": "Phone",
 "sources": [
 [
@@ -12219,6 +12241,10 @@
 [
 "Smartphonehoesjes.nl: Accezz Gehard Glas Full Cover Screenprotector voor de Samsung Galaxy A50 / A30s / M31",
 "https://www.smartphonehoesjes.nl/gehard-glas-full-cover-screenprotector-samsung-galaxy-a50-a30s-m31.html"
+],
+[
+"Haffner24: Haffner tempered glass for Samsung Galaxy A50/A30s",
+"https://haffner24.hu/TEMPERED-GLASS-SAM-A50"
 ],
 [
 "Spigen India: Tempered Glass For Galaxy M21 / M30s / M30-1 Pack",
@@ -13980,7 +14006,7 @@
 "2023-01"
 ],
 "check": "Check",
-"note": "Sellers confirm Galaxy A02s, Galaxy A02, Galaxy M02s, Galaxy M02, Galaxy F02s, Galaxy A03s, Galaxy A03; Galaxy A12, Galaxy A32 5G, Galaxy M12 (India), Galaxy F12, Galaxy M12, Galaxy A12 Nacho, Galaxy A12 (India), Galaxy M32 5G, Galaxy A13 5G, Galaxy A04, Galaxy A04s, Galaxy A04e, Galaxy M04, Galaxy F04. The rest match on specs: test before swapping. Coyo, GOLKI COVERS and ADI Creations on Flipkart list all nine models on one glass, but these are generic grab-bag listings that also name A12/A13/A23, so likely not full-cover: test fit. Displex sells one glass for the Galaxy A02, Galaxy A02s, Galaxy A03 and Galaxy A03s (displex.com). POPIO sells one edge-to-edge glass for the Galaxy A02, Galaxy A02s, Galaxy F02s, Galaxy M02 and Galaxy M02s (popio.in). Selencia sells one glass for the Galaxy A02s, Galaxy A03 and Galaxy A03s (Smartphonehoesjes.nl). Alogy sells one glass for the Galaxy A02s and Galaxy A03s (alogy.pl). Many Flipkart sellers (VAlight, OVOG, Dashmesh, Amoha, Finaux, Matte Guard) sell one glass for A12, M12 and F12; Flipkart does not say which A12/M12 regional variant, and A12 Nacho is not named. Articona and Cellhelmet each sell one glass for the Galaxy A12 and A32 5G (OtterBox also sells an A12/A32 5G glass, seen in search only). Bizon sells one glass for the Galaxy A12 and Galaxy M12 (Homescreen.pl). Deltaco sells one glass for the Galaxy A04s, Galaxy A12, Galaxy A13 5G and Galaxy A32 5G (deltaco.eu). POPIO sells one edge-to-edge glass for the Galaxy A12, Galaxy A32 5G, Galaxy F12, Galaxy M12 and Galaxy M32 5G (popio.in). ArmorStandart sells one tempered glass for the Galaxy A12, Galaxy A12 Nacho and Galaxy M12. MyScreen sells its Diamond Glass privacy tempered glass for A32 5G/M32 5G as one product (seen in search title; page blocked). PanzerGlass sells one glass for the Galaxy A32 5G and Galaxy M12 (panzerglass.com). PanzerGlass sells one glass for the Galaxy A04s and Galaxy A13 5G (MP.cz). Nillkin sells one glass for the Galaxy A04, Galaxy A04e and Galaxy A04s (Homescreen.pl). ArmorStandart sells one tempered glass for the Galaxy A04, Galaxy A04e, Galaxy A04s, Galaxy F04 and Galaxy M04. 2E sells one tempered glass for the Galaxy A04 and Galaxy A04s",
+"note": "Sellers confirm Galaxy A02s, Galaxy A02, Galaxy M02s, Galaxy M02, Galaxy F02s, Galaxy A03s, Galaxy A03; Galaxy A12, Galaxy A32 5G, Galaxy M12 (India), Galaxy F12, Galaxy M12, Galaxy A12 Nacho, Galaxy A12 (India), Galaxy M32 5G, Galaxy A13 5G, Galaxy A04, Galaxy A04s, Galaxy A04e, Galaxy M04, Galaxy F04. The rest match on specs: test before swapping. Coyo, GOLKI COVERS and ADI Creations on Flipkart list all nine models on one glass, but these are generic grab-bag listings that also name A12/A13/A23, so likely not full-cover: test fit. Displex sells one glass for the Galaxy A02, Galaxy A02s, Galaxy A03 and Galaxy A03s (displex.com). POPIO sells one edge-to-edge glass for the Galaxy A02, Galaxy A02s, Galaxy F02s, Galaxy M02 and Galaxy M02s (popio.in). Selencia sells one glass for the Galaxy A02s, Galaxy A03 and Galaxy A03s (Smartphonehoesjes.nl). Alogy sells one glass for the Galaxy A02s and Galaxy A03s (alogy.pl). MyScreen sells one tempered glass for the Galaxy A02, Galaxy A02s, Galaxy M02 and Galaxy M02s. Many Flipkart sellers (VAlight, OVOG, Dashmesh, Amoha, Finaux, Matte Guard) sell one glass for A12, M12 and F12; Flipkart does not say which A12/M12 regional variant, and A12 Nacho is not named. Articona and Cellhelmet each sell one glass for the Galaxy A12 and A32 5G (OtterBox also sells an A12/A32 5G glass, seen in search only). Bizon sells one glass for the Galaxy A12 and Galaxy M12 (Homescreen.pl). Deltaco sells one glass for the Galaxy A04s, Galaxy A12, Galaxy A13 5G and Galaxy A32 5G (deltaco.eu). POPIO sells one edge-to-edge glass for the Galaxy A12, Galaxy A32 5G, Galaxy F12, Galaxy M12 and Galaxy M32 5G (popio.in). ArmorStandart sells one tempered glass for the Galaxy A12, Galaxy A12 Nacho and Galaxy M12. MyScreen sells its Diamond Glass privacy tempered glass for A32 5G/M32 5G as one product (seen in search title; page blocked). PanzerGlass sells one glass for the Galaxy A32 5G and Galaxy M12 (panzerglass.com). PanzerGlass sells one glass for the Galaxy A04s and Galaxy A13 5G (MP.cz). Nillkin sells one glass for the Galaxy A04, Galaxy A04e and Galaxy A04s (Homescreen.pl). ArmorStandart sells one tempered glass for the Galaxy A04, Galaxy A04e, Galaxy A04s, Galaxy F04 and Galaxy M04. 2E sells one tempered glass for the Galaxy A04 and Galaxy A04s",
 "device": "Phone",
 "sources": [
 [
@@ -14006,6 +14032,10 @@
 [
 "Alogy: Szk\u0142o Alogy Full Glue case friendly do Samsung Galaxy A02s/ A03s 164mm Czarne",
 "https://alogy.pl/pl/products/szklo-alogy-full-glue-case-friendly-do-samsung-galaxy-a02s-a03s-164mm-czarne-43483.html"
+],
+[
+"Haffner24: MyScreen Protector tempered glass for Samsung Galaxy A02s/A02/M02/M02s",
+"https://haffner24.hu/Samsung-A025F-Galaxy-A02s/A02/M02/M02s-edzett-uveg"
 ],
 [
 "Flipkart VAlight (F12/M12/A12)",
@@ -14856,7 +14886,7 @@
 "2022-08"
 ],
 "check": "Check",
-"note": "Sellers confirm Galaxy A13, Galaxy A23, Galaxy M23, Galaxy M33, Galaxy F23, Galaxy M13, Galaxy F13, Galaxy M13 (India), Galaxy A23 5G. The rest match on specs: test before swapping. Several Flipkart sellers (Colorcase, Celzo, FAD-E, Mesquinho, MD care) sell one 6.6in glass for A23 (4G/5G), A13 4G, M23, F23 and M33; marketplace-only: test fit. EITANSHA, OVOG and CORRVIIXA on Flipkart sell one glass for Galaxy A13, F13 and M13 4G (India). PanzerGlass sells one glass for the Galaxy A13, Galaxy A23 5G, Galaxy M13 and Galaxy M23 (MP.cz). PanzerGlass sells one glass for the Galaxy A13, Galaxy A23, Galaxy M13, Galaxy M23 and Galaxy M33 (MP.cz). PanzerGlass sells one glass for A23, M23 5G and M33 5G, and Displex at Digitec lists A23, F13, M23 and M33 together. Bizon sells one glass for the Galaxy A23 and Galaxy A23 5G (Homescreen.pl). Rosso sells one glass for the Galaxy A23 and Galaxy M23 (GSMpunt). Many Flipkart sellers (MD care, JONVIX, Colorcase, Celzo, Mesquinho, FAD-E) sell one glass for M23 5G and F23 5G. POPIO sells one edge-to-edge glass for the Galaxy F13, Galaxy F23, Galaxy M23 and Galaxy M33 (popio.in). Bizon sells one glass for the Galaxy M13, Galaxy M23 (Home Screen)",
+"note": "Sellers confirm Galaxy A13, Galaxy A23, Galaxy M23, Galaxy M33, Galaxy F23, Galaxy M13, Galaxy F13, Galaxy M13 (India), Galaxy A23 5G. The rest match on specs: test before swapping. Several Flipkart sellers (Colorcase, Celzo, FAD-E, Mesquinho, MD care) sell one 6.6in glass for A23 (4G/5G), A13 4G, M23, F23 and M33; marketplace-only: test fit. EITANSHA, OVOG and CORRVIIXA on Flipkart sell one glass for Galaxy A13, F13 and M13 4G (India). PanzerGlass sells one glass for the Galaxy A13, Galaxy A23 5G, Galaxy M13 and Galaxy M23 (MP.cz). PanzerGlass sells one glass for the Galaxy A13, Galaxy A23, Galaxy M13, Galaxy M23 and Galaxy M33 (MP.cz). PanzerGlass sells one glass for A23, M23 5G and M33 5G, and Displex at Digitec lists A23, F13, M23 and M33 together. Bizon sells one glass for the Galaxy A23 and Galaxy A23 5G (Homescreen.pl). Rosso sells one glass for the Galaxy A23 and Galaxy M23 (GSMpunt). Haffner sells one tempered glass for the Galaxy A23, Galaxy A23 5G, Galaxy M23 and Galaxy M33. Many Flipkart sellers (MD care, JONVIX, Colorcase, Celzo, Mesquinho, FAD-E) sell one glass for M23 5G and F23 5G. POPIO sells one edge-to-edge glass for the Galaxy F13, Galaxy F23, Galaxy M23 and Galaxy M33 (popio.in). Bizon sells one glass for the Galaxy M13, Galaxy M23 (Home Screen)",
 "device": "Phone",
 "sources": [
 [
@@ -14930,6 +14960,10 @@
 [
 "GSMpunt: Rosso Samsung Galaxy M23/A23 9H Tempered Glass Screen Protector",
 "https://www.gsmpunt.nl/screen-protectors/rosso-samsung-galaxy-m23-a23-9h-tempered-glass-screen-protector"
+],
+[
+"Haffner24: Haffner tempered glass for Samsung Galaxy A23 5G/A23 4G/M23/M33",
+"https://haffner24.hu/Samsung-A226B-Galaxy-A23-5G-uveg-kepernyovedo-foli"
 ],
 [
 "Flipkart MD care (A23/M23/F23/M33/M13 4G)",
@@ -16159,6 +16193,10 @@
 "https://www.teknikdelar.se/produkt/tech-protect-glass-fit-plus-skarmskydd-2-pack-till-samsung-galaxy-a36a56"
 ],
 [
+"Tvrzenaskla.eu: Tech-Protect Fit+ Samsung Galaxy A36 / A56 5G, 2 kusy tempered glass",
+"https://tvrzenaskla.eu/tech-protect-tvrzene-sklo-fit-samsung-galaxy-a36-a56-5g-cerne-2-kusy"
+],
+[
 "GSMpunt: Spigen EZ Fit GLAS.tR Samsung A37 / A36 Screen Protector Transparant (1-Pack)",
 "https://www.gsmpunt.nl/screen-protectors/spigen-ez-fit-glastr-samsung-a37-a36-screen-protector-transparant-1-pack"
 ],
@@ -16229,6 +16267,10 @@
 [
 "PowerPlant: PowerPlant full screen tempered glass for Samsung Galaxy A57/A37",
 "https://powerplant.ua/protective-glass-full-screen-powerplant-for-samsung-galaxy-a57-a37/"
+],
+[
+"Tvrzenaskla.eu: Tech-Protect Fit+ Samsung Galaxy A37 / A57 5G, 2 kusy tempered glass",
+"https://tvrzenaskla.eu/tech-protect-tvrzene-sklo-fit-samsung-galaxy-a37-a57-5g-pruhledne-2-kusy"
 ],
 [
 "Nevox: Nevox NEVOGLASS Samsung Galaxy A57 5g/S26 FE/S25 FE tempered glass",
@@ -16304,7 +16346,7 @@
 "2026-09"
 ],
 "check": "Check",
-"note": "Sellers confirm Galaxy A16 5G, Galaxy A16, Galaxy M16, Galaxy A26, Galaxy F16, Galaxy M36, Galaxy A17, Galaxy A17 4G, Galaxy M17, Galaxy A18. The rest match on specs: test before swapping. Coolblue lists one glass for A16 4G/5G and A17 4G/5G; ZAGG and PanzerGlass also pair A16 and A17. Bizon sells one glass for the Galaxy A16, Galaxy A16 5G, Galaxy A17 and Galaxy A26 (Homescreen.pl). MyScreen sells one glass for the Galaxy A16 and Galaxy A16 5G (Homescreen.pl). Tech-Protect sells one glass for the Galaxy A16, Galaxy A16 5G, Galaxy A17, Galaxy A17 4G and Galaxy A26 (Hurtel). FIXED sells one glass for the Galaxy A16, Galaxy A16 5G and Galaxy A26 (FIXED). PanzerGlass sells one glass for the Galaxy A16, Galaxy A16 5G and Galaxy A17 (MP.cz). Displex sells one glass for the Galaxy A16 5G, Galaxy A17 and Galaxy A18 (displex.com). Tech-Protect sells one glass for the Galaxy A16, Galaxy A16 5G, Galaxy A17, Galaxy A18 and Galaxy A26 (tech-protect.eu). Nevox sells one NEVOGLASS tempered glass for the Galaxy A16 5G, Galaxy A17, Galaxy A18 and Galaxy A26. Displex sells one Real Glass protector for the Galaxy A16 4G/5G and A17 4G. Crong sells one glass for the Galaxy A16, Galaxy A17 and Galaxy A26 (Homescreen.pl). Bizon sells one glass for the Galaxy A16 and Galaxy A17 (Homescreen.pl). Accezz sells one glass for the Galaxy A16, Galaxy A17, Galaxy A18 and Galaxy A26 (Smartphonehoesjes.nl). Accezz sells one glass for the Galaxy A16, Galaxy A17 and Galaxy A18 (Smartphonehoesjes.nl). PanzerGlass Ultra-Wide Fit is listed for M17 5G, M36, A17 4G/5G, M16, F16 and A26 5G on one SKU. Imak sells one tempered glass for the Galaxy F16, Galaxy M16 (Lux-case). Coolblue's BlueBuilt glass is listed as suitable for the Galaxy A17 4G, A17 5G and A18. FIXED and PanzerGlass sell one glass for the Galaxy A17 and Galaxy A18 (FIXED). ZAGG, PanzerGlass list",
+"note": "Sellers confirm Galaxy A16 5G, Galaxy A16, Galaxy M16, Galaxy A26, Galaxy F16, Galaxy M36, Galaxy A17, Galaxy A17 4G, Galaxy M17, Galaxy A18. The rest match on specs: test before swapping. Coolblue lists one glass for A16 4G/5G and A17 4G/5G; ZAGG and PanzerGlass also pair A16 and A17. Bizon sells one glass for the Galaxy A16, Galaxy A16 5G, Galaxy A17 and Galaxy A26 (Homescreen.pl). MyScreen sells one glass for the Galaxy A16 and Galaxy A16 5G (Homescreen.pl). Tech-Protect sells one glass for the Galaxy A16, Galaxy A16 5G, Galaxy A17, Galaxy A17 4G and Galaxy A26 (Hurtel). FIXED sells one glass for the Galaxy A16, Galaxy A16 5G and Galaxy A26 (FIXED). PanzerGlass sells one glass for the Galaxy A16, Galaxy A16 5G and Galaxy A17 (MP.cz). Displex sells one glass for the Galaxy A16 5G, Galaxy A17 and Galaxy A18 (displex.com). Tech-Protect sells one glass for the Galaxy A16, Galaxy A16 5G, Galaxy A17, Galaxy A18 and Galaxy A26 (tech-protect.eu). Nevox sells one NEVOGLASS tempered glass for the Galaxy A16 5G, Galaxy A17, Galaxy A18 and Galaxy A26. Displex sells one Real Glass protector for the Galaxy A16 4G/5G and A17 4G. Aligator sells one tempered glass for the Galaxy A16 5G and Galaxy A17. CellFish sells one tempered glass for the Galaxy A16, Galaxy A16 5G, Galaxy A17 4G and Galaxy A26. Crong sells one glass for the Galaxy A16, Galaxy A17 and Galaxy A26 (Homescreen.pl). Bizon sells one glass for the Galaxy A16 and Galaxy A17 (Homescreen.pl). Accezz sells one glass for the Galaxy A16, Galaxy A17, Galaxy A18 and Galaxy A26 (Smartphonehoesjes.nl). Accezz sells one glass for the Galaxy A16, Galaxy A17 and Galaxy A18 (Smartphonehoesjes.nl). PanzerGlass Ultra-Wide Fit is listed for M17 5G, M36, A17 4G/5G, M16, F16 and A26 5G on one SKU. Imak sells one tempered glass for the Galaxy F16, Galaxy M16 (Lux-case). Coolblue's BlueBuilt glass is listed as suitable for the Galaxy A17 4G, A17 5G and A18. FIXED and PanzerGlass sell one glass for the Galaxy A17 and Galaxy A18 (FIXED). ZAGG, PanzerGlass list",
 "device": "Phone",
 "sources": [
 [
@@ -16376,12 +16418,20 @@
 "https://homescreen.pl/en/galaxy-a16-4g-5g/99367-bizon-glass-edge-2-samsung-galaxy-a16-4g-5g-black-5904665324417.html"
 ],
 [
+"Tvrzenaskla.eu: Tactical Glass Shield Samsung Galaxy A16 4G / 5G / A26 5G tempered glass",
+"https://tvrzenaskla.eu/tactical-glass-shield-5d-sklo-pro-samsung-galaxy-a16-4g-5g-a26-5g-cerne"
+],
+[
 "Hurtel: Tech-Protect Glass Fit+ 2-pack tempered glass for Samsung Galaxy A16 4G / 5G / A26 5G / A17 4G / 5G - black",
 "https://hurtel.com/en/products/tech-protect-glass-fit-2-pack-tempered-glass-for-samsung-galaxy-a16-4g-5g-a26-5g-a17-4g-5g-black-199081"
 ],
 [
 "Hurtel: Tech-Protect Glass Spy+ 2-pack Privacy Glass for Samsung Galaxy A16 4G / 5G / A26 5G / A17 4G / 5G",
 "https://hurtel.com/en/products/tech-protect-glass-spy-2-pack-privacy-glass-for-samsung-galaxy-a16-4g-5g-a26-5g-a17-4g-5g-199706"
+],
+[
+"Tvrzenaskla.eu: Tech-Protect Fit+ Samsung Galaxy A16 4G / 5G / A26 5G / A17 4G / 5G, 2 kusy tempered glass",
+"https://tvrzenaskla.eu/tech-protect-tvrzene-sklo-fit-samsung-galaxy-a16-4g-5g-a26-5g-a17-4g-5g-cerne-2-kusy"
 ],
 [
 "FIXED: Ochrann\u00e9 tvrzen\u00e9 sklo FIXED Full-Cover pro Samsung Galaxy A16 4G/5G/A26 5G, \u010dern\u00e9",
@@ -16418,6 +16468,26 @@
 [
 "Handyhuellen (Displex): Displex Bildschirmschutzfolie Real Glass for Samsung Galaxy A16 (4G/5G) / A17 (4G/5G)",
 "https://www.handyhuellen.de/bildschirmschutzfolie-real-glass-samsung-galaxy-a16-4g-5g-a17-4g-5g.html"
+],
+[
+"Tvrzenaskla.eu: Techsuit 111D Samsung Galaxy A16 4G / 5G / A17 4G / 5G tempered glass",
+"https://tvrzenaskla.eu/techsuit-111d-tvrzene-sklo-samsung-galaxy-a16-4g-5g-a17-4g-5g-cerne"
+],
+[
+"Aligator tempered glass for Samsung Galaxy A16 5G/A17 5G",
+"https://www.aligator.cz/ochrana-displeje-glass-samsung-galaxy-a16-a17-5g/"
+],
+[
+"Aligator tempered glass for Samsung Galaxy A16 5G/A17 5G",
+"https://www.aligator.cz/ochrana-displeje-glass-print-samsung-galaxy-a16-a17-5g-cerna-celoplosne-lepeni/"
+],
+[
+"Huramobil.cz: CELLFISH DUO 2, Samsung Galaxy A16 / A16 5G / A26 5G / A17 4G / A17 5G tempered glass",
+"https://www.huramobil.cz/cellfish-duo-2-5d-tvrzene-sklo-pro-samsung-galaxy-a16-a16-5g-a26-5g-a17-4g-a17-5g-cire-2ks/dp-180619/"
+],
+[
+"Huramobil.cz: CELLFISH DUO Samsung Galaxy A16 / A16 5G / A26 5G / A17 4G / A17 5G Full-Frame tempered glass",
+"https://www.huramobil.cz/cellfish-duo-5d-tvrzene-sklo-pro-samsung-galaxy-a16-a16-5g-a26-5g-a17-4g-a17-5g-full-frame-cerne-2ks/dp-180605/"
 ],
 [
 "Homescreen.pl: Crong 3D Armour Glass Lite Samsung Galaxy A16 / A17 / A26",
@@ -20737,9 +20807,19 @@
 "released": [
 "2017-10"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Go Solid sells a tempered glass for the Pixel 2 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Go Solid: Go Solid tempered glass for Google Pixel 2",
+"https://www.screenprotectors.nl/go-solid-screenprotector-voor-google-pixel-2-gehard-glas.html"
+],
+[
+"Go Solid: Go Solid tempered glass for Google Pixel 2",
+"https://www.screenprotectors.nl/go-solid-screenprotector-voor-google-pixel-2-gehard-glas-duopack.html"
+]
+],
 "codes": [
 "G011A"
 ],
@@ -24827,6 +24907,7 @@
 "Oppo A53s 5G",
 "Oppo A16",
 "Oppo A16s",
+"Oppo A56 5G",
 "Oppo A54s",
 "Oppo A16K",
 "Oppo A16e"
@@ -24841,11 +24922,12 @@
 "2021-07",
 "2021-08",
 "2021-10",
+"2021-10",
 "2021-11",
 "2022-03"
 ],
 "check": "Check",
-"note": "Sellers confirm Oppo A11, Oppo A15, Oppo A15s, Oppo A53s 5G, Oppo A16, Oppo A16s, Oppo A54s, Oppo A16K. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Oppo A11, Oppo A15, Oppo A15s, Oppo A16 and Oppo A16K (popio.in). Gelius sells one Pro 3D/4D tempered glass for the Oppo A15 and Oppo A15s. MyScreen sells one glass for the Oppo A53s 5G and Oppo A54s (Homescreen.pl). 3MK sells one glass for the Oppo A16 and Oppo A16s (Homescreen.pl). Rosso sells one glass for the Oppo A16, Oppo A16s and Oppo A54s (GSMpunt). ArmorStandart sells one tempered glass for the Oppo A16 and Oppo A54s",
+"note": "Sellers confirm Oppo A11, Oppo A15, Oppo A15s, Oppo A53s 5G, Oppo A16, Oppo A16s, Oppo A56 5G, Oppo A54s, Oppo A16K. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Oppo A11, Oppo A15, Oppo A15s, Oppo A16 and Oppo A16K (popio.in). Gelius sells one Pro 3D/4D tempered glass for the Oppo A15 and Oppo A15s. MyScreen sells one glass for the Oppo A53s 5G and Oppo A54s (Homescreen.pl). 3MK sells one glass for the Oppo A16 and Oppo A16s (Homescreen.pl). Rosso sells one glass for the Oppo A16, Oppo A16s and Oppo A54s (GSMpunt). ArmorStandart sells one tempered glass for the Oppo A16 and Oppo A54s. Haffner sells one tempered glass for the Oppo A16, Oppo A16s, Oppo A54s and Oppo A56 5G",
 "device": "Phone",
 "sources": [
 [
@@ -24893,8 +24975,16 @@
 "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-oppo-a16-s-a54s.html"
 ],
 [
+"Tvrzenaskla.eu: Part Oppo A16 / A16s / A54s / A56 5G tempered glass",
+"https://tvrzenaskla.eu/oppo-a16-a16s-a54s-a56-5g-tvrzene-sklo"
+],
+[
 "ArmorStandart: ArmorStandart Pro tempered glass for Oppo A16/A54s",
 "https://armorstandart.ua/pro-glass-6660"
+],
+[
+"Haffner24: Haffner tempered glass for Oppo A16/A16s/A54s/A56 5G",
+"https://haffner24.hu/Oppo-A16/A16s/A54s/A56-5G-uveg-kepernyovedo-folia"
 ]
 ],
 "codes": [
@@ -24906,6 +24996,7 @@
 "CPH2321",
 "CPH2269",
 "CPH2271",
+"PFVM10",
 "CPH2273",
 "CPH2349",
 "CPH2421"
@@ -24919,6 +25010,7 @@
 "6.52in",
 "6.52in",
 "6.52in",
+"6.5in",
 "6.52in",
 "6.52in",
 "6.52in"
@@ -24930,6 +25022,7 @@
 "164 x 75.4 x 7.9 mm",
 "164 x 75.4 x 7.9 mm",
 "164 x 75.7 x 8.4 mm",
+"163.8 x 75.6 x 8.4 mm",
 "163.8 x 75.6 x 8.4 mm",
 "163.8 x 75.6 x 8.4 mm",
 "163.8 x 75.6 x 8.4 mm",
@@ -25736,6 +25829,7 @@
 "Oppo Reno4 Lite",
 "Realme 7 Pro",
 "Oppo Reno5 5G",
+"Oppo Reno5 4G",
 "Oppo Reno5 K",
 "Oppo Find X3 Lite",
 "Realme 8",
@@ -25746,6 +25840,7 @@
 "2020-09",
 "2020-09",
 "2020-12",
+"2020-12",
 "2021-02",
 "2021-03",
 "2021-03",
@@ -25753,7 +25848,7 @@
 "2021-05"
 ],
 "check": "Check",
-"note": "Sellers confirm Oppo Reno4 Lite, Realme 7 Pro, Oppo Reno5 5G, Oppo Find X3 Lite, Realme 8, Realme 8 Pro. The rest match on specs: test before swapping. Bizon sells one glass for the Oppo Find X3 Lite, Oppo Reno4 Lite, Oppo Reno5 5G, Realme 8 and Realme 8 Pro (Homescreen.pl). Bizon sells one glass for the Oppo Reno4 Lite, Oppo Reno5 5G, Realme 8, Realme 8 Pro (Home Screen). Spacecase sells one glass for the Realme 7 Pro, Realme 8 and Realme 8 Pro (spacecase.pl). Displex sells one glass for the Oppo Find X3 Lite and Oppo Reno5 5G (displex.com). Alza sells one framed glass for the Realme 8 and 8 Pro, and Flipkart and eBay listings agree",
+"note": "Sellers confirm Oppo Reno4 Lite, Realme 7 Pro, Oppo Reno5 5G, Oppo Reno5 4G, Oppo Find X3 Lite, Realme 8, Realme 8 Pro. The rest match on specs: test before swapping. Bizon sells one glass for the Oppo Find X3 Lite, Oppo Reno4 Lite, Oppo Reno5 5G, Realme 8 and Realme 8 Pro (Homescreen.pl). Bizon sells one glass for the Oppo Reno4 Lite, Oppo Reno5 5G, Realme 8, Realme 8 Pro (Home Screen). Spacecase sells one glass for the Realme 7 Pro, Realme 8 and Realme 8 Pro (spacecase.pl). Displex sells one glass for the Oppo Find X3 Lite and Oppo Reno5 5G (displex.com). MyScreen sells one tempered glass for the Oppo Reno5 4G and Oppo Reno5 5G. Alza sells one framed glass for the Realme 8 and 8 Pro, and Flipkart and eBay listings agree",
 "device": "Phone",
 "sources": [
 [
@@ -25773,6 +25868,10 @@
 "https://www.displex.com/en/panzerglas/oppo-find-x3-lite"
 ],
 [
+"Haffner24: MyScreen Protector tempered glass for Oppo Reno5 4G/Reno5 5G",
+"https://haffner24.hu/spd/LA-2152/Oppo-Reno5-4G-Reno5-5G-edzett-uveg-kepernyovedo-fo"
+],
+[
 "Alza glass with frame for Realme 8/8 Pro",
 "https://m.alza.cz/EN/tempered-glass-protector-frame-for-realme-88-pro-black-camera-glass-d6424023.htm"
 ],
@@ -25787,12 +25886,17 @@
 [
 "MP.cz: Tvrzen\u00e9 sklo Caliber 2.5D, Realme 8 / 8 Pro",
 "https://www.mp.cz/tvrzene-sklo-caliber-2-5d-cerne-realme-8-8-pro-p-126590"
+],
+[
+"Haffner24: Haffner tempered glass for Realme 8/8 Pro",
+"https://haffner24.hu/Realme-8/8-Pro-uveg-kepernyovedo-folia-Tempered-Gl"
 ]
 ],
 "codes": [
 "CPH2125",
 "RMX2170",
 "PEGM00, PEGT00, CPH2145",
+"CPH2159",
 "PEGM10",
 "CPH2145",
 "RMX3085",
@@ -25803,6 +25907,7 @@
 "6.43in",
 "6.4in",
 "6.43in",
+"6.4in",
 "6.43in",
 "6.43in",
 "6.4in",
@@ -25813,6 +25918,7 @@
 "160.1 x 73.7 x 7.4 mm",
 "160.9 x 74.3 x 8.7 mm",
 "159.1 x 73.4 x 7.9 mm",
+"159.1 x 73.3 x 7.7 mm",
 "159.1 x 73.4 x 7.9 mm",
 "159.1 x 73.4 x 7.9 mm",
 "160.6 x 73.9 x 8 mm",
@@ -25877,31 +25983,6 @@
 "OPP"
 ],
 "models": [
-"Oppo Reno5 4G"
-],
-"released": [
-"2020-12"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"CPH2159"
-],
-"screens": [
-"6.4in"
-],
-"dims": [
-"159.1 x 73.3 x 7.7 mm"
-]
-},
-{
-"id": "OPP-1110",
-"brand": "Oppo",
-"brands": [
-"OPP"
-],
-"models": [
 "Oppo A55 5G",
 "Oppo A55s"
 ],
@@ -25926,7 +26007,7 @@
 ]
 },
 {
-"id": "OPP-1111",
+"id": "OPP-1110",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -25966,7 +26047,7 @@
 ]
 },
 {
-"id": "OPP-1112",
+"id": "OPP-1111",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26037,7 +26118,7 @@
 ]
 },
 {
-"id": "OPP-1113",
+"id": "OPP-1112",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26067,7 +26148,7 @@
 ]
 },
 {
-"id": "OPP-1114",
+"id": "OPP-1113",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26080,9 +26161,15 @@
 "2021-03",
 "2021-10"
 ],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"check": "Confirmed",
+"note": "Haffner sells one tempered glass for the Oppo A54 and Oppo A55",
 "device": "Phone",
+"sources": [
+[
+"Haffner24: Haffner tempered glass for Oppo A54 4G/A55 4G",
+"https://haffner24.hu/spd/PT-6425/Oppo-A54-4G-A55-4G-uveg-kepernyovedo-folia-Tempere"
+]
+],
 "codes": [
 "CPH2239",
 "CPH2325"
@@ -26097,7 +26184,7 @@
 ]
 },
 {
-"id": "OPP-1115",
+"id": "OPP-1114",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26127,7 +26214,7 @@
 ]
 },
 {
-"id": "OPP-1116",
+"id": "OPP-1115",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26152,7 +26239,7 @@
 ]
 },
 {
-"id": "OPP-1117",
+"id": "OPP-1116",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26182,7 +26269,7 @@
 ]
 },
 {
-"id": "OPP-1118",
+"id": "OPP-1117",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26207,7 +26294,7 @@
 ]
 },
 {
-"id": "OPP-1119",
+"id": "OPP-1118",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26232,7 +26319,7 @@
 ]
 },
 {
-"id": "OPP-1120",
+"id": "OPP-1119",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26257,7 +26344,7 @@
 ]
 },
 {
-"id": "OPP-1121",
+"id": "OPP-1120",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26282,32 +26369,7 @@
 ]
 },
 {
-"id": "OPP-1122",
-"brand": "Oppo",
-"brands": [
-"OPP"
-],
-"models": [
-"Oppo A56 5G"
-],
-"released": [
-"2021-10"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"PFVM10"
-],
-"screens": [
-"6.5in"
-],
-"dims": [
-"163.8 x 75.6 x 8.4 mm"
-]
-},
-{
-"id": "OPP-1123",
+"id": "OPP-1121",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26332,7 +26394,7 @@
 ]
 },
 {
-"id": "OPP-1124",
+"id": "OPP-1122",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26357,7 +26419,7 @@
 ]
 },
 {
-"id": "OPP-1125",
+"id": "OPP-1123",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26385,7 +26447,7 @@
 ]
 },
 {
-"id": "OPP-1126",
+"id": "OPP-1124",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26420,7 +26482,7 @@
 ]
 },
 {
-"id": "OPP-1127",
+"id": "OPP-1125",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26460,7 +26522,7 @@
 ]
 },
 {
-"id": "OPP-1128",
+"id": "OPP-1126",
 "brand": "Oppo + OnePlus",
 "brands": [
 "OPP",
@@ -26521,7 +26583,7 @@
 ]
 },
 {
-"id": "OPP-1129",
+"id": "OPP-1127",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26556,7 +26618,7 @@
 ]
 },
 {
-"id": "OPP-1130",
+"id": "OPP-1128",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26595,7 +26657,7 @@
 ]
 },
 {
-"id": "OPP-1131",
+"id": "OPP-1129",
 "brand": "Oppo + OnePlus",
 "brands": [
 "OPP",
@@ -26769,7 +26831,7 @@
 ]
 },
 {
-"id": "OPP-1132",
+"id": "OPP-1130",
 "brand": "Oppo + OnePlus",
 "brands": [
 "OPP",
@@ -26800,7 +26862,7 @@
 ]
 },
 {
-"id": "OPP-1133",
+"id": "OPP-1131",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26825,7 +26887,7 @@
 ]
 },
 {
-"id": "OPP-1134",
+"id": "OPP-1132",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26850,7 +26912,7 @@
 ]
 },
 {
-"id": "OPP-1135",
+"id": "OPP-1133",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26875,7 +26937,7 @@
 ]
 },
 {
-"id": "OPP-1136",
+"id": "OPP-1134",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26911,7 +26973,7 @@
 ]
 },
 {
-"id": "OPP-1137",
+"id": "OPP-1135",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26936,7 +26998,7 @@
 ]
 },
 {
-"id": "OPP-1138",
+"id": "OPP-1136",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26961,7 +27023,7 @@
 ]
 },
 {
-"id": "OPP-1139",
+"id": "OPP-1137",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -26991,7 +27053,7 @@
 ]
 },
 {
-"id": "OPP-1140",
+"id": "OPP-1138",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27021,7 +27083,7 @@
 ]
 },
 {
-"id": "OPP-1141",
+"id": "OPP-1139",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27051,7 +27113,7 @@
 ]
 },
 {
-"id": "OPP-1142",
+"id": "OPP-1140",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27076,7 +27138,7 @@
 ]
 },
 {
-"id": "OPP-1143",
+"id": "OPP-1141",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27104,7 +27166,7 @@
 ]
 },
 {
-"id": "OPP-1144",
+"id": "OPP-1142",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27132,7 +27194,7 @@
 ]
 },
 {
-"id": "OPP-1145",
+"id": "OPP-1143",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27157,7 +27219,7 @@
 ]
 },
 {
-"id": "OPP-1146",
+"id": "OPP-1144",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27188,7 +27250,7 @@
 ]
 },
 {
-"id": "OPP-1147",
+"id": "OPP-1145",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27227,7 +27289,7 @@
 ]
 },
 {
-"id": "OPP-1148",
+"id": "OPP-1146",
 "brand": "Oppo + OnePlus",
 "brands": [
 "OPP",
@@ -27293,7 +27355,7 @@
 ]
 },
 {
-"id": "OPP-1149",
+"id": "OPP-1147",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27318,7 +27380,7 @@
 ]
 },
 {
-"id": "OPP-1150",
+"id": "OPP-1148",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27343,7 +27405,7 @@
 ]
 },
 {
-"id": "OPP-1151",
+"id": "OPP-1149",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27368,7 +27430,7 @@
 ]
 },
 {
-"id": "OPP-1152",
+"id": "OPP-1150",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27393,7 +27455,7 @@
 ]
 },
 {
-"id": "OPP-1153",
+"id": "OPP-1151",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27437,7 +27499,7 @@
 ]
 },
 {
-"id": "OPP-1154",
+"id": "OPP-1152",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27462,7 +27524,7 @@
 ]
 },
 {
-"id": "OPP-1155",
+"id": "OPP-1153",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27490,7 +27552,7 @@
 ]
 },
 {
-"id": "OPP-1156",
+"id": "OPP-1154",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27515,7 +27577,7 @@
 ]
 },
 {
-"id": "OPP-1157",
+"id": "OPP-1155",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27559,7 +27621,7 @@
 ]
 },
 {
-"id": "OPP-1158",
+"id": "OPP-1156",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27584,7 +27646,7 @@
 ]
 },
 {
-"id": "OPP-1159",
+"id": "OPP-1157",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27606,7 +27668,7 @@
 ]
 },
 {
-"id": "OPP-1160",
+"id": "OPP-1158",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27631,7 +27693,7 @@
 ]
 },
 {
-"id": "OPP-1161",
+"id": "OPP-1159",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27656,7 +27718,7 @@
 ]
 },
 {
-"id": "OPP-1162",
+"id": "OPP-1160",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27686,7 +27748,7 @@
 ]
 },
 {
-"id": "OPP-1163",
+"id": "OPP-1161",
 "brand": "Oppo + OnePlus",
 "brands": [
 "OPP",
@@ -27722,7 +27784,7 @@
 ]
 },
 {
-"id": "OPP-1164",
+"id": "OPP-1162",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27747,7 +27809,7 @@
 ]
 },
 {
-"id": "OPP-1165",
+"id": "OPP-1163",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27772,7 +27834,7 @@
 ]
 },
 {
-"id": "OPP-1166",
+"id": "OPP-1164",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27797,7 +27859,7 @@
 ]
 },
 {
-"id": "OPP-1167",
+"id": "OPP-1165",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27822,7 +27884,7 @@
 ]
 },
 {
-"id": "OPP-1168",
+"id": "OPP-1166",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27858,7 +27920,7 @@
 ]
 },
 {
-"id": "OPP-1169",
+"id": "OPP-1167",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27904,7 +27966,7 @@
 ]
 },
 {
-"id": "OPP-1170",
+"id": "OPP-1168",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27944,7 +28006,7 @@
 ]
 },
 {
-"id": "OPP-1171",
+"id": "OPP-1169",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27969,7 +28031,7 @@
 ]
 },
 {
-"id": "OPP-1172",
+"id": "OPP-1170",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -27991,7 +28053,7 @@
 ]
 },
 {
-"id": "OPP-1173",
+"id": "OPP-1171",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28026,7 +28088,7 @@
 ]
 },
 {
-"id": "OPP-1174",
+"id": "OPP-1172",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28051,7 +28113,7 @@
 ]
 },
 {
-"id": "OPP-1175",
+"id": "OPP-1173",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28096,7 +28158,7 @@
 ]
 },
 {
-"id": "OPP-1176",
+"id": "OPP-1174",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28127,7 +28189,7 @@
 ]
 },
 {
-"id": "OPP-1177",
+"id": "OPP-1175",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28163,7 +28225,7 @@
 ]
 },
 {
-"id": "OPP-1178",
+"id": "OPP-1176",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28193,7 +28255,7 @@
 ]
 },
 {
-"id": "OPP-1179",
+"id": "OPP-1177",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28238,7 +28300,7 @@
 ]
 },
 {
-"id": "OPP-1180",
+"id": "OPP-1178",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28266,7 +28328,7 @@
 ]
 },
 {
-"id": "OPP-1181",
+"id": "OPP-1179",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28296,7 +28358,7 @@
 ]
 },
 {
-"id": "OPP-1182",
+"id": "OPP-1180",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28321,7 +28383,7 @@
 ]
 },
 {
-"id": "OPP-1183",
+"id": "OPP-1181",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28360,7 +28422,7 @@
 ]
 },
 {
-"id": "OPP-1184",
+"id": "OPP-1182",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28385,7 +28447,7 @@
 ]
 },
 {
-"id": "OPP-1185",
+"id": "OPP-1183",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28410,7 +28472,7 @@
 ]
 },
 {
-"id": "OPP-1186",
+"id": "OPP-1184",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28435,7 +28497,7 @@
 ]
 },
 {
-"id": "OPP-1187",
+"id": "OPP-1185",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28460,7 +28522,7 @@
 ]
 },
 {
-"id": "OPP-1188",
+"id": "OPP-1186",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28500,7 +28562,7 @@
 ]
 },
 {
-"id": "OPP-1189",
+"id": "OPP-1187",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28618,7 +28680,7 @@
 ]
 },
 {
-"id": "OPP-1190",
+"id": "OPP-1188",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28648,7 +28710,7 @@
 ]
 },
 {
-"id": "OPP-1191",
+"id": "OPP-1189",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28667,7 +28729,7 @@
 ]
 },
 {
-"id": "OPP-1192",
+"id": "OPP-1190",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28700,7 +28762,7 @@
 ]
 },
 {
-"id": "OPP-1193",
+"id": "OPP-1191",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28728,7 +28790,7 @@
 ]
 },
 {
-"id": "OPP-1194",
+"id": "OPP-1192",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28763,7 +28825,7 @@
 ]
 },
 {
-"id": "OPP-1195",
+"id": "OPP-1193",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28788,7 +28850,7 @@
 ]
 },
 {
-"id": "OPP-1196",
+"id": "OPP-1194",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28923,7 +28985,7 @@
 ]
 },
 {
-"id": "OPP-1197",
+"id": "OPP-1195",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28953,7 +29015,7 @@
 ]
 },
 {
-"id": "OPP-1198",
+"id": "OPP-1196",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -28981,7 +29043,7 @@
 ]
 },
 {
-"id": "OPP-1199",
+"id": "OPP-1197",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29003,7 +29065,7 @@
 ]
 },
 {
-"id": "OPP-1200",
+"id": "OPP-1198",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29028,7 +29090,7 @@
 ]
 },
 {
-"id": "OPP-1201",
+"id": "OPP-1199",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29058,7 +29120,7 @@
 ]
 },
 {
-"id": "OPP-1202",
+"id": "OPP-1200",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29086,7 +29148,7 @@
 ]
 },
 {
-"id": "OPP-1203",
+"id": "OPP-1201",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29114,7 +29176,7 @@
 ]
 },
 {
-"id": "OPP-1204",
+"id": "OPP-1202",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29144,7 +29206,7 @@
 ]
 },
 {
-"id": "OPP-1205",
+"id": "OPP-1203",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29209,7 +29271,7 @@
 ]
 },
 {
-"id": "OPP-1206",
+"id": "OPP-1204",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29234,7 +29296,7 @@
 ]
 },
 {
-"id": "OPP-1207",
+"id": "OPP-1205",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29291,7 +29353,7 @@
 ]
 },
 {
-"id": "OPP-1208",
+"id": "OPP-1206",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29307,7 +29369,7 @@
 "device": "Phone"
 },
 {
-"id": "OPP-1209",
+"id": "OPP-1207",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29339,7 +29401,7 @@
 ]
 },
 {
-"id": "OPP-1210",
+"id": "OPP-1208",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29371,7 +29433,7 @@
 ]
 },
 {
-"id": "OPP-1211",
+"id": "OPP-1209",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29387,7 +29449,7 @@
 "device": "Phone"
 },
 {
-"id": "OPP-1212",
+"id": "OPP-1210",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29409,7 +29471,7 @@
 ]
 },
 {
-"id": "OPP-1213",
+"id": "OPP-1211",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29425,7 +29487,7 @@
 "device": "Phone"
 },
 {
-"id": "OPP-1214",
+"id": "OPP-1212",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29447,7 +29509,7 @@
 ]
 },
 {
-"id": "OPP-1215",
+"id": "OPP-1213",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29466,7 +29528,7 @@
 ]
 },
 {
-"id": "OPP-1216",
+"id": "OPP-1214",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29488,7 +29550,7 @@
 ]
 },
 {
-"id": "OPP-1217",
+"id": "OPP-1215",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29510,7 +29572,7 @@
 ]
 },
 {
-"id": "OPP-1218",
+"id": "OPP-1216",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29589,36 +29651,6 @@
 },
 {
 "id": "OPP-2003",
-"brand": "Oppo",
-"brands": [
-"OPP"
-],
-"models": [
-"Oppo Pad Air2",
-"Oppo Pad Neo"
-],
-"released": [
-"2023-11",
-"2024-01"
-],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
-"device": "Tablet",
-"codes": [
-"",
-"OPD2302, OPD2303"
-],
-"screens": [
-"11.4in",
-"11.4in"
-],
-"dims": [
-"255.1 x 188 x 6.9 mm",
-"255.1 x 188 x 6.9 mm"
-]
-},
-{
-"id": "OPP-2004",
 "brand": "Oppo + OnePlus",
 "brands": [
 "OPP",
@@ -29649,7 +29681,7 @@
 ]
 },
 {
-"id": "OPP-2005",
+"id": "OPP-2004",
 "brand": "Oppo + OnePlus",
 "brands": [
 "OPP",
@@ -29695,7 +29727,7 @@
 ]
 },
 {
-"id": "OPP-2006",
+"id": "OPP-2005",
 "brand": "Oppo + OnePlus",
 "brands": [
 "OPP",
@@ -29732,7 +29764,7 @@
 ]
 },
 {
-"id": "OPP-2007",
+"id": "OPP-2006",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29762,7 +29794,7 @@
 ]
 },
 {
-"id": "OPP-2008",
+"id": "OPP-2007",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29787,7 +29819,7 @@
 ]
 },
 {
-"id": "OPP-2009",
+"id": "OPP-2008",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -29812,7 +29844,7 @@
 ]
 },
 {
-"id": "OPP-2010",
+"id": "OPP-2009",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -32000,23 +32032,43 @@
 },
 {
 "id": "ONE-2002",
-"brand": "OnePlus",
+"brand": "OnePlus + Oppo",
 "brands": [
-"ONE"
+"ONE",
+"OPP"
 ],
 "models": [
-"OnePlus Pad Go"
+"OnePlus Pad Go",
+"Oppo Pad Air2",
+"Oppo Pad Neo"
 ],
 "released": [
-"2023-10"
+"2023-10",
+"2023-11",
+"2024-01"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Techsuit sells one tempered glass for the OnePlus Pad Go, Oppo Pad Air2 and Oppo Pad Neo",
 "device": "Tablet",
+"sources": [
+[
+"Tvrzenaskla.eu: Techsuit ArmorGlass CrystalHD, OnePlus Pad Go / Oppo Pad Air2 / Oppo Pad Neo, 2 kusy tempered glass",
+"https://tvrzenaskla.eu/techsuit-armorglass-crystalhd-oneplus-pad-go-oppo-pad-air2-oppo-pad-neo-2-kusy"
+]
+],
+"codes": [
+"",
+"",
+"OPD2302, OPD2303"
+],
 "screens": [
-"11.35in"
+"11.35in",
+"11.4in",
+"11.4in"
 ],
 "dims": [
+"255.1 x 188 x 6.9 mm",
+"255.1 x 188 x 6.9 mm",
 "255.1 x 188 x 6.9 mm"
 ]
 },
@@ -42873,9 +42925,19 @@
 "released": [
 "2014-08"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Lenovo Vibe Z2 Pro alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Lenovo Vibe Z2 Pro Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/lenovo-vibe-z2-pro-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: Lenovo Vibe Z2 Pro Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/lenovo-vibe-z2-pro-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "K920"
 ],
@@ -43571,9 +43633,19 @@
 "released": [
 "2015-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Lenovo Vibe S1 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Lenovo Vibe S1 Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/lenovo-vibe-s1-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: Lenovo Vibe S1 Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/lenovo-vibe-s1-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "S1a40, S1c50"
 ],
@@ -43808,9 +43880,15 @@
 "released": [
 "2016-01"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Lenovo Vibe S1 Lite alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Lenovo Vibe S1 Lite Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/lenovo-vibe-s1-lite-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "S1La40"
 ],
@@ -48795,9 +48873,15 @@
 "released": [
 "2016-05"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Asus Zenfone 3 Deluxe ZS570KL alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Asus Zenfone 3 Deluxe ZS570KL Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/asus-zenfone-3-deluxe-zs570kl-zore-maxi-glass-tempered-glass-screen-protector"
+]
+],
 "codes": [
 "Z016D, Z016S"
 ],
@@ -48897,9 +48981,19 @@
 "released": [
 "2016-07"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Asus Zenfone 3 Laser ZC551KL alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Asus Zenfone 3 Laser ZC551KL Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/asus-zenfone-3-laser-zc551kl-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: Asus Zenfone 3 Laser ZC551KL Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/asus-zenfone-3-laser-zc551kl-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "Z01BDB, Z01BDA, Z01BD, Z01BDC, Z01BS"
 ],
@@ -49078,9 +49172,15 @@
 "released": [
 "2017-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Asus Zenfone Live ZB501KL alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Asus Zenfone Live ZB501KL Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/asus-zenfone-live-zb501kl-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "A007"
 ],
@@ -49254,9 +49354,19 @@
 "released": [
 "2017-08"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Asus Zenfone 4 ZE554KL alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Asus Zenfone 4 ZE554KL Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/asus-zenfone-4-ze554kl-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: Asus Zenfone 4 ZE554KL Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/asus-zenfone-4-ze554kl-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "Z01KD, Z01KDA, Z01KS"
 ],
@@ -55779,6 +55889,7 @@
 "Lenovo K12 (China)",
 "Moto G10",
 "Moto G30",
+"Moto G10 Power",
 "Moto G50",
 "Moto G20",
 "Lenovo K13 Note"
@@ -55792,11 +55903,12 @@
 "2021-02",
 "2021-02",
 "2021-03",
+"2021-03",
 "2021-04",
 "2021-06"
 ],
 "check": "Check",
-"note": "Sellers confirm Moto G8 Power Lite, Moto G9 Play, Moto E7 Plus, Moto G10, Moto G30, Moto G50, Moto G20. The rest match on specs: test before swapping. Cellularline sells one glass for the Moto E7 Plus, Moto G8 Power Lite and Moto G9 Play (cellularline.com). Dux Ducis 9D glass is listed for G9 Play and E7 Plus; other models in the group not checked. Bizon sells one glass for the Moto G10, Moto G20, Moto G30 and Moto G9 Play (Homescreen.pl). Supershieldz sells one tempered glass for the Moto G10 and Moto G20. 3MK sells one hybrid glass for the Moto G10 and Moto G30 (Hurtel). Rosso sells one glass for the Moto G10, Moto G20 and Moto G30 (GSMpunt). Supershieldz sells one tempered glass for the Moto G30 and Moto G50",
+"note": "Sellers confirm Moto G8 Power Lite, Moto G9 Play, Moto E7 Plus, Moto G10, Moto G30, Moto G10 Power, Moto G50, Moto G20. The rest match on specs: test before swapping. Cellularline sells one glass for the Moto E7 Plus, Moto G8 Power Lite and Moto G9 Play (cellularline.com). Dux Ducis 9D glass is listed for G9 Play and E7 Plus; other models in the group not checked. Bizon sells one glass for the Moto G10, Moto G20, Moto G30 and Moto G9 Play (Homescreen.pl). Supershieldz sells one tempered glass for the Moto G10 and Moto G20. 3MK sells one hybrid glass for the Moto G10 and Moto G30 (Hurtel). Rosso sells one glass for the Moto G10, Moto G20 and Moto G30 (GSMpunt). One Pro+ Glass tempered glass is sold for the Moto G10 and Moto G10 Power. Supershieldz sells one tempered glass for the Moto G30 and Moto G50",
 "device": "Phone",
 "sources": [
 [
@@ -55832,6 +55944,10 @@
 "https://www.gsmpunt.nl/screen-protectors/rosso-motorola-moto-g10-g20-g30-9h-tempered-glass-screen-protector"
 ],
 [
+"Tvrzenaskla.eu: Pro+ Glass Motorola G10 / G10 Power / G30 tempered glass",
+"https://tvrzenaskla.eu/motorola-g10-g10-power-g30-tvrzene-sklo"
+],
+[
 "Supershieldz: [2-Pack] Supershieldz for Motorola Moto G30 / Moto G50 Tempered Glass Screen Protector, Anti-Scratch, Anti-Fingerprint,",
 "https://www.supershieldz.com/tg-2p-m-moto-g30"
 ]
@@ -55844,11 +55960,13 @@
 "",
 "XT2127-2",
 "XT2129-1, XT2129-2, PAML0000IN",
+"PAMR0002IN, PAMR0008IN, PAMR0010IN",
 "XT2137-1, XT2137-2",
 "XT2128-1, XT2128-2",
 ""
 ],
 "screens": [
+"6.5in",
 "6.5in",
 "6.5in",
 "6.5in",
@@ -55868,6 +55986,7 @@
 "165.2 x 75.7 x 9.2 mm",
 "165.2 x 75.7 x 9.2 mm",
 "165.2 x 75.7 x 9.1 mm",
+"165.2 x 75.7 x 9.9 mm",
 "164.9 x 74.9 x 9 mm",
 "165.2 x 75.7 x 9.1 mm",
 "165.2 x 75.7 x 9.1 mm"
@@ -56412,31 +56531,6 @@
 "MOT"
 ],
 "models": [
-"Moto G10 Power"
-],
-"released": [
-"2021-03"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"PAMR0002IN, PAMR0008IN, PAMR0010IN"
-],
-"screens": [
-"6.5in"
-],
-"dims": [
-"165.2 x 75.7 x 9.9 mm"
-]
-},
-{
-"id": "MOT-1195",
-"brand": "Motorola",
-"brands": [
-"MOT"
-],
-"models": [
 "Moto G100",
 "Moto G100S",
 "Moto G67 Power",
@@ -56485,6 +56579,10 @@
 [
 "Homescreen.pl: MyScreen Diamond Glass Edge Lite Full Glue Motorola Moto G57 5G / G57 Power black",
 "https://homescreen.pl/en/moto-g57/139780-myscreen-diamond-glass-edge-lite-full-glue-motorola-moto-g57-5g-g57-power-black-5904433274340.html"
+],
+[
+"Tvrzenaskla.eu: Part Motorola G57 Power / G57 / G67 Power tempered glass",
+"https://tvrzenaskla.eu/motorola-g57-power-g57-g67-power-5d-tvrzene-sklo-cerne"
 ]
 ],
 "codes": [
@@ -56510,7 +56608,7 @@
 ]
 },
 {
-"id": "MOT-1196",
+"id": "MOT-1195",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56567,7 +56665,7 @@
 ]
 },
 {
-"id": "MOT-1197",
+"id": "MOT-1196",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56592,7 +56690,7 @@
 ]
 },
 {
-"id": "MOT-1198",
+"id": "MOT-1197",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56617,7 +56715,7 @@
 ]
 },
 {
-"id": "MOT-1199",
+"id": "MOT-1198",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56648,7 +56746,7 @@
 ]
 },
 {
-"id": "MOT-1200",
+"id": "MOT-1199",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56687,7 +56785,7 @@
 ]
 },
 {
-"id": "MOT-1201",
+"id": "MOT-1200",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56726,7 +56824,7 @@
 ]
 },
 {
-"id": "MOT-1202",
+"id": "MOT-1201",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56748,7 +56846,7 @@
 ]
 },
 {
-"id": "MOT-1203",
+"id": "MOT-1202",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56784,7 +56882,7 @@
 ]
 },
 {
-"id": "MOT-1204",
+"id": "MOT-1203",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56809,7 +56907,7 @@
 ]
 },
 {
-"id": "MOT-1205",
+"id": "MOT-1204",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56840,7 +56938,7 @@
 ]
 },
 {
-"id": "MOT-1206",
+"id": "MOT-1205",
 "brand": "Motorola + Lenovo",
 "brands": [
 "MOT",
@@ -56894,7 +56992,7 @@
 ]
 },
 {
-"id": "MOT-1207",
+"id": "MOT-1206",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56919,7 +57017,7 @@
 ]
 },
 {
-"id": "MOT-1208",
+"id": "MOT-1207",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56949,7 +57047,7 @@
 ]
 },
 {
-"id": "MOT-1209",
+"id": "MOT-1208",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -56994,7 +57092,7 @@
 ]
 },
 {
-"id": "MOT-1210",
+"id": "MOT-1209",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57019,7 +57117,7 @@
 ]
 },
 {
-"id": "MOT-1211",
+"id": "MOT-1210",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57055,7 +57153,7 @@
 ]
 },
 {
-"id": "MOT-1212",
+"id": "MOT-1211",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57100,7 +57198,7 @@
 ]
 },
 {
-"id": "MOT-1213",
+"id": "MOT-1212",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57122,7 +57220,7 @@
 ]
 },
 {
-"id": "MOT-1214",
+"id": "MOT-1213",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57223,7 +57321,7 @@
 ]
 },
 {
-"id": "MOT-1215",
+"id": "MOT-1214",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57276,7 +57374,7 @@
 ]
 },
 {
-"id": "MOT-1216",
+"id": "MOT-1215",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57301,7 +57399,7 @@
 ]
 },
 {
-"id": "MOT-1217",
+"id": "MOT-1216",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57326,7 +57424,7 @@
 ]
 },
 {
-"id": "MOT-1218",
+"id": "MOT-1217",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57357,7 +57455,7 @@
 ]
 },
 {
-"id": "MOT-1219",
+"id": "MOT-1218",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57388,7 +57486,7 @@
 ]
 },
 {
-"id": "MOT-1220",
+"id": "MOT-1219",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57452,6 +57550,10 @@
 [
 "Gelius: Protective glass Gelius Pro 4D for Motorola G14/G54",
 "https://gelius.ua/en/p/protective-glass-gelius-pro-4d-for-motorola-g14-g54-black/"
+],
+[
+"Tvrzenaskla.eu: OEM Motorola Moto G14 / G54 / G73 tempered glass",
+"https://tvrzenaskla.eu/motorola-moto-g14-g54-g73-tvrzene-sklo"
 ],
 [
 "Bizon Glass Clear Duo (Home Screen)",
@@ -57526,7 +57628,7 @@
 ]
 },
 {
-"id": "MOT-1221",
+"id": "MOT-1220",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57554,7 +57656,7 @@
 ]
 },
 {
-"id": "MOT-1222",
+"id": "MOT-1221",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57579,7 +57681,7 @@
 ]
 },
 {
-"id": "MOT-1223",
+"id": "MOT-1222",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57604,7 +57706,7 @@
 ]
 },
 {
-"id": "MOT-1224",
+"id": "MOT-1223",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57632,7 +57734,7 @@
 ]
 },
 {
-"id": "MOT-1225",
+"id": "MOT-1224",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57663,7 +57765,7 @@
 ]
 },
 {
-"id": "MOT-1226",
+"id": "MOT-1225",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57694,7 +57796,7 @@
 ]
 },
 {
-"id": "MOT-1227",
+"id": "MOT-1226",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57725,7 +57827,7 @@
 ]
 },
 {
-"id": "MOT-1228",
+"id": "MOT-1227",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57761,7 +57863,7 @@
 ]
 },
 {
-"id": "MOT-1229",
+"id": "MOT-1228",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57786,7 +57888,7 @@
 ]
 },
 {
-"id": "MOT-1230",
+"id": "MOT-1229",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57843,7 +57945,7 @@
 ]
 },
 {
-"id": "MOT-1231",
+"id": "MOT-1230",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57878,7 +57980,7 @@
 ]
 },
 {
-"id": "MOT-1232",
+"id": "MOT-1231",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57914,7 +58016,7 @@
 ]
 },
 {
-"id": "MOT-1233",
+"id": "MOT-1232",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57946,7 +58048,7 @@
 ]
 },
 {
-"id": "MOT-1234",
+"id": "MOT-1233",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57971,7 +58073,7 @@
 ]
 },
 {
-"id": "MOT-1235",
+"id": "MOT-1234",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -57997,7 +58099,7 @@
 ]
 },
 {
-"id": "MOT-1236",
+"id": "MOT-1235",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58025,7 +58127,7 @@
 ]
 },
 {
-"id": "MOT-1237",
+"id": "MOT-1236",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58050,7 +58152,7 @@
 ]
 },
 {
-"id": "MOT-1238",
+"id": "MOT-1237",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58072,7 +58174,7 @@
 ]
 },
 {
-"id": "MOT-1239",
+"id": "MOT-1238",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58097,7 +58199,7 @@
 ]
 },
 {
-"id": "MOT-1240",
+"id": "MOT-1239",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58128,7 +58230,7 @@
 ]
 },
 {
-"id": "MOT-1241",
+"id": "MOT-1240",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58156,7 +58258,7 @@
 ]
 },
 {
-"id": "MOT-1242",
+"id": "MOT-1241",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58184,7 +58286,7 @@
 ]
 },
 {
-"id": "MOT-1243",
+"id": "MOT-1242",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58215,7 +58317,7 @@
 ]
 },
 {
-"id": "MOT-1244",
+"id": "MOT-1243",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58237,7 +58339,7 @@
 ]
 },
 {
-"id": "MOT-1245",
+"id": "MOT-1244",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58330,7 +58432,7 @@
 ]
 },
 {
-"id": "MOT-1246",
+"id": "MOT-1245",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58361,7 +58463,7 @@
 ]
 },
 {
-"id": "MOT-1247",
+"id": "MOT-1246",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58392,7 +58494,7 @@
 ]
 },
 {
-"id": "MOT-1248",
+"id": "MOT-1247",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58423,7 +58525,7 @@
 ]
 },
 {
-"id": "MOT-1249",
+"id": "MOT-1248",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58483,7 +58585,7 @@
 ]
 },
 {
-"id": "MOT-1250",
+"id": "MOT-1249",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58519,7 +58621,7 @@
 ]
 },
 {
-"id": "MOT-1251",
+"id": "MOT-1250",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58550,7 +58652,7 @@
 ]
 },
 {
-"id": "MOT-1252",
+"id": "MOT-1251",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58575,7 +58677,7 @@
 ]
 },
 {
-"id": "MOT-1253",
+"id": "MOT-1252",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58600,7 +58702,7 @@
 ]
 },
 {
-"id": "MOT-1254",
+"id": "MOT-1253",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58653,7 +58755,7 @@
 ]
 },
 {
-"id": "MOT-1255",
+"id": "MOT-1254",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58707,7 +58809,7 @@
 ]
 },
 {
-"id": "MOT-1256",
+"id": "MOT-1255",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58732,7 +58834,7 @@
 ]
 },
 {
-"id": "MOT-1257",
+"id": "MOT-1256",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58763,7 +58865,7 @@
 ]
 },
 {
-"id": "MOT-1258",
+"id": "MOT-1257",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58833,7 +58935,7 @@
 ]
 },
 {
-"id": "MOT-1259",
+"id": "MOT-1258",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58864,7 +58966,7 @@
 ]
 },
 {
-"id": "MOT-1260",
+"id": "MOT-1259",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -58985,7 +59087,7 @@
 ]
 },
 {
-"id": "MOT-1261",
+"id": "MOT-1260",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59030,7 +59132,7 @@
 ]
 },
 {
-"id": "MOT-1262",
+"id": "MOT-1261",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59070,7 +59172,7 @@
 ]
 },
 {
-"id": "MOT-1263",
+"id": "MOT-1262",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59122,7 +59224,7 @@
 ]
 },
 {
-"id": "MOT-1264",
+"id": "MOT-1263",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59150,7 +59252,7 @@
 ]
 },
 {
-"id": "MOT-1265",
+"id": "MOT-1264",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59191,7 +59293,7 @@
 ]
 },
 {
-"id": "MOT-1266",
+"id": "MOT-1265",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59224,7 +59326,7 @@
 ]
 },
 {
-"id": "MOT-1267",
+"id": "MOT-1266",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59249,7 +59351,7 @@
 ]
 },
 {
-"id": "MOT-1268",
+"id": "MOT-1267",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59297,7 +59399,7 @@
 ]
 },
 {
-"id": "MOT-1269",
+"id": "MOT-1268",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59319,7 +59421,7 @@
 ]
 },
 {
-"id": "MOT-1270",
+"id": "MOT-1269",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59355,7 +59457,7 @@
 ]
 },
 {
-"id": "MOT-1271",
+"id": "MOT-1270",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59386,7 +59488,7 @@
 ]
 },
 {
-"id": "MOT-1272",
+"id": "MOT-1271",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59420,7 +59522,7 @@
 ]
 },
 {
-"id": "MOT-1273",
+"id": "MOT-1272",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59465,7 +59567,7 @@
 ]
 },
 {
-"id": "MOT-1274",
+"id": "MOT-1273",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59501,7 +59603,7 @@
 ]
 },
 {
-"id": "MOT-1275",
+"id": "MOT-1274",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59523,7 +59625,7 @@
 ]
 },
 {
-"id": "MOT-1276",
+"id": "MOT-1275",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59569,7 +59671,7 @@
 ]
 },
 {
-"id": "MOT-1277",
+"id": "MOT-1276",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59591,7 +59693,7 @@
 ]
 },
 {
-"id": "MOT-1278",
+"id": "MOT-1277",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59624,7 +59726,7 @@
 ]
 },
 {
-"id": "MOT-1279",
+"id": "MOT-1278",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59652,7 +59754,7 @@
 ]
 },
 {
-"id": "MOT-1280",
+"id": "MOT-1279",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59674,7 +59776,7 @@
 ]
 },
 {
-"id": "MOT-1281",
+"id": "MOT-1280",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59702,7 +59804,7 @@
 ]
 },
 {
-"id": "MOT-1282",
+"id": "MOT-1281",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59724,7 +59826,7 @@
 ]
 },
 {
-"id": "MOT-1283",
+"id": "MOT-1282",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -59752,7 +59854,7 @@
 ]
 },
 {
-"id": "MOT-1284",
+"id": "MOT-1283",
 "brand": "Motorola",
 "brands": [
 "MOT"
@@ -60767,9 +60869,15 @@
 "released": [
 "2016-05"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Xiaomi Mi Max alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Xiaomi Mi Max Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/xiaomi-mi-max-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "2016001, 2016002, 2016007"
 ],
@@ -62830,7 +62938,7 @@
 "2022-03"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi 9, Redmi 9C, Redmi 9A, Redmi 9C NFC, Redmi 9 Prime, Poco M2, Redmi 9AT, Poco C3, Redmi 10A. The rest match on specs: test before swapping. 3MK HardGlass is sold for Redmi 9 / 9A / 9C as one product; PanzerGlass has separate 9 and 9A SKUs, so test before swapping. Cellularline sells one glass for the Redmi 10A, Redmi 9, Redmi 9A, Redmi 9AT and Redmi 9C (cellularline.com). POPIO sells one edge-to-edge glass for the Poco M2, Redmi 9 and Redmi 9 Prime (popio.in). MyScreen Diamond Glass is sold for Redmi 9A / 9C / 9AT; 3MK HardGlass also lists 9A and 9C together. Caliber and PanzerGlass sell one glass for the Redmi 9A and Redmi 9C (MP.cz). FIXED sells one glass for the Redmi 9A, Redmi 9C and Redmi 9C NFC (FIXED). POPIO sells one edge-to-edge glass for the Poco C3, Redmi 9A and Redmi 9C (popio.in)",
+"note": "Sellers confirm Redmi 9, Redmi 9C, Redmi 9A, Redmi 9C NFC, Redmi 9 Prime, Poco M2, Redmi 9i, Redmi 9AT, Poco C3, Redmi 10A. The rest match on specs: test before swapping. 3MK HardGlass is sold for Redmi 9 / 9A / 9C as one product; PanzerGlass has separate 9 and 9A SKUs, so test before swapping. Cellularline sells one glass for the Redmi 10A, Redmi 9, Redmi 9A, Redmi 9AT and Redmi 9C (cellularline.com). POPIO sells one edge-to-edge glass for the Poco M2, Redmi 9 and Redmi 9 Prime (popio.in). MyScreen Diamond Glass is sold for Redmi 9A / 9C / 9AT; 3MK HardGlass also lists 9A and 9C together. Caliber and PanzerGlass sell one glass for the Redmi 9A and Redmi 9C (MP.cz). FIXED sells one glass for the Redmi 9A, Redmi 9C and Redmi 9C NFC (FIXED). POPIO sells one edge-to-edge glass for the Poco C3, Redmi 9A and Redmi 9C (popio.in). One Pro+ Glass tempered glass is sold for the Redmi 9A, Redmi 9AT, Redmi 9C and Redmi 9i",
 "device": "Phone",
 "sources": [
 [
@@ -62856,6 +62964,18 @@
 [
 "Homescreen.pl: MyScreen Diamond Glass Edge FG Xiaomi Redmi 9A/9C/9AT black Full Glue",
 "https://homescreen.pl/en/redmi-9a/56610-myscreen-diamond-glass-edge-fg-xiaomi-redmi-9a-9c-9at-black-full-glue-5901924981855.html"
+],
+[
+"Haffner24: EazyGuard tempered glass for Xiaomi Redmi 9A/9AT/9C",
+"https://haffner24.hu/-SCREEN-PROT-UVEG-2-5D-XIAOMI-REDMI-9A-B"
+],
+[
+"Haffner24: MyScreen Protector tempered glass for Xiaomi Redmi 9A/9AT/9C",
+"https://haffner24.hu/spd/LA-1958/Xiaomi-Redmi-9A-9AT-9C-edzett-uveg-kepernyovedo-fo"
+],
+[
+"Aligator tempered glass for Xiaomi Redmi 9A/9C/9AT",
+"https://www.aligator.cz/ochrana-displeje-glass-xiaomi-redmi-9a-9c-9at/"
 ],
 [
 "MP.cz: Tvrzen\u00e9 sklo Caliber 2.5D, Xiaomi Redmi 9A/9C",
@@ -62884,6 +63004,10 @@
 [
 "POPIO: Tempered Glass for Xiaomi Redmi 9A / Xiaomi Redmi 9C / Xiaomi Poco C3 (Black) Edge to Edge , Pack of 1",
 "https://www.popio.in/products/tempered-glass-for-xiaomi-redmi-9a-xiaomi-redmi-9c-xiaomi-poco-c3-black-edge-to-edge-pack-of-1"
+],
+[
+"Tvrzenaskla.eu: Pro+ Glass Xiaomi Redmi 9A / 9C / 9I / 9AT / 10A tempered glass",
+"https://tvrzenaskla.eu/1878-xiaomi-redmi-9a-9c-tvrzene-sklo.html"
 ]
 ],
 "codes": [
@@ -63127,12 +63251,20 @@
 "2021-01"
 ],
 "check": "Check",
-"note": "Sellers confirm Poco M3, Redmi 9 Power. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Poco M3 and Redmi 9 Power (popio.in)",
+"note": "Sellers confirm Poco M3, Redmi 9 Power, Redmi 9T. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Poco M3 and Redmi 9 Power (popio.in). MyScreen and Haffner sell one tempered glass for the Poco M3 and Redmi 9T",
 "device": "Phone",
 "sources": [
 [
 "POPIO: Tempered Glass for Xiaomi Redmi 9 Power / Xiaomi Poco M3 (Black) Edge to Edge , Pack of 1",
 "https://www.popio.in/products/tempered-glass-for-xiaomi-redmi-9-power-xiaomi-poco-m3-black-edge-to-edge-pack-of-1"
+],
+[
+"Haffner24: MyScreen Protector tempered glass for Xiaomi Redmi 9T/Poco M3",
+"https://haffner24.hu/Xiaomi-Redmi-9T/Poco-M3-edzett-uveg-kepernyovedo-f"
+],
+[
+"Haffner24: Haffner tempered glass for Xiaomi Redmi 9T/Poco M3",
+"https://haffner24.hu/spd/PT-6003/Xiaomi-Redmi-9T-Poco-M3-uveg-kepernyovedo-folia-Te"
 ]
 ],
 "codes": [
@@ -63281,7 +63413,7 @@
 "2021-04"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi K40, Redmi K40 Pro, Redmi K40 Pro+, Redmi Note 10 Pro Max, Redmi Note 10 Pro, Poco F3, Black Shark 4, Black Shark 4 Pro, Xiaomi Mi 11i, Xiaomi Mi 11X. The rest match on specs: test before swapping. Ringke ID Glass Full Cover is sold for Mi 11i, Mi 11X, Poco F3, Redmi K40, K40 Pro and K40 Pro+ as one product; Mi 11X Pro not named. Supershieldz sells one tempered glass for the Black Shark 4, Black Shark 4 Pro, Poco F3, Redmi K40, Redmi K40 Pro and Redmi K40 Pro+. POPIO sells one edge-to-edge glass for the Poco F3, Redmi K40, Redmi K40 Pro, Redmi Note 10 Pro and Redmi Note 10 Pro Max (popio.in). PanzerGlass E2E Regular (case friendly) is sold for Redmi Note 10 Pro / 10 Pro Max / Mi 11i / Poco F3 as one product. Caliber sells one glass for the Poco F3 and Redmi Note 10 Pro (MP.cz). ArmorStandart sells one tempered glass for the Poco F3 and Xiaomi Mi 11i",
+"note": "Sellers confirm Redmi K40, Redmi K40 Pro, Redmi K40 Pro+, Redmi Note 10 Pro Max, Redmi Note 10 Pro, Poco F3, Black Shark 4, Black Shark 4 Pro, Xiaomi Mi 11i, Xiaomi Mi 11X, Xiaomi Mi 11X Pro. The rest match on specs: test before swapping. Ringke ID Glass Full Cover is sold for Mi 11i, Mi 11X, Poco F3, Redmi K40, K40 Pro and K40 Pro+ as one product; Mi 11X Pro not named. Supershieldz sells one tempered glass for the Black Shark 4, Black Shark 4 Pro, Poco F3, Redmi K40, Redmi K40 Pro and Redmi K40 Pro+. POPIO sells one edge-to-edge glass for the Poco F3, Redmi K40, Redmi K40 Pro, Redmi Note 10 Pro and Redmi Note 10 Pro Max (popio.in). PanzerGlass E2E Regular (case friendly) is sold for Redmi Note 10 Pro / 10 Pro Max / Mi 11i / Poco F3 as one product. MyScreen and Haffner sell one tempered glass for the Redmi Note 10 Pro and Redmi Note 10 Pro Max. Caliber sells one glass for the Poco F3 and Redmi Note 10 Pro (MP.cz). ArmorStandart sells one tempered glass for the Poco F3 and Xiaomi Mi 11i. Haffner sells one tempered glass for the Xiaomi Mi 11X and Xiaomi Mi 11X Pro",
 "device": "Phone",
 "sources": [
 [
@@ -63301,12 +63433,32 @@
 "https://homescreen.pl/en/643-poco-f3-5g"
 ],
 [
+"Haffner24: MyScreen Protector tempered glass for Xiaomi Redmi Note 10 Pro/10 Pro Max",
+"https://haffner24.hu/spd/LA-2007/Xiaomi-Redmi-Note-10-Pro-10-Pro-Max-edzett-uveg-ke"
+],
+[
+"Haffner24: Haffner tempered glass for Xiaomi Redmi Note 10 Pro/10 Pro Max",
+"https://haffner24.hu/spd/PT-6139/Haffner-Tempered-Glass-Xiaomi-Redmi-Note-10-Pro-10"
+],
+[
 "MP.cz: Tvrzen\u00e9 sklo Caliber 2.5D, Xiaomi Redmi Note 10 Pro / POCO F3",
 "https://www.mp.cz/tvrzene-sklo-caliber-2-5d-cerne-xiaomi-redmi-note-10-pro-poco-f3-p-126603"
 ],
 [
 "ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Poco F3/Mi 11i",
 "https://armorstandart.ua/icon-glass-3747"
+],
+[
+"Haffner24: Haffner tempered glass for Xiaomi Mi 11i/Poco F3",
+"https://haffner24.hu/Xiaomi-Mi-11i/Poco-F3-uveg-kepernyovedo-folia-Temp"
+],
+[
+"Haffner24: EazyGuard tempered glass for Xiaomi Mi 11i 5G/Poco F3",
+"https://haffner24.hu/spd/LA-1891/Xiaomi-Mi-11i-5G-Poco-F3-gyemantuveg-kepernyovedo"
+],
+[
+"Haffner24: Haffner tempered glass for Xiaomi Mi 11X/Mi 11X Pro",
+"https://haffner24.hu/Xiaomi-Mi-11X/Mi-11X-Pro-uveg-kepernyovedo-folia-T"
 ]
 ],
 "codes": [
@@ -63424,6 +63576,14 @@
 [
 "Ksix: Ksix tempered glass for Xiaomi Redmi Note 10/10S",
 "https://ksixmobile.com/es/tienda-de-carcasas-xiaomi-redmi-note-10-protectores-pantalla/6025-b9145sc07n-protector-de-pantalla-para-xiaomi-redmi-note-10-10s-vidrio-templado-grosor-033-mm-transparente-b9145sc07n"
+],
+[
+"Haffner24: Haffner tempered glass for Xiaomi Redmi Note 10/Note 10S",
+"https://haffner24.hu/Xiaomi-Redmi-Note-10/Note-10S-uveg-kepernyovedo-fo"
+],
+[
+"Haffner24: MyScreen Protector tempered glass for Xiaomi Redmi Note 10/10S",
+"https://haffner24.hu/spd/LA-2120/MyScreen-Diamond-Glass-Lite-Edge-2-5D-Full-Glue-Xi"
 ]
 ],
 "codes": [
@@ -63457,6 +63617,7 @@
 "Poco M3 Pro 5G",
 "Redmi Note 10T 5G",
 "Redmi 10",
+"Redmi 10 Prime",
 "Redmi Note 11 4G",
 "Redmi 10 2022",
 "Redmi Note 11SE"
@@ -63467,12 +63628,13 @@
 "2021-05",
 "2021-07",
 "2021-08",
+"2021-09",
 "2021-11",
 "2022-02",
 "2022-05"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi Note 10 5G, Poco M3 Pro, Poco M3 Pro 5G, Redmi Note 10T 5G, Redmi 10, Redmi Note 11 4G, Redmi 10 2022. The rest match on specs: test before swapping. Hofi Glass Pro+ is sold for Poco M3 Pro 5G / Redmi Note 10 5G as one product. Displex sells one glass for the Redmi 10 2022 and Redmi Note 10 5G (displex.com). Cellularline sells one glass for the Redmi 10, Redmi Note 10 5G and Redmi Note 10T 5G (cellularline.com). POPIO sells one edge-to-edge glass for the Poco M3 Pro, Poco M3 Pro 5G and Redmi Note 10T 5G (popio.in). Nillkin CP+ Pro (Giztop) lists the Redmi 10 and Redmi Note 11 4G together, and the AL5hafii chart groups both at 162.0 x 75.5 mm; this is the China Note 11 4G, not the global Note 11. PanzerGlass sells one glass for the Redmi 10 and Redmi 10 2022 (MP.cz)",
+"note": "Sellers confirm Redmi Note 10 5G, Poco M3 Pro, Poco M3 Pro 5G, Redmi Note 10T 5G, Redmi 10, Redmi 10 Prime, Redmi Note 11 4G, Redmi 10 2022. The rest match on specs: test before swapping. Hofi Glass Pro+ is sold for Poco M3 Pro 5G / Redmi Note 10 5G as one product. Displex sells one glass for the Redmi 10 2022 and Redmi Note 10 5G (displex.com). Cellularline sells one glass for the Redmi 10, Redmi Note 10 5G and Redmi Note 10T 5G (cellularline.com). Tvrzenaskla.eu sells one tempered glass for the Poco M3 Pro and Redmi Note 10 5G. POPIO sells one edge-to-edge glass for the Poco M3 Pro, Poco M3 Pro 5G and Redmi Note 10T 5G (popio.in). Nillkin CP+ Pro (Giztop) lists the Redmi 10 and Redmi Note 11 4G together, and the AL5hafii chart groups both at 162.0 x 75.5 mm; this is the China Note 11 4G, not the global Note 11. PanzerGlass sells one glass for the Redmi 10 and Redmi 10 2022 (MP.cz). Haffner and MyScreen sell one tempered glass for the Redmi 10 and Redmi 10 Prime",
 "device": "Phone",
 "sources": [
 [
@@ -63496,12 +63658,24 @@
 "https://armorstandart.ua/icon-glass-2543"
 ],
 [
+"Haffner24: Haffner tempered glass for Xiaomi Redmi Note 10 5G/Poco M3 Pro 5G",
+"https://haffner24.hu/Xiaomi-Redmi-Note-10-5G/Poco-M3-Pro-5G-uveg-kepern"
+],
+[
+"Haffner24: EazyGuard tempered glass for Xiaomi Redmi Note 10 5G/Poco M3 Pro 5G",
+"https://haffner24.hu/spd/LA-1892/Xiaomi-Redmi-Note-10-5G-Poco-M3-Pro-5G-gyemantuveg"
+],
+[
 "Displex: Redmi 10 (2022)/Note 10 5G",
 "https://www.displex.com/en/panzerglas/xiaomi-redmi-10"
 ],
 [
 "Cellularline: Impact/Second Glass for Redmi 10/Redmi Note 10 5G/Redmi Note 10T 5G",
 "https://www.cellularline.com/en/Protection-and-Style/Smartphone-display-protection/Impact-Glass-Capsule---Xiaomi-Redmi-10-Redmi-Note-10-5G-Redmi-Note-10T-5G/p/TEMPGCABXIREN105GK"
+],
+[
+"Tvrzenaskla.eu: OEM Xiaomi Redmi Note 10 5G / Poco M3 Pro / M3 Pro 5G tempered glass",
+"https://tvrzenaskla.eu/xiaomi-redmi-note-10-5g-poco-m3-pro-m3-pro-5g-tvrzene-sklo"
 ],
 [
 "POPIO: Tempered Glass for Xiaomi Poco M3 Pro/Xiaomi Poco M3 Pro 5G / Xiaomi Redmi Note 10T 5G (Black) , Edge to Edge , Pack of 1",
@@ -63520,12 +63694,24 @@
 "https://raw.githubusercontent.com/AL5hafii/mobiles-compatibility-charts/HEAD/charts/134_162x75.txt"
 ],
 [
+"Tvrzenaskla.eu: Pro+ Glass Xiaomi Redmi 10 / Note 11 4G / Note 11s 4G tempered glass",
+"https://tvrzenaskla.eu/xiaomi-redmi-10-note-11-4g-note-11s-4g-tvrzene-sklo"
+],
+[
 "MP.cz: Tvrzen\u00e9 sklo PanzerGlass Xiaomi Redmi 10/Redmi 10 2022",
 "https://www.mp.cz/tvrzene-sklo-panzerglass-xiaomi-redmi-10-redmi-10-2022-p-131357"
 ],
 [
 "ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi 10/Redmi 10 (2022)",
 "https://armorstandart.ua/icon-glass-4541"
+],
+[
+"Haffner24: Haffner tempered glass for Xiaomi Redmi 10/Redmi 10 Prime",
+"https://haffner24.hu/Xiaomi-Redmi-10-uveg-kepernyovedo-folia-Tempered-G"
+],
+[
+"Haffner24: MyScreen Protector tempered glass for Xiaomi Redmi 10/Redmi 10 Prime",
+"https://haffner24.hu/spd/LA-1943/Xiaomi-Redmi-10-Redmi-10-Prime-edzett-uveg-keperny"
 ]
 ],
 "codes": [
@@ -63534,11 +63720,13 @@
 "M2103K19PG, M2103K19PI, M2103K19PY",
 "M2103K19I, M2103K19Y",
 "21061119AG, 21061119DG, 21061119AL",
+"21061119BI",
 "21121119SC",
 "21121119SG, 22011119UY, 21121119VL",
 ""
 ],
 "screens": [
+"6.5in",
 "6.5in",
 "6.5in",
 "6.5in",
@@ -63554,6 +63742,7 @@
 "161.8 x 75.3 x 8.9 mm",
 "161.8 x 75.4 x 8.9 mm",
 "162 x 75.5 x 8.9 mm",
+"162 x 75.6 x 9.6 mm",
 "162 x 75.5 x 8.9 mm",
 "162 x 75.5 x 8.9 mm",
 "161.8 x 75.3 x 8.9 mm"
@@ -63770,31 +63959,6 @@
 "XIA"
 ],
 "models": [
-"Redmi 10 Prime"
-],
-"released": [
-"2021-09"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"21061119BI"
-],
-"screens": [
-"6.5in"
-],
-"dims": [
-"162 x 75.6 x 9.6 mm"
-]
-},
-{
-"id": "XIA-1103",
-"brand": "Xiaomi / Redmi / Poco",
-"brands": [
-"XIA"
-],
-"models": [
 "Xiaomi 11T",
 "Xiaomi 11T Pro"
 ],
@@ -63825,7 +63989,7 @@
 ]
 },
 {
-"id": "XIA-1104",
+"id": "XIA-1103",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -63855,7 +64019,7 @@
 ]
 },
 {
-"id": "XIA-1105",
+"id": "XIA-1104",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -63885,7 +64049,7 @@
 ]
 },
 {
-"id": "XIA-1106",
+"id": "XIA-1105",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -63955,7 +64119,7 @@
 ]
 },
 {
-"id": "XIA-1107",
+"id": "XIA-1106",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64001,12 +64165,20 @@
 "https://www.mp.cz/tvrzene-sklo-safe-by-panzerglass-xiaomi-redmi-note-11-pro-11-pro-5g-11-pro-5g-p-168351"
 ],
 [
+"Tvrzenaskla.eu: Techsuit 111D Xiaomi Redmi Note 11 Pro 4G / 11 Pro 5G / 11 Pro+ 5G / Poco X4 Pro 5G tempered glass",
+"https://tvrzenaskla.eu/techsuit-111d-tvrzene-sklo-xiaomi-redmi-note-11-pro-4g-11-pro-5g-11-pro-5g-poco-x4-pro-5g-cerne"
+],
+[
 "MP.cz: Tvrzen\u00e9 sklo PanzerGlass Xiaomi Redmi Note 11 Pro/11 Pro Plus",
 "https://www.mp.cz/tvrzene-sklo-panzerglass-xiaomi-redmi-note-11-pro-11-pro-plus-p-136918"
 ],
 [
 "Spigen India: Glas.tR SLIM Tempered Glass Screen Protector for Redmi Note 11Pro/11Pro Plus- 1 Pack",
 "https://spigen.in/products/glas-tr-slim-tempered-glass-screen-protector-for-redmi-note-11pro-11pro-plus-1-pack"
+],
+[
+"Haffner24: MyScreen Protector tempered glass for Xiaomi Redmi Note 11 Pro/11 Pro+",
+"https://haffner24.hu/Xiaomi-Redmi-Note-11-Pro-edzett-uveg-kepernyovedo"
 ],
 [
 "POPIO: Tempered Glass for Poco X4 Pro 5G / Redmi Note 11 Pro/Redmi Note 11 Pro+ 5G (Black) , Edge to Edge , Pack of 1",
@@ -64087,7 +64259,7 @@
 ]
 },
 {
-"id": "XIA-1108",
+"id": "XIA-1107",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64151,7 +64323,7 @@
 ]
 },
 {
-"id": "XIA-1109",
+"id": "XIA-1108",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64217,7 +64389,7 @@
 ]
 },
 {
-"id": "XIA-1110",
+"id": "XIA-1109",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64291,7 +64463,7 @@
 ]
 },
 {
-"id": "XIA-1111",
+"id": "XIA-1110",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64327,7 +64499,7 @@
 ]
 },
 {
-"id": "XIA-1112",
+"id": "XIA-1111",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64404,7 +64576,7 @@
 ]
 },
 {
-"id": "XIA-1113",
+"id": "XIA-1112",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64448,6 +64620,10 @@
 [
 "Homescreen.pl: Tempered glass MyScreen Diamond Glass Edge Full Glue Xiaomi Redmi 10C / 10 Power black",
 "https://homescreen.pl/en/redmi-10/80198-tempered-glass-myscreen-diamond-glass-edge-full-glue-xiaomi-redmi-10c-10-power-black-5904433209892.html"
+],
+[
+"Haffner24: Haffner tempered glass for Xiaomi Redmi 10C/Redmi 10 Power",
+"https://haffner24.hu/Xiaomi-Redmi-10C-uveg-kepernyovedo-folia-Tempered"
 ],
 [
 "MP.cz: Tvrzen\u00e9 sklo SAFE. by PanzerGlass, Xiaomi Redmi 10C/12C",
@@ -64504,7 +64680,7 @@
 ]
 },
 {
-"id": "XIA-1114",
+"id": "XIA-1113",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64534,7 +64710,7 @@
 ]
 },
 {
-"id": "XIA-1115",
+"id": "XIA-1114",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64579,7 +64755,7 @@
 ]
 },
 {
-"id": "XIA-1116",
+"id": "XIA-1115",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64604,7 +64780,7 @@
 ]
 },
 {
-"id": "XIA-1117",
+"id": "XIA-1116",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64629,7 +64805,7 @@
 ]
 },
 {
-"id": "XIA-1118",
+"id": "XIA-1117",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64659,7 +64835,7 @@
 ]
 },
 {
-"id": "XIA-1119",
+"id": "XIA-1118",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64684,7 +64860,7 @@
 ]
 },
 {
-"id": "XIA-1120",
+"id": "XIA-1119",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64735,7 +64911,7 @@
 ]
 },
 {
-"id": "XIA-1121",
+"id": "XIA-1120",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64760,7 +64936,7 @@
 ]
 },
 {
-"id": "XIA-1122",
+"id": "XIA-1121",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64791,7 +64967,7 @@
 ]
 },
 {
-"id": "XIA-1123",
+"id": "XIA-1122",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64819,7 +64995,7 @@
 ]
 },
 {
-"id": "XIA-1124",
+"id": "XIA-1123",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64892,7 +65068,7 @@
 ]
 },
 {
-"id": "XIA-1125",
+"id": "XIA-1124",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -64972,7 +65148,7 @@
 ]
 },
 {
-"id": "XIA-1126",
+"id": "XIA-1125",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65002,7 +65178,7 @@
 ]
 },
 {
-"id": "XIA-1127",
+"id": "XIA-1126",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65022,7 +65198,7 @@
 "2023-06"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi Note 12, Poco X5, Redmi Note 12 4G. The rest match on specs: test before swapping. Bizon Clear 2 and Edge 2 glass are sold for Poco X5 / Redmi Note 12 4G/5G; 3MK HardGlass also lists Note 12 5G / Poco X5. 3MK sells one glass for the Poco X5 and Redmi Note 12 (Homescreen.pl). MyScreen Diamond Glass Edge Lite is sold for Poco X5 Pro 5G / X5 5G as one product; only one brand seen and cases differ, so test first",
+"note": "Sellers confirm Redmi Note 12, Poco X5, Redmi Note 12 4G. The rest match on specs: test before swapping. Bizon Clear 2 and Edge 2 glass are sold for Poco X5 / Redmi Note 12 4G/5G; 3MK HardGlass also lists Note 12 5G / Poco X5. 3MK sells one glass for the Poco X5 and Redmi Note 12 (Homescreen.pl). Aligator sells one tempered glass for the Redmi Note 12 and Redmi Note 12 4G. MyScreen Diamond Glass Edge Lite is sold for Poco X5 Pro 5G / X5 5G as one product; only one brand seen and cases differ, so test first",
 "device": "Phone",
 "sources": [
 [
@@ -65040,6 +65216,14 @@
 [
 "GSMpunt: Rosso Xiaomi Redmi Note 12 5G/Poco X5 9H Tempered Glass Protector",
 "https://www.gsmpunt.nl/screen-protectors/rosso-xiaomi-redmi-note-12-5g-poco-x5-9h-tempered-glass-protector"
+],
+[
+"Aligator tempered glass for Xiaomi Redmi Note 12/POCO X5 5G",
+"https://www.aligator.cz/ochrana-displeje-glass-xiaomi-redmi-note-12-poco-x5-5g/"
+],
+[
+"Aligator tempered glass for Xiaomi Redmi Note 12 5G/4G",
+"https://www.aligator.cz/ochrana-displeje-glass-print-xiaomi-redmi-note-12-5g-4g--cerna/"
 ],
 [
 "MyScreen via Homescreen.pl",
@@ -65069,7 +65253,7 @@
 ]
 },
 {
-"id": "XIA-1128",
+"id": "XIA-1127",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65101,6 +65285,14 @@
 [
 "ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi Note 12 Pro 5G/Redmi Note 12 Pro+ 5G",
 "https://armorstandart.ua/icon-glass-2508"
+],
+[
+"Aligator tempered glass for Xiaomi Redmi Note 12 Pro/Pro+",
+"https://www.aligator.cz/ochrana-displeje-glass-xiaomi-redmi-note-12-pro-pro/"
+],
+[
+"Tvrzenaskla.eu: Techsuit 111D Xiaomi Redmi Note 12 Pro / 12 Pro+ / Poco X5 Pro tempered glass",
+"https://tvrzenaskla.eu/techsuit-111d-tvrzene-sklo-xiaomi-redmi-note-12-pro-12-pro-poco-x5-pro-cerne"
 ],
 [
 "MP.cz: Tvrzen\u00e9 sklo PanzerGlass Xiaomi Redmi Note 12 Pro 5G/12 Pro+ 5G/POCO X5 Pro 5G",
@@ -65139,7 +65331,7 @@
 ]
 },
 {
-"id": "XIA-1129",
+"id": "XIA-1128",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65164,7 +65356,7 @@
 ]
 },
 {
-"id": "XIA-1130",
+"id": "XIA-1129",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65227,7 +65419,7 @@
 ]
 },
 {
-"id": "XIA-1131",
+"id": "XIA-1130",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65279,7 +65471,7 @@
 ]
 },
 {
-"id": "XIA-1132",
+"id": "XIA-1131",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65310,7 +65502,7 @@
 ]
 },
 {
-"id": "XIA-1133",
+"id": "XIA-1132",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65335,7 +65527,7 @@
 ]
 },
 {
-"id": "XIA-1134",
+"id": "XIA-1133",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65399,6 +65591,18 @@
 [
 "MP.cz: Tvrzen\u00e9 sklo PanzerGlass Xiaomi Redmi 12/12 5G",
 "https://www.mp.cz/tvrzene-sklo-panzerglass-xiaomi-redmi-12-12-5g-p-179485"
+],
+[
+"Aligator tempered glass for Xiaomi Redmi 12/12 5G",
+"https://www.aligator.cz/ochrana-displeje-glass-xiaomi-redmi-12-12-5g/"
+],
+[
+"Aligator tempered glass for Xiaomi Redmi 12/12 5G",
+"https://www.aligator.cz/ochrana-displeje-glass-print-xiaomi-redmi-12-12-5g--cerna--celoplosne-lepeni/"
+],
+[
+"Tvrzenaskla.eu: Part Xiaomi Redmi 12 / 12 5G / 13 tempered glass",
+"https://tvrzenaskla.eu/xiaomi-redmi-12-12-5g-13-tvrzene-sklo"
 ],
 [
 "FIXED: Ochrann\u00e9 tvrzen\u00e9 sklo FIXED Full-Cover pro Xiaomi Redmi 12 4G/5G/13 4G/Poco M6/M6 Plus 5,\u010dern\u00e9",
@@ -65491,7 +65695,7 @@
 ]
 },
 {
-"id": "XIA-1135",
+"id": "XIA-1134",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65513,7 +65717,7 @@
 ]
 },
 {
-"id": "XIA-1136",
+"id": "XIA-1135",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65541,7 +65745,7 @@
 ]
 },
 {
-"id": "XIA-1137",
+"id": "XIA-1136",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65634,7 +65838,7 @@
 ]
 },
 {
-"id": "XIA-1138",
+"id": "XIA-1137",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65818,7 +66022,7 @@
 ]
 },
 {
-"id": "XIA-1139",
+"id": "XIA-1138",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65864,6 +66068,10 @@
 [
 "Multitronic: PanzerGlass SAFE Redmi Note 14 Pro / 14 Pro+ / 13 Pro+",
 "https://multitronic.fi/en/products/4605325/panzerglass-safe-ultra-wide-fit-alignerkit-xiaomi-redmi-note-14-pro---note-14-pro----note-13-pro----skarmskydd"
+],
+[
+"Tvrzenaskla.eu: Techsuit 111D Xiaomi Redmi Note 13 Pro Plus 5G / Note 14 Pro 5G / Note 14 Pro Plus 5G / Poco X7 tempered glass",
+"https://tvrzenaskla.eu/techsuit-111d-tvrzene-sklo-tvrzene-sklo-xiaomi-redmi-note-13-pro-plus-5g-note-14-pro-5g-note-14-pro-plus-5g-poco-x7-cerne"
 ],
 [
 "MP.cz: Tvrzen\u00e9 sklo PanzerGlass Xiaomi Redmi Note 13 Pro+ 5G/14 Pro/14 Pro+ 5G",
@@ -65943,7 +66151,7 @@
 ]
 },
 {
-"id": "XIA-1140",
+"id": "XIA-1139",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -65987,7 +66195,7 @@
 ]
 },
 {
-"id": "XIA-1141",
+"id": "XIA-1140",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66102,7 +66310,7 @@
 ]
 },
 {
-"id": "XIA-1142",
+"id": "XIA-1141",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66132,7 +66340,7 @@
 ]
 },
 {
-"id": "XIA-1143",
+"id": "XIA-1142",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66181,7 +66389,7 @@
 ]
 },
 {
-"id": "XIA-1144",
+"id": "XIA-1143",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66212,7 +66420,7 @@
 ]
 },
 {
-"id": "XIA-1145",
+"id": "XIA-1144",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66261,7 +66469,7 @@
 ]
 },
 {
-"id": "XIA-1146",
+"id": "XIA-1145",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66291,7 +66499,7 @@
 ]
 },
 {
-"id": "XIA-1147",
+"id": "XIA-1146",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66335,7 +66543,7 @@
 ]
 },
 {
-"id": "XIA-1148",
+"id": "XIA-1147",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66360,7 +66568,7 @@
 ]
 },
 {
-"id": "XIA-1149",
+"id": "XIA-1148",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66442,6 +66650,10 @@
 [
 "PowerPlant: PowerPlant full screen tempered glass for Xiaomi 14T Pro/14T",
 "https://powerplant.ua/protective-glass-full-screen-powerplant-for-xiaomi-14t-pro-14t/"
+],
+[
+"Tvrzenaskla.eu: Part Xiaomi 14T / 14T Pro / Poco X7 Pro tempered glass",
+"https://tvrzenaskla.eu/xiaomi-14t-14t-pro-poco-x7-pro-tvrzene-sklo"
 ]
 ],
 "codes": [
@@ -66461,7 +66673,7 @@
 ]
 },
 {
-"id": "XIA-1150",
+"id": "XIA-1149",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66489,7 +66701,7 @@
 ]
 },
 {
-"id": "XIA-1151",
+"id": "XIA-1150",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66529,7 +66741,7 @@
 "2026-06"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi 14C, Redmi 14R, Redmi A4 5G, Poco C75, Redmi A3 Pro, Redmi A4, Poco C75 5G, Redmi 14C 5G, Redmi A5, Poco M7 5G, Poco C71. The rest match on specs: test before swapping. FIXED glass lists Redmi 14C, A4 5G, A3 Pro, Poco C75 4G/5G and M7 5G as one product; 3MK lists 14C, C75 and A4 5G together. MyScreen Diamond Glass is sold for Redmi 14C, 14R 5G and A4 5G as one product. 3MK HardGlass is sold for Redmi 14C / A5; Cool lists 14C, Poco C75 and A5; a WFTE marketplace pack adds Poco C71. Bizon Clear 2 and Edge Duo glass are sold for Redmi 14C 4G / Poco C75; 3MK FlexibleGlass Lite adds Redmi A4 5G. MyScreen sells one glass for the Redmi 14C and Redmi 14R (Homescreen.pl). Bizon sells one glass for the Redmi 14C and Redmi 14C 5G (Homescreen.pl). 3MK sells one glass for the Redmi 14C and Redmi A5 (Homescreen.pl). 3MK sells one hybrid glass for the Poco C75, Redmi 14C and Redmi A4 5G (Homescreen.pl). Gelius sells one Ultra-Thin full-cover glass for the Poco C71, Poco C75, Poco M7 5G, Redmi 14C and Redmi A4. Gelius sells one Pro 3D/4D tempered glass for the Poco C75, Redmi 14C and Redmi A4. Bizon sells one glass for Redmi A5 4G and Poco C71 (clear and edge versions)",
+"note": "Sellers confirm Redmi 14C, Redmi 14R, Redmi A4 5G, Poco C75, Redmi A3 Pro, Redmi A4, Poco C75 5G, Redmi 14C 5G, Redmi A5, Poco M7 5G, Poco C71. The rest match on specs: test before swapping. FIXED glass lists Redmi 14C, A4 5G, A3 Pro, Poco C75 4G/5G and M7 5G as one product; 3MK lists 14C, C75 and A4 5G together. MyScreen Diamond Glass is sold for Redmi 14C, 14R 5G and A4 5G as one product. 3MK HardGlass is sold for Redmi 14C / A5; Cool lists 14C, Poco C75 and A5; a WFTE marketplace pack adds Poco C71. Bizon Clear 2 and Edge Duo glass are sold for Redmi 14C 4G / Poco C75; 3MK FlexibleGlass Lite adds Redmi A4 5G. MyScreen sells one glass for the Redmi 14C and Redmi 14R (Homescreen.pl). Bizon sells one glass for the Redmi 14C and Redmi 14C 5G (Homescreen.pl). 3MK sells one glass for the Redmi 14C and Redmi A5 (Homescreen.pl). 3MK sells one hybrid glass for the Poco C75, Redmi 14C and Redmi A4 5G (Homescreen.pl). Gelius sells one Ultra-Thin full-cover glass for the Poco C71, Poco C75, Poco M7 5G, Redmi 14C and Redmi A4. Gelius sells one Pro 3D/4D tempered glass for the Poco C75, Redmi 14C and Redmi A4. Tvrzenaskla.eu sells one tempered glass for the Poco C75, Redmi A4, Redmi A4 5G and Redmi A5. Bizon sells one glass for Redmi A5 4G and Poco C71 (clear and edge versions)",
 "device": "Phone",
 "sources": [
 [
@@ -66637,6 +66849,10 @@
 "https://gelius.ua/en/p/protective-glass-gelius-pro-4d-for-xiaomi-redmi-14c-4g-black/"
 ],
 [
+"Tvrzenaskla.eu: Part Xiaomi Redmi A4 4G / 5G / A5 4G / Poco C75 4G / 5G tempered glass",
+"https://tvrzenaskla.eu/xiaomi-redmi-a4-4g-5g-a5-4g-poco-c75-4g-5g-tvrzene-sklo"
+],
+[
 "Bizon via Homescreen.pl",
 "https://homescreen.pl/en/redmi-a5/109192-bizon-glass-clear-2-xiaomi-redmi-a5-4g-poco-c71-5900415703204.html"
 ],
@@ -66706,7 +66922,7 @@
 ]
 },
 {
-"id": "XIA-1152",
+"id": "XIA-1151",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66822,7 +67038,7 @@
 ]
 },
 {
-"id": "XIA-1153",
+"id": "XIA-1152",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66850,7 +67066,7 @@
 ]
 },
 {
-"id": "XIA-1154",
+"id": "XIA-1153",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66884,7 +67100,7 @@
 ]
 },
 {
-"id": "XIA-1155",
+"id": "XIA-1154",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -66932,7 +67148,7 @@
 ]
 },
 {
-"id": "XIA-1156",
+"id": "XIA-1155",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67017,7 +67233,7 @@
 ]
 },
 {
-"id": "XIA-1157",
+"id": "XIA-1156",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67042,7 +67258,7 @@
 ]
 },
 {
-"id": "XIA-1158",
+"id": "XIA-1157",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67102,7 +67318,7 @@
 ]
 },
 {
-"id": "XIA-1159",
+"id": "XIA-1158",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67124,7 +67340,7 @@
 ]
 },
 {
-"id": "XIA-1160",
+"id": "XIA-1159",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67152,7 +67368,7 @@
 ]
 },
 {
-"id": "XIA-1161",
+"id": "XIA-1160",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67177,7 +67393,7 @@
 ]
 },
 {
-"id": "XIA-1162",
+"id": "XIA-1161",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67213,7 +67429,7 @@
 ]
 },
 {
-"id": "XIA-1163",
+"id": "XIA-1162",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67235,7 +67451,7 @@
 ]
 },
 {
-"id": "XIA-1164",
+"id": "XIA-1163",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67275,7 +67491,7 @@
 ]
 },
 {
-"id": "XIA-1165",
+"id": "XIA-1164",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67329,7 +67545,7 @@
 ]
 },
 {
-"id": "XIA-1166",
+"id": "XIA-1165",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67378,7 +67594,7 @@
 ]
 },
 {
-"id": "XIA-1167",
+"id": "XIA-1166",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67403,7 +67619,7 @@
 ]
 },
 {
-"id": "XIA-1168",
+"id": "XIA-1167",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67451,7 +67667,7 @@
 ]
 },
 {
-"id": "XIA-1169",
+"id": "XIA-1168",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67473,7 +67689,7 @@
 ]
 },
 {
-"id": "XIA-1170",
+"id": "XIA-1169",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67495,7 +67711,7 @@
 ]
 },
 {
-"id": "XIA-1171",
+"id": "XIA-1170",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67517,7 +67733,7 @@
 ]
 },
 {
-"id": "XIA-1172",
+"id": "XIA-1171",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67557,7 +67773,7 @@
 ]
 },
 {
-"id": "XIA-1173",
+"id": "XIA-1172",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67593,7 +67809,7 @@
 ]
 },
 {
-"id": "XIA-1174",
+"id": "XIA-1173",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67644,7 +67860,7 @@
 ]
 },
 {
-"id": "XIA-1175",
+"id": "XIA-1174",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67704,7 +67920,7 @@
 ]
 },
 {
-"id": "XIA-1176",
+"id": "XIA-1175",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67737,7 +67953,7 @@
 ]
 },
 {
-"id": "XIA-1177",
+"id": "XIA-1176",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67770,7 +67986,7 @@
 ]
 },
 {
-"id": "XIA-1178",
+"id": "XIA-1177",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67815,7 +68031,7 @@
 ]
 },
 {
-"id": "XIA-1179",
+"id": "XIA-1178",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67840,7 +68056,7 @@
 ]
 },
 {
-"id": "XIA-1180",
+"id": "XIA-1179",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67868,7 +68084,7 @@
 ]
 },
 {
-"id": "XIA-1181",
+"id": "XIA-1180",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -67917,7 +68133,7 @@
 ]
 },
 {
-"id": "XIA-1182",
+"id": "XIA-1181",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68007,7 +68223,7 @@
 ]
 },
 {
-"id": "XIA-1183",
+"id": "XIA-1182",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68038,7 +68254,7 @@
 ]
 },
 {
-"id": "XIA-1184",
+"id": "XIA-1183",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68060,7 +68276,7 @@
 ]
 },
 {
-"id": "XIA-1185",
+"id": "XIA-1184",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68085,7 +68301,7 @@
 ]
 },
 {
-"id": "XIA-1186",
+"id": "XIA-1185",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68107,7 +68323,7 @@
 ]
 },
 {
-"id": "XIA-1187",
+"id": "XIA-1186",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68135,7 +68351,7 @@
 ]
 },
 {
-"id": "XIA-1188",
+"id": "XIA-1187",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68166,7 +68382,7 @@
 ]
 },
 {
-"id": "XIA-1189",
+"id": "XIA-1188",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68197,7 +68413,7 @@
 ]
 },
 {
-"id": "XIA-1190",
+"id": "XIA-1189",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68213,7 +68429,7 @@
 "device": "Phone"
 },
 {
-"id": "XIA-1191",
+"id": "XIA-1190",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68238,7 +68454,7 @@
 ]
 },
 {
-"id": "XIA-1192",
+"id": "XIA-1191",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68266,7 +68482,7 @@
 ]
 },
 {
-"id": "XIA-1193",
+"id": "XIA-1192",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68294,7 +68510,7 @@
 ]
 },
 {
-"id": "XIA-1194",
+"id": "XIA-1193",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68322,7 +68538,7 @@
 ]
 },
 {
-"id": "XIA-1195",
+"id": "XIA-1194",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68344,7 +68560,7 @@
 ]
 },
 {
-"id": "XIA-1196",
+"id": "XIA-1195",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68366,7 +68582,7 @@
 ]
 },
 {
-"id": "XIA-1197",
+"id": "XIA-1196",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68388,7 +68604,7 @@
 ]
 },
 {
-"id": "XIA-1198",
+"id": "XIA-1197",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68410,7 +68626,7 @@
 ]
 },
 {
-"id": "XIA-1199",
+"id": "XIA-1198",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68432,7 +68648,7 @@
 ]
 },
 {
-"id": "XIA-1200",
+"id": "XIA-1199",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68460,7 +68676,7 @@
 ]
 },
 {
-"id": "XIA-1201",
+"id": "XIA-1200",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68488,7 +68704,7 @@
 ]
 },
 {
-"id": "XIA-1202",
+"id": "XIA-1201",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68513,7 +68729,7 @@
 ]
 },
 {
-"id": "XIA-1203",
+"id": "XIA-1202",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68535,7 +68751,7 @@
 ]
 },
 {
-"id": "XIA-1204",
+"id": "XIA-1203",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68551,7 +68767,7 @@
 "device": "Phone"
 },
 {
-"id": "XIA-1205",
+"id": "XIA-1204",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68573,7 +68789,7 @@
 ]
 },
 {
-"id": "XIA-1206",
+"id": "XIA-1205",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68595,7 +68811,7 @@
 ]
 },
 {
-"id": "XIA-1207",
+"id": "XIA-1206",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -68617,7 +68833,7 @@
 ]
 },
 {
-"id": "XIA-1208",
+"id": "XIA-1207",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -69099,8 +69315,16 @@
 "https://hurtel.com/en/products/hybrid-glass-3mk-flexibleglass-for-xiaomi-pad-7-7-pro-up-to-13-quot-185250"
 ],
 [
+"Tvrzenaskla.eu: Techsuit ArmorGlass CrystalHD, Xiaomi Pad 7 / 7 Pro, 2 kusy tempered glass",
+"https://tvrzenaskla.eu/techsuit-armorglass-crystalhd-xiaomi-pad-7-7-pro-2-kusy"
+],
+[
 "Teknikdelar: Tech-Protect Glass Fit+ Sk\u00e4rmskydd 2-pack till Xiaomi Pad 7/7 Pro/8/8 Pro 11.2\"",
 "https://www.teknikdelar.se/produkt/tech-protect-glass-fit-plus-skarmskydd-2-pack-till-xiaomi-pad-77-pro88-pro-112"
+],
+[
+"Huramobil.cz: Tech-Protect Glass Fit+ Xiaomi Pad 7 / 7 Pro / 8 / 8 Pro 11.2\" tempered glass",
+"https://www.huramobil.cz/tech-protect-glass-fit-tvrzene-sklo-pro-xiaomi-pad-7-7-pro-8-8-pro-112-cire-2ks/dp-185382/"
 ],
 [
 "Homescreen.pl: 3MK FlexibleGlass Xiaomi Pad 8 / Pad 8 Pro",
@@ -75141,9 +75365,15 @@
 "2020-09",
 "2020-12"
 ],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"check": "Confirmed",
+"note": "MyScreen sells one tempered glass for the Nokia 3.4 and Nokia 5.4",
 "device": "Phone",
+"sources": [
+[
+"Haffner24: MyScreen Protector tempered glass for Nokia 3.4/Nokia 5.4",
+"https://haffner24.hu/Nokia-3-4/Nokia-5-4-edzett-uveg-kepernyovedo-folia"
+]
+],
 "codes": [
 "TA-1288, TA-1285, TA-1283",
 "TA-1333, TA-1340, TA-1337, TA-1328, TA-1325"
@@ -81524,6 +81754,7 @@
 "models": [
 "vivo Y02s",
 "vivo Y22s",
+"vivo Y35",
 "vivo Y16",
 "vivo Y22",
 "vivo Y02",
@@ -81535,6 +81766,7 @@
 "released": [
 "2022-08",
 "2022-08",
+"2022-08",
 "2022-09",
 "2022-09",
 "2022-11",
@@ -81544,7 +81776,7 @@
 "2023-07"
 ],
 "check": "Check",
-"note": "Sellers confirm vivo Y02s, vivo Y22s, vivo Y16, vivo Y02, vivo Y02A, vivo Y02t. The rest match on specs: test before swapping. Dux Ducis (homescreen.pl), Wozinsky and cofi each sell one glass for the vivo Y16 and Y02s; plain Y02 is named only by one Thai listing. Flipkart sellers GDBUY, Olonga and FINCH pair Y02 with Y02t; EITANSHA CREATION and SmartLike add Y02A and Y02s. Merges Y02s into this group. 3MK sells one hybrid glass for the vivo Y16 and vivo Y22s (3mk.pl). Flipkart sellers Olonga and Ten To 11 list Y56 5G, T2x 5G and Y16 on one glass. Y16 is listed as a smaller HD screen, so test fit. Flipkart sellers vedu, YOGKREETI and MEIBO list Y35 (2022) and Y22 on one glass; YOGKREETI and MEIBO add Y16. Budget sellers lump loosely, so test fit",
+"note": "Sellers confirm vivo Y02s, vivo Y22s, vivo Y16, vivo Y02, vivo Y02A, vivo Y02t; vivo Y35, vivo Y22. The rest match on specs: test before swapping. Dux Ducis (homescreen.pl), Wozinsky and cofi each sell one glass for the vivo Y16 and Y02s; plain Y02 is named only by one Thai listing. Flipkart sellers GDBUY, Olonga and FINCH pair Y02 with Y02t; EITANSHA CREATION and SmartLike add Y02A and Y02s. Merges Y02s into this group. 3MK sells one hybrid glass for the vivo Y16 and vivo Y22s (3mk.pl). Flipkart sellers vedu, YOGKREETI and MEIBO list Y35 (2022) and Y22 on one glass; YOGKREETI and MEIBO add Y16. Budget sellers lump loosely, so test fit. Dux Ducis sells one tempered glass for the vivo Y22 and vivo Y35. Flipkart sellers Olonga and Ten To 11 list Y56 5G, T2x 5G and Y16 on one glass. Y16 is listed as a smaller HD screen, so test fit",
 "device": "Phone",
 "sources": [
 [
@@ -81584,14 +81816,6 @@
 "https://3mk.pl/p/nietlukace-szklo-hybrydowe-na-vivo-y16-y22s-3mk-flexibleglass"
 ],
 [
-"Flipkart (Olonga)",
-"https://www.flipkart.com/olonga-front-back-tempered-glass-vivo-t2x-y56-y16/p/itm075d6350f823d?pid=ACCGZK4HWDH2PH5N"
-],
-[
-"Flipkart (Ten To 11)",
-"https://www.flipkart.com/ten-11-edge-tempered-glass-vivo-y16-y56-5g-t2x-5g/p/itmc2254c6979cbb?pid=ACCGJ3UBETH2ZPPF"
-],
-[
 "Flipkart (vedu)",
 "https://www.flipkart.com/vedu-edge-tempered-glass-vivo-y35-y22-y20/p/itmbb4d857ea9491?pid=ACCHP59F4HRGE8VC"
 ],
@@ -81602,11 +81826,24 @@
 [
 "Flipkart (MEIBO)",
 "https://www.flipkart.com/meibo-tempered-glass-guard-vivo-y20-y21-y16-y22-y35/p/itm097d2d62efb92?pid=ACCHRGGYJP4WAWGD"
+],
+[
+"Tvrzenaskla.eu: Dux Ducis Vivo Y35 / Vivo Y22 / Vivo Y22s tempered glass",
+"https://tvrzenaskla.eu/dux-ducis-9d-tvrzene-sklo-vivo-y35-vivo-y22-vivo-y22s-cerne"
+],
+[
+"Flipkart (Olonga)",
+"https://www.flipkart.com/olonga-front-back-tempered-glass-vivo-t2x-y56-y16/p/itm075d6350f823d?pid=ACCGZK4HWDH2PH5N"
+],
+[
+"Flipkart (Ten To 11)",
+"https://www.flipkart.com/ten-11-edge-tempered-glass-vivo-y16-y56-5g-t2x-5g/p/itmc2254c6979cbb?pid=ACCGJ3UBETH2ZPPF"
 ]
 ],
 "codes": [
 "V2203",
 "V2206",
+"",
 "V2204, V2214",
 "V2207",
 "",
@@ -81618,6 +81855,7 @@
 "screens": [
 "6.51in",
 "6.55in",
+"6.58in",
 "6.51in",
 "6.55in",
 "6.51in",
@@ -81629,6 +81867,7 @@
 "dims": [
 "164 x 76 x 8.2 mm",
 "164.3 x 76.1 x 8.4 mm",
+"164.3 x 76.1 x 8.3 mm",
 "164 x 75.6 x 8.2 mm",
 "164.3 x 76.1 x 8.4 mm",
 "164 x 75.6 x 8.5 mm",
@@ -81640,42 +81879,6 @@
 },
 {
 "id": "VIV-1139",
-"brand": "vivo / iQOO",
-"brands": [
-"VIV"
-],
-"models": [
-"vivo Y35"
-],
-"released": [
-"2022-08"
-],
-"check": "Check",
-"note": "Flipkart sellers vedu, YOGKREETI and MEIBO list Y35 (2022) and Y22 on one glass; YOGKREETI and MEIBO add Y16. Budget sellers lump loosely, so test fit",
-"device": "Phone",
-"sources": [
-[
-"Flipkart (vedu)",
-"https://www.flipkart.com/vedu-edge-tempered-glass-vivo-y35-y22-y20/p/itmbb4d857ea9491?pid=ACCHP59F4HRGE8VC"
-],
-[
-"Flipkart (YOGKREETI)",
-"https://www.flipkart.com/yogkreeti-edge-tempered-glass-vivo-y16-y22-y35/p/itmde018bcfbfa5e?pid=ACCGSMYG4BH4HBPF"
-],
-[
-"Flipkart (MEIBO)",
-"https://www.flipkart.com/meibo-tempered-glass-guard-vivo-y20-y21-y16-y22-y35/p/itm097d2d62efb92?pid=ACCHRGGYJP4WAWGD"
-]
-],
-"screens": [
-"6.58in"
-],
-"dims": [
-"164.3 x 76.1 x 8.3 mm"
-]
-},
-{
-"id": "VIV-1140",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -81700,7 +81903,7 @@
 ]
 },
 {
-"id": "VIV-1141",
+"id": "VIV-1140",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -81777,7 +81980,7 @@
 ]
 },
 {
-"id": "VIV-1142",
+"id": "VIV-1141",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -81799,7 +82002,7 @@
 ]
 },
 {
-"id": "VIV-1143",
+"id": "VIV-1142",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -81829,7 +82032,7 @@
 ]
 },
 {
-"id": "VIV-1144",
+"id": "VIV-1143",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -81857,7 +82060,7 @@
 ]
 },
 {
-"id": "VIV-1145",
+"id": "VIV-1144",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -81882,7 +82085,7 @@
 ]
 },
 {
-"id": "VIV-1146",
+"id": "VIV-1145",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -81910,7 +82113,7 @@
 ]
 },
 {
-"id": "VIV-1147",
+"id": "VIV-1146",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82037,7 +82240,7 @@
 ]
 },
 {
-"id": "VIV-1148",
+"id": "VIV-1147",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82072,7 +82275,7 @@
 ]
 },
 {
-"id": "VIV-1149",
+"id": "VIV-1148",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82102,7 +82305,7 @@
 ]
 },
 {
-"id": "VIV-1150",
+"id": "VIV-1149",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82164,7 +82367,7 @@
 ]
 },
 {
-"id": "VIV-1151",
+"id": "VIV-1150",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82204,7 +82407,7 @@
 ]
 },
 {
-"id": "VIV-1152",
+"id": "VIV-1151",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82239,7 +82442,7 @@
 ]
 },
 {
-"id": "VIV-1153",
+"id": "VIV-1152",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82274,7 +82477,7 @@
 ]
 },
 {
-"id": "VIV-1154",
+"id": "VIV-1153",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82302,7 +82505,7 @@
 ]
 },
 {
-"id": "VIV-1155",
+"id": "VIV-1154",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82331,7 +82534,7 @@
 ]
 },
 {
-"id": "VIV-1156",
+"id": "VIV-1155",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82366,7 +82569,7 @@
 ]
 },
 {
-"id": "VIV-1157",
+"id": "VIV-1156",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82396,7 +82599,7 @@
 ]
 },
 {
-"id": "VIV-1158",
+"id": "VIV-1157",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82421,7 +82624,7 @@
 ]
 },
 {
-"id": "VIV-1159",
+"id": "VIV-1158",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82490,7 +82693,7 @@
 ]
 },
 {
-"id": "VIV-1160",
+"id": "VIV-1159",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82525,7 +82728,7 @@
 ]
 },
 {
-"id": "VIV-1161",
+"id": "VIV-1160",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82662,7 +82865,7 @@
 ]
 },
 {
-"id": "VIV-1162",
+"id": "VIV-1161",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82769,7 +82972,7 @@
 ]
 },
 {
-"id": "VIV-1163",
+"id": "VIV-1162",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82866,7 +83069,7 @@
 ]
 },
 {
-"id": "VIV-1164",
+"id": "VIV-1163",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82894,7 +83097,7 @@
 ]
 },
 {
-"id": "VIV-1165",
+"id": "VIV-1164",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -82965,7 +83168,7 @@
 ]
 },
 {
-"id": "VIV-1166",
+"id": "VIV-1165",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83008,7 +83211,7 @@
 ]
 },
 {
-"id": "VIV-1167",
+"id": "VIV-1166",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83084,7 +83287,7 @@
 ]
 },
 {
-"id": "VIV-1168",
+"id": "VIV-1167",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83106,7 +83309,7 @@
 ]
 },
 {
-"id": "VIV-1169",
+"id": "VIV-1168",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83134,7 +83337,7 @@
 ]
 },
 {
-"id": "VIV-1170",
+"id": "VIV-1169",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83163,7 +83366,7 @@
 ]
 },
 {
-"id": "VIV-1171",
+"id": "VIV-1170",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83188,7 +83391,7 @@
 ]
 },
 {
-"id": "VIV-1172",
+"id": "VIV-1171",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83345,7 +83548,7 @@
 ]
 },
 {
-"id": "VIV-1173",
+"id": "VIV-1172",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83370,7 +83573,7 @@
 ]
 },
 {
-"id": "VIV-1174",
+"id": "VIV-1173",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83395,7 +83598,7 @@
 ]
 },
 {
-"id": "VIV-1175",
+"id": "VIV-1174",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83420,7 +83623,7 @@
 ]
 },
 {
-"id": "VIV-1176",
+"id": "VIV-1175",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83445,7 +83648,7 @@
 ]
 },
 {
-"id": "VIV-1177",
+"id": "VIV-1176",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83497,7 +83700,7 @@
 ]
 },
 {
-"id": "VIV-1178",
+"id": "VIV-1177",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83519,7 +83722,7 @@
 ]
 },
 {
-"id": "VIV-1179",
+"id": "VIV-1178",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83626,7 +83829,7 @@
 ]
 },
 {
-"id": "VIV-1180",
+"id": "VIV-1179",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83661,7 +83864,7 @@
 ]
 },
 {
-"id": "VIV-1181",
+"id": "VIV-1180",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83712,7 +83915,7 @@
 ]
 },
 {
-"id": "VIV-1182",
+"id": "VIV-1181",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83737,7 +83940,7 @@
 ]
 },
 {
-"id": "VIV-1183",
+"id": "VIV-1182",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83782,7 +83985,7 @@
 ]
 },
 {
-"id": "VIV-1184",
+"id": "VIV-1183",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83807,7 +84010,7 @@
 ]
 },
 {
-"id": "VIV-1185",
+"id": "VIV-1184",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83845,7 +84048,7 @@
 ]
 },
 {
-"id": "VIV-1186",
+"id": "VIV-1185",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83870,7 +84073,7 @@
 ]
 },
 {
-"id": "VIV-1187",
+"id": "VIV-1186",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83898,7 +84101,7 @@
 ]
 },
 {
-"id": "VIV-1188",
+"id": "VIV-1187",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -83982,7 +84185,7 @@
 ]
 },
 {
-"id": "VIV-1189",
+"id": "VIV-1188",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84015,7 +84218,7 @@
 ]
 },
 {
-"id": "VIV-1190",
+"id": "VIV-1189",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84040,7 +84243,7 @@
 ]
 },
 {
-"id": "VIV-1191",
+"id": "VIV-1190",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84070,7 +84273,7 @@
 ]
 },
 {
-"id": "VIV-1192",
+"id": "VIV-1191",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84095,7 +84298,7 @@
 ]
 },
 {
-"id": "VIV-1193",
+"id": "VIV-1192",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84160,7 +84363,7 @@
 ]
 },
 {
-"id": "VIV-1194",
+"id": "VIV-1193",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84250,7 +84453,7 @@
 ]
 },
 {
-"id": "VIV-1195",
+"id": "VIV-1194",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84275,7 +84478,7 @@
 ]
 },
 {
-"id": "VIV-1196",
+"id": "VIV-1195",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84311,7 +84514,7 @@
 ]
 },
 {
-"id": "VIV-1197",
+"id": "VIV-1196",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84336,7 +84539,7 @@
 ]
 },
 {
-"id": "VIV-1198",
+"id": "VIV-1197",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84393,7 +84596,7 @@
 ]
 },
 {
-"id": "VIV-1199",
+"id": "VIV-1198",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84421,7 +84624,7 @@
 ]
 },
 {
-"id": "VIV-1200",
+"id": "VIV-1199",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84454,7 +84657,7 @@
 ]
 },
 {
-"id": "VIV-1201",
+"id": "VIV-1200",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84479,7 +84682,7 @@
 ]
 },
 {
-"id": "VIV-1202",
+"id": "VIV-1201",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84504,7 +84707,7 @@
 ]
 },
 {
-"id": "VIV-1203",
+"id": "VIV-1202",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84532,7 +84735,7 @@
 ]
 },
 {
-"id": "VIV-1204",
+"id": "VIV-1203",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84568,7 +84771,7 @@
 ]
 },
 {
-"id": "VIV-1205",
+"id": "VIV-1204",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84593,7 +84796,7 @@
 ]
 },
 {
-"id": "VIV-1206",
+"id": "VIV-1205",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84618,7 +84821,7 @@
 ]
 },
 {
-"id": "VIV-1207",
+"id": "VIV-1206",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84679,7 +84882,7 @@
 ]
 },
 {
-"id": "VIV-1208",
+"id": "VIV-1207",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84711,7 +84914,7 @@
 ]
 },
 {
-"id": "VIV-1209",
+"id": "VIV-1208",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84741,7 +84944,7 @@
 ]
 },
 {
-"id": "VIV-1210",
+"id": "VIV-1209",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84766,7 +84969,7 @@
 ]
 },
 {
-"id": "VIV-1211",
+"id": "VIV-1210",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84794,7 +84997,7 @@
 ]
 },
 {
-"id": "VIV-1212",
+"id": "VIV-1211",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84822,7 +85025,7 @@
 ]
 },
 {
-"id": "VIV-1213",
+"id": "VIV-1212",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84860,7 +85063,7 @@
 ]
 },
 {
-"id": "VIV-1214",
+"id": "VIV-1213",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84895,7 +85098,7 @@
 ]
 },
 {
-"id": "VIV-1215",
+"id": "VIV-1214",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84923,7 +85126,7 @@
 ]
 },
 {
-"id": "VIV-1216",
+"id": "VIV-1215",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -84956,7 +85159,7 @@
 ]
 },
 {
-"id": "VIV-1217",
+"id": "VIV-1216",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85043,7 +85246,7 @@
 ]
 },
 {
-"id": "VIV-1218",
+"id": "VIV-1217",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85071,7 +85274,7 @@
 ]
 },
 {
-"id": "VIV-1219",
+"id": "VIV-1218",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85122,7 +85325,7 @@
 ]
 },
 {
-"id": "VIV-1220",
+"id": "VIV-1219",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85147,7 +85350,7 @@
 ]
 },
 {
-"id": "VIV-1221",
+"id": "VIV-1220",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85182,7 +85385,7 @@
 ]
 },
 {
-"id": "VIV-1222",
+"id": "VIV-1221",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85220,7 +85423,7 @@
 ]
 },
 {
-"id": "VIV-1223",
+"id": "VIV-1222",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85258,7 +85461,7 @@
 ]
 },
 {
-"id": "VIV-1224",
+"id": "VIV-1223",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85315,7 +85518,7 @@
 ]
 },
 {
-"id": "VIV-1225",
+"id": "VIV-1224",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85350,7 +85553,7 @@
 ]
 },
 {
-"id": "VIV-1226",
+"id": "VIV-1225",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85388,7 +85591,7 @@
 ]
 },
 {
-"id": "VIV-1227",
+"id": "VIV-1226",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85416,7 +85619,7 @@
 ]
 },
 {
-"id": "VIV-1228",
+"id": "VIV-1227",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85449,7 +85652,7 @@
 ]
 },
 {
-"id": "VIV-1229",
+"id": "VIV-1228",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85481,7 +85684,7 @@
 ]
 },
 {
-"id": "VIV-1230",
+"id": "VIV-1229",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85509,7 +85712,7 @@
 ]
 },
 {
-"id": "VIV-1231",
+"id": "VIV-1230",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85531,7 +85734,7 @@
 ]
 },
 {
-"id": "VIV-1232",
+"id": "VIV-1231",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85563,7 +85766,7 @@
 ]
 },
 {
-"id": "VIV-1233",
+"id": "VIV-1232",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85589,7 +85792,7 @@
 ]
 },
 {
-"id": "VIV-1234",
+"id": "VIV-1233",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85611,7 +85814,7 @@
 ]
 },
 {
-"id": "VIV-1235",
+"id": "VIV-1234",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85633,7 +85836,7 @@
 ]
 },
 {
-"id": "VIV-1236",
+"id": "VIV-1235",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85665,7 +85868,7 @@
 ]
 },
 {
-"id": "VIV-1237",
+"id": "VIV-1236",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85697,7 +85900,7 @@
 ]
 },
 {
-"id": "VIV-1238",
+"id": "VIV-1237",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85729,7 +85932,7 @@
 ]
 },
 {
-"id": "VIV-1239",
+"id": "VIV-1238",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85761,7 +85964,7 @@
 ]
 },
 {
-"id": "VIV-1240",
+"id": "VIV-1239",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85777,7 +85980,7 @@
 "device": "Phone"
 },
 {
-"id": "VIV-1241",
+"id": "VIV-1240",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85813,7 +86016,7 @@
 ]
 },
 {
-"id": "VIV-1242",
+"id": "VIV-1241",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -85829,7 +86032,7 @@
 "device": "Phone"
 },
 {
-"id": "VIV-1243",
+"id": "VIV-1242",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -87158,30 +87361,41 @@
 "Realme C20",
 "Realme C21",
 "Realme C20A",
+"Realme C11 (2021)",
 "Realme Narzo 50i"
 ],
 "released": [
 "2021-01",
 "2021-03",
 "2021-05",
+"2021-06",
 "2021-09"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm Realme C21, Realme C11 (2021). The rest match on specs: test before swapping. Haffner sells one tempered glass for the Realme C11 (2021) and Realme C21",
 "device": "Phone",
+"sources": [
+[
+"Haffner24: Haffner tempered glass for Realme C11 (2021)/C21",
+"https://haffner24.hu/Realme-C21-uveg-kepernyovedo-folia-Tempered-Glass"
+]
+],
 "codes": [
 "RMX3063, RMX3061",
 "RMX3201",
 "",
+"RMX3231",
 "RMX3235"
 ],
 "screens": [
 "6.5in",
 "6.5in",
 "6.5in",
+"6.52in",
 "6.5in"
 ],
 "dims": [
+"165.2 x 76.4 x 8.9 mm",
 "165.2 x 76.4 x 8.9 mm",
 "165.2 x 76.4 x 8.9 mm",
 "165.2 x 76.4 x 8.9 mm",
@@ -87221,30 +87435,46 @@
 ],
 "models": [
 "Realme C25",
+"Realme C21Y",
 "Realme C25s",
+"Realme C25Y",
 "Realme Narzo 50A"
 ],
 "released": [
 "2021-03",
 "2021-06",
+"2021-06",
+"2021-09",
 "2021-09"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm Realme C25, Realme C25Y. The rest match on specs: test before swapping. MyScreen sells one tempered glass for the Realme C25 and Realme C25Y",
 "device": "Phone",
+"sources": [
+[
+"Haffner24: MyScreen Protector tempered glass for Realme C25/C25Y",
+"https://haffner24.hu/Realme-C25/C25Y-edzett-uveg-kepernyovedo-folia-MyS"
+]
+],
 "codes": [
 "RMX3193, RMX3191",
+"RMX3261, RMX3263",
 "RMX3195, RMX3197",
+"RMX3265, RMX3268, RMX3269",
 "RMX3430"
 ],
 "screens": [
+"6.5in",
+"6.5in",
 "6.5in",
 "6.5in",
 "6.5in"
 ],
 "dims": [
 "164.5 x 75.9 x 9.6 mm",
+"164.5 x 76 x 9.1 mm",
 "164.5 x 75.9 x 9.6 mm",
+"164.5 x 76 x 9.1 mm",
 "164.5 x 75.9 x 9.6 mm"
 ]
 },
@@ -87277,6 +87507,10 @@
 [
 "Homescreen.pl: MyScreen Diamond Glass Edge Lite Full Glue Realme GT 5G / GT Neo / GT ME black",
 "https://homescreen.pl/en/realme-gt5-series/69965-myscreen-diamond-glass-edge-lite-full-glue-realme-gt-5g-gt-neo-gt-me-black-5901924997825.html"
+],
+[
+"Haffner24: MyScreen Protector tempered glass for Realme GT 5G/GT Neo/GT ME",
+"https://haffner24.hu/spd/LA-2196/Realme-GT-5G-GT-Neo-GT-ME-edzett-uveg-kepernyovedo"
 ],
 [
 "POPIO: Tempered Glass for Realme GT Master Edition / Realme GT 5G / Realme X7 Max 5G (Black) Edge to Edge , Pack of 1",
@@ -87438,61 +87672,6 @@
 "REA"
 ],
 "models": [
-"Realme C11 (2021)"
-],
-"released": [
-"2021-06"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"RMX3231"
-],
-"screens": [
-"6.52in"
-],
-"dims": [
-"165.2 x 76.4 x 8.9 mm"
-]
-},
-{
-"id": "REA-1035",
-"brand": "Realme",
-"brands": [
-"REA"
-],
-"models": [
-"Realme C21Y",
-"Realme C25Y"
-],
-"released": [
-"2021-06",
-"2021-09"
-],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
-"device": "Phone",
-"codes": [
-"RMX3261, RMX3263",
-"RMX3265, RMX3268, RMX3269"
-],
-"screens": [
-"6.5in",
-"6.5in"
-],
-"dims": [
-"164.5 x 76 x 9.1 mm",
-"164.5 x 76 x 9.1 mm"
-]
-},
-{
-"id": "REA-1036",
-"brand": "Realme",
-"brands": [
-"REA"
-],
-"models": [
 "Realme GT Explorer Master"
 ],
 "released": [
@@ -87512,7 +87691,7 @@
 ]
 },
 {
-"id": "REA-1037",
+"id": "REA-1035",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87547,7 +87726,7 @@
 ]
 },
 {
-"id": "REA-1038",
+"id": "REA-1036",
 "brand": "Realme + Oppo",
 "brands": [
 "REA",
@@ -87599,7 +87778,7 @@
 ]
 },
 {
-"id": "REA-1039",
+"id": "REA-1037",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87657,7 +87836,7 @@
 ]
 },
 {
-"id": "REA-1040",
+"id": "REA-1038",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87687,7 +87866,7 @@
 ]
 },
 {
-"id": "REA-1041",
+"id": "REA-1039",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87706,7 +87885,7 @@
 ]
 },
 {
-"id": "REA-1042",
+"id": "REA-1040",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87737,7 +87916,7 @@
 ]
 },
 {
-"id": "REA-1043",
+"id": "REA-1041",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87782,7 +87961,7 @@
 ]
 },
 {
-"id": "REA-1044",
+"id": "REA-1042",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87828,7 +88007,7 @@
 ]
 },
 {
-"id": "REA-1045",
+"id": "REA-1043",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87858,7 +88037,7 @@
 ]
 },
 {
-"id": "REA-1046",
+"id": "REA-1044",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87883,7 +88062,7 @@
 ]
 },
 {
-"id": "REA-1047",
+"id": "REA-1045",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87914,7 +88093,7 @@
 ]
 },
 {
-"id": "REA-1048",
+"id": "REA-1046",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87944,7 +88123,7 @@
 ]
 },
 {
-"id": "REA-1049",
+"id": "REA-1047",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -87976,7 +88155,7 @@
 ]
 },
 {
-"id": "REA-1050",
+"id": "REA-1048",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88008,7 +88187,7 @@
 ]
 },
 {
-"id": "REA-1051",
+"id": "REA-1049",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88033,7 +88212,7 @@
 ]
 },
 {
-"id": "REA-1052",
+"id": "REA-1050",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88063,7 +88242,7 @@
 ]
 },
 {
-"id": "REA-1053",
+"id": "REA-1051",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88088,7 +88267,7 @@
 ]
 },
 {
-"id": "REA-1054",
+"id": "REA-1052",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88113,7 +88292,7 @@
 ]
 },
 {
-"id": "REA-1055",
+"id": "REA-1053",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88137,6 +88316,10 @@
 [
 "Homescreen.pl: MyScreen Diamond Glass Edge Lite FG Realme 10 5G/9i 5G/10s Full Glue Czarny/Black",
 "https://homescreen.pl/en/realme-10-series/57429-myscreen-diamond-glass-edge-lite-fg-realme-10-5g-9i-5g-10s-full-glue-czarny-black-5904433215046.html"
+],
+[
+"Tvrzenaskla.eu: Pro+ Glass Realme 9i 5G / 10 5G / 10s / V20 tempered glass",
+"https://tvrzenaskla.eu/realme-9i-5g-10-5g-10s-v20-tvrzene-sklo"
 ]
 ],
 "codes": [
@@ -88159,7 +88342,7 @@
 ]
 },
 {
-"id": "REA-1056",
+"id": "REA-1054",
 "brand": "Realme + Oppo",
 "brands": [
 "REA",
@@ -88190,7 +88373,7 @@
 ]
 },
 {
-"id": "REA-1057",
+"id": "REA-1055",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88215,7 +88398,7 @@
 ]
 },
 {
-"id": "REA-1058",
+"id": "REA-1056",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88245,7 +88428,7 @@
 ]
 },
 {
-"id": "REA-1059",
+"id": "REA-1057",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88275,7 +88458,7 @@
 ]
 },
 {
-"id": "REA-1060",
+"id": "REA-1058",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88300,7 +88483,7 @@
 ]
 },
 {
-"id": "REA-1061",
+"id": "REA-1059",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88325,7 +88508,7 @@
 ]
 },
 {
-"id": "REA-1062",
+"id": "REA-1060",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88366,7 +88549,7 @@
 ]
 },
 {
-"id": "REA-1063",
+"id": "REA-1061",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88391,7 +88574,7 @@
 ]
 },
 {
-"id": "REA-1064",
+"id": "REA-1062",
 "brand": "Realme + OnePlus + Oppo",
 "brands": [
 "REA",
@@ -88531,7 +88714,7 @@
 ]
 },
 {
-"id": "REA-1065",
+"id": "REA-1063",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88556,7 +88739,7 @@
 ]
 },
 {
-"id": "REA-1066",
+"id": "REA-1064",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88586,7 +88769,7 @@
 ]
 },
 {
-"id": "REA-1067",
+"id": "REA-1065",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88627,7 +88810,7 @@
 ]
 },
 {
-"id": "REA-1068",
+"id": "REA-1066",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88685,7 +88868,7 @@
 ]
 },
 {
-"id": "REA-1069",
+"id": "REA-1067",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88736,7 +88919,7 @@
 ]
 },
 {
-"id": "REA-1070",
+"id": "REA-1068",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88761,7 +88944,7 @@
 ]
 },
 {
-"id": "REA-1071",
+"id": "REA-1069",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88791,7 +88974,7 @@
 ]
 },
 {
-"id": "REA-1072",
+"id": "REA-1070",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88827,7 +89010,7 @@
 ]
 },
 {
-"id": "REA-1073",
+"id": "REA-1071",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88852,7 +89035,7 @@
 ]
 },
 {
-"id": "REA-1074",
+"id": "REA-1072",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88888,7 +89071,7 @@
 ]
 },
 {
-"id": "REA-1075",
+"id": "REA-1073",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -88929,7 +89112,7 @@
 ]
 },
 {
-"id": "REA-1076",
+"id": "REA-1074",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89020,7 +89203,7 @@
 ]
 },
 {
-"id": "REA-1077",
+"id": "REA-1075",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89045,7 +89228,7 @@
 ]
 },
 {
-"id": "REA-1078",
+"id": "REA-1076",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89080,7 +89263,7 @@
 ]
 },
 {
-"id": "REA-1079",
+"id": "REA-1077",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89105,7 +89288,7 @@
 ]
 },
 {
-"id": "REA-1080",
+"id": "REA-1078",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89151,7 +89334,7 @@
 ]
 },
 {
-"id": "REA-1081",
+"id": "REA-1079",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89176,7 +89359,7 @@
 ]
 },
 {
-"id": "REA-1082",
+"id": "REA-1080",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89214,6 +89397,10 @@
 "https://armorstandart.ua/pro-glass-12543"
 ],
 [
+"Huramobil.cz: CELLFISH DUO realme C61 / C63 / Note 60 Full-Frame tempered glass",
+"https://www.huramobil.cz/cellfish-duo-5d-tvrzene-sklo-pro-realme-c61-c63-note-60-full-frame-cerne-2ks/dp-179367/"
+],
+[
 "ArmorStandart: ArmorStandart Pro tempered glass for Realme C63 4G/C61 4G/Note 60 4G/Note 60X 4G",
 "https://armorstandart.ua/pro-glass-5945"
 ]
@@ -89244,7 +89431,7 @@
 ]
 },
 {
-"id": "REA-1083",
+"id": "REA-1081",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89269,7 +89456,7 @@
 ]
 },
 {
-"id": "REA-1084",
+"id": "REA-1082",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89305,7 +89492,7 @@
 ]
 },
 {
-"id": "REA-1085",
+"id": "REA-1083",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89327,7 +89514,7 @@
 ]
 },
 {
-"id": "REA-1086",
+"id": "REA-1084",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89367,7 +89554,7 @@
 ]
 },
 {
-"id": "REA-1087",
+"id": "REA-1085",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89393,7 +89580,7 @@
 ]
 },
 {
-"id": "REA-1088",
+"id": "REA-1086",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89418,7 +89605,7 @@
 ]
 },
 {
-"id": "REA-1089",
+"id": "REA-1087",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89451,7 +89638,7 @@
 ]
 },
 {
-"id": "REA-1090",
+"id": "REA-1088",
 "brand": "Realme + Oppo",
 "brands": [
 "REA",
@@ -89529,7 +89716,7 @@
 ]
 },
 {
-"id": "REA-1091",
+"id": "REA-1089",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89554,7 +89741,7 @@
 ]
 },
 {
-"id": "REA-1092",
+"id": "REA-1090",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89584,7 +89771,7 @@
 ]
 },
 {
-"id": "REA-1093",
+"id": "REA-1091",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89615,7 +89802,7 @@
 ]
 },
 {
-"id": "REA-1094",
+"id": "REA-1092",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89643,7 +89830,7 @@
 ]
 },
 {
-"id": "REA-1095",
+"id": "REA-1093",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89665,7 +89852,7 @@
 ]
 },
 {
-"id": "REA-1096",
+"id": "REA-1094",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89731,7 +89918,7 @@
 ]
 },
 {
-"id": "REA-1097",
+"id": "REA-1095",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89761,7 +89948,7 @@
 ]
 },
 {
-"id": "REA-1098",
+"id": "REA-1096",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89786,7 +89973,7 @@
 ]
 },
 {
-"id": "REA-1099",
+"id": "REA-1097",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89838,7 +90025,7 @@
 ]
 },
 {
-"id": "REA-1100",
+"id": "REA-1098",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89860,7 +90047,7 @@
 ]
 },
 {
-"id": "REA-1101",
+"id": "REA-1099",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89882,7 +90069,7 @@
 ]
 },
 {
-"id": "REA-1102",
+"id": "REA-1100",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89912,7 +90099,7 @@
 ]
 },
 {
-"id": "REA-1103",
+"id": "REA-1101",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89937,7 +90124,7 @@
 ]
 },
 {
-"id": "REA-1104",
+"id": "REA-1102",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -89967,7 +90154,7 @@
 ]
 },
 {
-"id": "REA-1105",
+"id": "REA-1103",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90018,7 +90205,7 @@
 ]
 },
 {
-"id": "REA-1106",
+"id": "REA-1104",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90040,7 +90227,7 @@
 ]
 },
 {
-"id": "REA-1107",
+"id": "REA-1105",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90062,7 +90249,7 @@
 ]
 },
 {
-"id": "REA-1108",
+"id": "REA-1106",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90092,7 +90279,7 @@
 ]
 },
 {
-"id": "REA-1109",
+"id": "REA-1107",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90117,7 +90304,7 @@
 ]
 },
 {
-"id": "REA-1110",
+"id": "REA-1108",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90150,7 +90337,7 @@
 ]
 },
 {
-"id": "REA-1111",
+"id": "REA-1109",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90175,7 +90362,7 @@
 ]
 },
 {
-"id": "REA-1112",
+"id": "REA-1110",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90200,7 +90387,7 @@
 ]
 },
 {
-"id": "REA-1113",
+"id": "REA-1111",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90222,7 +90409,7 @@
 ]
 },
 {
-"id": "REA-1114",
+"id": "REA-1112",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90244,7 +90431,7 @@
 ]
 },
 {
-"id": "REA-1115",
+"id": "REA-1113",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90279,7 +90466,7 @@
 ]
 },
 {
-"id": "REA-1116",
+"id": "REA-1114",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90304,7 +90491,7 @@
 ]
 },
 {
-"id": "REA-1117",
+"id": "REA-1115",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90329,7 +90516,7 @@
 ]
 },
 {
-"id": "REA-1118",
+"id": "REA-1116",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90357,7 +90544,7 @@
 ]
 },
 {
-"id": "REA-1119",
+"id": "REA-1117",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90387,7 +90574,7 @@
 ]
 },
 {
-"id": "REA-1120",
+"id": "REA-1118",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90417,7 +90604,7 @@
 ]
 },
 {
-"id": "REA-1121",
+"id": "REA-1119",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90447,7 +90634,7 @@
 ]
 },
 {
-"id": "REA-1122",
+"id": "REA-1120",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90469,7 +90656,7 @@
 ]
 },
 {
-"id": "REA-1123",
+"id": "REA-1121",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90494,7 +90681,7 @@
 ]
 },
 {
-"id": "REA-1124",
+"id": "REA-1122",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90529,7 +90716,7 @@
 ]
 },
 {
-"id": "REA-1125",
+"id": "REA-1123",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90551,7 +90738,7 @@
 ]
 },
 {
-"id": "REA-1126",
+"id": "REA-1124",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90573,7 +90760,7 @@
 ]
 },
 {
-"id": "REA-1127",
+"id": "REA-1125",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -90589,7 +90776,7 @@
 "device": "Phone"
 },
 {
-"id": "REA-1128",
+"id": "REA-1126",
 "brand": "Realme",
 "brands": [
 "REA"
@@ -93125,9 +93312,23 @@
 "released": [
 "2015-04"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore and Go Solid sell a tempered glass for the Huawei P8 alone, separate from their other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Huawei P8 Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/huawei-p8-zore-maxi-glass-temperli-cam-koruyucu"
+],
+[
+"Go Solid: Go Solid tempered glass for Huawei P8",
+"https://www.screenprotectors.nl/go-solid-huawei-p8-screenprotector-gehard-glas.html"
+],
+[
+"Go Solid: Go Solid tempered glass for Huawei P8",
+"https://www.screenprotectors.nl/go-solid-huawei-p8-screenprotector-gehard-glas-duopack.html"
+]
+],
 "codes": [
 "GRA-UL00, GRA-L09, GRA-UL10, GRA-TL00, GRA-CL10"
 ],
@@ -93881,9 +94082,27 @@
 "released": [
 "2017-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore and Go Solid sell a tempered glass for the Huawei P10 Plus alone, separate from their other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Huawei P10 Plus Zore Ekran\u0131 Tam Kaplayan D\u00fcz Cam Koruyucu",
+"https://www.zoreaksesuar.com/huawei-p10-plus-ekrani-tam-kaplayan-duz-cam-koruyucu"
+],
+[
+"Zore: Huawei P10 Plus Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/huawei-p10-plus-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+],
+[
+"Go Solid: Go Solid tempered glass for Huawei P10 Plus",
+"https://www.screenprotectors.nl/go-solid-screenprotector-voor-huawei-p10-plus-gehard-glas.html"
+],
+[
+"Go Solid: Go Solid tempered glass for Huawei P10 Plus",
+"https://www.screenprotectors.nl/go-solid-screenprotector-voor-huawei-p10-plus-gehard-glas-duopack.html"
+]
+],
 "codes": [
 "VKY-L29, VKY-L09, VKY-AL00"
 ],
@@ -94491,7 +94710,7 @@
 "2020-04"
 ],
 "check": "Check",
-"note": "Sellers confirm Huawei P Smart+ 2019, Honor 10 Lite, Huawei P smart 2019, Honor 20 lite, Huawei P smart 2020. The rest match on specs: test before swapping. Two marketplace glass listings name P smart 2019 and P Smart+ 2019 together. Avizar and an eBay seller list one glass for P smart 2019, P smart 2020 and Honor 10 Lite. Cellularline sells one glass for the Honor 10 Lite, Honor 20 lite and Huawei P smart 2019 (cellularline.com)",
+"note": "Sellers confirm Huawei P Smart+ 2019, Honor 10 Lite, Huawei P smart 2019, Honor 20 lite, Honor 20e, Huawei P smart 2020. The rest match on specs: test before swapping. Two marketplace glass listings name P smart 2019 and P Smart+ 2019 together. Avizar and an eBay seller list one glass for P smart 2019, P smart 2020 and Honor 10 Lite. Cellularline sells one glass for the Honor 10 Lite, Honor 20 lite and Huawei P smart 2019 (cellularline.com). Haffner sells one tempered glass for the Honor 20 lite and Honor 20e",
 "device": "Phone",
 "sources": [
 [
@@ -94513,6 +94732,10 @@
 [
 "Cellularline: Impact/Second Glass for Huawei P Smart 2019/Honor 10 Lite/Honor 20 Lite",
 "https://www.cellularline.com/en/Protection-and-Style/Smartphone-display-protection/Second-Glass-Shape---P-Smart-%282019%29-Honor-10-Lite-Honor-20-Lite/p/TEMPGCABPSMART19T"
+],
+[
+"Haffner24: Haffner tempered glass for Huawei/Honor 20 Lite/Honor 20e",
+"https://haffner24.hu/TEMPERED-GLASS-HONOR-20-LITE"
 ]
 ],
 "codes": [
@@ -95323,8 +95546,18 @@
 "2020-10"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm Huawei Mate 30 Pro, Huawei Mate 30 Pro 5G. The rest match on specs: test before swapping. Go Solid sells one tempered glass for the Huawei Mate 30 Pro and Huawei Mate 30 Pro 5G",
 "device": "Phone",
+"sources": [
+[
+"Go Solid tempered glass for Huawei Mate 30 Pro/Mate 30 Pro 5G",
+"https://www.screenprotectors.nl/go-solid-screenprotector-voor-huawei-mate-30-pro-mate-30-pro-5g-gehard-glas.html"
+],
+[
+"Go Solid tempered glass for Huawei Mate 30 Pro/Mate 30 Pro 5G",
+"https://www.screenprotectors.nl/go-solid-screenprotector-voor-huawei-mate-30-pro-mate-30-pro-5g-gehard-glas-duopack.html"
+]
+],
 "codes": [
 "LIO-L09, LIO-L29, LIO-AL00, LIO-TL00",
 "LIO-N29, LIO-AL10, LIO-TL10",
@@ -95487,6 +95720,10 @@
 [
 "POPIO: Tempered Glass for Huawei Y6p / Honor 9A (Black) Edge to Edge , Pack of 1",
 "https://www.popio.in/products/tempered-glass-for-huawei-y6p-honor-9a-black-edge-to-edge-pack-of-1"
+],
+[
+"Haffner24: EazyGuard tempered glass for Huawei Y6p/Honor 9A",
+"https://haffner24.hu/Huawei-Y6p/Honor-9A-gyemantuveg-kepernyovedo-folia"
 ]
 ],
 "codes": [
@@ -99371,9 +99608,15 @@
 "2024-08",
 "2025-05"
 ],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"check": "Confirmed",
+"note": "Techsuit sells one tempered glass for the Huawei MatePad Pro 12.2 (2024) and Huawei MatePad Pro 12.2 (2025)",
 "device": "Tablet",
+"sources": [
+[
+"Tvrzenaskla.eu: Techsuit ArmorGlass CrystalHD, Huawei MatePad Pro 12.2 (2024 / 2025), 2 kusy tempered glass",
+"https://tvrzenaskla.eu/techsuit-armorglass-crystalhd-huawei-matepad-pro-12-2-2024-2025-2-kusy"
+]
+],
 "codes": [
 "MRO-W09, MRO-W00, MRO-W10, MRO-AL10",
 "MRDI-W09, MRDI-W10"
@@ -101802,9 +102045,15 @@
 "released": [
 "2015-06"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Honor 7 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Huawei Honor 7 Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/huawei-honor-7-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "PLK-L01, PLK-AL10, PLK-UL00, PLK-TL01H, PLK-TL00, PLK-CL00"
 ],
@@ -101883,9 +102132,19 @@
 "released": [
 "2016-04"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Honor 5c alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Huawei Honor 5C Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/huawei-honor-5c-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: Huawei Honor 5C Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/huawei-honor-5c-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "NEM-UL10, NEM-TL00H, NEM-L21, NMO-L31, NMO-L22, NMO-L23, NMO-L01, NEM-L22, NEM-L51, NEM-AL10, NEM-TL00"
 ],
@@ -102577,9 +102836,15 @@
 "released": [
 "2018-10"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Honor 8C alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Huawei Honor 8C Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/huawei-honor-8c-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "BKK-LX2, BKK-LX1, BKK-L21, BKK-AL00, BKK-TL00, BKK-AL10"
 ],
@@ -103599,12 +103864,20 @@
 "2023-01"
 ],
 "check": "Check",
-"note": "Sellers confirm Honor Play 30 Plus, Honor X7, Honor X7a. The rest match on specs: test before swapping. MyScreen sells one glass for the Honor Play 30 Plus, Honor X7, Honor X7a (Home Screen)",
+"note": "Sellers confirm Honor Play 30 Plus, Honor X7, Honor X7a. The rest match on specs: test before swapping. MyScreen sells one glass for the Honor Play 30 Plus, Honor X7, Honor X7a (Home Screen). BlueStar and Haffner sell one tempered glass for the Honor X7 and Honor X7a",
 "device": "Phone",
 "sources": [
 [
 "Home Screen (MyScreen): Tempered Glass MyScreen Diamond Glass Edge Lite Full Glue for Honor X7/X7a/Play 30 Plus black",
 "https://homescreen.pl/en/honor-x7/80204-tempered-glass-myscreen-diamond-glass-edge-lite-full-glue-for-honor-x7-x7a-play-30-plus-black-5904433209991.html"
+],
+[
+"Haffner24: BlueStar tempered glass for 9H Honor X7/X7a",
+"https://haffner24.hu/spd/HF204326/Bluestar-9H-Tempered-Glass-Honor-X7-X7a-uvegfolia"
+],
+[
+"Haffner24: Haffner tempered glass for Honor X7/X7a",
+"https://haffner24.hu/spd/PT-6868/Haffner-Tempered-Glass-Honor-X7-X7a-uvegfolia-1-db"
 ]
 ],
 "codes": [
@@ -103634,29 +103907,40 @@
 ],
 "models": [
 "Honor X30",
+"Honor Magic4 Lite",
 "Honor X9",
 "Honor X9 5G"
 ],
 "released": [
 "2021-12",
 "2022-03",
+"2022-03",
 "2022-03"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm Honor X30, Honor Magic4 Lite, Honor X9 5G. The rest match on specs: test before swapping. MyScreen sells one tempered glass for the Honor Magic4 Lite, Honor X30 and Honor X9 5G",
 "device": "Phone",
+"sources": [
+[
+"Haffner24: MyScreen Protector tempered glass for Honor Magic 4 Lite/X30/X9 5G",
+"https://haffner24.hu/spd/LA-2213/MyScreen-Diamond-Glass-Lite-Edge-2-5D-Full-Glue-Ho"
+]
+],
 "codes": [
 "ANY-AN00",
+"ANY-LX1, ANY-LX2, ANY-LX3",
 "",
 "ANY-NX1"
 ],
 "screens": [
 "6.81in",
 "6.81in",
+"6.81in",
 "6.81in"
 ],
 "dims": [
 "166.1 x 75.8 x 8.1 mm",
+"166 x 75.8 x 8 mm",
 "166.1 x 75.8 x 8.1 mm",
 "166.1 x 75.8 x 8.1 mm"
 ]
@@ -103779,31 +104063,6 @@
 "HON"
 ],
 "models": [
-"Honor Magic4 Lite"
-],
-"released": [
-"2022-03"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"ANY-LX1, ANY-LX2, ANY-LX3"
-],
-"screens": [
-"6.81in"
-],
-"dims": [
-"166 x 75.8 x 8 mm"
-]
-},
-{
-"id": "HON-1079",
-"brand": "Honor",
-"brands": [
-"HON"
-],
-"models": [
 "Honor Magic4 Ultimate"
 ],
 "released": [
@@ -103826,7 +104085,7 @@
 ]
 },
 {
-"id": "HON-1080",
+"id": "HON-1079",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -103865,7 +104124,7 @@
 ]
 },
 {
-"id": "HON-1081",
+"id": "HON-1080",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -103895,7 +104154,7 @@
 ]
 },
 {
-"id": "HON-1082",
+"id": "HON-1081",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -103983,7 +104242,7 @@
 ]
 },
 {
-"id": "HON-1083",
+"id": "HON-1082",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104013,7 +104272,7 @@
 ]
 },
 {
-"id": "HON-1084",
+"id": "HON-1083",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104048,7 +104307,7 @@
 ]
 },
 {
-"id": "HON-1085",
+"id": "HON-1084",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104078,7 +104337,7 @@
 ]
 },
 {
-"id": "HON-1086",
+"id": "HON-1085",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104108,7 +104367,7 @@
 ]
 },
 {
-"id": "HON-1087",
+"id": "HON-1086",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104133,7 +104392,7 @@
 ]
 },
 {
-"id": "HON-1088",
+"id": "HON-1087",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104158,7 +104417,7 @@
 ]
 },
 {
-"id": "HON-1089",
+"id": "HON-1088",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104191,7 +104450,7 @@
 ]
 },
 {
-"id": "HON-1090",
+"id": "HON-1089",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104216,7 +104475,7 @@
 ]
 },
 {
-"id": "HON-1091",
+"id": "HON-1090",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104238,7 +104497,7 @@
 ]
 },
 {
-"id": "HON-1092",
+"id": "HON-1091",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104263,7 +104522,7 @@
 ]
 },
 {
-"id": "HON-1093",
+"id": "HON-1092",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104294,7 +104553,7 @@
 ]
 },
 {
-"id": "HON-1094",
+"id": "HON-1093",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104327,7 +104586,7 @@
 ]
 },
 {
-"id": "HON-1095",
+"id": "HON-1094",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104362,7 +104621,7 @@
 ]
 },
 {
-"id": "HON-1096",
+"id": "HON-1095",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104392,7 +104651,7 @@
 ]
 },
 {
-"id": "HON-1097",
+"id": "HON-1096",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104417,7 +104676,7 @@
 ]
 },
 {
-"id": "HON-1098",
+"id": "HON-1097",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104450,7 +104709,7 @@
 ]
 },
 {
-"id": "HON-1099",
+"id": "HON-1098",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104496,7 +104755,7 @@
 ]
 },
 {
-"id": "HON-1100",
+"id": "HON-1099",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104524,7 +104783,7 @@
 ]
 },
 {
-"id": "HON-1101",
+"id": "HON-1100",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104584,7 +104843,7 @@
 ]
 },
 {
-"id": "HON-1102",
+"id": "HON-1101",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104609,7 +104868,7 @@
 ]
 },
 {
-"id": "HON-1103",
+"id": "HON-1102",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104654,7 +104913,7 @@
 ]
 },
 {
-"id": "HON-1104",
+"id": "HON-1103",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104679,7 +104938,7 @@
 ]
 },
 {
-"id": "HON-1105",
+"id": "HON-1104",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104704,7 +104963,7 @@
 ]
 },
 {
-"id": "HON-1106",
+"id": "HON-1105",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104739,7 +104998,7 @@
 ]
 },
 {
-"id": "HON-1107",
+"id": "HON-1106",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104774,7 +105033,7 @@
 ]
 },
 {
-"id": "HON-1108",
+"id": "HON-1107",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104809,7 +105068,7 @@
 ]
 },
 {
-"id": "HON-1109",
+"id": "HON-1108",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104838,7 +105097,7 @@
 ]
 },
 {
-"id": "HON-1110",
+"id": "HON-1109",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104866,7 +105125,7 @@
 ]
 },
 {
-"id": "HON-1111",
+"id": "HON-1110",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104894,7 +105153,7 @@
 ]
 },
 {
-"id": "HON-1112",
+"id": "HON-1111",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104922,7 +105181,7 @@
 ]
 },
 {
-"id": "HON-1113",
+"id": "HON-1112",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104950,7 +105209,7 @@
 ]
 },
 {
-"id": "HON-1114",
+"id": "HON-1113",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -104975,7 +105234,7 @@
 ]
 },
 {
-"id": "HON-1115",
+"id": "HON-1114",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105010,7 +105269,7 @@
 ]
 },
 {
-"id": "HON-1116",
+"id": "HON-1115",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105038,7 +105297,7 @@
 ]
 },
 {
-"id": "HON-1117",
+"id": "HON-1116",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105071,7 +105330,7 @@
 ]
 },
 {
-"id": "HON-1118",
+"id": "HON-1117",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105106,7 +105365,7 @@
 ]
 },
 {
-"id": "HON-1119",
+"id": "HON-1118",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105136,7 +105395,7 @@
 ]
 },
 {
-"id": "HON-1120",
+"id": "HON-1119",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105184,7 +105443,7 @@
 ]
 },
 {
-"id": "HON-1121",
+"id": "HON-1120",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105209,7 +105468,7 @@
 ]
 },
 {
-"id": "HON-1122",
+"id": "HON-1121",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105242,7 +105501,7 @@
 ]
 },
 {
-"id": "HON-1123",
+"id": "HON-1122",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105275,7 +105534,7 @@
 ]
 },
 {
-"id": "HON-1124",
+"id": "HON-1123",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105309,7 +105568,7 @@
 ]
 },
 {
-"id": "HON-1125",
+"id": "HON-1124",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105342,7 +105601,7 @@
 ]
 },
 {
-"id": "HON-1126",
+"id": "HON-1125",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105370,7 +105629,7 @@
 ]
 },
 {
-"id": "HON-1127",
+"id": "HON-1126",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105405,7 +105664,7 @@
 ]
 },
 {
-"id": "HON-1128",
+"id": "HON-1127",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105439,7 +105698,7 @@
 ]
 },
 {
-"id": "HON-1129",
+"id": "HON-1128",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105467,7 +105726,7 @@
 ]
 },
 {
-"id": "HON-1130",
+"id": "HON-1129",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105495,7 +105754,7 @@
 ]
 },
 {
-"id": "HON-1131",
+"id": "HON-1130",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105525,7 +105784,7 @@
 ]
 },
 {
-"id": "HON-1132",
+"id": "HON-1131",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105553,7 +105812,7 @@
 ]
 },
 {
-"id": "HON-1133",
+"id": "HON-1132",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105578,7 +105837,7 @@
 ]
 },
 {
-"id": "HON-1134",
+"id": "HON-1133",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105652,7 +105911,7 @@
 ]
 },
 {
-"id": "HON-1135",
+"id": "HON-1134",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105681,7 +105940,7 @@
 ]
 },
 {
-"id": "HON-1136",
+"id": "HON-1135",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105711,7 +105970,7 @@
 ]
 },
 {
-"id": "HON-1137",
+"id": "HON-1136",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105736,7 +105995,7 @@
 ]
 },
 {
-"id": "HON-1138",
+"id": "HON-1137",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105787,7 +106046,7 @@
 ]
 },
 {
-"id": "HON-1139",
+"id": "HON-1138",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105832,7 +106091,7 @@
 ]
 },
 {
-"id": "HON-1140",
+"id": "HON-1139",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105860,7 +106119,7 @@
 ]
 },
 {
-"id": "HON-1141",
+"id": "HON-1140",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105888,7 +106147,7 @@
 ]
 },
 {
-"id": "HON-1142",
+"id": "HON-1141",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105918,7 +106177,7 @@
 ]
 },
 {
-"id": "HON-1143",
+"id": "HON-1142",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -105969,7 +106228,7 @@
 ]
 },
 {
-"id": "HON-1144",
+"id": "HON-1143",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106008,7 +106267,7 @@
 ]
 },
 {
-"id": "HON-1145",
+"id": "HON-1144",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106019,9 +106278,15 @@
 "released": [
 "2025-12"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Techsuit sells a tempered glass for the Honor X8d alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Tvrzenaskla (Techsuit): Techsuit 111D Honor X8d tempered glass",
+"https://tvrzenaskla.eu/techsuit-111d-tvrzene-sklo-honor-x8d-cerne"
+]
+],
 "codes": [
 "LNA-LX2, LNA-LX3"
 ],
@@ -106036,7 +106301,7 @@
 ]
 },
 {
-"id": "HON-1146",
+"id": "HON-1145",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106078,7 +106343,7 @@
 ]
 },
 {
-"id": "HON-1147",
+"id": "HON-1146",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106106,7 +106371,7 @@
 ]
 },
 {
-"id": "HON-1148",
+"id": "HON-1147",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106139,7 +106404,7 @@
 ]
 },
 {
-"id": "HON-1149",
+"id": "HON-1148",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106182,7 +106447,7 @@
 ]
 },
 {
-"id": "HON-1150",
+"id": "HON-1149",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106210,7 +106475,7 @@
 ]
 },
 {
-"id": "HON-1151",
+"id": "HON-1150",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106246,7 +106511,7 @@
 ]
 },
 {
-"id": "HON-1152",
+"id": "HON-1151",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106268,7 +106533,7 @@
 ]
 },
 {
-"id": "HON-1153",
+"id": "HON-1152",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106290,7 +106555,7 @@
 ]
 },
 {
-"id": "HON-1154",
+"id": "HON-1153",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106315,7 +106580,7 @@
 ]
 },
 {
-"id": "HON-1155",
+"id": "HON-1154",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106343,7 +106608,7 @@
 ]
 },
 {
-"id": "HON-1156",
+"id": "HON-1155",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106373,7 +106638,7 @@
 ]
 },
 {
-"id": "HON-1157",
+"id": "HON-1156",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106404,7 +106669,7 @@
 ]
 },
 {
-"id": "HON-1158",
+"id": "HON-1157",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106429,7 +106694,7 @@
 ]
 },
 {
-"id": "HON-1159",
+"id": "HON-1158",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106445,7 +106710,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1160",
+"id": "HON-1159",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106461,7 +106726,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1161",
+"id": "HON-1160",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106483,7 +106748,7 @@
 ]
 },
 {
-"id": "HON-1162",
+"id": "HON-1161",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106499,7 +106764,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1163",
+"id": "HON-1162",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106521,7 +106786,7 @@
 ]
 },
 {
-"id": "HON-1164",
+"id": "HON-1163",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106543,7 +106808,7 @@
 ]
 },
 {
-"id": "HON-1165",
+"id": "HON-1164",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106559,7 +106824,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1166",
+"id": "HON-1165",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106575,7 +106840,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1167",
+"id": "HON-1166",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -106591,7 +106856,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1168",
+"id": "HON-1167",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -107238,9 +107503,19 @@
 "released": [
 "2025-07"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Honor Pad X7 alone, separate from its other models",
 "device": "Tablet",
+"sources": [
+[
+"Zore: Honor Pad X7 Zore 5in1 Tablet Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/honor-pad-x7-zore-5in1-tablet-tempered-glass-screen-protector"
+],
+[
+"Zore: Honor Pad X7 Zore 5in1 Tablet Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/honor-pad-x7-zore-5in1-tablet-temperli-cam-ekran-koruyucu"
+]
+],
 "screens": [
 "8.7in"
 ],
@@ -110479,9 +110754,15 @@
 "released": [
 "2017-01"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Alcatel A3 XL alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Alcatel A3 XL Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/alcatel-a3-xl-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "9008X, 9008A, 9008J, 9008T"
 ],
@@ -110504,9 +110785,15 @@
 "released": [
 "2017-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Alcatel A3 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Alcatel A3 Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/alcatel-a3-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "5046Y, 5046U, 5046D, 5046I"
 ],
@@ -110729,9 +111016,19 @@
 "released": [
 "2017-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Alcatel Idol 5 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Alcatel Idol 5 Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/alcatel-idol-5-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: Alcatel Idol 5 Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/alcatel-idol-5-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "6058D, 6058X"
 ],
@@ -111119,9 +111416,15 @@
 "released": [
 "2019-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Alcatel 1s alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Alcatel 1S Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/alcatel-1s-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "5024A, 5024D, 5024I, 5024J, 5024D_EEA, 5024F, 5024F_EEA, 5024D_RU"
 ],
@@ -117133,9 +117436,15 @@
 "released": [
 "2013-08"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the LG G2 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: LG G2 Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/lg-g2-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "D802, D801, D803, F320K, LS980, D800, F320L, F320S, D802TR"
 ],
@@ -118333,9 +118642,19 @@
 "released": [
 "2015-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the LG Spirit alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: LG Spirit Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/lg-spirit-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: LG Spirit Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/lg-spirit-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "H440n, H442, H420, H422"
 ],
@@ -118533,9 +118852,15 @@
 "released": [
 "2015-07"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the LG G4 Beat alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: LG G4 Beat Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/lg-g4-beat-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "H735, H736"
 ],
@@ -118633,9 +118958,15 @@
 "released": [
 "2015-10"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the LG V10 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: LG V10 Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/lg-v10-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "VS990, f600, H900, H901, H960, H961, H962, H968, H961N, F600L, F600S, F600K, F600, H961AN"
 ],
@@ -119141,9 +119472,15 @@
 "released": [
 "2016-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the LG V20 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: LG V20 Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/lg-v20-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "H990, H918, H910, LS997, US996, VS995, F800L, F800S, F800K, H915, H910PR"
 ],
@@ -119494,9 +119831,19 @@
 "released": [
 "2017-07"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Go Solid sells a tempered glass for the LG Q6 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Go Solid: Go Solid tempered glass for LG Q6",
+"https://www.screenprotectors.nl/go-solid-lg-q6-screenprotector-gehard-glas.html"
+],
+[
+"Go Solid: Go Solid tempered glass for LG Q6",
+"https://www.screenprotectors.nl/go-solid-lg-q6-screenprotector-gehard-glas-duopack.html"
+]
+],
 "codes": [
 "M700, M703, LGM-X600L, LGM-X600K, LGM-X600S, US700"
 ],
@@ -124910,9 +125257,19 @@
 "released": [
 "2014-10"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the HTC Desire Eye alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: HTC Desire Eye Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/htc-desire-eye-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: HTC Desire Eye Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/htc-desire-eye-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "Desire EYE, M910x, Desire_EYE"
 ],
@@ -161201,6 +161558,10 @@
 [
 "ArmorStandart: ArmorStandart Pro tempered glass for Infinix Hot 50i/Smart 9",
 "https://armorstandart.ua/pro-glass-5756"
+],
+[
+"Tvrzenaskla.eu: Tactical Glass Shield Infinix Smart 9 / Hot 50i / Hot 50 5G tempered glass",
+"https://tvrzenaskla.eu/tactical-glass-shield-5d-sklo-pro-infinix-smart-9-hot-50i-hot-50-5g-cerne"
 ]
 ],
 "codes": [
@@ -169960,9 +170321,19 @@
 "released": [
 "2014-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Meizu MX4 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Meizu MX4 Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/meizu-mx4-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: Meizu MX4 Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/meizu-mx4-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "screens": [
 "5.36in"
 ],
@@ -169982,9 +170353,19 @@
 "released": [
 "2014-10"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Meizu MX4 Pro alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Meizu MX4 Pro Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/meizu-mx4-pro-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: Meizu MX4 Pro Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/meizu-mx4-pro-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "MX4 Pro"
 ],
@@ -170991,9 +171372,15 @@
 "released": [
 "2018-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Meizu X8 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Meizu X8 Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/meizu-x8-zore-maxi-glass-temperli-cam-ekran-koruycu"
+]
+],
 "codes": [
 "X8"
 ],
@@ -171078,9 +171465,15 @@
 "released": [
 "2019-03"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Meizu Note 9 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Meizu Note 9 Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/meizu-note-9-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "screens": [
 "6.2in"
 ],
@@ -171122,9 +171515,15 @@
 "released": [
 "2019-05"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Meizu 16Xs alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Meizu 16XS Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/meizu-16xs-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "screens": [
 "6.2in"
 ],
@@ -171166,9 +171565,19 @@
 "released": [
 "2019-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Meizu M10 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Meizu M10 Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/meizu-m10-zore-maxi-glass-tempered-screen-protector"
+],
+[
+"Zore: Meizu M10 Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/meizu-m10-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "screens": [
 "6.5in"
 ],
@@ -189026,9 +189435,15 @@
 "released": [
 "2020-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Ray-Out (Japan) sells a tempered glass for the AQUOS R5G alone; it names every model when a glass fits more than one",
 "device": "Phone",
+"sources": [
+[
+"Ray-Out: glass film for AQUOS R5G",
+"https://www.ray-out.co.jp/products/rt-aqr5gf-bscg"
+]
+],
 "codes": [
 "SH-51A, SHG01, SH-R50"
 ],
@@ -189076,9 +189491,15 @@
 "released": [
 "2020-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Ray-Out (Japan) sells a tempered glass for the AQUOS sense4 plus alone; it names every model when a glass fits more than one",
 "device": "Phone",
+"sources": [
+[
+"Ray-Out: glass film for AQUOS sense4 plus",
+"https://www.ray-out.co.jp/products/rt-aqse4pf-bscg"
+]
+],
 "screens": [
 "6.7in"
 ],
@@ -189123,9 +189544,15 @@
 "released": [
 "2021-10"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Ray-Out (Japan) sells a tempered glass for the AQUOS zero6 alone; it names every model when a glass fits more than one",
 "device": "Phone",
+"sources": [
+[
+"Ray-Out: glass film for AQUOS zero6",
+"https://www.ray-out.co.jp/products/rt-aqz6f-bscg"
+]
+],
 "screens": [
 "6.4in"
 ],
@@ -189267,19 +189694,33 @@
 "SHA"
 ],
 "models": [
-"Sharp Aquos sense7"
+"Sharp Aquos sense7",
+"Sharp Aquos sense8"
 ],
 "released": [
-"2023-08"
+"2023-08",
+"2024-01"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Ray-Out (Japan) sells one flat tempered glass for the AQUOS sense7 and sense8",
 "device": "Phone",
+"sources": [
+[
+"Ray-Out: glass film for AQUOS sense8 / AQUOS sense7",
+"https://www.ray-out.co.jp/products/rt-aqm3f-scg"
+]
+],
+"codes": [
+"",
+"SH-M26ID, SH-M26"
+],
 "screens": [
+"6.1in",
 "6.1in"
 ],
 "dims": [
-"152 x 70 x 8 mm"
+"152 x 70 x 8 mm",
+"153 x 71 x 8.4 mm"
 ]
 },
 {
@@ -189294,9 +189735,15 @@
 "released": [
 "2023-08"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Ray-Out (Japan) sells a tempered glass for the AQUOS sense7 plus alone; it names every model when a glass fits more than one",
 "device": "Phone",
+"sources": [
+[
+"Ray-Out: glass film for AQUOS sense7 plus",
+"https://www.ray-out.co.jp/products/rt-aqmh1f-bscg"
+]
+],
 "screens": [
 "6.4in"
 ],
@@ -189336,31 +189783,6 @@
 "SHA"
 ],
 "models": [
-"Sharp Aquos sense8"
-],
-"released": [
-"2024-01"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"SH-M26ID, SH-M26"
-],
-"screens": [
-"6.1in"
-],
-"dims": [
-"153 x 71 x 8.4 mm"
-]
-},
-{
-"id": "SHA-1036",
-"brand": "Sharp",
-"brands": [
-"SHA"
-],
-"models": [
 "Sharp Aquos R9",
 "Sharp Aquos R10"
 ],
@@ -189368,9 +189790,15 @@
 "2024-07",
 "2025-05"
 ],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"check": "Confirmed",
+"note": "Ray-Out (Japan) sells one tempered glass for the AQUOS R9 and R10",
 "device": "Phone",
+"sources": [
+[
+"Ray-Out: glass film for AQUOS R10 / AQUOS R9",
+"https://www.ray-out.co.jp/products/rt-aqfs2f-scg"
+]
+],
 "codes": [
 "SH-M28SG",
 "SH-51F, SH-M31"
@@ -189385,7 +189813,7 @@
 ]
 },
 {
-"id": "SHA-1037",
+"id": "SHA-1036",
 "brand": "Sharp",
 "brands": [
 "SHA"
@@ -189416,7 +189844,7 @@
 ]
 },
 {
-"id": "SHA-1038",
+"id": "SHA-1037",
 "brand": "Sharp",
 "brands": [
 "SHA"
@@ -189450,7 +189878,7 @@
 ]
 },
 {
-"id": "SHA-1039",
+"id": "SHA-1038",
 "brand": "Sharp",
 "brands": [
 "SHA"
@@ -189490,7 +189918,7 @@
 ]
 },
 {
-"id": "SHA-1040",
+"id": "SHA-1039",
 "brand": "Sharp",
 "brands": [
 "SHA"
@@ -189521,7 +189949,7 @@
 ]
 },
 {
-"id": "SHA-1041",
+"id": "SHA-1040",
 "brand": "Sharp",
 "brands": [
 "SHA"
@@ -211365,9 +211793,15 @@
 "released": [
 "2013-01"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Xperia Z alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Sony Xperia Z Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/sony-xperia-z-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "C6603, C6602, C6616, C6606"
 ],
@@ -211515,9 +211949,19 @@
 "released": [
 "2013-06"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Xperia Z Ultra alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Sony Xperia Z Ultra Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/sony-xperia-z-ultra-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: Sony Xperia Z Ultra Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/sony-xperia-z-ultra-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "C6833, C6802, C6806"
 ],
@@ -211559,9 +212003,15 @@
 "released": [
 "2013-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Xperia Z1 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Sony Xperia Z1 Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/sony-xperia-z1-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "C6903, C6902, C6906, SO-01F, SOL23"
 ],
@@ -211584,9 +212034,15 @@
 "released": [
 "2014-01"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Xperia Z1 Compact alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Sony Xperia Z1 Compact Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/sony-xperia-z1-compact-zore-maxi-glass-temperli-cam-ekran-koruyucu"
+]
+],
 "codes": [
 "550, SO-02F"
 ],
@@ -211694,9 +212150,15 @@
 "released": [
 "2014-02"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Xperia Z2 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Sony Xperia Z2 Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/sony-xperia-z2-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "D6503, D6502, SO-03F, Xperia Z2"
 ],
@@ -211749,9 +212211,19 @@
 "released": [
 "2014-06"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Xperia T3 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Sony Xperia T3 Zore Maxi Glass Tempered Glass Screen Protector",
+"https://www.zoreaksesuar.com/sony-xperia-t3-zore-maxi-glass-tempered-glass-screen-protector"
+],
+[
+"Zore: Sony Xperia T3 Zore Maxi Glass Temperli Cam Ekran Koruyucu",
+"https://www.zoreaksesuar.com/zore-maxi-glass-temperli-cam-ekran-koruyucu-20300"
+]
+],
 "codes": [
 "D5103, D5102"
 ],
@@ -212388,9 +212860,15 @@
 "released": [
 "2016-05"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Xperia E5 alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Sony Xperia E5 Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/sony-xperia-e5-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "F3311, F3313, C1604"
 ],
@@ -212626,9 +213104,15 @@
 "released": [
 "2017-08"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Zore sells a tempered glass for the Xperia XA1 Plus alone, separate from its other models",
 "device": "Phone",
+"sources": [
+[
+"Zore: Sony Xperia XA1 Plus Zore Maxi Glass Temperli Cam Koruyucu",
+"https://www.zoreaksesuar.com/sony-xperia-xa1-plus-zore-maxi-glass-temperli-cam-koruyucu"
+]
+],
 "codes": [
 "G3416, G3412, G3426, G3421, G3423"
 ],
@@ -212922,9 +213406,15 @@
 "released": [
 "2018-08"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Ray-Out (Japan) sells a tempered glass for the Xperia XZ3 alone; it names every model when a glass fits more than one",
 "device": "Phone",
+"sources": [
+[
+"Ray-Out: glass film for Xperia XZ3",
+"https://www.ray-out.co.jp/products/rt-xz3fa-cg"
+]
+],
 "codes": [
 "H9436, H8416, H9493"
 ],
