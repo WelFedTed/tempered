@@ -47,7 +47,7 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
 .top nav a:hover:not([aria-current]){background:rgba(255,255,255,.12)}
 @media(max-width:480px){.top nav a{padding:10px;font-size:14px}}
 /* Light / dark button: far right of the bar, and beside the logo once the menu drops to its own row. It shows the theme you'd switch to. */
-.theme{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:2px solid rgba(255,255,255,.28);border-radius:8px;color:var(--barInk)}
+.theme{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;margin-right:-11px;border-radius:8px;color:var(--barInk)}
 .theme:hover:not(:disabled){background:rgba(255,255,255,.12)}
 .theme svg{grid-area:1/1;width:22px;height:22px}
 .theme .sun{display:none}
