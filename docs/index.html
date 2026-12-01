@@ -73,6 +73,17 @@ main.band{padding-top:36px}
 .cnote{margin:0;padding:0 18px 14px;font-size:14px;color:var(--mute)}
 .cnote+.srcs{margin-top:-8px}
 .srcs{font-size:13px}
+.srcbox{margin-bottom:10px;border-block:2px dashed var(--dash)}
+.srcbox summary{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:46px;padding:0 18px;font-size:14px;font-weight:700;cursor:pointer;list-style:none;-webkit-user-select:none;user-select:none}
+.srcbox summary::-webkit-details-marker{display:none}
+.srcbox summary:hover{background:var(--chip)}
+.srcbox summary:focus-visible{outline-offset:-3px}
+.srcbox .cnt{font-weight:600;color:var(--mute)}
+.srcbox svg{flex:none;width:20px;height:20px;transition:transform .15s}
+.srcbox[open] svg{transform:rotate(180deg)}
+.srcbox[open] summary{margin-bottom:4px}
+.srcbox a{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){.srcbox svg{transition:none}}
 .acts{margin-top:auto;display:flex;border-top:2px solid var(--edge)}
 .acts a,.acts button{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:48px;font-size:15px;font-weight:800;text-decoration:none;color:var(--ink);border:0;border-radius:0}
 .acts a{background:var(--acc);color:var(--onAcc);border-radius:0 0 0 10px}
@@ -165,7 +176,7 @@ table.ranges .code{font-size:15px}
 </tbody></table>
 <p class="note">Within a brand, groups are numbered oldest first.</p></div>
 <div class="card"><h2>Confirmed, same model or unverified</h2>
-<p><span class="badge ok">✓ Confirmed</span> means a glass maker or seller lists these models together, or sells glass for that model alone. Where we checked online listings, the sources are linked on the result.</p>
+<p><span class="badge ok">✓ Confirmed</span> means a glass maker or seller lists these models together, or sells glass for that model alone. Where we checked online listings, the sources are linked under Sources on the result.</p>
 <p><span class="badge var">Same model</span> means the models are one device sold in region, carrier, SIM or connectivity versions (for example Duos, LTE or USA), with the same body size. They almost always take the same glass, but no seller has confirmed it yet.</p>
 <p><span class="badge warn">Unverified</span> means the models match on body and screen specs, or the model stands alone. Test the fit before swapping.</p></div>
 </div>
@@ -186,6 +197,7 @@ table.ranges .code{font-size:15px}
 const $ = id => document.getElementById(id);
 const PAGE = 40;
 const TICK = '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5L20 7"/></svg>';
+const CHEV = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
 let CAT, NAMES, shownCount = PAGE, found = [], last = [];
 // Similar Sized Protectors: for searches clearly about SIM_MAX groups or fewer, SIM_PAGE at a time
 const SIM_MAX = 3, SIM_PAGE = 6;
@@ -215,6 +227,14 @@ function simDiff({model: x, to: b, ds, dh, dw}) {
   return `vs ${b.name}: ${Math.abs(ds) < 0.005 ? `same ${b.s}in screen` : `${x.s}in screen (vs ${b.s}in)`}, ${body.length ? body.join(', ') : 'same body size'}`;
 }
 
+// The parts of a note that warn about the fit, and the rest (who sells what), as [warnings, evidence]
+const WARN = /\btest\b|\bmeasure|check (fit|front|the variant|model)|don't confuse|not the global|foldable|universal round|two screens|both screens|top screen|rest match|^sellers confirm|curved screen|^curved|mostly UV|UV glass|approximate|notch|punch hole|^buy |^caveat|\bdiffer(s|ent)?\b(?! sku)|glass does not swap|(does|do|should|will|would|did|can)(n't| not) (fit|swap|be used|cover|fully)|won't|not compatible|only compatible|not fit\b|not the same|(don't|do not|not to) (assume|swap|use)|can block|^not |not for\b|glass will not|their own|needs its own|smaller/i;
+function splitNote(note) {
+  const parts = note ? note.split(/\. (?=[A-Z0-9])/) : [];
+  const pick = f => parts.filter(f).join('. ');
+  return [pick(s => WARN.test(s)), pick(s => !WARN.test(s))];
+}
+
 function cardHtml(g, terms, q = '', sim = null) {
   const hits = q ? Tempered.codeMatches(g, q) : [];
   const mno = h => h.slice(0, 4).map(c => Tempered.highlight(c, terms)).join(', ') + (h.length > 4 ? ` +${h.length - 4} more` : '');
@@ -222,8 +242,12 @@ function cardHtml(g, terms, q = '', sim = null) {
   const ms = g.models.map(([m, r, , sc, dm], i) => `<li><span>${Tempered.highlight(m, terms)}${hits[i] && hits[i].length ? ` <small class="mno">Model no. ${mno(hits[i])}</small>` : ''}${size(sc, dm)}</span>${r && !r.startsWith('1900') ? `<small>${Tempered.month(r)}</small>` : ''}</li>`).join('');
   const tags = g.tags.length ? `<p class="tags">${g.tags.map(t => `<span class="badge warn">${Tempered.esc((Tempered.TAGS[t] || [t])[0])}</span>`).join('')}</p>` : '';
   const report = `<p class="cnote rep"><a href="${Tempered.reportUrl(g)}" target="_blank" rel="noopener">Report a fit or a mistake</a></p>`;
-  const src = g.sources.length ? `<p class="cnote srcs">Sources: ${g.sources.map(([n, u]) => /^https?:\/\//.test(u) ? `<a href="${Tempered.esc(u)}" rel="nofollow noopener" target="_blank">${Tempered.esc(n)}</a>` : Tempered.esc(n)).join(', ')}</p>` : '';
-  const note = (g.note ? `<p class="cnote">${Tempered.linkCodes(Tempered.esc(g.note))}</p>` : '') + src;
+  // Sources and what they say are folded away; fitting warnings in the note stay in view
+  const [warn, proof] = g.sources.length ? splitNote(g.note) : [g.note, ''];
+  const para = (s, cls = '') => s ? `<p class="cnote${cls}">${Tempered.linkCodes(Tempered.esc(s))}</p>` : '';
+  const links = g.sources.map(([n, u]) => /^https?:\/\//.test(u) ? `<a href="${Tempered.esc(u)}" rel="nofollow noopener" target="_blank">${Tempered.esc(n)}</a>` : Tempered.esc(n)).join(', ');
+  const src = links ? `<details class="srcbox"><summary><span>Sources <span class="cnt">(${g.sources.length})</span></span>${CHEV}</summary>${para(proof)}<p class="cnote srcs">Sources: ${links}</p></details>` : '';
+  const note = para(warn) + src;
   // Similar-size cards: a dashed border, a "Similar size" badge and how the size differs, without the group's notes
   const badge = sim ? '<span class="badge warn">Similar size</span>'
     : g.check === 'Confirmed' ? `<span class="badge ok">${TICK}Confirmed</span>` : g.check === 'Variant' ? '<span class="badge var">Same model</span>' : '<span class="badge warn">Unverified</span>';
