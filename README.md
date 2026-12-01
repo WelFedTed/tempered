@@ -100,6 +100,7 @@ python build2/changelog.py "What changed" --summary "One or two sentences"   # a
 - The site is static, in [`docs/`](docs), served by GitHub Pages from `main`.
 - To preview it locally, run `python -m http.server 8765 --directory docs` and open http://localhost:8765.
 - [`docs/assets/catalogue.js`](docs/assets/catalogue.js) holds the shared loading and search code.
+- [`docs/assets/theme.js`](docs/assets/theme.js) holds the light/dark toggle. When `site.css` or `theme.js` changes, bump their `?v=` in the pages and `docs/sw.js`, along with its `CACHE` number.
 - The label maker uses [jsPDF](https://github.com/parallax/jsPDF) and [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator) and [JsBarcode](https://github.com/lindell/JsBarcode) from cdnjs.
 - [`docs/sw.js`](docs/sw.js) is the service worker for offline use. Bump its `CACHE` name when you change which files it pre-caches.
 - The look is "label tape": bench paper (`#F4F2EC`), ink (`#111111`) and one signal orange (`#E8590C`), with headings in [Archivo](https://fonts.google.com/specimen/Archivo) at weight 900 and codes in [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono), both from Google Fonts.

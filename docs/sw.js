@@ -1,10 +1,10 @@
 // Tempered offline support.
 // Pages, scripts and the catalogue are served network-first and fall back to the cache,
 // so the site works without internet once it has been opened, and updates show as soon as you're online.
-const CACHE = 'tempered-v7';
+const CACHE = 'tempered-v8';
 const PAGES = ['./', 'labels.html', 'storage.html', 'changes.html'];
 const CORE = [
-  'assets/site.css', 'assets/catalogue.js', 'data/catalogue.json', 'data/changelog.json',
+  'assets/site.css?v=8', 'assets/theme.js?v=8', 'assets/catalogue.js', 'data/catalogue.json', 'data/changelog.json',
   'favicon.svg', 'favicon.ico', 'apple-touch-icon.png', 'site.webmanifest'
 ];
 // The label maker's PDF, QR code and barcode libraries, so labels still print in full offline
@@ -22,7 +22,7 @@ const plain = async res => res.redirected
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(async c => {
-    await c.addAll(CORE);
+    await c.addAll(CORE.map(u => new Request(u, {cache: 'reload'})));
     await Promise.all(PAGES.map(async p => {
       const res = await fetch(p, {cache: 'reload'});
       if (!res.ok) throw new Error(p + ' ' + res.status);
@@ -51,7 +51,9 @@ self.addEventListener('fetch', e => {
   const page = own && (req.mode === 'navigate' || url.pathname.endsWith('.html') || url.pathname.endsWith('/'));
   const key = page ? pageKey(url) : req;
   const fonts = /fonts\.(googleapis|gstatic)\.com$/.test(url.hostname);
-  e.respondWith(fetch(req).then(res => {
+  // Cloudflare lets browsers keep our styles and scripts for hours, so ask whether they've changed
+  const ask = own && req.mode !== 'navigate' ? new Request(req, {cache: 'no-cache'}) : req;
+  e.respondWith(fetch(ask).then(res => {
     // Keep only good responses. Fonts come back opaque (status unknown), so they're the one exception.
     if (res.ok || (fonts && res.type === 'opaque')) {
       const copy = res.clone();

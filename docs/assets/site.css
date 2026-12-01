@@ -46,6 +46,18 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
 .top nav a[aria-current=page]{background:#f4f2ec;color:#111;font-weight:700}
 .top nav a:hover:not([aria-current]){background:rgba(255,255,255,.12)}
 @media(max-width:480px){.top nav a{padding:10px;font-size:14px}}
+/* Light / dark button: far right of the bar, and beside the logo once the menu drops to its own row. It shows the theme you'd switch to. */
+.theme{flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:2px solid rgba(255,255,255,.28);border-radius:8px;color:var(--barInk)}
+.theme:hover:not(:disabled){background:rgba(255,255,255,.12)}
+.theme svg{grid-area:1/1;width:22px;height:22px}
+.theme .sun{display:none}
+:root[data-theme=dark] .theme .sun{display:block}
+:root[data-theme=dark] .theme .moon{display:none}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]) .theme .sun{display:block}
+  :root:not([data-theme=light]) .theme .moon{display:none}
+}
+@media(max-width:760px){.top nav{order:1;flex-basis:100%}}
 
 /* Type */
 .eyebrow{margin:0;font-family:var(--mono);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
