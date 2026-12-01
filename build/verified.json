@@ -2498,6 +2498,10 @@
    {
     "name": "Amorus (mobile-universe.ch): Nokia Lumia 630/630 Dual/635",
     "url": "https://www.mobile-universe.ch/zubehoer/displayschutz-schutzfolie/nokia-displayschutz-schutzfolie/nokia-lumia-630-630-dual-635-schutzfolie-aus-gehaertetem-glas-von-amorus_131732_23257"
+   },
+   {
+    "name": "Blue Star (mobil-obaly.cz): Nokia Lumia 630/635",
+    "url": "https://www.mobil-obaly.cz/www-obaly-mobil-cz/eshop/1-1-POUZDRO-A-OBAL-NA-MOBIL/0/5/213085-BLUE-STAR-Tvrzene-Sklo-pro-NOKIA-LUMIA-630-635"
    }
   ],
   "note": "Supershieldz sells one glass for Lumia 635 / 630; Dual SIM and 638 not named."
@@ -4256,19 +4260,6 @@
  },
  {
   "models": [
-   "Blackview BV4900"
-  ],
-  "fit": "own",
-  "sources": [
-   {
-    "name": "3MK",
-    "url": "https://3mk.pl/p/nietlukace-szklo-hybrydowe-na-blackview-bv4900-3mk-flexibleglass"
-   }
-  ],
-  "note": "3MK sells FlexibleGlass hybrid glass for the Blackview BV4900 alone; hybrid glass, not tempered."
- },
- {
-  "models": [
    "Blackview BV5100"
   ],
   "fit": "own",
@@ -5036,19 +5027,6 @@
  },
  {
   "models": [
-   "Infinix Note 60 Pro"
-  ],
-  "fit": "own",
-  "sources": [
-   {
-    "name": "3MK",
-    "url": "https://3mk.pl/p/nietlukace-szklo-hybrydowe-na-infinix-note-60-pro-3mk-flexibleglass"
-   }
-  ],
-  "note": "3MK sells FlexibleGlass hybrid glass for the Infinix Note 60 Pro alone; hybrid glass, not tempered."
- },
- {
-  "models": [
    "Infinix Xpad"
   ],
   "fit": "own",
@@ -5527,19 +5505,6 @@
    }
   ],
   "note": "3MK sells FlexibleGlass hybrid glass for the Tecno Pova 5 alone; hybrid glass, not tempered."
- },
- {
-  "models": [
-   "Tecno Spark 20"
-  ],
-  "fit": "own",
-  "sources": [
-   {
-    "name": "3MK",
-    "url": "https://3mk.pl/p/nietlukace-szklo-hybrydowe-na-tecno-spark-20-3mk-flexibleglass"
-   }
-  ],
-  "note": "3MK sells FlexibleGlass hybrid glass for the Tecno Spark 20 alone; hybrid glass, not tempered."
  },
  {
   "models": [
@@ -8192,10 +8157,13 @@
    {
     "name": "eBay.de",
     "url": "https://www.ebay.de/itm/306570868614"
+   },
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for OnePlus Watch 3 / Oppo Watch X2 Smartwatch, Pack of 2",
+    "url": "https://www.popio.in/products/tempered-glass-for-oneplus-watch-3-oppo-watch-x2-smartwatch-pack-of-2"
    }
   ],
-  "note": "One eBay listing sells 2.5D tempered glass for the OnePlus Watch 3 and OPPO Watch X2; other dual listings are cases, so test fit.",
-  "weak": true
+  "note": "POPIO sells one tempered glass for the OnePlus Watch 3 and Oppo Watch X2."
  },
  {
   "models": [
@@ -9910,6 +9878,10 @@
    {
     "name": "Lito 3D UV glass (Digitec)",
     "url": "https://www.digitec.ch/en/s1/product/lito-3d-uv-glass-honor-magic7-lite-x9c-clear-1-piece-honor-x9-fee-7-lite-mobile-phone-screen-protect-57280263"
+   },
+   {
+    "name": "Mobilize (belsimpel.nl): Honor Magic7 Lite/X9c",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-edge-to-edge-screenprotector-honor-magic7-lite-x9c"
    }
   ],
   "note": "PanzerGlass SAFE and Lito sell one glass for both X9c and Magic7 Lite."
@@ -10609,6 +10581,10 @@
    {
     "name": "Veason (mobilonline.sk): Motorola Moto G57 Power/G67 Power",
     "url": "https://www.mobilonline.sk/produkt/6d-pro-veason-glass-for-motorola-g57-power-g67-power-black"
+   },
+   {
+    "name": "Mobilize (belsimpel.nl): Motorola Moto G57 Power/G67 Power/G67S Power",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-motorola-moto-g57-power-g67-power"
    }
   ],
   "note": "Bizon sells several glass SKUs each listed for G57 Power and G67 Power."
@@ -10936,6 +10912,10 @@
    {
     "name": "Glass Gold (telefontok.hu): Motorola Moto E22/E22i/Defy 2022",
     "url": "https://www.telefontok.hu/Motorola-Moto-E22-E22i-Defy-2022-Glass-Gold-kijelz"
+   },
+   {
+    "name": "Mobilize (belsimpel.nl): Motorola Moto E22/E22i",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-motorola-moto-e22-e22i-"
    }
   ],
   "note": "Hofi Glass Pro+ is listed for E22 and E22i."
@@ -15295,6 +15275,10 @@
    {
     "name": "Glass Gold (telefontok.hu): Xiaomi Mi 10T/Mi 10T Pro 5G",
     "url": "https://www.telefontok.hu/Xiaomi-Mi-10T-Mi-10T-Pro-5G-Glass-Gold-kijelzovedo"
+   },
+   {
+    "name": "mobil-obaly.cz (mobil-obaly.cz): Xiaomi Mi 10T/Mi 10T Pro",
+    "url": "https://www.mobil-obaly.cz/www-obaly-mobil-cz/eshop/1-1-POUZDRO-A-OBAL-NA-MOBIL/1980-3-Xiaomi-Mi-10T-Mi-10T-PRO/5/854388-3D-Tvrzene-ochranne-sklo-pro-mobil-Xiaomi-Mi-10T-Mi-10T-PRO-cerne-okraje"
    }
   ],
   "note": "Spigen GLAS.tR Slim and Bizon Clear glass are each sold for Mi 10T / 10T Pro; Redmi K30S not confirmed."
@@ -15488,6 +15472,10 @@
    {
     "name": "MTP (mobile24.fr): Xiaomi 14T/14T Pro",
     "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-14t-pro-verre-trempe-full-cover-342680p.html"
+   },
+   {
+    "name": "Mobilize (belsimpel.nl): Xiaomi 14T/14T Pro",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-xiaomi-14t-14t-pro"
    }
   ],
   "note": "Bizon Smart 2.5D, 3MK HardGlass and MyScreen each sell one glass for Xiaomi 14T / 14T Pro; Redmi K70 Ultra not confirmed."
@@ -17751,6 +17739,10 @@
    {
     "name": "MU Budget (mobile-universe.ch): Samsung Galaxy A23 4G/5G",
     "url": "https://www.mobile-universe.ch/samsung/samsung-galaxy-a23-5g-huellen-zubehoer/samsung-galaxy-a23-5g-huellen-displayschutz/samsung-galaxy-a23-5g-displayschutz/samsung-galaxy-a23-4g-5g-schutzglas-displayschutz-panzer-glas-0-3mm-dick-transparent_218488_124100"
+   },
+   {
+    "name": "mobil-obaly.cz (mobil-obaly.cz): Samsung Galaxy A23/A23 5G",
+    "url": "https://www.mobil-obaly.cz/www-obaly-mobil-cz/eshop/1-1-POUZDRO-A-OBAL-NA-MOBIL/2141-3-Samsung-Galaxy-A23/5/895180-5D-Tvrzene-ochranne-sklo-pro-mobil-Samsung-Galaxy-A23-A23-5G-cerne-okraje"
    }
   ],
   "note": "Bizon sells one glass for the Galaxy A23 and Galaxy A23 5G (Homescreen.pl)."
@@ -17825,6 +17817,10 @@
    {
     "name": "Hofi (telefontok.hu): 2-db-os Csomag Galaxy A16 4g/5g",
     "url": "https://www.telefontok.hu/Hofi-uvegfolia-2-db-os-Csomag-Galaxy-A16-4g-5g-Fek"
+   },
+   {
+    "name": "PanzerGlass (belsimpel.nl): Samsung Galaxy A16/A16 5G",
+    "url": "https://www.belsimpel.nl/accessoire-detail/panzerglass-gehard-glas-edge-to-edge-screenprotector-samsung-galaxy-a16-a16-5g"
    }
   ],
   "note": "MyScreen sells one glass for the Galaxy A16 and Galaxy A16 5G (Homescreen.pl)."
@@ -18608,6 +18604,10 @@
    {
     "name": "Homescreen.pl: 3mk FlexibleGlass Max Samsung Galaxy A30s/A50/A50s",
     "url": "https://homescreen.pl/en/galaxy-a50s/5371-3mk-flexible-glass-max-samsung-galaxy-a30sa50a50s-5903108073172.html"
+   },
+   {
+    "name": "mobil-obaly.cz (mobil-obaly.cz): Samsung Galaxy A50/A30s/A50s",
+    "url": "https://www.mobil-obaly.cz/www-obaly-mobil-cz/eshop/1-1-POUZDRO-A-OBAL-NA-MOBIL/1741-3-Samsung-Galaxy-A50/5/854281-9D-Tvrzene-ochranne-sklo-pro-mobil-Samsung-Galaxy-A50-A30s-A50s"
    }
   ],
   "note": "3MK sells one hybrid glass for the Galaxy A30s, Galaxy A50 and Galaxy A50s (Homescreen.pl)."
@@ -18813,6 +18813,10 @@
    {
     "name": "Imak (thikishop.gr): Realme GT 7 5G/GT 7T 5G",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-realme-gt-7-5g-gt-7t-5g-imak-full-glue-39552/"
+   },
+   {
+    "name": "Mobilize (belsimpel.nl): Realme GT 7/GT 7T",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-realme-gt-7-gt-7t"
    }
   ],
   "note": "Bizon sells one glass for the Realme GT 7 and Realme GT 7T (Homescreen.pl)."
@@ -19051,6 +19055,10 @@
    {
     "name": "Glass Gold (telefontok.hu): Xiaomi Redmi Note 10/Note 10S",
     "url": "https://www.telefontok.hu/spd/TEL41164/Xiaomi-Redmi-Note-10-Note-10S-Max-Glass-Gold-kijel"
+   },
+   {
+    "name": "mobil-obaly.cz (mobil-obaly.cz): Xiaomi Redmi Note 10s/10",
+    "url": "https://www.mobil-obaly.cz/www-obaly-mobil-cz/eshop/1-1-POUZDRO-A-OBAL-NA-MOBIL/2045-3-Xiaomi-Redmi-Note-10S/5/860023-3D-Tvrzene-ochranne-sklo-pro-mobil-Xiaomi-Redmi-Note-10s-10"
    }
   ],
   "note": "Supershieldz sells one tempered glass for the Redmi Note 10 and Redmi Note 10S."
@@ -19681,6 +19689,10 @@
    {
     "name": "Tech-Protect (mobilego.hu): Samsung Galaxy A16 4G/5G/A26 5G",
     "url": "https://www.mobilego.hu/tech-protect-glass-spy-2x-ochranne-sklo-na-samsung-galaxy-a16-4g---5g---a26-5g---a17-4g---5g-dTEC332380.htm"
+   },
+   {
+    "name": "Striker D3O (belsimpel.nl): Samsung Galaxy A16 4G/5G/A26 5G",
+    "url": "https://www.belsimpel.nl/accessoire-detail/striker-d3o-gehard-glas-edge-to-edge-screenprotector-samsung-galaxy-a16-4g-5g-a26-5g"
    }
   ],
   "note": "FIXED sells one glass for the Galaxy A16, Galaxy A16 5G and Galaxy A26 (FIXED)."
@@ -19749,6 +19761,10 @@
    {
     "name": "OEM (thikishop.gr): Xiaomi Redmi Note 13 Pro 5G/Poco X6",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-xiaomi-redmi-note-13-pro-5g-full-glue-35574/"
+   },
+   {
+    "name": "Hofi (mobilego.hu): Kameru Na Xiaomi Redmi Note 13 Pro 5G/Poco X6 5G",
+    "url": "https://www.mobilego.hu/hofi-cam-pro--ochranne-sklo-na-kameru-na-xiaomi-redmi-note-13-pro-5g---poco-x6-5g--cierne-dHOF300020.htm"
    }
   ],
   "note": "FIXED sells one glass for the Poco X6 and Redmi Note 13 Pro (FIXED)."
@@ -21066,6 +21082,10 @@
    {
     "name": "Amorus (mobile24.fr): Samsung Galaxy A36/A56",
     "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a36-a56-verre-trempe-amorus-354832p.html"
+   },
+   {
+    "name": "Tech-Protect (mobilego.hu): Kameru Na Samsung Galaxy A36/A56 5G",
+    "url": "https://www.mobilego.hu/tech-protect-camring-ochranne-sklo-na-kameru-na-samsung-galaxy-a36---a56-5g--cierne-dTEC362066.htm"
    }
   ],
   "note": "Tech-Protect sells one glass for the Galaxy A36 and Galaxy A56 (tech-protect.eu)."
@@ -21083,6 +21103,10 @@
    {
     "name": "Tech-Protect: SZKŁO HARTOWANE TECH-PROTECT GLASS FIT+ 2-PACK GALAXY A16 / A17 / A18 / A26 4G / 5G BLACK",
     "url": "https://tech-protect.eu/pl/products/szklo-hartowane-tech-protect-glass-fit-2-pack-galaxy-a16-a17-a18-a26-4g-5g-black-179553.html"
+   },
+   {
+    "name": "Mobilize (belsimpel.nl): Samsung Galaxy A16/A16 5G/A17/A17 5G/A18/A26 5G",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-samsung-galaxy-a16-a16-5g-a26-5g"
    }
   ],
   "note": "Tech-Protect sells one glass for the Galaxy A16, Galaxy A16 5G, Galaxy A17, Galaxy A18 and Galaxy A26 (tech-protect.eu)."
@@ -21137,6 +21161,10 @@
    {
     "name": "MTP (mobile24.fr): Samsung Galaxy A37/A57",
     "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a37-a57-verre-trempe-couverture-complete-368081p.html"
+   },
+   {
+    "name": "Tech-Protect (mobilego.hu): Kameru Na Samsung Galaxy A37/A57 5G",
+    "url": "https://www.mobilego.hu/tech-protect-camring-fit-ochranne-sklo-na-kameru-na-samsung-galaxy-a37---a57-5g--cierne-dTEC390953.htm"
    }
   ],
   "note": "Tech-Protect sells one glass for the Galaxy A37 and Galaxy A57 (tech-protect.eu)."
@@ -21977,6 +22005,10 @@
    {
     "name": "Tvrzenaskla.eu: Part Oppo A16 / A16s / A54s / A56 5G tempered glass",
     "url": "https://tvrzenaskla.eu/oppo-a16-a16s-a54s-a56-5g-tvrzene-sklo"
+   },
+   {
+    "name": "Mobilize (belsimpel.nl): Oppo A16/A16s/A54s",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-oppo-a16-a16-a54s"
    }
   ],
   "note": "Rosso sells one glass for the Oppo A16, Oppo A16s and Oppo A54s (GSMpunt)."
@@ -24022,19 +24054,6 @@
    }
   ],
   "note": "Glass is sold for the Huawei Watch GT 6 46mm alone (Tech-Protect via Hurtel)."
- },
- {
-  "models": [
-   "Huawei Watch GT 6 Pro"
-  ],
-  "fit": "own",
-  "sources": [
-   {
-    "name": "Hurtel (Tech-Protect): Tech-Protect Glass Fit+ 2-pack tempered glass for Huawei Watch GT 6 Pro 46mm - transparent",
-    "url": "https://hurtel.com/en/products/tech-protect-glass-fit-2-pack-tempered-glass-for-huawei-watch-gt-6-pro-46mm-transparent-203453"
-   }
-  ],
-  "note": "Glass is sold for the Huawei Watch GT 6 Pro alone (Tech-Protect via Hurtel)."
  },
  {
   "models": [
@@ -27164,7 +27183,8 @@
     "url": "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-xiaomi-redmi-14c-4g-black/"
    }
   ],
-  "note": "Gelius sells one Ultra-Thin full-cover glass for the Poco C71, Poco C75, Poco M7 5G, Redmi 14C and Redmi A4."
+  "note": "Gelius sells one Ultra-Thin full-cover glass for the Poco C71, Poco C75, Poco M7 5G, Redmi 14C and Redmi A4.",
+  "weak": true
  },
  {
   "models": [
@@ -27178,7 +27198,7 @@
     "url": "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-xiaomi-redmi-15c-gl-redmi-a7-pro-redmi-15a-5g-poco-c85-black/"
    }
   ],
-  "note": "Gelius sells one Ultra-Thin full-cover glass for the Redmi 15a and Redmi A7 Pro."
+  "note": "Gelius sells one tempered glass for the Redmi 15a and Redmi A7 Pro."
  },
  {
   "models": [
@@ -27192,7 +27212,7 @@
     "url": "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-xiaomi-redmi-note-11t-pro-5g-note-11t-pro-plus-5g-black/"
    }
   ],
-  "note": "Gelius sells one Ultra-Thin full-cover glass for the Redmi Note 11T Pro and Redmi Note 11T Pro+."
+  "note": "Gelius sells one tempered glass for the Redmi Note 11T Pro and Redmi Note 11T Pro+."
  },
  {
   "models": [
@@ -27660,7 +27680,8 @@
     "url": "https://armorstandart.ua/pro-glass-1274"
    }
   ],
-  "note": "ArmorStandart sells one tempered glass for the Honor X6 and Honor X6a."
+  "note": "ArmorStandart sells one tempered glass for the Honor X6 and Honor X6a.",
+  "weak": true
  },
  {
   "models": [
@@ -27677,7 +27698,8 @@
     "url": "https://armorstandart.ua/icon-glass-4802"
    }
   ],
-  "note": "ArmorStandart sells one tempered glass for the Galaxy A04, Galaxy A04e, Galaxy A04s, Galaxy F04 and Galaxy M04."
+  "note": "ArmorStandart sells one tempered glass for the Galaxy A04, Galaxy A04e, Galaxy A04s, Galaxy F04 and Galaxy M04.",
+  "weak": true
  },
  {
   "models": [
@@ -27716,6 +27738,10 @@
    {
     "name": "OEM (thikishop.gr): Xiaomi Poco F3/Mi 11i",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-xiaomi-poco-f3-mi-11i-full-glue-sg-37828/"
+   },
+   {
+    "name": "Mobilize (belsimpel.nl): Xiaomi Mi 11i/Poco F3",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-xiaomi-mi-11i-poco-f3"
    }
   ],
   "note": "ArmorStandart sells one tempered glass for the Poco F3 and Xiaomi Mi 11i."
@@ -27747,7 +27773,8 @@
     "url": "https://2e-world.com/en/products/2e-protective-glasses-for-samsung-galaxy-a04-a04s-a045-a047-2-5d-fcfg-1-pack-black-border/"
    }
   ],
-  "note": "2E sells one tempered glass for the Galaxy A04 and Galaxy A04s."
+  "note": "2E sells one tempered glass for the Galaxy A04 and Galaxy A04s.",
+  "weak": true
  },
  {
   "models": [
@@ -28789,7 +28816,8 @@
     "url": "https://tvrzenaskla.eu/xiaomi-redmi-a4-4g-5g-a5-4g-poco-c75-4g-5g-tvrzene-sklo"
    }
   ],
-  "note": "Tvrzenaskla.eu sells one tempered glass for the Poco C75, Redmi A4, Redmi A4 5G and Redmi A5."
+  "note": "Tvrzenaskla.eu sells one tempered glass for the Poco C75, Redmi A4, Redmi A4 5G and Redmi A5.",
+  "weak": true
  },
  {
   "models": [
@@ -29751,7 +29779,8 @@
     "url": "https://mpouzdra.cz/tactical-glass-shield-5d-sklo-pro-xiaomi-redmi-note-13-pro-4g-5g-poco-x6-5g-black"
    }
   ],
-  "note": "Tactical sells one tempered glass for the Poco X6, Redmi Note 13 Pro and Redmi Note 13 Pro 4G."
+  "note": "Tactical sells one tempered glass for the Poco X6, Redmi Note 13 Pro and Redmi Note 13 Pro 4G.",
+  "weak": true
  },
  {
   "models": [
@@ -29817,7 +29846,8 @@
     "url": "https://www.mobile-universe.ch/sony/xperia-z4/displayschutz/sony-xperia-z4-z3-z3-dual-schutzfolie-aus-gehaertetem-glas-0-3mm-dick_129817_21342"
    }
   ],
-  "note": "MU sells one tempered glass for the Xperia Z3+ and Xperia Z3+ dual."
+  "note": "MU sells one tempered glass for the Xperia Z3+ and Xperia Z3+ dual.",
+  "weak": true
  },
  {
   "models": [
@@ -29845,7 +29875,8 @@
     "url": "https://www.mobile-universe.ch/sony/xperia-z5-z5-dual/xperia-z5-z5-dual-displayschutz/sony-xperia-z5-z5-dual-schutzfolie-aus-gehaertetem-glas-0-25mm-dick_135938_27456"
    }
   ],
-  "note": "MU sells one tempered glass for the Xperia Z5 and Xperia Z5 Dual."
+  "note": "MU sells one tempered glass for the Xperia Z5 and Xperia Z5 Dual.",
+  "weak": true
  },
  {
   "models": [
@@ -29859,7 +29890,8 @@
     "url": "https://www.mobile-universe.ch/sony/xperia-m5-m5-dual/xperia-m5-m5-dual-displayschutz/sony-xperia-m5-m5-dual-schutzfolie-aus-gehaertetem-glas-0-3mm-dick_138243_29756"
    }
   ],
-  "note": "MU sells one tempered glass for the Xperia M5 and Xperia M5 Dual."
+  "note": "MU sells one tempered glass for the Xperia M5 and Xperia M5 Dual.",
+  "weak": true
  },
  {
   "models": [
@@ -29966,7 +29998,8 @@
     "url": "https://www.mobile-universe.ch/weitere-modelle/xiaomi/xiaomi-redmi-k40-pro-huellen-zubehoer/xiaomi-redmi-k40-pro-schutzfolien-displayschutz/xiaomi-redmi-k40-pro-panzerglas/xiaomi-redmi-k40-pro-k40-schutzglas-displayschutz-panzer-glas-transparent_201937_107548"
    }
   ],
-  "note": "MU sells one tempered glass for the Redmi K40 and Redmi K40 Pro."
+  "note": "MU sells one tempered glass for the Redmi K40 and Redmi K40 Pro.",
+  "weak": true
  },
  {
   "models": [
@@ -30402,7 +30435,8 @@
     "url": "https://www.mobigo.lt/product/juodas-apsauginis-ekrano-stikliukas-xiaomi-redmi-note-13-pro-4g-5g-obalme-5d-glass-screen-protector/"
    }
   ],
-  "note": "Obal:Me sells one tempered glass for the Redmi Note 13 Pro and Redmi Note 13 Pro 4G."
+  "note": "Obal:Me sells one tempered glass for the Redmi Note 13 Pro and Redmi Note 13 Pro 4G.",
+  "weak": true
  },
  {
   "models": [
@@ -30421,7 +30455,8 @@
     "url": "https://www.mobigo.lt/product/juodas-apsauginis-ekrano-stikliukas-samsung-galaxy-s24-fe-s25-fe-obalme-5d-glass-screen-protector/"
    }
   ],
-  "note": "Obal:Me sells one tempered glass for the Galaxy S24 FE, Galaxy S25 FE and Galaxy S26 FE."
+  "note": "Obal:Me sells one tempered glass for the Galaxy S24 FE, Galaxy S25 FE and Galaxy S26 FE.",
+  "weak": true
  },
  {
   "models": [
@@ -30455,7 +30490,8 @@
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-full-glue-samsung-galaxy-a26-5g-39334/"
    }
   ],
-  "note": "A shop sells one tempered glass for the Galaxy A17, Galaxy A17 4G, Galaxy A18 and Galaxy A26."
+  "note": "A shop sells one tempered glass for the Galaxy A17, Galaxy A17 4G, Galaxy A18 and Galaxy A26.",
+  "weak": true
  },
  {
   "models": [
@@ -30470,7 +30506,8 @@
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-normal-xiaomi-redmi-pad-pro-121-5g-121-38745/"
    }
   ],
-  "note": "A shop sells one tempered glass for the Redmi Pad 2 Pro, Redmi Pad Pro and Redmi Pad Pro 5G."
+  "note": "A shop sells one tempered glass for the Redmi Pad 2 Pro, Redmi Pad Pro and Redmi Pad Pro 5G.",
+  "weak": true
  },
  {
   "models": [
@@ -30485,7 +30522,8 @@
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-realme-c61-full-glue-37410/"
    }
   ],
-  "note": "A shop sells one tempered glass for the Realme C61, Realme C63 and Realme Note 60x."
+  "note": "A shop sells one tempered glass for the Realme C61, Realme C63 and Realme Note 60x.",
+  "weak": true
  },
  {
   "models": [
@@ -30499,7 +30537,8 @@
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-samsung-galaxy-a04e-f04-full-glue-35562/"
    }
   ],
-  "note": "A shop sells one tempered glass for the Galaxy A04e and Galaxy F04."
+  "note": "A shop sells one tempered glass for the Galaxy A04e and Galaxy F04.",
+  "weak": true
  },
  {
   "models": [
@@ -30513,7 +30552,8 @@
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-full-vivo-y22s-32145/"
    }
   ],
-  "note": "A shop sells one tempered glass for the vivo Y22s and vivo Y35."
+  "note": "A shop sells one tempered glass for the vivo Y22s and vivo Y35.",
+  "weak": true
  },
  {
   "models": [
@@ -30527,7 +30567,8 @@
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-huawei-p60-pro-p60-34099/"
    }
   ],
-  "note": "A shop sells one tempered glass for the Huawei P60 and Huawei P60 Pro."
+  "note": "A shop sells one tempered glass for the Huawei P60 and Huawei P60 Pro.",
+  "weak": true
  },
  {
   "models": [
@@ -30700,7 +30741,8 @@
     "url": "https://www.mobilego.hu/mg-antiglare-ochranne-sklo-na-xiaomi-redmi-9---9-prime---9a---9at---9c---9i-dTEL104226.htm"
    }
   ],
-  "note": "A shop sells one tempered glass for the Redmi 9, Redmi 9 Prime, Redmi 9A and Redmi 9AT."
+  "note": "A shop sells one tempered glass for the Redmi 9, Redmi 9 Prime, Redmi 9A and Redmi 9AT.",
+  "weak": true
  },
  {
   "models": [
@@ -30716,7 +30758,8 @@
     "url": "https://www.mobilego.hu/mg-full-glue-matne-ochranne-sklo-na-samsung-galaxy-a16---a17-5g---a26-5g---m16-5g---a07--cierne-dTOP469612.htm"
    }
   ],
-  "note": "A shop sells one tempered glass for the Galaxy A16, Galaxy A17, Galaxy A26 and Galaxy M16."
+  "note": "A shop sells one tempered glass for the Galaxy A16, Galaxy A17, Galaxy A26 and Galaxy M16.",
+  "weak": true
  },
  {
   "models": [
@@ -30729,9 +30772,17 @@
    {
     "name": "MG (mobilego.hu): Samsung Galaxy A03/A03S/A03 Core",
     "url": "https://www.mobilego.hu/mg-hard-2-5d-uvegfolia-samsung-galaxy-a03---a03s---a03-core---a02---a02s-dTOP908807.htm"
+   },
+   {
+    "name": "mobilego.hu (mobilego.hu): MG tempered glass for Samsung Galaxy A03/A03S/A03 Core/A02",
+    "url": "https://www.mobilego.hu/mg-hard-full-glue-uvegfolia-samsung-galaxy-a03---a03s---a03-core---a02---a02s--fekete-dTOP909231.htm"
+   },
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for Samsung Galaxy A03 , A03s , A03 Core , A04 , A04s , A04 Core(Transparent) , Pack of 2",
+    "url": "https://www.popio.in/products/tempered-glass-for-samsung-galaxy-a03-a03s-a03-core-a04-a04s-a04-core-transparent-pack-of-2-not-edge-to-edge"
    }
   ],
-  "note": "A shop sells one tempered glass for the Galaxy A03, Galaxy A03 Core and Galaxy A03s."
+  "note": "mobilego.hu sells one tempered glass for the Galaxy A03, Galaxy A03 Core and Galaxy A03s."
  },
  {
   "models": [
@@ -30750,7 +30801,8 @@
     "url": "https://www.mobilego.hu/mg-hard-full-glue-uvegfolia-motorola-moto-g10---g10-power---g20---g30--fekete-dTOP909101.htm"
    }
   ],
-  "note": "A shop sells one tempered glass for the Moto G10, Moto G10 Power and Moto G20."
+  "note": "A shop sells one tempered glass for the Moto G10, Moto G10 Power and Moto G20.",
+  "weak": true
  },
  {
   "models": [
@@ -30766,7 +30818,7 @@
     "url": "https://www.mobilego.hu/mg-hard-full-glue-uvegfolia-samsung-galaxy-a03---a03s---a03-core---a02---a02s--fekete-dTOP909231.htm"
    }
   ],
-  "note": "A shop sells one tempered glass for the Galaxy A02, Galaxy A03, Galaxy A03 Core and Galaxy A03s."
+  "note": "mobilego.hu sells one tempered glass for the Galaxy A02, Galaxy A03, Galaxy A03 Core and Galaxy A03s."
  },
  {
   "models": [
@@ -30780,7 +30832,8 @@
     "url": "https://www.mobilego.hu/mg-9h-gold-uvegfolia-oppo-a16---a53s-5g---a55-5g-dTOP911982.htm"
    }
   ],
-  "note": "A shop sells one tempered glass for the Oppo A16 and Oppo A53s 5G."
+  "note": "A shop sells one tempered glass for the Oppo A16 and Oppo A53s 5G.",
+  "weak": true
  },
  {
   "models": [
@@ -30794,7 +30847,8 @@
     "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-forever-2-5d-samsung-galaxy-a14-4g-5g-a23-4g-5g-m23-5g-m33-5g"
    }
   ],
-  "note": "A shop sells one tempered glass for the Galaxy M23 and Galaxy M33."
+  "note": "A shop sells one tempered glass for the Galaxy M23 and Galaxy M33.",
+  "weak": true
  },
  {
   "models": [
@@ -30823,7 +30877,8 @@
     "url": "https://www.mobilonline.sk/produkt/tempered-glass-2-5d-for-huawei-p40-lite-e-p40-lite-y7p-honor-9c-samsung-galaxy-a51-a51-5g"
    }
   ],
-  "note": "A shop sells one tempered glass for the Huawei P40 lite and Huawei P40 lite E."
+  "note": "A shop sells one tempered glass for the Huawei P40 lite and Huawei P40 lite E.",
+  "weak": true
  },
  {
   "models": [
@@ -30835,9 +30890,13 @@
    {
     "name": "5D (mobilonline.sk): Realme C11 2021/C20",
     "url": "https://www.mobilonline.sk/produkt/forever-tempered-glass-2-5d-for-realme-c11-2021-c20"
+   },
+   {
+    "name": "tvrzenaskla.eu (tvrzenaskla.eu): OEM Realme C11 2021 / C20 tempered glass",
+    "url": "https://tvrzenaskla.eu/5d-tvrzene-sklo-pro-realme-c11-2021-c20-cerne"
    }
   ],
-  "note": "A shop sells one tempered glass for the Realme C11 (2021) and Realme C20."
+  "note": "Two shops each sell one tempered glass for the Realme C11 (2021) and Realme C20."
  },
  {
   "models": [
@@ -30865,7 +30924,8 @@
     "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-glass-pro-9h-oppo-a94-5g-a95-5g-reno-5-z-5g-f19-pro-plus-5g"
    }
   ],
-  "note": "A shop sells one tempered glass for the Oppo A94 5G and Oppo F19 Pro+ 5G."
+  "note": "A shop sells one tempered glass for the Oppo A94 5G and Oppo F19 Pro+ 5G.",
+  "weak": true
  },
  {
   "models": [
@@ -31000,6 +31060,14 @@
    {
     "name": "Glass Gold (telefontok.hu): Xiaomi Redmi Note 7/Note 7 Pro",
     "url": "https://www.telefontok.hu/spd/TEL41165/Xiaomi-Redmi-Note-7-Note-7-Pro-Max-Glass-Gold-kije"
+   },
+   {
+    "name": "mobil-obaly.cz (mobil-obaly.cz): Xiaomi Redmi Note 7/7 Pro",
+    "url": "https://www.mobil-obaly.cz/www-obaly-mobil-cz/eshop/1-1-POUZDRO-A-OBAL-NA-MOBIL/1766-3-Xiaomi-Redmi-Note-7-7-Pro/5/858619-3D-Tvrzene-ochranne-sklo-pro-mobil-Xiaomi-Redmi-Note-7-7-PRO-cerne-okraje"
+   },
+   {
+    "name": "mobil-obaly.cz (mobil-obaly.cz): Xiaomi Redmi Note 7/7 Pro",
+    "url": "https://www.mobil-obaly.cz/www-obaly-mobil-cz/eshop/1-1-POUZDRO-A-OBAL-NA-MOBIL/1766-3-Xiaomi-Redmi-Note-7-7-Pro/5/878859-3D-pruzne-ochranne-sklo-pro-mobil-Xiaomi-Redmi-Note-7-7-PRO"
    }
   ],
   "note": "Glass Gold sells one tempered glass for the Redmi Note 7 and Redmi Note 7 Pro."
@@ -31228,7 +31296,8 @@
     "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-note-14-pro-5g-poco-x7-verre-trempe-full-cover-344320p.html"
    }
   ],
-  "note": "A shop sells one tempered glass for the Poco X7, Redmi Note 14 Pro and Redmi Note 14 Pro 5G."
+  "note": "A shop sells one tempered glass for the Poco X7, Redmi Note 14 Pro and Redmi Note 14 Pro 5G.",
+  "weak": true
  },
  {
   "models": [
@@ -31274,7 +31343,8 @@
     "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a17-a26-verre-trempe-359582p.html"
    }
   ],
-  "note": "A shop sells one tempered glass for the Galaxy A17, Galaxy A18 and Galaxy A26."
+  "note": "A shop sells one tempered glass for the Galaxy A17, Galaxy A18 and Galaxy A26.",
+  "weak": true
  },
  {
   "models": [
@@ -31680,5 +31750,2147 @@
    }
   ],
   "note": "Wozinsky sells a tempered glass made only for the Amazfit Neo."
+ },
+ {
+  "models": [
+   "Poco C75",
+   "Redmi 14C",
+   "Redmi A5"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobilize (belsimpel.nl): Poco C75/Xiaomi Redmi 14C/Redmi A5",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-poco-c75-xiaomi-redmi-14c"
+   }
+  ],
+  "note": "Mobilize sells one tempered glass for the Poco C75, Redmi 14C and Redmi A5."
+ },
+ {
+  "models": [
+   "Oppo A6",
+   "Oppo A6 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobilize (belsimpel.nl): Oppo A6 4G/A6 5G",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-oppo-a6-4g-a6-5g"
+   }
+  ],
+  "note": "Mobilize sells one tempered glass for the Oppo A6 and Oppo A6 4G."
+ },
+ {
+  "models": [
+   "Huawei Y5 (2017)",
+   "Huawei Y6 (2017)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobil-obaly.cz (mobil-obaly.cz): Huawei Y5 2017/Y6 2017",
+    "url": "https://www.mobil-obaly.cz/www-obaly-mobil-cz/eshop/1-1-POUZDRO-A-OBAL-NA-MOBIL/1120-3-Huwei-Y5-2017/5/530306-Silikonovy-obal-tvrzene-sklo-pro-Huawei-Y5-2017-a-Y6-2017"
+   }
+  ],
+  "note": "mobil-obaly.cz sells one tempered glass for the Huawei Y5 (2017) and Huawei Y6 (2017).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi K20",
+   "Redmi K20 Pro",
+   "Xiaomi Mi 9T"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobil-obaly.cz (mobil-obaly.cz): Xiaomi Mi 9T/Redmi K20/K20 Pro",
+    "url": "https://www.mobil-obaly.cz/www-obaly-mobil-cz/eshop/1-1-POUZDRO-A-OBAL-NA-MOBIL/1859-3-Xiaomi-Mi-9T/5/854300-3D-Tvrzene-ochranne-sklo-pro-mobil-Xiaomi-Mi-9T-Redmi-K20-K20-PRO-cerne-okraje"
+   }
+  ],
+  "note": "mobil-obaly.cz sells one tempered glass for the Redmi K20, Redmi K20 Pro and Xiaomi Mi 9T.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Amazfit Bip 3",
+   "Amazfit Bip 3 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Hofi (tvrzenaskla.eu): Hofi Pro+ Tvrzené sklo, Amazfit BIP 3 / 3 Pro",
+    "url": "https://tvrzenaskla.eu/hofi-pro-tvrzene-sklo-amazfit-bip-3-3-pro"
+   }
+  ],
+  "note": "Hofi sells one tempered glass for the Amazfit Bip 3 and Amazfit Bip 3 Pro."
+ },
+ {
+  "models": [
+   "Asus ROG Phone 6D",
+   "Asus ROG Phone 6D Ultimate"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for ASUS ROG Phone 6D / 6D Ultimate",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-asus-rog-phone-6d-6d-ultimate-lcs12-78-116"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Asus ROG Phone 6D and Asus ROG Phone 6D Ultimate.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Asus ROG Phone 8",
+   "Asus ROG Phone 8 Pro",
+   "Asus Zenfone 11 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Cellfish (huramobil.cz): CELLFISH DUO 2, ASUS ROG Phone 8 / 8 Pro / Zenfone 11 Ultra tempered glass",
+    "url": "https://www.huramobil.cz/cellfish-duo-2-5d-tvrzene-sklo-pro-asus-rog-phone-8-8-pro-zenfone-11-ultra-cire-2ks/dp-177479/"
+   }
+  ],
+  "note": "Cellfish sells one tempered glass for the Asus ROG Phone 8, Asus ROG Phone 8 Pro and Asus Zenfone 11 Ultra."
+ },
+ {
+  "models": [
+   "Asus ROG Phone 8",
+   "Asus ROG Phone 9",
+   "Asus ROG Phone 9 Pro",
+   "Asus Zenfone 11 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Bizon (homescreen.pl): Bizon Glass Edge 2 Asus ROG Phone 9 / 9 Pro / 8 / 8 Pro Asus Zenfone 11 Ultra black",
+    "url": "https://homescreen.pl/en/rog-phone-9-9-pro/97427-bizon-glass-edge-2-asus-rog-phone-9-9-pro-8-8-pro-asus-zenfone-11-ultra-black-5904665339565.html"
+   }
+  ],
+  "note": "Bizon sells one tempered glass for the Asus ROG Phone 8, Asus ROG Phone 9, Asus ROG Phone 9 Pro and Asus Zenfone 11 Ultra."
+ },
+ {
+  "models": [
+   "Black Shark 3",
+   "Black Shark 3S"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Black Shark (vopmart.com): Original Xiaomi Black Shark 3 / 3S Tempered Glass Screen Protector",
+    "url": "https://www.vopmart.com/original-xiaomi-black-shark-3-3s-tempered-glass-screen-protector.html"
+   }
+  ],
+  "note": "Black Shark sells one tempered glass for the Black Shark 3 and Black Shark 3S."
+ },
+ {
+  "models": [
+   "Blackview BL8800 Pro",
+   "Blackview BV8800"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Blackview BV8800 / BV8800 / BL8800 Pro",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-blackview-bv8800-bv8800-bl8800-pro-lcs103-17-001"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Blackview BL8800 Pro and Blackview BV8800."
+ },
+ {
+  "models": [
+   "Blackview BV6600",
+   "Blackview BV6600 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Blackview BV6600 / BV6600 Pro / BV4900s",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-blackview-bv6600-bv6600-pro-bv4900s-lcs103-07-001"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Blackview BV6600 and Blackview BV6600 Pro."
+ },
+ {
+  "models": [
+   "Galaxy A04e",
+   "Galaxy F04",
+   "Galaxy M04"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Hat Prince (lux-case.co.uk): HAT PRINCE 0.26mm glass screen protector for Samsung Galaxy F04 / A04e / M04",
+    "url": "https://lux-case.co.uk/products/hat-prince-0-26mm-glass-screen-protector-for-samsung-galaxy-f04-a04e-m04-lcs03-406-1140"
+   },
+   {
+    "name": "Amorus (lux-case.co.uk): AMORUS arch edge tempered glass screen protector for Samsung Galaxy F04 / M04 / A04e",
+    "url": "https://lux-case.co.uk/products/amorus-arch-edge-tempered-glass-screen-protector-for-samsung-galaxy-f04-m04-a04e-lcs03-406-1080"
+   },
+   {
+    "name": "Hat Prince (lux-case.co.uk): 2pcs HAT PRINCE 0.26mm glass screen protector for Samsung Galaxy F04 / A04e / M04",
+    "url": "https://lux-case.co.uk/products/2pcs-hat-prince-0-26mm-glass-screen-protector-for-samsung-galaxy-f04-a04e-m04-lcs03-406-1139"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Samsung Galaxy F04 / M04 / A04e",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-samsung-galaxy-f04-m04-a04e-lcs03-406-1077"
+   },
+   {
+    "name": "Amorus (lux-case.co.uk): 2 pcs AMORUS extra strong glass screen protector for Samsung Galaxy F04 / M04 / A04e",
+    "url": "https://lux-case.co.uk/products/2-pcs-amorus-extra-strong-glass-screen-protector-for-samsung-galaxy-f04-m04-a04e-lcs03-406-1079"
+   }
+  ],
+  "note": "Amorus and Hat Prince each sell one tempered glass for the Galaxy A04e, Galaxy F04 and Galaxy M04."
+ },
+ {
+  "models": [
+   "Galaxy A04e",
+   "Galaxy M04"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Samsung Galaxy M04 / A04e",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-samsung-galaxy-m04-a04e-lcs03-404-1062"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK Pro+ tempered glass screen protector for Samsung Galaxy M04 / A04e",
+    "url": "https://lux-case.co.uk/products/imak-pro-tempered-glass-screen-protector-for-samsung-galaxy-m04-a04e-lcs03-404-1063"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Galaxy A04e and Galaxy M04."
+ },
+ {
+  "models": [
+   "Galaxy A13 5G",
+   "Galaxy M13 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for Samsung Galaxy A13 4G/Galaxy A13 5G/Galaxy M13 4G/Galaxy M13 5G",
+    "url": "https://armorstandart.ua/pro-glass-288"
+   },
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Icon tempered glass for Samsung Galaxy A13 4G/Galaxy A13 5G/Galaxy M13 4G/Galaxy M13 5G",
+    "url": "https://armorstandart.ua/icon-glass-2269"
+   }
+  ],
+  "note": "ArmorStandart sells one tempered glass for the Galaxy A13 5G and Galaxy M13 5G."
+ },
+ {
+  "models": [
+   "Galaxy A16",
+   "Galaxy A17",
+   "Galaxy A26",
+   "Galaxy F16",
+   "Galaxy F17",
+   "Galaxy M16",
+   "Galaxy M17"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass For Samsung Galaxy A16 / F16 / M16 / A26 / A17 / M17 / F17 (Black), Pack of 1",
+    "url": "https://www.popio.in/products/tempered-glass-for-samsung-galaxy-a16-a16-5g-black-edge-to-edge-pack-of-1"
+   }
+  ],
+  "note": "POPIO sells one tempered glass for the Galaxy A16, Galaxy A17, Galaxy A26, Galaxy F16, Galaxy F17, Galaxy M16 and Galaxy M17."
+ },
+ {
+  "models": [
+   "Galaxy F41",
+   "Galaxy M21",
+   "Galaxy M21s",
+   "Galaxy M31"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for Samsung Galaxy M31 , M21 , M21s , F41 (Transparent) Pack of 2",
+    "url": "https://www.popio.in/products/tempered-glass-for-samsung-galaxy-m31-m21-m21s-f41-transparent-pack-of-2"
+   }
+  ],
+  "note": "POPIO sells one tempered glass for the Galaxy F41, Galaxy M21, Galaxy M21s and Galaxy M31."
+ },
+ {
+  "models": [
+   "Garmin Forerunner 230",
+   "Garmin Forerunner 235"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Supershieldz (supershieldz.com): [3-Pack] Supershieldz for Garmin Forerunner 220 / 225 / 230 / 235 / 620 / 630 Tempered Glass Screen Protector,",
+    "url": "https://www.supershieldz.com/tg-3p-garmin-forerunner-235"
+   },
+   {
+    "name": "Supershieldz (supershieldz.com): [2-Pack] Supershieldz for Garmin Forerunner 220 / 225 / 230 / 235 / 620 / 630 Tempered Glass Screen Protector,",
+    "url": "https://www.supershieldz.com/tg-2p-garmin-forerunner-235"
+   }
+  ],
+  "note": "Supershieldz sells one tempered glass for the Garmin Forerunner 230 and Garmin Forerunner 235."
+ },
+ {
+  "models": [
+   "HTC 10",
+   "HTC 10 Lifestyle"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Hat Prince (mobile-universe.ch): Hat Prince - HTC 10/10 Lifestyle Schutzglas - aus gehärtetem Glas - 0.26mm dick - transparent",
+    "url": "https://www.mobile-universe.ch/htc/htc-10-zubehoer/htc-10-displayschutz/hat-prince-htc-10-10-lifestyle-schutzfolie-schutzglas-aus-gehaertetem-glas-0-26mm-dick-transparent_166220_71791"
+   }
+  ],
+  "note": "Hat Prince sells one tempered glass for the HTC 10 and HTC 10 Lifestyle."
+ },
+ {
+  "models": [
+   "HTC Desire 530",
+   "HTC Desire 630"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Nillkin (mobile-universe.ch): Nillkin tempered glass for HTC Desire 530/630 Nillkin Amazing H",
+    "url": "https://www.mobile-universe.ch/htc/desire-530-630-zubehoer/desire-530-630-displayschutz/htc-desire-530-630-nillkin-amazing-h-schutzfolie-aus-gehaertetem-glas_144640_36153"
+   }
+  ],
+  "note": "Nillkin sells one tempered glass for the HTC Desire 530 and HTC Desire 630."
+ },
+ {
+  "models": [
+   "HTC U23",
+   "HTC U23 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Protecteur d’Écran HTC U23/U23 Pro en Verre Trempé - 9H - Clair",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-htc-u23-pro-verre-trempe-311638p.html"
+   },
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Protecteur d’Écran - 9H - HTC U23/U23 Pro en Verre Trempé Full Cover - Bord Noir",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-full-cover-htc-u23-pro-312220p.html"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for HTC U23 / U23 Pro",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-htc-u23-u23-pro-lcs02-105-137"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the HTC U23 and HTC U23 Pro."
+ },
+ {
+  "models": [
+   "Honor 500",
+   "Honor 500 Pro (China)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MOFi (lux-case.co.uk): MOFi 2.5D Honor 500 / Honor 500 Pro tempered glass screen protector",
+    "url": "https://lux-case.co.uk/products/mofi-2-5d-honor-500-honor-500-pro-tempered-glass-screen-protector"
+   }
+  ],
+  "note": "MOFi sells one tempered glass for the Honor 500 and Honor 500 Pro (China)."
+ },
+ {
+  "models": [
+   "Honor Play7T Pro",
+   "Honor X40i"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Hat Prince (lux-case.co.uk): HAT PRINCE 0.26mm glass screen protector for Honor X50i / Play7T Pro / X40i",
+    "url": "https://lux-case.co.uk/products/hat-prince-0-26mm-glass-screen-protector-for-honor-x50i-play7t-pro-x40i-lcs63-107-003"
+   }
+  ],
+  "note": "Hat Prince sells one tempered glass for the Honor Play7T Pro and Honor X40i."
+ },
+ {
+  "models": [
+   "Huawei Y5 (2017)",
+   "Huawei Y6 (2017)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobil-obaly.cz (mobil-obaly.cz): mobil-obaly.cz tempered glass for Huawei Y5 2017/Y6 2017",
+    "url": "https://www.mobil-obaly.cz/www-obaly-mobil-cz/eshop/1-1-POUZDRO-A-OBAL-NA-MOBIL/1120-3-Huwei-Y5-2017/5/530306-Silikonovy-obal-tvrzene-sklo-pro-Huawei-Y5-2017-a-Y6-2017"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Huawei Y5 (2017) and Huawei Y6 (2017).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Huawei Y6 (2019)",
+   "Huawei Y6 Pro (2019)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Themobilestore (themobilestore.se): Härdat Glas till Huawei Y6 2019 / Y6 PRO 2019",
+    "url": "https://www.themobilestore.se/hardat-glas-till-huawei-y6-2019-/-y6-pro-2019"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): 0.3mm Tempered Glass Screen Protector for Huawei Y6 2019 / Pro 2019 / Honor 8A",
+    "url": "https://lux-case.co.uk/products/0-3mm-tempered-glass-screen-protector-for-huawei-y6-2019-pro-2019-honor-8a"
+   }
+  ],
+  "note": "Two shops each sell one tempered glass for the Huawei Y6 (2019) and Huawei Y6 Pro (2019)."
+ },
+ {
+  "models": [
+   "LG K42",
+   "LG K52",
+   "LG K62"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Cellularline (cellularline.com): Cellularline Glass LG K62/LG K52/LG K42",
+    "url": "https://www.cellularline.com/en/Protection-and-Style/Smartphone-display-protection/Impact-Glass---LG-K62-K52-K42/p/TEMPGLASSLGK62"
+   }
+  ],
+  "note": "Cellularline sells one tempered glass for the LG K42, LG K52 and LG K62."
+ },
+ {
+  "models": [
+   "LG K42",
+   "LG K62",
+   "LG Q52"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Supershieldz (supershieldz.com): [2-Pack] Supershieldz for LG K42/ K62/ Q52 Tempered Glass Screen Protector, Anti-Scratch, Anti-Fingerprint, Bu",
+    "url": "https://www.supershieldz.com/tg-2p-l-k42-k62-q52"
+   },
+   {
+    "name": "Supershieldz (supershieldz.com): [3-Pack] Supershieldz for LG K42/ K62/ Q52 Tempered Glass Screen Protector, Anti-Scratch, Anti-Fingerprint, Bu",
+    "url": "https://www.supershieldz.com/tg-3p-l-k42-k62-q52"
+   }
+  ],
+  "note": "Supershieldz sells one tempered glass for the LG K42, LG K62 and LG Q52."
+ },
+ {
+  "models": [
+   "LG K52",
+   "LG K62"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Wozinsky (mobilego.hu): MG tempered glass for Lg K62/K52",
+    "url": "https://www.mobilego.hu/mg-full-glue-super-tough-uvegfolia-lg-k62---k52---k42--fekete-dWOZ28114.htm"
+   }
+  ],
+  "note": "Wozinsky sells one tempered glass for the LG K52 and LG K62."
+ },
+ {
+  "models": [
+   "LG V60 ThinQ 5G",
+   "LG V60 ThinQ 5G UW"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Supershieldz (supershieldz.com): [3-Pack] Supershieldz for LG V60 ThinQ / LG V60 ThinQ 5G / LG V60 ThinQ 5G UW Tempered Glass Screen Protector,",
+    "url": "https://www.supershieldz.com/tg-3p-l-v60-thinq"
+   },
+   {
+    "name": "Supershieldz (supershieldz.com): Supershieldz Glass LG V60 ThinQ/ LG V60 ThinQ 5G / LG V60 ThinQ 5G UW",
+    "url": "https://www.supershieldz.com/tg-2p-l-v60-thinq"
+   }
+  ],
+  "note": "Supershieldz sells one tempered glass for the LG V60 ThinQ 5G and LG V60 ThinQ 5G UW."
+ },
+ {
+  "models": [
+   "Lenovo Idea Tab Pro",
+   "Lenovo Tab P12"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobilego.hu): Tech-Protect tempered glass for Lenovo Tab P12/Idea Tab Pro/Yoga Tab+ 12 7",
+    "url": "https://www.mobilego.hu/tech-protect-glass-fit-2x-ochranne-sklo-na-lenovo-tab-p12---idea-tab-pro---yoga-tab-plus-12-7---dTEC335589.htm"
+   }
+  ],
+  "note": "Tech-Protect sells one tempered glass for the Lenovo Idea Tab Pro and Lenovo Tab P12.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Lenovo Idea Tab Pro",
+   "Lenovo Tab P12",
+   "Lenovo Yoga Tab Plus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobigo.lt): Skaidrus apsauginis stiklas Lenovo Tab P12 / Idea Tab Pro / Yoga Tab Plus 12.7 TB-370 / TB-373 / TB-520 „TECH-",
+    "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-stiklas-lenovo-tab-p12-idea-tab-pro-yoga-tab-plus-12-7-tb-370-tb-373-tb-520-tech-protect-glass-fit-2-pack/"
+   },
+   {
+    "name": "Tech-Protect (tech-protect.eu): TechProtect Glass Lenovo Tab P12/Lenovo Idea Tab Pro/Lenovo Yoga Tab Plus",
+    "url": "https://tech-protect.eu/pl/products/szklo-hartowane-tech-protect-glass-fit-2-pack-lenovo-tab-p12-idea-tab-pro-yoga-tab-plus-12-7-tb-370-tb-373-tb-520-clear-182563.html"
+   }
+  ],
+  "note": "Tech-Protect sells one tempered glass for the Lenovo Idea Tab Pro, Lenovo Tab P12 and Lenovo Yoga Tab Plus.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Lenovo Idea Tab Pro",
+   "Lenovo Yoga Tab Plus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Dux Ducis (mobile-universe.ch): Dux Ducis tempered glass for Lenovo Idea Tab Pro 12.7 (2025)/Yoga Tab Plus 12.7 (2025)",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/lenovo/lenovo-yoga-tab-plus-127-huellen-zubehoer/lenovo-yoga-tab-plus-127-huellen-displayschutz/lenovo-yoga-tab-plus-127-displayschutz/dux-ducis-lenovo-idea-tab-pro-12-7-2025-yoga-tab-plus-12-7-2025-schutzglas-2-stueck-aus-gehaertetem-glas_226438_132055"
+   },
+   {
+    "name": "Tech-Protect (mobile24.fr): Tech-Protect tempered glass for Lenovo Idea Tab Pro/Tab P12/Yoga Tab Plus",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-lenovo-idea-tab-pro-tech-protect-glass-fit-plus-365657p.html"
+   }
+  ],
+  "note": "Dux Ducis and Tech-Protect each sell one tempered glass for the Lenovo Idea Tab Pro and Lenovo Yoga Tab Plus.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Lenovo Tab M8 (3rd Gen)",
+   "Lenovo Tab M8 (HD)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Supershieldz (supershieldz.com): [1-Pack] Supershieldz for Lenovo Tab M8 (3rd Gen) / Smart Tab M8 / Tab M8 HD LTE/ Tab M8 HD (8 inch) Tempered",
+    "url": "https://www.supershieldz.com/tg-lnv-smart-tab-m8-1p"
+   },
+   {
+    "name": "Supershieldz (supershieldz.com): [2-Pack] Supershieldz for Lenovo Tab M8 (3rd Gen) / Smart Tab M8 / Tab M8 HD LTE/ Tab M8 HD (8 inch) Tempered",
+    "url": "https://www.supershieldz.com/tg-lnv-smart-tab-m8-2p"
+   }
+  ],
+  "note": "Supershieldz sells one tempered glass for the Lenovo Tab M8 (3rd Gen) and Lenovo Tab M8 (HD)."
+ },
+ {
+  "models": [
+   "Lenovo Tab P11",
+   "Lenovo Tab P11 Plus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Accezz (handyhuellen.de): Accezz Premium Bildschirmschutz aus Glas für das Lenovo Tab P11 / P11 Plus",
+    "url": "https://www.handyhuellen.de/premium-bildschirmschutz-aus-glas-lenovo-tab-p11.html"
+   },
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Glass.CR tempered glass for Lenovo Tab P11 TB-J606F/Tab P11 Plus TB-J616F",
+    "url": "https://armorstandart.ua/glass-cr-9898"
+   },
+   {
+    "name": "Supershieldz (supershieldz.com): [2-Pack] Supershieldz for Lenovo Tab P11 / P11 Plus (11 inch) Tempered Glass Screen Protector, Anti-Scratch, A",
+    "url": "https://www.supershieldz.com/tg-lnv-tab-p11-11-inch-2p-l"
+   },
+   {
+    "name": "Supershieldz (supershieldz.com): [1-Pack] Supershieldz for Lenovo Tab P11 / P11 Plus (11 inch) Tempered Glass Screen Protector, Anti-Scratch, A",
+    "url": "https://www.supershieldz.com/tg-lnv-tab-p11-11-inch-1p-l"
+   }
+  ],
+  "note": "Accezz, ArmorStandart and Supershieldz each sell one tempered glass for the Lenovo Tab P11 and Lenovo Tab P11 Plus."
+ },
+ {
+  "models": [
+   "Moto E5",
+   "Moto G6 Play"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): MTP tempered glass for Motorola Moto E5, Moto G6 Play",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-motorola-moto-e5-g6-play-verre-trempe-229980p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Moto E5 and Moto G6 Play."
+ },
+ {
+  "models": [
+   "Moto G Stylus 5G (2025)",
+   "Motorola Edge 60 Stylus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Motorola Edge 60 Stylus / Motorola Moto G Stylus 5G (2025)",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-motorola-edge-60-stylus-motorola-moto-g-stylus-5g-2025"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Moto G Stylus 5G (2025) and Motorola Edge 60 Stylus.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto G9 (India)",
+   "Moto G9 Play"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilego.hu (mobilego.hu): MG tempered glass for Motorola Moto G9/G9 Play",
+    "url": "https://www.mobilego.hu/mg-hard-ceramic-uvegfolia-motorola-moto-g9---g9-play--fekete-dTOP401445.htm"
+   }
+  ],
+  "note": "mobilego.hu sells one tempered glass for the Moto G9 (India) and Moto G9 Play."
+ },
+ {
+  "models": [
+   "OnePlus 10R",
+   "OnePlus Ace"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK Pro+ tempered glass screen protector for OnePlus 10R / Ace",
+    "url": "https://lux-case.co.uk/products/imak-pro-tempered-glass-screen-protector-for-oneplus-10r-ace-lcs22-36-161"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for OnePlus 10R / Ace",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-oneplus-10r-ace-lcs22-36-162"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for OnePlus 10R / Ace",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-oneplus-10r-ace-lcs22-36-163"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the OnePlus 10R and OnePlus Ace."
+ },
+ {
+  "models": [
+   "OnePlus 11R",
+   "OnePlus Ace 2"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Rurihai (lux-case.co.uk): RURIHAI H9 tempered glass screen protector for OnePlus 11R / Ace 2",
+    "url": "https://lux-case.co.uk/products/rurihai-h9-tempered-glass-screen-protector-for-oneplus-11r-ace-2-lcs22-45-265"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for OnePlus 11R / Ace 2",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-oneplus-11r-ace-2-lcs22-45-237"
+   }
+  ],
+  "note": "Rurihai sells one tempered glass for the OnePlus 11R and OnePlus Ace 2."
+ },
+ {
+  "models": [
+   "OnePlus Nord N30",
+   "Realme Narzo N55"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Realme Narzo N55 / OnePlus Nord N30",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-realme-narzo-n55-oneplus-nord-n30-lcs76-109-001"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the OnePlus Nord N30 and Realme Narzo N55.",
+  "weak": true
+ },
+ {
+  "models": [
+   "OnePlus Nord N30 SE",
+   "Oppo A58 4G",
+   "Oppo A79",
+   "Oppo A98"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Techsuit (telefontok.hu): ESD Glass előlapvédő fólia - Oppo A98 5G / A79 5G / A58 4G / OnePlus Nord N30 SE - Fekete üvegfólia",
+    "url": "https://www.telefontok.hu/ESD-Glass-elolapvedo-folia-Oppo-A98-5G-A79-5G-A58"
+   }
+  ],
+  "note": "Techsuit sells one tempered glass for the OnePlus Nord N30 SE, Oppo A58 4G, Oppo A79 and Oppo A98."
+ },
+ {
+  "models": [
+   "OnePlus Watch 4",
+   "Oppo Watch X3"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for OnePlus Watch 4 / Oppo Watch X3 Smartwatch, Pack of 2",
+    "url": "https://www.popio.in/products/tempered-glass-for-oneplus-watch-4-oppo-watch-x3-smartwatch-pack-of-2"
+   }
+  ],
+  "note": "POPIO sells one tempered glass for the OnePlus Watch 4 and Oppo Watch X3."
+ },
+ {
+  "models": [
+   "Oppo A31",
+   "Oppo A8"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Lux-Case (lux-case.co.uk): 0.3mm Tempered Glass Screen Protector for Oppo A31 / A8",
+    "url": "https://lux-case.co.uk/products/0-3mm-tempered-glass-screen-protector-for-oppo-a31-a8"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Oppo A31 and Oppo A8.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A57 4G",
+   "Oppo A57e",
+   "Oppo A57s",
+   "Oppo A77 4G",
+   "Oppo A77s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Icon tempered glass for Samsung Galaxy A03s/Xiaomi Redmi 10A/Oppo A57s 4G/Oppo A77s 4G/Oppo A57",
+    "url": "https://armorstandart.ua/icon-glass-2000"
+   }
+  ],
+  "note": "ArmorStandart sells one tempered glass for the Oppo A57 4G, Oppo A57e, Oppo A57s, Oppo A77 4G and Oppo A77s."
+ },
+ {
+  "models": [
+   "Oppo A57 4G",
+   "Oppo A57e",
+   "Oppo A57s",
+   "Oppo A77s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK Pro+ tempered glass screen protector for Oppo A57s / A57e / A57 4G / A77s",
+    "url": "https://lux-case.co.uk/products/imak-pro-tempered-glass-screen-protector-for-oppo-a57s-a57e-a57-4g-a77s-lcs28-133-123"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Oppo A57s / A57e / A57 4G / A77s",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-oppo-a57s-a57e-a57-4g-a77s-lcs28-133-126"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Oppo A57 4G, Oppo A57e, Oppo A57s and Oppo A77s."
+ },
+ {
+  "models": [
+   "Oppo A58 (China)",
+   "Oppo A78"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobilize (belsimpel.nl): Mobilize tempered glass for Oppo A58 5G/A78 5G",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-oppo-a58-5g-a78-5g"
+   },
+   {
+    "name": "SBS (sbsmobile.com): Glass screen protector Full Cover per Oppo A58 5G/A78 5G",
+    "url": "https://www.sbsmobile.com/products/glass-screen-protector-full-cover-per-oppo-a58-5g-a78-5g"
+   }
+  ],
+  "note": "Mobilize and SBS each sell one tempered glass for the Oppo A58 (China) and Oppo A78."
+ },
+ {
+  "models": [
+   "Oppo A6",
+   "Oppo A6s",
+   "Oppo A6t",
+   "Oppo A6x"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Gelius (gelius.ua): Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Oppo A6/A6s/A6t/A6x/Infinix Smart 20/Tecno Spark 50/R",
+    "url": "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-oppo-a6-a6s-a6t-a6x-infinix-smart-20-tecno-spark-50-realme-c85-black/"
+   }
+  ],
+  "note": "Gelius sells one tempered glass for the Oppo A6, Oppo A6s, Oppo A6t and Oppo A6x."
+ },
+ {
+  "models": [
+   "Oppo A6 Pro",
+   "Oppo A6s Pro",
+   "Oppo F31",
+   "Oppo F31 Pro",
+   "Oppo F33"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Gelius (gelius.ua): Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Oppo A6 Pro/A6s Pro/F31/F31 Pro 5G/F33 5G/F33 Pro 5G/",
+    "url": "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-oppo-a6-pro-a6s-pro-f31-f31-pro-5g-f33-5g-f33-pro-5g-poco-x8-pro-5g-black/"
+   },
+   {
+    "name": "Gelius (gelius.ua): Protective glass Gelius Pro 3D for Poco X8 Pro 5G/Oppo A6 Pro/A6s Pro/F31/F31 Pro 5G/F33 5G/F33 Pro 5G Black",
+    "url": "https://gelius.ua/en/p/protective-glass-gelius-gelius-pro-3d-for-poco-x8-pro-5g-oppo-a6-pro-a6s-pro-f31-f31-pro-5g-f33-5g-f33-pro-5g-black/"
+   }
+  ],
+  "note": "Gelius sells one tempered glass for the Oppo A6 Pro, Oppo A6s Pro, Oppo F31, Oppo F31 Pro and Oppo F33."
+ },
+ {
+  "models": [
+   "Oppo A74",
+   "Oppo F19"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Oppo A74 / F19",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-oppo-a74-f19-lcs28-82-090"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Oppo A74 and Oppo F19."
+ },
+ {
+  "models": [
+   "Oppo A94 5G",
+   "Oppo A95 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk (mobilonline.sk): Glass Pro tempered glass for Oppo A94 5G/A95 5G Reno 5 Z 5G/F19 Pro+ 5G",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-glass-pro-9h-oppo-a94-5g-a95-5g-reno-5-z-5g-f19-pro-plus-5g"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Oppo A94 5G and Oppo A95 5G.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo F21 Pro",
+   "Oppo Reno7"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Oppo F21 Pro / Reno7 5G / Reno7",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-oppo-f21-pro-reno7-5g-reno7-lcs28-118-101"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Oppo F21 Pro and Oppo Reno7."
+ },
+ {
+  "models": [
+   "Poco F3 GT",
+   "Redmi K40 Gaming"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Supershieldz (supershieldz.com): [3-Pack] Supershieldz for Xiaomi Poco F3 GT / Redmi K40 Gaming Edition Tempered Glass Screen Protector, Anti-S",
+    "url": "https://www.supershieldz.com/tg-3p-xm-poco-f3-gt-redmi-k40-gaming-edition"
+   },
+   {
+    "name": "Supershieldz (supershieldz.com): Supershieldz Glass Xiaomi Poco F3 GT / Redmi K40 Gaming Edition",
+    "url": "https://www.supershieldz.com/tg-2p-xm-poco-f3-gt-redmi-k40-gaming-edition"
+   }
+  ],
+  "note": "Supershieldz sells one tempered glass for the Poco F3 GT and Redmi K40 Gaming."
+ },
+ {
+  "models": [
+   "Poco F4",
+   "Redmi K40S"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Amorus (lux-case.co.uk): 2 pcs AMORUS extra strong glass screen protector for Xiaomi Poco F4 / Redmi K40S",
+    "url": "https://lux-case.co.uk/products/2-pcs-amorus-extra-strong-glass-screen-protector-for-xiaomi-poco-f4-redmi-k40s-lcs24-207-333"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Xiaomi Poco F4 / Redmi K40S",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-xiaomi-poco-f4-redmi-k40s-lcs24-207-335"
+   }
+  ],
+  "note": "Amorus sells one tempered glass for the Poco F4 and Redmi K40S."
+ },
+ {
+  "models": [
+   "Poco F5",
+   "Redmi Note 12 Turbo"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Rurihai (lux-case.co.uk): RURIHAI H9 tempered glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/rurihai-h9-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-543"
+   },
+   {
+    "name": "Rurihai (lux-case.co.uk): RURIHAI H9 tempered glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/rurihai-h9-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-546"
+   },
+   {
+    "name": "Amorus (lux-case.co.uk): AMORUS extra strong glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/amorus-extra-strong-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-529"
+   },
+   {
+    "name": "Hat Prince (lux-case.co.uk): HAT PRINCE 0.26mm glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/hat-prince-0-26mm-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-534"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): MOCOLO HD tempered glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/mocolo-hd-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-495"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK Pro+ tempered glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/imak-pro-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-496"
+   },
+   {
+    "name": "Amorus (lux-case.co.uk): 2 pcs AMORUS extra strong glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/2-pcs-amorus-extra-strong-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-528"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-532"
+   },
+   {
+    "name": "Hat Prince (lux-case.co.uk): 2pcs HAT PRINCE 0.26mm glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/2pcs-hat-prince-0-26mm-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-533"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): 0.3mm Tempered Glass Screen Protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/0-3mm-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-493"
+   },
+   {
+    "name": "POPIO (popio.in): Popio Glass Redmi Note 12 Pro/Note 12 Pro Plus/Redmi Note 12 Discovery/Poco X5 Pro 5G/Redmi Note 12 Turbo/Poco",
+    "url": "https://www.popio.in/products/tempered-glass-for-redmi-note-12-pro-note-12-pro-plus-redmi-note-12-discovery-poco-x5-pro-5g-xiaomi-redmi-note-12-turbo-poco-f5-black-edge-to-edge-pack-of-1"
+   }
+  ],
+  "note": "Amorus, Hat Prince, Imak, POPIO and Rurihai each sell one tempered glass for the Poco F5 and Redmi Note 12 Turbo."
+ },
+ {
+  "models": [
+   "Poco F5 Pro",
+   "Redmi K60",
+   "Redmi K60 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Rurihai (lux-case.co.uk): RURIHAI H9 tempered glass screen protector for Xiaomi Poco F5 Pro / Redmi K60 / K60 Pro",
+    "url": "https://lux-case.co.uk/products/rurihai-h9-tempered-glass-screen-protector-for-xiaomi-poco-f5-pro-redmi-k60-k60-pro-lcs24-245-547"
+   },
+   {
+    "name": "Amorus (lux-case.co.uk): AMORUS extra strong glass screen protector for Xiaomi Poco F5 Pro / Redmi K60 5G / K60 Pro",
+    "url": "https://lux-case.co.uk/products/amorus-extra-strong-glass-screen-protector-for-xiaomi-poco-f5-pro-redmi-k60-5g-k60-pro-lcs24-245-531"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Xiaomi Redmi K60E / K60 / K60 Pro / Poco F5 Pro",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-xiaomi-redmi-k60e-k60-k60-pro-poco-f5-pro-lcs24-244-427"
+   },
+   {
+    "name": "Amorus (lux-case.co.uk): 2 pcs AMORUS extra strong glass screen protector for Xiaomi Poco F5 Pro / Redmi K60 5G / K60 Pro",
+    "url": "https://lux-case.co.uk/products/2-pcs-amorus-extra-strong-glass-screen-protector-for-xiaomi-poco-f5-pro-redmi-k60-5g-k60-pro-lcs24-245-530"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Durable impact-resistant protective Xiaomi Poco F5 Pro / Xiaomi Redmi K60 / Xiaomi Redmi K60 Pro glass",
+    "url": "https://lux-case.co.uk/products/durable-impact-resistant-protective-xiaomi-poco-f5-pro-xiaomi-redmi-k60-xiaomi-redmi-k60-pro-glass"
+   }
+  ],
+  "note": "Amorus, Imak and Rurihai each sell one tempered glass for the Poco F5 Pro, Redmi K60 and Redmi K60 Pro."
+ },
+ {
+  "models": [
+   "Poco M3",
+   "Redmi 9 Power",
+   "Redmi Note 9 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Spigen (spigen.in): Spigen Glass Redmi 9 Power/Redmi 9/Redmi 9 Prime/Poco M3/Redmi Note 9 4G",
+    "url": "https://spigen.in/products/tempered-glass-for-redmi-9-power-redmi-9-redmi-9-prime-poco-m3-redmi-note-9-4g-2-pack"
+   }
+  ],
+  "note": "Spigen sells one tempered glass for the Poco M3, Redmi 9 Power and Redmi Note 9 4G."
+ },
+ {
+  "models": [
+   "Poco M4 5G",
+   "Redmi 10 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Themobilestore (themobilestore.se): Xiaomi Poco M4 5G/Redmi 10 5G Härdat Glas Skärmskydd",
+    "url": "https://www.themobilestore.se/xiaomi-poco-m4-skarmskydd-av-hardat-glas"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Poco M4 5G and Redmi 10 5G.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Poco M4 5G",
+   "Redmi Note 11E"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Xiaomi Redmi Note 11E / Poco M4 5G",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-xiaomi-redmi-note-11e-poco-m4-5g-lcs24-189-292"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK Pro+ tempered glass screen protector for Xiaomi Redmi Note 11E / Poco M4 5G",
+    "url": "https://lux-case.co.uk/products/imak-pro-tempered-glass-screen-protector-for-xiaomi-redmi-note-11e-poco-m4-5g-lcs24-189-294"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Poco M4 5G and Redmi Note 11E."
+ },
+ {
+  "models": [
+   "Poco M5",
+   "Redmi 11 Prime"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Icon tempered glass for Samsung Galaxy A12/Xiaomi Poco M5/Xiaomi Redmi 11 Prime 4G",
+    "url": "https://armorstandart.ua/icon-glass-1099"
+   }
+  ],
+  "note": "ArmorStandart sells one tempered glass for the Poco M5 and Redmi 11 Prime."
+ },
+ {
+  "models": [
+   "Poco M6 Plus",
+   "Poco M6 Pro",
+   "Redmi 12",
+   "Redmi 12 5G",
+   "Redmi 13",
+   "Redmi 13 5G",
+   "Redmi Note 12R"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for Xiaomi Redmi 12 5G / 12 4G / Redmi 13 4G / 13 5G / Poco M6 Pro / M6 Plus / Redmi Note",
+    "url": "https://www.popio.in/products/tempered-glass-for-xiaomi-redmi-12-5g-12-4g-redmi-13-4g-13-5g-poco-m6-pro-m6-plus-redmi-note-12r-transparent-pack-of-2-not-edge-to-edge"
+   },
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for Xiaomi Redmi 12 5G / 12 4G / Redmi 13 4G / 13 5G / Poco M6 Pro / M6 Plus / Redmi Note",
+    "url": "https://www.popio.in/products/tempered-glass-for-xiaomi-redmi-12-5g-12-4g-redmi-13-4g-13-5g-poco-m6-pro-m6-plus-redmi-note-12r-pack-of-1"
+   }
+  ],
+  "note": "POPIO sells one tempered glass for the Poco M6 Plus, Poco M6 Pro, Redmi 12, Redmi 12 5G, Redmi 13, Redmi 13 5G and Redmi Note 12R."
+ },
+ {
+  "models": [
+   "Poco M6 Pro",
+   "Redmi 12 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Xiaomi Redmi 12 5G / Poco M6 Pro",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-xiaomi-redmi-12-5g-poco-m6-pro-lcs24-283-604"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Poco M6 Pro and Redmi 12 5G.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Poco X4 GT",
+   "Redmi Note 11T Pro",
+   "Redmi Note 11T Pro+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Rurihai (lux-case.co.uk): RURIHAI H9 tempered glass screen protector for Xiaomi Poco X4 GT / Redmi Note 11T Pro / 11T Pro Plus",
+    "url": "https://lux-case.co.uk/products/rurihai-h9-tempered-glass-screen-protector-for-xiaomi-poco-x4-gt-redmi-note-11t-pro-11t-pro-plus-lcs24-203-380"
+   }
+  ],
+  "note": "Rurihai sells one tempered glass for the Poco X4 GT, Redmi Note 11T Pro and Redmi Note 11T Pro+."
+ },
+ {
+  "models": [
+   "Poco X5 Pro",
+   "Redmi Note 12 Pro",
+   "Redmi Note 12 Pro Speed"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Rurihai (lux-case.co.uk): RURIHAI H9 tempered glass screen protector for Xiaomi Poco X5 Pro / Redmi Note 12 Pro / 12 Pro Speed",
+    "url": "https://lux-case.co.uk/products/rurihai-h9-tempered-glass-screen-protector-for-xiaomi-poco-x5-pro-redmi-note-12-pro-12-pro-speed-lcs24-248-540"
+   },
+   {
+    "name": "Rurihai (lux-case.co.uk): RURIHAI H9 tempered glass screen protector for Xiaomi Poco X5 Pro / Redmi Note 12 Pro / 12 Pro Speed",
+    "url": "https://lux-case.co.uk/products/rurihai-h9-tempered-glass-screen-protector-for-xiaomi-poco-x5-pro-redmi-note-12-pro-12-pro-speed-lcs24-248-445"
+   },
+   {
+    "name": "Hat Prince (lux-case.co.uk): HAT PRINCE 0.26mm glass screen protector for Xiaomi Poco X5 Pro / Redmi Note 12 Pro / 12 Pro Speed",
+    "url": "https://lux-case.co.uk/products/hat-prince-0-26mm-glass-screen-protector-for-xiaomi-poco-x5-pro-redmi-note-12-pro-12-pro-speed-lcs24-248-449"
+   },
+   {
+    "name": "Hat Prince (lux-case.co.uk): 2pcs HAT PRINCE 0.26mm glass screen protector for Xiaomi Poco X5 Pro / Redmi Note 12 Pro / 12 Pro Speed",
+    "url": "https://lux-case.co.uk/products/2pcs-hat-prince-0-26mm-glass-screen-protector-for-xiaomi-poco-x5-pro-redmi-note-12-pro-12-pro-speed-lcs24-248-450"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Xiaomi Poco X5 Pro / Redmi Note 12 Pro / 12 Pro Speed",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-xiaomi-poco-x5-pro-redmi-note-12-pro-12-pro-speed-lcs24-248-454"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Xiaomi Poco X5 Pro / Redmi Note 12 Pro / 12 Pro Speed",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-xiaomi-poco-x5-pro-redmi-note-12-pro-12-pro-speed-lcs24-248-455"
+   }
+  ],
+  "note": "Hat Prince and Rurihai each sell one tempered glass for the Poco X5 Pro, Redmi Note 12 Pro and Redmi Note 12 Pro Speed."
+ },
+ {
+  "models": [
+   "Poco X5 Pro",
+   "Redmi Note 12 Pro Speed"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Xiaomi Poco X5 Pro / Redmi Note 12 Pro Speed",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-xiaomi-poco-x5-pro-redmi-note-12-pro-speed-lcs24-248-429"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Xiaomi Poco X5 Pro / Redmi Note 12 Pro Speed",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-xiaomi-poco-x5-pro-redmi-note-12-pro-speed-lcs24-248-432"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Poco X5 Pro and Redmi Note 12 Pro Speed."
+ },
+ {
+  "models": [
+   "Realme 2",
+   "Realme C1",
+   "Realme C1 (2019)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "POPIO (popio.in): Popio Glass Realme 2/A3S/A5/REALME C1/C1 2019",
+    "url": "https://www.popio.in/products/tempered-glass-for-realme-2-a3s-a5-realme-c1-c1-2019-black-edge-to-edge-pack-of-1"
+   }
+  ],
+  "note": "POPIO sells one tempered glass for the Realme 2, Realme C1 and Realme C1 (2019)."
+ },
+ {
+  "models": [
+   "Realme 9 Pro",
+   "Realme V25"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK Pro+ tempered glass screen protector for OnePlus Nord CE 2 Lite 5G / Realme V25 / 9 Pro",
+    "url": "https://lux-case.co.uk/products/imak-pro-tempered-glass-screen-protector-for-oneplus-nord-ce-2-lite-5g-realme-v25-9-pro-lcs22-35-156"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Realme 9 Pro and Realme V25."
+ },
+ {
+  "models": [
+   "Realme C20",
+   "Realme C21"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "POPIO (popio.in): Popio Glass Realme C11/C15/C20/C21/C21Y/C25/C3/C35/C3i",
+    "url": "https://www.popio.in/products/tempered-glass-for-realme-c11-c15-c20-c21-c21y-c25-c3-c35-c3i-black-edge-to-edge-pack-of-1"
+   }
+  ],
+  "note": "POPIO sells one tempered glass for the Realme C20 and Realme C21."
+ },
+ {
+  "models": [
+   "Realme C21Y",
+   "Realme C25"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "POPIO (popio.in): Popio Glass Realme C11/C15/C20/C21/C21Y/C25/C3/C35/C3i",
+    "url": "https://www.popio.in/products/tempered-glass-for-realme-c11-c15-c20-c21-c21y-c25-c3-c35-c3i-black-edge-to-edge-pack-of-1"
+   }
+  ],
+  "note": "POPIO sells one tempered glass for the Realme C21Y and Realme C25."
+ },
+ {
+  "models": [
+   "Realme C3",
+   "Realme C3i"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "POPIO (popio.in): Popio Glass Realme C11/C15/C20/C21/C21Y/C25/C3/C35/C3i",
+    "url": "https://www.popio.in/products/tempered-glass-for-realme-c11-c15-c20-c21-c21y-c25-c3-c35-c3i-black-edge-to-edge-pack-of-1"
+   }
+  ],
+  "note": "POPIO sells one tempered glass for the Realme C3 and Realme C3i."
+ },
+ {
+  "models": [
+   "Realme Note 70",
+   "Realme Note 70T"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "SBS (sbsmobile.com): Glass screen protector Full Cover per Realme Note 70/70T",
+    "url": "https://www.sbsmobile.com/products/glass-screen-protector-full-cover-per-realme-note-70-70t"
+   }
+  ],
+  "note": "SBS sells one tempered glass for the Realme Note 70 and Realme Note 70T."
+ },
+ {
+  "models": [
+   "Redmi 3 Pro",
+   "Redmi 3s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Alogy (alogy.pl): Szkło hartowane na cały ekran 9H do Xiaomi Redmi 3S/ 3 Pro Czarne",
+    "url": "https://alogy.pl/pl/products/szklo-hartowane-na-caly-ekran-9h-do-xiaomi-redmi-3s-3-pro-czarne-23550.html"
+   },
+   {
+    "name": "Alogy (alogy.pl): Szkło hartowane na cały ekran Xiaomi Redmi 3S/ 3 Pro białe",
+    "url": "https://alogy.pl/pl/products/szklo-hartowane-na-caly-ekran-xiaomi-redmi-3s-3-pro-biale-23551.html"
+   }
+  ],
+  "note": "Alogy sells one tempered glass for the Redmi 3 Pro and Redmi 3s."
+ },
+ {
+  "models": [
+   "Redmi 7",
+   "Redmi Y3"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for Xiaomi Redmi 7 / Redmi Note 7 / Redmi Note 7 Pro / Redmi Y3 (Transparent) Pack of 2",
+    "url": "https://www.popio.in/products/tempered-glass-for-xiaomi-redmi-7-redmi-note-7-redmi-note-7-pro-redmi-y3-transparent-pack-of-2"
+   }
+  ],
+  "note": "POPIO sells one tempered glass for the Redmi 7 and Redmi Y3."
+ },
+ {
+  "models": [
+   "Redmi Note 11 Pro+ 5G",
+   "Redmi Note 11E Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Xiaomi Redmi Note 11E Pro / 11 Pro Plus 5G",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-xiaomi-redmi-note-11e-pro-11-pro-plus-5g-lcs24-186-279"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Redmi Note 11 Pro+ 5G and Redmi Note 11E Pro."
+ },
+ {
+  "models": [
+   "TCL 20L",
+   "TCL 20L+",
+   "TCL 20S"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for TCL 20S / 20L / 20L Plus",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-tcl-20s-20l-20l-plus-lcs104-22-001"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the TCL 20L, TCL 20L+ and TCL 20S."
+ },
+ {
+  "models": [
+   "TCL 406",
+   "TCL 408"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "thikishop.gr (thikishop.gr): OEM tempered glass for TCL 405/406/408",
+    "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-tcl-405-full-glue-mayro-32446/"
+   },
+   {
+    "name": "thikishop.gr (thikishop.gr): Αντιχαρακτικό γυαλί Tempered Glass 9H – 0.26mm για TCL 405 / 406 / 408",
+    "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-tcl-405-32447/"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the TCL 406 and TCL 408.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Tecno Spark 20C",
+   "Tecno Spark Go 2024"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Gelius (gelius.ua): Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Tecno Spark 20/Spark 20C/Spark Go 2024/Infinix Hot 40",
+    "url": "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-tecno-spark-20-spark-20c-spark-go-2024-infinix-hot-40i-black/"
+   },
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for Tecno Spark Go 2024/Spark 20C/Spark 20",
+    "url": "https://armorstandart.ua/pro-glass-10306"
+   }
+  ],
+  "note": "ArmorStandart and Gelius each sell one tempered glass for the Tecno Spark 20C and Tecno Spark Go 2024."
+ },
+ {
+  "models": [
+   "Ulefone Armor X9",
+   "Ulefone Armor X9 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Ulefone Armor X9 / X9 Pro",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-ulefone-armor-x9-x9-pro-lcs120-08-001"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Ulefone Armor X9 and Ulefone Armor X9 Pro."
+ },
+ {
+  "models": [
+   "Wiko Power U10",
+   "Wiko Power U20",
+   "Wiko Power U30"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (mobile-universe.ch): Imak tempered glass for Wiko Power U10/U20/U30",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/wiko/wiko-power-u30-huellen-zubehoer/wiko-power-u30-schutzfolien-displayschutz/wiko-power-u30-panzerglas/imak-wiko-power-u10-u20-u30-schutzglas-displayschutz-aus-gehaertetem-glas-transparent_208462_114074"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Wiko Power U30 / U20 / U10",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-wiko-power-u30-u20-u10-lcs118-05-001"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Wiko Power U10, Wiko Power U20 and Wiko Power U30."
+ },
+ {
+  "models": [
+   "Xiaomi 12 Pro",
+   "Xiaomi 12S Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Themobilestore (themobilestore.se): Xiaomi 12 Pro 5G/12S Pro 5G Härdat Glas Skärmskydd 5D - Svart",
+    "url": "https://www.themobilestore.se/xiaomi-12-pro-5g-12s-pro-5g-hardat-glas-skarmskydd-5d-svart"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Xiaomi 12S Pro / 12 Pro /12 Ultra",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-xiaomi-12s-pro-12-pro-12-ultra"
+   }
+  ],
+  "note": "Two shops each sell one tempered glass for the Xiaomi 12 Pro and Xiaomi 12S Pro."
+ },
+ {
+  "models": [
+   "Xiaomi 12 Pro",
+   "Xiaomi 12S Pro",
+   "Xiaomi 13 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Displex (displex.com): Displex Glass Xiaomi 13 Pro, Xiaomi 12S Pro, Xiaomi 12 Pro",
+    "url": "https://www.displex.com/en/panzerglas/full-cover-schutzglaeser/xiaomi-13-pro/"
+   }
+  ],
+  "note": "Displex sells one tempered glass for the Xiaomi 12 Pro, Xiaomi 12S Pro and Xiaomi 13 Pro.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Xiaomi 13 Lite",
+   "Xiaomi Civi 2"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Dux Ducis (mobile24.fr): Dux Ducis tempered glass for Xiaomi 13 Lite, Civi 2 Medium Alumina",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-13-lite-civi-2-verre-trempe-dux-ducis-medium-alumina-309726p.html"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Durable impact-resistant protective Xiaomi 13 / Xiaomi 13 Lite / Xiaomi Civi 2 glass",
+    "url": "https://lux-case.co.uk/products/durable-impact-resistant-protective-xiaomi-13-xiaomi-13-lite-xiaomi-civi-2-glass"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Xiaomi 13 Lite and Xiaomi Civi 2."
+ },
+ {
+  "models": [
+   "Xiaomi Mi 8",
+   "Xiaomi Mi 8 Explorer",
+   "Xiaomi Mi 8 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Nillkin (giztop.com): Xiaomi Mi 8/8 Pro/8 Explorer Screen Protector - NILLKIN Glass Screen Protector",
+    "url": "https://www.giztop.com/nillkin-2-5d-h-pro-anti-explosion-glass-screen-protector-for-xiaomi-mi-8-8-pro-8-explorer.html"
+   }
+  ],
+  "note": "Nillkin sells one tempered glass for the Xiaomi Mi 8, Xiaomi Mi 8 Explorer and Xiaomi Mi 8 Pro."
+ },
+ {
+  "models": [
+   "ZTE Blade A35",
+   "ZTE Blade A55"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for ZTE Blade A55 4G/Blade A35 4G",
+    "url": "https://armorstandart.ua/pro-glass-7750"
+   }
+  ],
+  "note": "ArmorStandart sells one tempered glass for the ZTE Blade A35 and ZTE Blade A55."
+ },
+ {
+  "models": [
+   "nubia RedMagic 11 Pro (China)",
+   "nubia RedMagic 11 Pro+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Dux Ducis (mobile-universe.ch): Dux Ducis tempered glass for ZTE nubia RedMagic 11 Pro/11 Pro+",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/zte/zte-nubia-redmagic-11-pro-huellen-zubehoer/zte-nubia-redmagic-11-pro-huellen-displayschutz/zte-nubia-redmagic-11-pro-displayschutz/dux-ducis-zte-nubia-redmagic-11-pro-11-pro-schutzglas-displayschutz-hd-2-5d-u-series-schwarz_228350_133967"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the nubia RedMagic 11 Pro (China) and nubia RedMagic 11 Pro+."
+ },
+ {
+  "models": [
+   "vivo NEX A",
+   "vivo NEX S"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "giztop.com (giztop.com): WX Anti-Explosion Tempered Glass Screen Protector for Vivo Nex A / S",
+    "url": "https://www.giztop.com/wx-anti-explosion-tempered-glass-screen-protector-for-vivo-nex-a-s.html"
+   },
+   {
+    "name": "MOFi (giztop.com): MOFI 2.5D 9H Anti-Explosion Tempered Glass Screen Protector for Vivo Nex A / S",
+    "url": "https://www.giztop.com/mofi-2-5d-9h-anti-explosion-tempered-glass-full-screen-protector-for-vivo-nex-a-s.html"
+   }
+  ],
+  "note": "MOFi and giztop.com each sell one tempered glass for the vivo NEX A and vivo NEX S."
+ },
+ {
+  "models": [
+   "vivo S10",
+   "vivo S10 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Vivo S10 / S10 Pro",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-vivo-s10-s10-pro-lcs62-86-001"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the vivo S10 and vivo S10 Pro."
+ },
+ {
+  "models": [
+   "vivo X21",
+   "vivo X21 UD"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MOFi (giztop.com): MOFI 2.5D 9H Anti-Explosion Tempered Glass Screen Protector for Vivo X21 or X21 UD",
+    "url": "https://www.giztop.com/mofi-2-5d-9h-anti-explosion-tempered-glass-screen-protector-for-vivo-x21-or-x21-ud.html"
+   },
+   {
+    "name": "giztop.com (giztop.com): WX Anti-Explosion Tempered Glass Screen Protector for Vivo X21 or X21 UD",
+    "url": "https://www.giztop.com/wx-anti-explosion-tempered-glass-screen-protector-for-vivo-x21-or-x21-ud.html"
+   }
+  ],
+  "note": "MOFi and giztop.com each sell one tempered glass for the vivo X21 and vivo X21 UD."
+ },
+ {
+  "models": [
+   "vivo Y16",
+   "vivo Y22s",
+   "vivo Y35"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Bizon (homescreen.pl): Bizon Glass Clear 2 Vivo Y76 5G / Y35 / Y22s / Y16",
+    "url": "https://homescreen.pl/en/vivo-y70/93945-bizon-glass-clear-2-vivo-y76-5g-y35-y22s-y16-5904665376317.html"
+   },
+   {
+    "name": "Bizon (homescreen.pl): Bizon Glass Edge 2 Vivo Y76 5G / Y35 / Y22s / Y16 black | Home Screen",
+    "url": "https://homescreen.pl/en/vivo-y70/93947-bizon-glass-edge-2-vivo-y76-5g-y35-y22s-y16-black-5904665376331.html"
+   }
+  ],
+  "note": "Bizon sells one tempered glass for the vivo Y16, vivo Y22s and vivo Y35."
+ },
+ {
+  "models": [
+   "vivo Y22",
+   "vivo Y22s",
+   "vivo Y35"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Dux Ducis (tvrzenaskla.eu): Dux Ducis 9D Tvrzené sklo, Vivo Y35 / Vivo Y22 / Vivo Y22s, černé",
+    "url": "https://tvrzenaskla.eu/dux-ducis-9d-tvrzene-sklo-vivo-y35-vivo-y22-vivo-y22s-cerne"
+   },
+   {
+    "name": "Dux Ducis (hurtel.com): Dux Ducis 9D Tempered Glass Vivo Y35 / Vivo Y22 / Vivo Y22s 9H Tempered Glass with Black Frame",
+    "url": "https://hurtel.com/en/products/dux-ducis-9d-tempered-glass-vivo-y35-vivo-y22-vivo-y22s-9h-tempered-glass-with-black-frame-136067"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the vivo Y22, vivo Y22s and vivo Y35."
+ },
+ {
+  "models": [
+   "vivo iQOO Neo7 (China)",
+   "vivo iQOO Neo7 Racing",
+   "vivo iQOO Neo7 SE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Vivo iQOO Neo7 / Neo7 SE / Neo7 Racing",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-vivo-iqoo-neo7-neo7-se-neo7-racing-lcs62-126-001"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the vivo iQOO Neo7 (China), vivo iQOO Neo7 Racing and vivo iQOO Neo7 SE."
+ },
+ {
+  "models": [
+   "vivo iQOO Neo8",
+   "vivo iQOO Neo8 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Vivo iQOO Neo8 / Neo8 Pro",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-vivo-iqoo-neo8-neo8-pro-lcs62-123-001"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the vivo iQOO Neo8 and vivo iQOO Neo8 Pro."
+ },
+ {
+  "models": [
+   "Huawei Y6 (2019)",
+   "Huawei Y6 Pro (2019)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Themobilestore (themobilestore.se): Härdat Glas till Huawei Y6 2019 / Y6 PRO 2019",
+    "url": "https://www.themobilestore.se/hardat-glas-till-huawei-y6-2019-/-y6-pro-2019"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): 0.3mm Tempered Glass Screen Protector for Huawei Y6 2019 / Pro 2019 / Honor 8A",
+    "url": "https://lux-case.co.uk/products/0-3mm-tempered-glass-screen-protector-for-huawei-y6-2019-pro-2019-honor-8a"
+   }
+  ],
+  "note": "Two shops each sell one tempered glass for the Huawei Y6 (2019) and Y6 Pro (2019), which have the same body."
+ },
+ {
+  "models": [
+   "HTC U23",
+   "HTC U23 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): MTP tempered glass for HTC U23/U23 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-htc-u23-pro-verre-trempe-311638p.html"
+   },
+   {
+    "name": "MyTrendyPhone (mobile24.fr): MTP tempered glass for HTC U23/U23 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-full-cover-htc-u23-pro-312220p.html"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for HTC U23 / U23 Pro",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-htc-u23-u23-pro-lcs02-105-137"
+   }
+  ],
+  "note": "Two shops each sell one tempered glass for the HTC U23 and U23 Pro, which have the same body."
+ },
+ {
+  "models": [
+   "Motorola Edge 60 Stylus",
+   "Moto G Stylus 5G (2025)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Gelius (gelius.ua): Edge 60 Stylus, G Stylus 5G (2025)",
+    "url": "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-motorola-g86-g86-power-edge-70-edge-60-stylus-g-stylus-5g-2025-black/"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Motorola Edge 60 Stylus / Motorola Moto G Stylus 5G (2025)",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-motorola-edge-60-stylus-motorola-moto-g-stylus-5g-2025"
+   }
+  ],
+  "note": "Gelius and Lux-Case each sell one tempered glass for the Motorola Edge 60 Stylus and Moto G Stylus 5G (2025), which have the same body."
+ },
+ {
+  "models": [
+   "Xiaomi 12 Pro",
+   "Xiaomi 12S Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Themobilestore (themobilestore.se): Xiaomi 12 Pro 5G/12S Pro 5G Härdat Glas Skärmskydd 5D - Svart",
+    "url": "https://www.themobilestore.se/xiaomi-12-pro-5g-12s-pro-5g-hardat-glas-skarmskydd-5d-svart"
+   },
+   {
+    "name": "Displex (displex.com): Displex Glass Xiaomi 13 Pro, Xiaomi 12S Pro, Xiaomi 12 Pro",
+    "url": "https://www.displex.com/en/panzerglas/full-cover-schutzglaeser/xiaomi-13-pro/"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Xiaomi 12S Pro / 12 Pro /12 Ultra",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-xiaomi-12s-pro-12-pro-12-ultra"
+   }
+  ],
+  "note": "Displex and two shops each sell one tempered glass for the Xiaomi 12 Pro and 12S Pro, which have the same body."
+ },
+ {
+  "models": [
+   "Poco F5",
+   "Redmi Note 12 Turbo"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Rurihai (lux-case.co.uk): RURIHAI H9 tempered glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/rurihai-h9-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-543"
+   },
+   {
+    "name": "Rurihai (lux-case.co.uk): RURIHAI H9 tempered glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/rurihai-h9-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-546"
+   },
+   {
+    "name": "Amorus (lux-case.co.uk): AMORUS extra strong glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/amorus-extra-strong-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-529"
+   },
+   {
+    "name": "Hat Prince (lux-case.co.uk): HAT PRINCE 0.26mm glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/hat-prince-0-26mm-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-534"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): MOCOLO HD tempered glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/mocolo-hd-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-495"
+   },
+   {
+    "name": "Imak (lux-case.co.uk): IMAK Pro+ tempered glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/imak-pro-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-496"
+   },
+   {
+    "name": "Amorus (lux-case.co.uk): 2 pcs AMORUS extra strong glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/2-pcs-amorus-extra-strong-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-528"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-532"
+   },
+   {
+    "name": "Hat Prince (lux-case.co.uk): 2pcs HAT PRINCE 0.26mm glass screen protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/2pcs-hat-prince-0-26mm-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-533"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): 0.3mm Tempered Glass Screen Protector for Xiaomi Poco F5 / Redmi Note 12 Turbo",
+    "url": "https://lux-case.co.uk/products/0-3mm-tempered-glass-screen-protector-for-xiaomi-poco-f5-redmi-note-12-turbo-lcs24-263-493"
+   },
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for Redmi Note 12 Pro / Note 12 Pro Plus / Redmi Note 12 Discovery / Poco X5 Pro 5G / Xia",
+    "url": "https://www.popio.in/products/tempered-glass-for-redmi-note-12-pro-note-12-pro-plus-redmi-note-12-discovery-poco-x5-pro-5g-xiaomi-redmi-note-12-turbo-poco-f5-black-edge-to-edge-pack-of-1"
+   }
+  ],
+  "note": "Two shops each sell one tempered glass for the Poco F5 and Redmi Note 12 Turbo, which have the same body."
+ },
+ {
+  "models": [
+   "Lenovo Idea Tab Pro",
+   "Lenovo Yoga Tab Plus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobigo.lt): Tech-Protect tempered glass for Lenovo Tab P12/Idea Tab Pro/Yoga Tab Plus 12.7 TB-370/TB-373/TB-520",
+    "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-stiklas-lenovo-tab-p12-idea-tab-pro-yoga-tab-plus-12-7-tb-370-tb-373-tb-520-tech-protect-glass-fit-2-pack/"
+   },
+   {
+    "name": "Dux Ducis (mobile-universe.ch): Dux Ducis - Lenovo Idea Tab Pro 12.7 (2025) / Yoga Tab Plus 12.7 (2025) Schutzglas (2 Stück) - aus gehärtetem",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/lenovo/lenovo-yoga-tab-plus-127-huellen-zubehoer/lenovo-yoga-tab-plus-127-huellen-displayschutz/lenovo-yoga-tab-plus-127-displayschutz/dux-ducis-lenovo-idea-tab-pro-12-7-2025-yoga-tab-plus-12-7-2025-schutzglas-2-stueck-aus-gehaertetem-glas_226438_132055"
+   },
+   {
+    "name": "Tech-Protect (mobile24.fr): Protecteur d'écran Lenovo Idea Tab Pro/Tab P12/Yoga Tab Plus Tech-Protect Glass Fit+ - 2 Pcs. - Clair",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-lenovo-idea-tab-pro-tech-protect-glass-fit-plus-365657p.html"
+   },
+   {
+    "name": "Tech-Protect (tech-protect.eu): TechProtect Glass Lenovo Tab P12/Lenovo Idea Tab Pro/Lenovo Yoga Tab Plus",
+    "url": "https://tech-protect.eu/pl/products/szklo-hartowane-tech-protect-glass-fit-2-pack-lenovo-tab-p12-idea-tab-pro-yoga-tab-plus-12-7-tb-370-tb-373-tb-520-clear-182563.html"
+   }
+  ],
+  "note": "Dux Ducis and Tech-Protect each sell one tempered glass for the Lenovo Idea Tab Pro and Yoga Tab Plus."
+ },
+ {
+  "models": [
+   "Redmi 12 5G",
+   "Poco M6 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Xiaomi Redmi 12 5G / Poco M6 Pro",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-xiaomi-redmi-12-5g-poco-m6-pro-lcs24-283-604"
+   },
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for Xiaomi Redmi 12 5G / 12 4G / Redmi 13 4G / 13 5G / Poco M6 Pro / M6 Plus / Redmi Note",
+    "url": "https://www.popio.in/products/tempered-glass-for-xiaomi-redmi-12-5g-12-4g-redmi-13-4g-13-5g-poco-m6-pro-m6-plus-redmi-note-12r-transparent-pack-of-2-not-edge-to-edge"
+   },
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for Xiaomi Redmi 12 5G / 12 4G / Redmi 13 4G / 13 5G / Poco M6 Pro / M6 Plus / Redmi Note",
+    "url": "https://www.popio.in/products/tempered-glass-for-xiaomi-redmi-12-5g-12-4g-redmi-13-4g-13-5g-poco-m6-pro-m6-plus-redmi-note-12r-pack-of-1"
+   }
+  ],
+  "note": "POPIO and Lux-Case each sell one tempered glass for the Redmi 12 5G and Poco M6 Pro, which have the same body."
+ },
+ {
+  "models": [
+   "Xiaomi 14T",
+   "Xiaomi 14T Pro",
+   "Redmi K70 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Nillkin CP+ Pro (technolife.com): 14T, 14T Pro, Redmi K70 Ultra",
+    "url": "https://www.technolife.com/product-71118/"
+   },
+   {
+    "name": "Epico Monkey King (technolife.com): 14T Pro, 14T, Redmi K70 Ultra",
+    "url": "https://www.technolife.com/product-67597/"
+   }
+  ],
+  "note": "Nillkin and Epico each sell one tempered glass for the Xiaomi 14T, 14T Pro and Redmi K70 Ultra."
+ },
+ {
+  "models": [
+   "Redmi Note 7",
+   "Redmi Note 7 Pro",
+   "Redmi Note 7S"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Flipkart SmartBuy: Redmi Note 7, 7 Pro, 7S",
+    "url": "https://www.flipkart.com/flipkart-smartbuy-edge-tempered-glass-redmi-note-7-7-pro-7s/p/itmfdcbjbuf4zp5k"
+   },
+   {
+    "name": "Rock & Rockspace (Flipkart): Redmi Note 7, 7 Pro, 7S",
+    "url": "https://www.flipkart.com/rock-rockspace-tempered-glass-guard-mi-redmi-note-7-7-pro-7s/p/itmffgfjwtwtx5j5"
+   },
+   {
+    "name": "Mr.Shield (Desertcart): Redmi Note 7, 7 Pro, 7S",
+    "url": "https://www.desertcart.sg/products/179741765-mr-shield-3-pack-designed-for-xiaomi-redmi-note-7"
+   }
+  ],
+  "note": "Flipkart SmartBuy, Rock and Mr.Shield each sell one tempered glass for the Redmi Note 7, Note 7 Pro and Note 7S, which have the same body."
+ },
+ {
+  "models": [
+   "Honor 50 Lite",
+   "Huawei nova 8i"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (mpouzdra.cz): Imak tempered glass for huawei nova 8i honor 50 lite",
+    "url": "https://mpouzdra.cz/imk-celoplosne-tvrzene-sklo-na-mobil-huawei-nova-8i-honor-50-lite.html"
+   },
+   {
+    "name": "Sturdo (mobilonline.sk): Sturdo tempered glass for Honor 50 Lite Huawei Nova 8I",
+    "url": "https://www.mobilonline.sk/produkt/sturdo-rex-ochranne-sklo-honor-50-lite-huawei-nova-8i-cierna-full-glue-5d"
+   }
+  ],
+  "note": "Imak and Sturdo each sell one tempered glass for the Honor 50 Lite and Huawei nova 8i, whose bodies match within 0.1 mm."
+ },
+ {
+  "models": [
+   "Honor 8A Prime",
+   "Honor Play 8A"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Supershieldz (supershieldz.com): [2-Pack] Supershieldz for Huawei Honor 8A Prime/ Huawei Honor Play 8A Tempered Glass Screen Protector, Anti-Sc",
+    "url": "https://www.supershieldz.com/tg-2p-hw-honor-8a-prime-honor-play-8a"
+   },
+   {
+    "name": "Supershieldz (supershieldz.com): Supershieldz Glass Huawei Honor 8A Prime/ Huawei Honor Play 8A",
+    "url": "https://www.supershieldz.com/tg-3p-hw-honor-8a-prime-honor-play-8a"
+   }
+  ],
+  "note": "Supershieldz sells one tempered glass for the Honor 8A Prime and Play 8A, which have the same body."
+ },
+ {
+  "models": [
+   "Honor Play7T",
+   "Honor Play6T"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Hat Prince (lux-case.co.uk): HAT PRINCE 0.26mm glass screen protector for Honor Play7T / Play6T",
+    "url": "https://lux-case.co.uk/products/hat-prince-0-26mm-glass-screen-protector-for-honor-play7t-play6t-lcs63-104-004"
+   }
+  ],
+  "note": "Hat Prince sells one tempered glass for the Honor Play7T and Play6T."
+ },
+ {
+  "models": [
+   "Honor X50i",
+   "Honor Play7T Pro",
+   "Honor X40i"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Hat Prince (lux-case.co.uk): HAT PRINCE 0.26mm glass screen protector for Honor X50i / Play7T Pro / X40i",
+    "url": "https://lux-case.co.uk/products/hat-prince-0-26mm-glass-screen-protector-for-honor-x50i-play7t-pro-x40i-lcs63-107-003"
+   }
+  ],
+  "note": "Hat Prince sells one tempered glass for the Honor X50i, Play7T Pro and X40i, which have the same body."
+ },
+ {
+  "models": [
+   "Infinix Smart 10",
+   "Infinix Smart 10 Plus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for Infinix Smart 10 4G/Smart 10 Plus 4G",
+    "url": "https://armorstandart.ua/pro-glass-4239"
+   }
+  ],
+  "note": "ArmorStandart sells one tempered glass for the Infinix Smart 10 and Smart 10 Plus, which have the same body."
+ },
+ {
+  "models": [
+   "Tecno Spark Go 2",
+   "Tecno Spark 40 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for Tecno Spark Go 2 4G/Spark 40 4G",
+    "url": "https://armorstandart.ua/pro-glass-10572"
+   }
+  ],
+  "note": "ArmorStandart sells one tempered glass for the Tecno Spark Go 2 and Spark 40 4G, which have the same body."
+ },
+ {
+  "models": [
+   "Infinix Note 50 4G",
+   "Infinix Note 50 Pro+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for Infinix Note 50 4G/Note 50 Pro 4G/Note 50 Pro Plus 5G",
+    "url": "https://armorstandart.ua/pro-glass-9787"
+   }
+  ],
+  "note": "ArmorStandart sells one tempered glass for the Infinix Note 50 4G and Note 50 Pro+, whose bodies match within 0.1 mm."
+ },
+ {
+  "models": [
+   "Infinix Note 60",
+   "Infinix Note 60 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Gelius (gelius.ua): Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Motorola G67/G77/G87/Poco X8 Pro Max 5G/Infinix Note",
+    "url": "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-motorola-g67-g77-g87-poco-x8-pro-max-5g-infinix-note-60-note-60-pro-5g-note-60-ultra-oppo-k15/"
+   },
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for Infinix Note 60 5G/Note 60 Pro 5G",
+    "url": "https://armorstandart.ua/pro-glass-3720"
+   }
+  ],
+  "note": "ArmorStandart and Gelius each sell one tempered glass for the Infinix Note 60 and Note 60 Pro, which have the same body."
+ },
+ {
+  "models": [
+   "Tecno Spark 20",
+   "Tecno Spark 20C",
+   "Tecno Spark Go 2024"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Gelius (gelius.ua): Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Tecno Spark 20/Spark 20C/Spark Go 2024/Infinix Hot 40",
+    "url": "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-tecno-spark-20-spark-20c-spark-go-2024-infinix-hot-40i-black/"
+   },
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for Tecno Spark Go 2024/Spark 20C/Spark 20",
+    "url": "https://armorstandart.ua/pro-glass-10306"
+   }
+  ],
+  "note": "ArmorStandart and Gelius each sell one tempered glass for the Tecno Spark 20, Spark 20C and Spark Go 2024, which have the same body."
+ },
+ {
+  "models": [
+   "Blackview BV4900",
+   "Blackview BV4900 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK H tempered glass screen protector for Blackview BV6600E / BV4900 / BV4900 Pro",
+    "url": "https://lux-case.co.uk/products/imak-h-tempered-glass-screen-protector-for-blackview-bv6600e-bv4900-bv4900-pro-lcs103-14-001"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Blackview BV4900 and BV4900 Pro, which have the same body."
+ },
+ {
+  "models": [
+   "Lenovo K8",
+   "Lenovo K8 Plus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "PowerPlant (powerplant.ua): PowerPlant  tempered glass for Lenovo K8/K8 Plus",
+    "url": "https://powerplant.ua/protective-glass-powerplant-for-lenovo-k8-k8-plus-/"
+   }
+  ],
+  "note": "PowerPlant sells one tempered glass for the Lenovo K8 and K8 Plus, which have the same body."
+ },
+ {
+  "models": [
+   "LG Velvet",
+   "LG Velvet 5G UW"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Supershieldz (supershieldz.com): [2-Pack] Supershieldz for LG Velvet / Velvet 5G UW Tempered Glass Screen Protector, Anti-Scratch, Bubble Free",
+    "url": "https://www.supershieldz.com/tg-2p-l-velvet-bk-3d"
+   }
+  ],
+  "note": "Supershieldz sells one tempered glass for the LG Velvet and Velvet 5G UW, whose bodies match within 0.1 mm."
+ },
+ {
+  "models": [
+   "Motorola Edge (2025)",
+   "Motorola Edge 60"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): Imak Glass Pro+ Motorola Edge (2025) / Motorola Edge 60 Pro / Motorola Edge 60 / Motorola Edge 60 Fusion 5G",
+    "url": "https://lux-case.co.uk/products/imak-pro-motorola-edge-2025-motorola-edge-60-pro-motorola-edge-60-motorola-edge-60-fusion-5g-tempered-glass-screen-protector"
+   },
+   {
+    "name": "Lux-Case (lux-case.co.uk): Touch sensitive tempered glass for Motorola Edge (2025) / Motorola Edge 60 Pro / Motorola Edge 60 / Motorola E",
+    "url": "https://lux-case.co.uk/products/touch-sensitive-tempered-glass-for-motorola-edge-2025-motorola-edge-60-pro-motorola-edge-60-motorola-edge-60-fusion-5g"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Motorola Edge (2025) and Edge 60, which have the same body."
+ },
+ {
+  "models": [
+   "OnePlus 6T",
+   "OnePlus 7"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "POPIO (popio.in): Popio Glass Oneplus 6T/Oneplus 7",
+    "url": "https://www.popio.in/products/tempered-glass-for-oneplus-6t-oneplus-7-edge-to-edge-pack-of-1-black"
+   }
+  ],
+  "note": "POPIO sells one tempered glass for the OnePlus 6T and OnePlus 7, whose bodies match within 0.2 mm."
+ },
+ {
+  "models": [
+   "OnePlus Nord CE 2 Lite 5G",
+   "Realme V25",
+   "Realme 9 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (lux-case.co.uk): IMAK Pro+ tempered glass screen protector for OnePlus Nord CE 2 Lite 5G / Realme V25 / 9 Pro",
+    "url": "https://lux-case.co.uk/products/imak-pro-tempered-glass-screen-protector-for-oneplus-nord-ce-2-lite-5g-realme-v25-9-pro-lcs22-35-156"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the OnePlus Nord CE 2 Lite 5G, Realme V25 and Realme 9 Pro, which have the same body."
+ },
+ {
+  "models": [
+   "Realme C11",
+   "Realme C12",
+   "Realme C15"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobilize (belsimpel.nl): Mobilize Gehard Glas Clear Screenprotector Realme 7i/C11/C12/C15 - Belsimpel",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-realme-7i-c11-c12-c15"
+   }
+  ],
+  "note": "Mobilize sells one tempered glass for the Realme C11, C12 and C15, whose bodies match within 0.1 mm."
+ },
+ {
+  "models": [
+   "Realme C30",
+   "Realme C30s",
+   "Realme C33"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for Realme C30/C33/C30s",
+    "url": "https://armorstandart.ua/pro-glass-4546"
+   }
+  ],
+  "note": "ArmorStandart sells one tempered glass for the Realme C30, C30s and C33, whose bodies match within 0.1 mm."
+ },
+ {
+  "models": [
+   "Realme C75 4G",
+   "Realme C75x"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for Realme C75 4G/C75x 4G",
+    "url": "https://armorstandart.ua/pro-glass-12593"
+   }
+  ],
+  "note": "ArmorStandart sells one tempered glass for the Realme C75 4G and C75x, which have the same body."
+ },
+ {
+  "models": [
+   "Realme C100i",
+   "Realme C100x"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Pro tempered glass for Realme C100i 4G/C100x 4G",
+    "url": "https://armorstandart.ua/pro-glass-6632"
+   }
+  ],
+  "note": "ArmorStandart sells one tempered glass for the Realme C100i and C100x, which have the same body."
+ },
+ {
+  "models": [
+   "Galaxy A73 5G",
+   "Galaxy A71"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ArmorStandart (armorstandart.ua): ArmorStandart Icon tempered glass for Samsung Galaxy A71/Galaxy A73 5G",
+    "url": "https://armorstandart.ua/icon-glass-2823"
+   },
+   {
+    "name": "POPIO (popio.in): POPIO Tempered Glass for Samsung Galaxy F62 / M51 / A71 / A73 5G / Note10 Lite (Transparent) , Pack of 2 , not",
+    "url": "https://www.popio.in/products/tempered-glass-for-samsung-galaxy-f62-m51-a71-a73-5g-note10-lite-transparent-pack-of-2-not-edge-to-edge"
+   }
+  ],
+  "note": "ArmorStandart and POPIO each sell one tempered glass for the Galaxy A71 and A73 5G, whose bodies match within 0.1 mm."
+ },
+ {
+  "models": [
+   "Tecno Spark 8C",
+   "Tecno Spark 8P"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "2E (2e-world.com): 2E Protective glasses for TECNO Spark 8p/8C",
+    "url": "https://2e-world.com/en/products/2e-protective-glasses-for-tecno-spark-8p-8c-kg7n-kg5k-2-5d-fcfg-1-pack-black-border/"
+   }
+  ],
+  "note": "2E sells one tempered glass for the Tecno Spark 8C and 8P, whose bodies match within 0.1 mm."
+ },
+ {
+  "models": [
+   "Huawei Watch GT 6 Pro",
+   "Huawei Watch GT 7 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobigo.lt): Tech-Protect tempered glass for Huawei Watch GT 6 Pro/7 Pro (46 MM)",
+    "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-stiklas-huawei-watch-gt-6-pro-46-mm-tech-protect-glass-fit-2-pack/"
+   },
+   {
+    "name": "Tech-Protect (mobile24.fr): Tech-Protect tempered glass for Huawei Watch GT 6 Pro/7 Pro 46mm",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-huawei-watch-gt-7-pro-tech-protect-glass-fit-plus-381034p.html"
+   }
+  ],
+  "note": "Tech-Protect sells one tempered glass for the Huawei Watch GT 6 Pro and GT 7 Pro, which have the same case."
+ },
+ {
+  "models": [
+   "Lenovo Tab 4 10 Plus"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "MU (mobile-universe.ch): Lenovo Tab 4 10 Plus",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/lenovo/lenovo-tab-4-10-plus-huellen-zubehoer/lenovo-tab-4-10-plus-schutzglas-displayschutz-panzer-glas-0-3mm-dick-transparent_176996_82604"
+   },
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Lenovo Tab 4 10 Plus",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-lenovo-tab-4-10-plus-219678p.html"
+   }
+  ],
+  "note": "Two shops each sell a tempered glass made only for the Lenovo Tab 4 10 Plus."
  }
 ]
