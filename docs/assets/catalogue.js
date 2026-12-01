@@ -10,7 +10,7 @@ window.Tempered = (() => {
     uv: ['UV glue glass', 'UV'],
     measure: ['Measure first', 'MEASURE']
   };
-  const SITE = 'https://welfedted.github.io/tempered/';
+  const SITE = 'https://tempered.info/';
   const REPO = 'https://github.com/WelFedTed/tempered';
   // A pre-filled "Fit report" issue form (.github/ISSUE_TEMPLATE/fit-report.yml) for a group
   const reportUrl = g => REPO + '/issues/new?' + new URLSearchParams({

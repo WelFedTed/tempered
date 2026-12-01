@@ -7,7 +7,7 @@
 
 **Screen protector fit guide.** An open reference for tempered glass: which glass fits which device, and which models share the same glass. It's for any repair shop or reseller that wants to catalogue, store and label protector stock.
 
-**Site:** https://welfedted.github.io/tempered/
+**Site:** https://tempered.info/
 
 - **Fit finder:** type a model or its model number (e.g. `A2221`, `SM-S938B`, `iphone a222`) and get its fit group code plus every other model that takes the same glass. Results show screen size and body dimensions for measuring, fit tags (ultrasonic fingerprint, cover screen only, two screens, measure first…), seller sources, and a **Report a fit** link that opens a pre-filled GitHub issue. Filter by device type, brand and fit tag, and sort the results.
 - **Similar Sized Protectors:** under the results for a specific model, other groups with the same screen size (within 0.05in) and a body within 1.5 mm, closest first, as glass to try when nothing confirmed is in stock. They're not confirmed to fit, and groups sellers have shown need different glass are left out.
