@@ -216,6 +216,10 @@
    {
     "name": "ArmorStandart: ArmorStandart Pro tempered glass for Motorola G54 Power/G54/G64 5G",
     "url": "https://armorstandart.ua/pro-glass-9048"
+   },
+   {
+    "name": "6D (mobilonline.sk): Motorola Moto G54/G54 Power",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-6d-glass-motorola-moto-g54-g54-power-celotvarove-cierne"
    }
   ],
   "note": "3MK (homescreen.pl) and Alza each sell one glass for the Moto G54 and G54 Power."
@@ -517,6 +521,10 @@
    {
     "name": "Tvrzenaskla.eu: Pro+ Glass Xiaomi Redmi 10 / Note 11 4G / Note 11s 4G tempered glass",
     "url": "https://tvrzenaskla.eu/xiaomi-redmi-10-note-11-4g-note-11s-4g-tvrzene-sklo"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi 10/Redmi Note 11 4G",
+    "url": "https://www.mobilego.hu/mg-antiglare-ochranne-sklo-na-xiaomi-redmi-10---redmi-note-11-4g---note-11s-4g-dTEL104202.htm"
    }
   ],
   "note": "Nillkin CP+ Pro (Giztop) lists the Redmi 10 and Redmi Note 11 4G together, and the AL5hafii chart groups both at 162.0 x 75.5 mm; this is the China Note 11 4G, not the global Note 11."
@@ -551,6 +559,14 @@
    {
     "name": "MU Budget (mobile-universe.ch): Realme 8/8 Pro",
     "url": "https://www.mobile-universe.ch/weitere-modelle/oppo/oppo-realme-8-huellen-zubehoer/oppo-realme-8-schutzfolien-displayschutz/oppo-realme-8-panzerglas/realme-8-8-pro-schutzglas-displayschutz-panzer-glas-0-3mm-dick-transparent_203117_108728"
+   },
+   {
+    "name": "Dux Ducis (mobilego.hu): Realme 8/8 Pro",
+    "url": "https://www.mobilego.hu/dux-ducis-all-glass-full-coveraged-uvegfolia-realme-8---8-pro--fekete-dDUX51528.htm"
+   },
+   {
+    "name": "MG (mobilego.hu): Realme 8/8 Pro",
+    "url": "https://www.mobilego.hu/mg-full-glue-super-tough-uvegfolia-realme-8---8-pro--fekete-dWOZ30766.htm"
    }
   ],
   "note": "Alza sells one framed glass for the Realme 8 and 8 Pro, and Flipkart and eBay listings agree."
@@ -2445,6 +2461,10 @@
    {
     "name": "MU Budget (mobile-universe.ch): Nokia C10/C20",
     "url": "https://www.mobile-universe.ch/nokia/nokia-c10-huellen-zubehoer/nokia-c10-schutzfolien-displayschutz/nokia-c10-c20-schutzglas-displayschutz-panzer-glas-0-3mm-dick-transparent_202437_108048"
+   },
+   {
+    "name": "Wozinsky (themobilestore.se): Nokia C20/C10",
+    "url": "https://www.themobilestore.se/wozinsky-nokia-c20-c10-hardat-glas-full-glue-svart"
    }
   ],
   "note": "Supershieldz sells one glass for Nokia C10 / C20; C21 not named."
@@ -6451,6 +6471,14 @@
    {
     "name": "MediaMarkt PL (MyScreen Diamond Glass AntiSpy A32 5G/M32 5G)",
     "url": "https://mediamarkt.pl/pl/product/_szklo-hartowane-myscreen-prywatyzujace-do-samsung-galaxy-a32-5g-m32-5g-diamond-glass-antispy-przezroczysty-181733617.html"
+   },
+   {
+    "name": "PanzerGlass (mobile24.fr): Samsung Galaxy A32 5G/M32 5G",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a32-5g-panzerglass-case-friendly-266242p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Samsung Galaxy A32 5G/M32 5G",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a32-5g-verre-trempe-265096p.html"
    }
   ],
   "note": "MyScreen sells its Diamond Glass privacy tempered glass for A32 5G/M32 5G as one product (seen in search title; page blocked)."
@@ -7879,10 +7907,13 @@
    {
     "name": "Flipkart (ARBAN)",
     "url": "https://www.flipkart.com/search?q=redmi+watch+tempered+glass"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi Watch 2 Lite",
+    "url": "https://www.mobilego.hu/mg-watch-glass-uvegfolia-xiaomi-redmi-watch-2-lite--fekete-dWOZ261767.htm"
    }
   ],
-  "note": "Flipkart seller ARBAN lists 1.55in tempered glass for the Redmi Watch 2 Lite.",
-  "weak": true
+  "note": "Wozinsky sells a tempered glass made only for the Redmi Watch 2 Lite."
  },
  {
   "models": [
@@ -7935,10 +7966,13 @@
    {
     "name": "Flipkart (SAIFIANDSONS)",
     "url": "https://www.flipkart.com/search?q=amazfit+tempered+glass"
+   },
+   {
+    "name": "Tech-Protect (mobilego.hu): Amazfit Bip 6",
+    "url": "https://www.mobilego.hu/tech-protect-glass-flex-2x-ochranne-sklo-na-amazfit-bip-6--cierne-dTEC363902.htm"
    }
   ],
-  "note": "Flipkart seller SAIFIANDSONS lists tempered glass for the Amazfit Bip 6; single small seller, test fit.",
-  "weak": true
+  "note": "Tech-Protect sells a tempered glass made only for the Amazfit Bip 6."
  },
  {
   "models": [
@@ -8103,10 +8137,17 @@
    {
     "name": "Flipkart (DB)",
     "url": "https://www.flipkart.com/search?q=garmin+tempered+glass"
+   },
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Nothing CMF Watch Pro 2",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-nothing-cmf-watch-pro-2-verre-trempe-338537p.html"
+   },
+   {
+    "name": "Hofi (mobilego.hu): Nothing Cmf Watch Pro 2",
+    "url": "https://www.mobilego.hu/hofi-glass-pro-2x-ochranne-sklo-na-nothing-cmf-watch-pro-2-dHOF375141.htm"
    }
   ],
-  "note": "Flipkart seller DB lists tempered glass for the Nothing Watch Pro 2.",
-  "weak": true
+  "note": "MyTrendyPhone and Hofi each sell a tempered glass made only for the Nothing CMF Watch Pro 2."
  },
  {
   "models": [
@@ -8165,10 +8206,13 @@
    {
     "name": "Flipkart (ARBAN)",
     "url": "https://www.flipkart.com/search?q=huawei+watch+tempered+glass"
+   },
+   {
+    "name": "Hofi (mobilego.hu): Huawei Watch Gt 2e 46mm",
+    "url": "https://www.mobilego.hu/hofi-glass-pro-ochranne-sklo-na-huawei-watch-gt-2e-46mm-dHOF417135.htm"
    }
   ],
-  "note": "Flipkart seller ARBAN lists tempered glass for the Huawei Watch GT 2e.",
-  "weak": true
+  "note": "Hofi sells a tempered glass made only for the Huawei Watch GT 2e."
  },
  {
   "models": [
@@ -8891,10 +8935,13 @@
    {
     "name": "Flipkart (ZIDZEE)",
     "url": "https://www.flipkart.com/search?q=xiaomi+watch+tempered+glass"
+   },
+   {
+    "name": "Tech-Protect (mobilego.hu): Xiaomi Watch 5",
+    "url": "https://www.mobilego.hu/tech-protect-easy-set-flex-3x-ochranne-sklo-na-xiaomi-watch-5--cierne-dTEC339785.htm"
    }
   ],
-  "note": "Flipkart seller ZIDZEE lists tempered glass for the Xiaomi Watch 5.",
-  "weak": true
+  "note": "Tech-Protect sells a tempered glass made only for the Xiaomi Watch 5."
  },
  {
   "models": [
@@ -9877,6 +9924,14 @@
    {
     "name": "SAFE by PanzerGlass (Proshop)",
     "url": "https://www.proshop.se/Mobiltelefontillbehoer-Skyddsfilm/SAFE-by-PanzerGlass-Screen-Protector-Magic6-Lite-Honor-X9B-Ultra-Wide-Fit/3301157"
+   },
+   {
+    "name": "Imak (mobile24.fr): Honor Magic6 Lite/X9b",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-magic6-lite-x9b-verre-trempe-imak-3d-curved-326234p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Honor Magic6 Lite/X9b",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-magic6-lite-x9b-verre-trempe-full-cover-336670p.html"
    }
   ],
   "note": "SAFE by PanzerGlass sells one Magic6 Lite / X9b protector."
@@ -9997,6 +10052,14 @@
    {
     "name": "mpouzdra.cz (Imak): IMK tvrzené sklo na mobil Honor X7b/Honor 90 Smart",
     "url": "https://mpouzdra.cz/imk-tvrzene-sklo-na-mobil-honor-x7b-honor-90-smart"
+   },
+   {
+    "name": "MTP (mobile24.fr): Honor X7b/90 Smart",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-x7b-verre-trempe-323381p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Honor X7b/90 Smart",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-full-cover-honor-x7b-326242p.html"
    }
   ],
   "note": "PanzerGlass and Screenor each sell one glass for Honor X7b / 90 Smart."
@@ -10542,6 +10605,10 @@
    {
     "name": "Homescreen.pl: Bizon Glass Edge Duo Motorola Moto G57 Power / G67 Power, black frame [2 PACK]",
     "url": "https://homescreen.pl/en/moto-g57/130525-bizon-glass-edge-duo-motorola-moto-g57-power-g67-power-black-frame-2-pack-5900415735724.html"
+   },
+   {
+    "name": "Veason (mobilonline.sk): Motorola Moto G57 Power/G67 Power",
+    "url": "https://www.mobilonline.sk/produkt/6d-pro-veason-glass-for-motorola-g57-power-g67-power-black"
    }
   ],
   "note": "Bizon sells several glass SKUs each listed for G57 Power and G67 Power."
@@ -10798,6 +10865,14 @@
    {
     "name": "Gelius: Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Motorola E30/E40",
     "url": "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-motorola-e30-e40-black/"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Motorola Moto E30/E40",
+    "url": "https://www.telefontok.hu/Motorola-Moto-E30-E40-Glass-Gold-kijelzovedo-uvegf"
+   },
+   {
+    "name": "MTP (mobile24.fr): Motorola Moto E30/E40",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-complet-motorola-moto-e30-e40-verre-trempe-279141p.html"
    }
   ],
   "note": "Bizon sells one glass for E40 and E30; Lenovo K14 Plus not named."
@@ -10813,6 +10888,10 @@
    {
     "name": "SAFE by PanzerGlass (Home Screen)",
     "url": "https://homescreen.pl/en/837-moto-e32"
+   },
+   {
+    "name": "Glass Pro (mobilonline.sk): Motorola Moto G22/E32/E32S",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-glass-pro-motorola-g22-e32-e32s"
    }
   ],
   "note": "SAFE by PanzerGlass is listed for G22, E32 and E32s (also Lenovo K15 Plus); Bizon and 3MK also pair E32/E32s."
@@ -10853,6 +10932,10 @@
    {
     "name": "Lux-case: HAT PRINCE 0.26mm Motorola Moto E22 / Motorola Moto E22i glass screen protector",
     "url": "https://lux-case.co.uk/products/hat-prince-0-26mm-motorola-moto-e22-motorola-moto-e22i-glass-screen-protector"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Motorola Moto E22/E22i/Defy 2022",
+    "url": "https://www.telefontok.hu/Motorola-Moto-E22-E22i-Defy-2022-Glass-Gold-kijelz"
    }
   ],
   "note": "Hofi Glass Pro+ is listed for E22 and E22i."
@@ -10871,6 +10954,14 @@
    {
     "name": "Smartphonehoesjes.nl: Selencia Gehard Glas Screenprotector voor de Motorola Moto E7 Plus / G9 Play",
     "url": "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-motorola-moto-e7-plus.html"
+   },
+   {
+    "name": "Dux Ducis (mobilego.hu): Motorola Moto G9 Play/Moto E7+",
+    "url": "https://www.mobilego.hu/dux-ducis-glass-9d-full-coveraged-uvegfolia-motorola-moto-g9-play---moto-e7-plus--fekete-dDUX58756.htm"
+   },
+   {
+    "name": "Glass Pro (mobilonline.sk): Motorola Moto E7+/G9 Play",
+    "url": "https://www.mobilonline.sk/produkt/tvrdene-sklo-glass-pro-9h-motorola-e7-plus-g9-play"
    }
   ],
   "note": "Dux Ducis 9D glass is listed for G9 Play and E7 Plus; other models in the group not checked."
@@ -12335,6 +12426,18 @@
    {
     "name": "OEM (thikishop.gr): Samsung Galaxy A05/A05s",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-samsung-galaxy-a05-a05s-full-glue-35664/"
+   },
+   {
+    "name": "Tactical (mobilonline.sk): Samsung Galaxy A05/A05S",
+    "url": "https://www.mobilonline.sk/produkt/tactical-glass-shield-2-5d-sklo-pro-samsung-galaxy-a05-a05s-clear"
+   },
+   {
+    "name": "Tactical (mobilonline.sk): Samsung Galaxy A05/A05S",
+    "url": "https://www.mobilonline.sk/produkt/tactical-glass-shield-5d-sklo-pro-samsung-galaxy-a05-a05s-black"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Samsung Galaxy A05/A05S",
+    "url": "https://www.telefontok.hu/Samsung-Galaxy-A05-A05S-Glass-Gold-kijelzovedo-uve"
    }
   ],
   "note": "Tactical and nemo glass are each sold for A05 and A05s together; M05, F05, M14 4G and F14 4G not confirmed."
@@ -14382,6 +14485,10 @@
    {
     "name": "Flipkart (FIRST MART)",
     "url": "https://www.flipkart.com/first-mart-edge-tempered-glass-vivo-x100-pro-5g-uv-cable-protector/p/itmdad3881636828?pid=ACCGX6MCFGA3ETYW"
+   },
+   {
+    "name": "MTP (mobile24.fr): vivo X100/X100 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-full-cover-vivo-x100-pro-323493p.html"
    }
   ],
   "note": "Many Flipkart sellers (Caseline, VZZR, WonReza, Maxboost, FIRST MART) sell one glass for X100 and X100 Pro. Curved: UV and non-UV full-glue glass both sold. Merges X100 into the X100 Pro group; X100s Pro not seen."
@@ -14570,6 +14677,10 @@
    {
     "name": "OEM (thikishop.gr): Xiaomi Redmi A5 4G/Poco C71",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-full-glue-xiaomi-redmi-a5-4g-poco-c71-39340/"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi A5 4G/Poco C71",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-a5-4g-poco-c71-verre-trempe-353394p.html"
    }
   ],
   "note": "Bizon sells one glass for Redmi A5 4G and Poco C71 (clear and edge versions)."
@@ -14584,6 +14695,14 @@
    {
     "name": "Wigento via MediaMarkt",
     "url": "https://www.mediamarkt.at/de/product/_wigento-1x-display-h9-hart-glas-schutz-folie-schutzglasfur-xiaomi-poco-x8-pro-max-5g-redmi-turbo-5-max-5g-173779734.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi Turbo 5 Max/Poco X8 Pro Max",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-turbo-5-max-verre-trempe-370931p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi Turbo 5 Max/Poco X8 Pro Max",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-turbo-5-max-verre-trempe-couverture-complete-372057p.html"
    }
   ],
   "note": "Wigento glass at MediaMarkt is listed for Poco X8 Pro Max 5G and Redmi Turbo 5 Max 5G; nothing seen pairs the X8 Pro Max with Redmi K90 Max/Ultra."
@@ -14842,6 +14961,10 @@
    {
     "name": "Homescreen.pl: 3MK HardGlass Max Redmi Note 14 Pro 4G / 5G / Pro+ Plus black",
     "url": "https://homescreen.pl/en/redmi-note-14-pro/148542-3mk-hardglass-max-redmi-note-14-pro-4g-5g-pro-plus-black-5903108756044.html"
+   },
+   {
+    "name": "Tech-Protect (mobilego.hu): Xiaomi Redmi Note 14 Pro 4G/5G/14 Pro+ 5G",
+    "url": "https://www.mobilego.hu/tech-protect-glass-uv-2x-ochranne-sklo-na-xiaomi-redmi-note-14-pro-4g---5g---14-pro-plus-5g---poco-x7-5g-dTEC361410.htm"
    }
   ],
   "note": "3MK HardGlass Max is sold for Redmi Note 14 Pro 4G / 5G / Pro+; MyScreen 3D lists 14 Pro / 14 Pro+. Curved screens: full-cover glass."
@@ -14894,6 +15017,10 @@
    {
     "name": "Tvrzenaskla.eu: Techsuit 111D Xiaomi Redmi Note 12 Pro / 12 Pro+ / Poco X5 Pro tempered glass",
     "url": "https://tvrzenaskla.eu/techsuit-111d-tvrzene-sklo-xiaomi-redmi-note-12-pro-12-pro-poco-x5-pro-cerne"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi Note 12 Pro/12 Pro+",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-note-12-pro-verre-trempe-311271p.html"
    }
   ],
   "note": "Bizon Clear 2 and Clear Duo glass are each sold for Redmi Note 12 Pro 5G / 12 Pro+ 5G."
@@ -15160,6 +15287,14 @@
    {
     "name": "OEM (thikishop.gr): Xiaomi Mi 10T/Mi 10T Pro",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-xiaomi-mi-10t-25655/"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Mi 10t/Mi 10t Pro 5G",
+    "url": "https://www.mobilego.hu/mg-hard-full-glue-uvegfolia-xiaomi-mi-10t---mi-10t-pro-5g--fekete-dTOP393894.htm"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Xiaomi Mi 10T/Mi 10T Pro 5G",
+    "url": "https://www.telefontok.hu/Xiaomi-Mi-10T-Mi-10T-Pro-5G-Glass-Gold-kijelzovedo"
    }
   ],
   "note": "Spigen GLAS.tR Slim and Bizon Clear glass are each sold for Mi 10T / 10T Pro; Redmi K30S not confirmed."
@@ -15325,6 +15460,34 @@
    {
     "name": "OEM (thikishop.gr): Xiaomi 14T 5G/14T Pro 5G",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-xiaomi-14t-5g-14t-pro-5g-37838/"
+   },
+   {
+    "name": "Hofi (mobilego.hu): Xiaomi 14t/14t Pro",
+    "url": "https://www.mobilego.hu/hofi-glass-pro-full-screen-ochranne-sklo-na-xiaomi-14t---14t-pro--cierne-dHOF371099.htm"
+   },
+   {
+    "name": "OG (mobilonline.sk): Xiaomi 14T/14T Pro",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-og-premium-xiaomi-14t-14t-pro-celotvarove-cierne"
+   },
+   {
+    "name": "5D (mobilonline.sk): Xiaomi 14T/14T Pro",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-2-5d-glass-premium-xiaomi-14t-14t-pro"
+   },
+   {
+    "name": "3MK (themobilestore.se): Xiaomi 14T/14T Pro",
+    "url": "https://www.themobilestore.se/3mk-xiaomi-14t/14t-pro-hardat-glas-max-skarmskydd-1up-svart"
+   },
+   {
+    "name": "Tactical (telefontok.hu): Xiaomi 14T/14T Pro",
+    "url": "https://www.telefontok.hu/Tactical-Uveg-Vedelem-5D-Xiaomi-14T-14T-Pro-Fekete"
+   },
+   {
+    "name": "PanzerGlass (mobile24.fr): Xiaomi 14T/14T Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-14t-pro-panzerglass-safe-ultra-wide-fit-346216p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi 14T/14T Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-14t-pro-verre-trempe-full-cover-342680p.html"
    }
   ],
   "note": "Bizon Smart 2.5D, 3MK HardGlass and MyScreen each sell one glass for Xiaomi 14T / 14T Pro; Redmi K70 Ultra not confirmed."
@@ -15814,6 +15977,14 @@
    {
     "name": "MU Budget (mobile-universe.ch): Xiaomi Redmi 8A/Redmi 8",
     "url": "https://www.mobile-universe.ch/weitere-modelle/xiaomi/xiaomi-redmi-8a-huellen-zubehoer/xiaomi-redmi-8a-schutzfolien-displayschutz/xiaomi-redmi-8a-panzerglas/xiaomi-redmi-8a-redmi-8-schutzglas-displayschutz-panzer-glas-0-3mm-dick-transparent_191143_96752"
+   },
+   {
+    "name": "3MK (telefontok.hu): Lite Xiaomi Redmi 8/8A",
+    "url": "https://www.telefontok.hu/3MK-Hard-MAX-Lite-kijelzovedo-uvegfolia-Xiaomi-Red"
+   },
+   {
+    "name": "Tactical (telefontok.hu): Shield Xiaomi Redmi 8/8A",
+    "url": "https://www.telefontok.hu/Tactical-Shield-5D-kijelzovedo-uvegfolia-Xiaomi-Re"
    }
   ],
   "note": "3MK HardGlass Max Lite is sold for Redmi 8 / 8A as one product."
@@ -17491,6 +17662,10 @@
    {
     "name": "mpouzdra.cz (Rurihai): RURI 2.5D tvrzené sklo na mobil Samsung Galaxy S26 FE/S25 FE",
     "url": "https://mpouzdra.cz/ruri-2-5d-tvrzene-sklo-na-mobil-samsung-galaxy-s26-fe-s25-fe"
+   },
+   {
+    "name": "MTP (mobile24.fr): Samsung Galaxy S25 FE/S26 FE",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-s25-fe-verre-trempe-couverture-complete-357466p.html"
    }
   ],
   "note": "3MK sells one glass for the Galaxy S25 FE and Galaxy S26 FE (Homescreen.pl)."
@@ -17538,6 +17713,10 @@
    {
     "name": "Home Screen (Bizon): Bizon Glass Clear Duo Galaxy A16 4G / 5G / A17 5G / A26 5G [2 PACK]",
     "url": "https://homescreen.pl/en/galaxy-a16-4g-5g/119139-bizon-glass-clear-duo-galaxy-a16-4g-5g-a17-5g-a26-5g-2-pack-5900415718079.html"
+   },
+   {
+    "name": "Spigen (mobile24.fr): Samsung Galaxy A16/A16 5G/A26/A17",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a16-verre-trempe-spigen-glas-tr-slim-346226p.html"
    }
   ],
   "note": "Bizon sells one glass for the Galaxy A16, Galaxy A16 5G, Galaxy A17 and Galaxy A26 (Homescreen.pl)."
@@ -17630,6 +17809,22 @@
    {
     "name": "OEM (thikishop.gr): Samsung Galaxy A16 5G/A16 4G",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-samsung-galaxy-a16-5g-a16-4g-full-glue-37859/"
+   },
+   {
+    "name": "Hofi (themobilestore.se): Galaxy A16 4G/5G/A26 5G Pro Plus",
+    "url": "https://www.themobilestore.se/2-pack-hofi-galaxy-a16-4g-5g-a26-skarmskydd-i-hardat-glas-pro-plus"
+   },
+   {
+    "name": "Veason (themobilestore.se): Galaxy A16 5G/4G",
+    "url": "https://www.themobilestore.se/galaxy-a16-5g-4g-hardat-glas-skarmskydd-6d-pro-veason"
+   },
+   {
+    "name": "Veason (telefontok.hu): Samsung Galaxy A16 4G/A16 5G",
+    "url": "https://www.telefontok.hu/6D-Pro-Veason-uvegfolia-Samsung-Galaxy-A16-4G-A16"
+   },
+   {
+    "name": "Hofi (telefontok.hu): 2-db-os Csomag Galaxy A16 4g/5g",
+    "url": "https://www.telefontok.hu/Hofi-uvegfolia-2-db-os-Csomag-Galaxy-A16-4g-5g-Fek"
    }
   ],
   "note": "MyScreen sells one glass for the Galaxy A16 and Galaxy A16 5G (Homescreen.pl)."
@@ -17656,6 +17851,10 @@
    {
     "name": "GSMpunt: Buddi Easy Fit Samsung A16 / A17 Tempered Glass met Installatietray (2-Pack)",
     "url": "https://www.gsmpunt.nl/screen-protectors/buddi-easy-fit-samsung-a16-a17-tempered-glass-met-installatietray-2-pack"
+   },
+   {
+    "name": "Blue Star (mobilonline.sk): Samsung Galaxy A17/A16",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-blue-star-9h-samsung-galaxy-a17-a16"
    }
   ],
   "note": "Bizon sells one glass for the Galaxy A16 and Galaxy A17 (Homescreen.pl)."
@@ -17678,6 +17877,14 @@
    {
     "name": "Home Screen (Bizon): Bizon Glass Edge Samsung Galaxy A12 / M12 black",
     "url": "https://homescreen.pl/en/galaxy-a12/92452-bizon-glass-edge-samsung-galaxy-a12-m12-black-5904665303931.html"
+   },
+   {
+    "name": "OG (mobilonline.sk): Samsung Galaxy A12/M12",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-og-premium-samsung-galaxy-a12-m12-celotvarove-cierne"
+   },
+   {
+    "name": "Blue Star (themobilestore.se): Samsung Galaxy A12/M12",
+    "url": "https://www.themobilestore.se/samsung-galaxy-a12/m12-skarmskydd-av-hardat-glas-blue-star"
    }
   ],
   "note": "Bizon sells one glass for the Galaxy A12 and Galaxy M12 (Homescreen.pl)."
@@ -17696,6 +17903,10 @@
    {
     "name": "Lux-case: MOCOLO HD Xiaomi Redmi 14R / Xiaomi Redmi 14C tempered glass screen protector",
     "url": "https://lux-case.co.uk/products/mocolo-hd-xiaomi-redmi-14r-xiaomi-redmi-14c-tempered-glass-screen-protector"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi 14R/14C",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-14r-14c-verre-trempe-full-cover-346089p.html"
    }
   ],
   "note": "MyScreen sells one glass for the Redmi 14C and Redmi 14R (Homescreen.pl)."
@@ -17897,6 +18108,18 @@
    {
     "name": "OEM (thikishop.gr): Xiaomi Redmi Note 14 4G/Redmi Note 14 5G",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-xiaomi-redmi-note-14-4g-redmi-note-14-5g-full-glue-38696/"
+   },
+   {
+    "name": "Tech-Protect (themobilestore.se): Xiaomi Redmi Note 14 4G/5G",
+    "url": "https://www.themobilestore.se/2-packtech-protect-xiaomi-redmi-note-14-4g-5g-hardat-glas-skarmskydd"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi Note 14 4G/5G",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-note-14-4g-5g-verre-trempe-full-cover-349498p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi Note 14 4G/5G",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-note-14-verre-trempe-343877p.html"
    }
   ],
   "note": "MyScreen sells one glass for the Redmi Note 14 4G and Redmi Note 14 5G (Homescreen.pl)."
@@ -17956,6 +18179,10 @@
    {
     "name": "Imak (thikishop.gr): Xiaomi Redmi Note 12 5G/Poco X5 5G",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-xiaomi-redmi-note-12-5g-poco-x5-5g-imak-full-glue-33995/"
+   },
+   {
+    "name": "3MK (themobilestore.se): Xiaomi Poco X5 5G/Redmi Note 12 5G",
+    "url": "https://www.themobilestore.se/3mk-xiaomi-poco-x5-5g-redmi-note-12-5g-skarmskydd-i-hardat-glas-9h"
    }
   ],
   "note": "3MK sells one glass for the Poco X5 and Redmi Note 12 (Homescreen.pl)."
@@ -18238,6 +18465,10 @@
    {
     "name": "Home Screen (Bizon): Bizon Glass Clear Pack Oppo Reno 15 F / FS",
     "url": "https://homescreen.pl/en/oppo-reno15-f-fs/130571-bizon-glass-clear-pack-oppo-reno-15-f-fs-5900415737483.html"
+   },
+   {
+    "name": "Veason (mobilonline.sk): Oppo Reno 15 F/15 Fs",
+    "url": "https://www.mobilonline.sk/produkt/6d-pro-veason-glass-for-oppo-reno-15-f-15-fs-black"
    }
   ],
   "note": "3MK sells one hybrid glass for the Oppo Reno15 F and Oppo Reno15 FS (Homescreen.pl)."
@@ -18493,6 +18724,14 @@
    {
     "name": "Homescreen.pl: Bizon Glass Clear 2 Motorola Moto G14 / G54 / G55",
     "url": "https://homescreen.pl/en/moto-g55/95971-bizon-glass-clear-2-motorola-moto-g14-g54-g55-5904665351437.html"
+   },
+   {
+    "name": "Veason (mobilonline.sk): Motorola Moto G14/G54/G55",
+    "url": "https://www.mobilonline.sk/produkt/6d-pro-veason-glass-for-motorola-g14-g54-g55-black"
+   },
+   {
+    "name": "Veason (themobilestore.se): Motorola Moto G14/G54/G55",
+    "url": "https://www.themobilestore.se/motorola-moto-g14-g54-g55-hardat-glas-skarmskydd-6d-pro-veason"
    }
   ],
   "note": "Bizon sells one glass for the Moto G14, Moto G54 and Moto G55 (Homescreen.pl)."
@@ -18592,6 +18831,14 @@
    {
     "name": "ArmorStandart: ArmorStandart Pro tempered glass for Oppo Reno13 F 5G/Reno13 F 4G/Reno13 FS 5G",
     "url": "https://armorstandart.ua/pro-glass-8048"
+   },
+   {
+    "name": "Dux Ducis (telefontok.hu): Oppo Reno13 F 4G/Reno13 F 5G/Reno13 FS 5G",
+    "url": "https://www.telefontok.hu/Dux-Ducis-Edzett-Uveg-Oppo-Reno13-F-4G-Reno13-F-5G"
+   },
+   {
+    "name": "Techsuit (telefontok.hu): Tiszta Látás Oppo Reno13 F 4G/Reno13 F 5G/Reno13 FS 5G",
+    "url": "https://www.telefontok.hu/Techsuit-Tiszta-Latas-Uveg-Oppo-Reno13-F-4G-Reno13"
    }
   ],
   "note": "3MK sells one hybrid glass for the Oppo Reno13 F 4G and Oppo Reno13 F 5G (Homescreen.pl)."
@@ -18792,6 +19039,18 @@
    {
     "name": "mpouzdra.cz (Tactical): Tactical Glass Shield 2.5D sklo pro Xiaomi Redmi Note 10 4G/10s Clear",
     "url": "https://mpouzdra.cz/tactical-glass-shield-2-5d-sklo-pro-xiaomi-redmi-note-10-4g-10s-clear"
+   },
+   {
+    "name": "3MK (themobilestore.se): Xiaomi Redmi Note 10/10S",
+    "url": "https://www.themobilestore.se/3mk-xiaomi-redmi-note-10-10s-hardat-glas-max-lite-svart"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Xiaomi Redmi Note 10/Note 10S",
+    "url": "https://www.telefontok.hu/Xiaomi-Redmi-Note-10-Note-10S-Max-Glass-Gold-kijel"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Xiaomi Redmi Note 10/Note 10S",
+    "url": "https://www.telefontok.hu/spd/TEL41164/Xiaomi-Redmi-Note-10-Note-10S-Max-Glass-Gold-kijel"
    }
   ],
   "note": "Supershieldz sells one tempered glass for the Redmi Note 10 and Redmi Note 10S."
@@ -18997,6 +19256,10 @@
    {
     "name": "MP.cz: Tvrzené sklo Caliber 2.5D, Motorola Moto G10/G30",
     "url": "https://www.mp.cz/tvrzene-sklo-caliber-2-5d-cerne-motorola-moto-g10-g30-p-126586"
+   },
+   {
+    "name": "Glass Pro (mobilonline.sk): Motorola Moto G10/G30",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-glass-pro-9h-motorola-g10-g30"
    }
   ],
   "note": "3MK sells one hybrid glass for the Moto G10 and Moto G30 (Hurtel)."
@@ -19019,6 +19282,10 @@
    {
     "name": "MP.cz: Tvrzené sklo Caliber 2.5D, Xiaomi Redmi Note 11 Pro/Note 11 Pro 5G",
     "url": "https://www.mp.cz/tvrzene-sklo-caliber-2-5d-cerne-xiaomi-redmi-note-11-pro-note-11-pro-5g-p-140994"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi Note 11 Pro/Note 11 Pro 5G",
+    "url": "https://www.mobilego.hu/mg-hard-ceramic-uvegfolia-xiaomi-redmi-note-11-pro---note-11-pro-5g--fekete-dTOP913900.htm"
    }
   ],
   "note": "3MK sells one hybrid glass for the Redmi Note 11 Pro and Redmi Note 11 Pro 5G (Hurtel)."
@@ -19056,6 +19323,14 @@
    {
     "name": "3MK: Nietłukące się szkło na Xiaomi Redmi Note 11E 5G/Redmi 10 5G - 3mk FlexibleGlass Pro",
     "url": "https://3mk.pl/p/nietlukace-sie-szklo-na-xiaomi-redmi-note-11e-5g-redmi-10-5g-3mk-flexibleglass-pro"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi 10 5G/Note 11E ,",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-10-5g-note-11e-verre-trempe-294261p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi 10 5G/Note 11E",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-complet-xiaomi-redmi-10-5g-note-11e-verre-trempe-300168p.html"
    }
   ],
   "note": "3MK sells one hybrid glass for the Redmi 10 5G and Redmi Note 11E (Hurtel)."
@@ -19070,6 +19345,14 @@
    {
     "name": "Hurtel: Wozinsky Full Glue Tempered Glass for Realme GT Neo 5 / Realme GT3, 2-pack",
     "url": "https://hurtel.com/en/products/wozinsky-full-glue-tempered-glass-for-realme-gt-neo-5-realme-gt3-2-pack-145906"
+   },
+   {
+    "name": "Wozinsky (themobilestore.se): Realme GT Neo 5/GT3",
+    "url": "https://www.themobilestore.se/wozinsky-realme-gt-neo-5-gt3-skarmskydd-hardat-glas-full-glue"
+   },
+   {
+    "name": "MTP (mobile24.fr): Realme GT3/GT Neo 5",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-realme-gt3-gt-neo-5-verre-trempe-336711p.html"
    }
   ],
   "note": "Wozinsky sells one glass for the Realme GT Neo 5 and Realme GT3 (Hurtel)."
@@ -19088,6 +19371,10 @@
    {
     "name": "Smartphonehoesjes.nl: Selencia Gehard Glas Screenprotector voor de Xiaomi Redmi A1 / A2",
     "url": "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-xiaomi-redmi-a1-a2.html"
+   },
+   {
+    "name": "Wozinsky (themobilestore.se): Xiaomi Redmi A2/A1",
+    "url": "https://www.themobilestore.se/wozinsky-xiaomi-redmi-a2-a1-skarmskydd-hardat-glas-full-glue"
    }
   ],
   "note": "Wozinsky sells one glass for the Redmi A1 and Redmi A2 (Hurtel)."
@@ -19116,6 +19403,10 @@
    {
     "name": "Hurtel: Wozinsky Full Glue Tempered Glass for Samsung Galaxy A06 5G / A05, 2-pack",
     "url": "https://hurtel.com/en/products/wozinsky-full-glue-tempered-glass-for-samsung-galaxy-a06-5g-a05-2-pack-191623"
+   },
+   {
+    "name": "Wozinsky (themobilestore.se): Galaxy A06 5G/A05",
+    "url": "https://www.themobilestore.se/2-pack-wozinsky-galaxy-a06-5g-a05-hardat-glas-skarmskydd-full-glue"
    }
   ],
   "note": "Wozinsky sells one glass for the Galaxy A05 and Galaxy A06 5G (Hurtel)."
@@ -19258,6 +19549,10 @@
    {
     "name": "GSMpunt: PanzerGlass Ultra-Wide Samsung Galaxy A18 / A17 Screen Protector Tempered Glass",
     "url": "https://www.gsmpunt.nl/screen-protectors/panzerglass-ultra-wide-samsung-galaxy-a18-a17-screen-protector-tempered-glass"
+   },
+   {
+    "name": "PanzerGlass (mobile24.fr): Samsung Galaxy A17/A18",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a18-panzerglass-ultra-wide-fit-easyaligner-382670p.html"
    }
   ],
   "note": "FIXED and PanzerGlass sell one glass for the Galaxy A17 and Galaxy A18 (FIXED)."
@@ -19382,6 +19677,10 @@
    {
     "name": "FIXED: Ochranné tvrzené sklo FIXED pro Samsung Galaxy A16 4G/5G/A26 5G, čiré",
     "url": "https://fixed.zone/products/ochranne-tvrzene-sklo-fixed-pro-samsung-galaxy-a16-4g-5g-cire"
+   },
+   {
+    "name": "Tech-Protect (mobilego.hu): Samsung Galaxy A16 4G/5G/A26 5G",
+    "url": "https://www.mobilego.hu/tech-protect-glass-spy-2x-ochranne-sklo-na-samsung-galaxy-a16-4g---5g---a26-5g---a17-4g---5g-dTEC332380.htm"
    }
   ],
   "note": "FIXED sells one glass for the Galaxy A16, Galaxy A16 5G and Galaxy A26 (FIXED)."
@@ -19507,6 +19806,18 @@
    {
     "name": "Home Screen (Tech-Protect): Tech-Protect Glass Fit+ Motorola Moto G57 / G57 Power / G67 Power Black [2 PACK]",
     "url": "https://homescreen.pl/en/moto-g57/135615-tech-protect-glass-fit-motorola-moto-g57-g57-power-g67-power-black-2-pack-5906302340156.html"
+   },
+   {
+    "name": "Tech-Protect (mobilego.hu): Motorola Moto G57/G57 Power/G67 Power",
+    "url": "https://www.mobilego.hu/tech-protect-glass-fit-2x-ochranne-sklo-na-motorola-moto-g57---g57-power---g67-power--cierne-dTEC340156.htm"
+   },
+   {
+    "name": "Tech-Protect (mobilonline.sk): Motorola Moto G57/G57 Power/G67 Power",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-tech-protect-glass-fit-motorola-moto-g57-g57-power-g67-power-2-ks-cierne"
+   },
+   {
+    "name": "Tech-Protect (mobile24.fr): Motorola Moto G67 Power/G57 Power/G57",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-motorola-moto-g67-power-tech-protect-glass-fit-plus-374332p.html"
    }
   ],
   "note": "PanzerGlass sells one glass for the Moto G57, Moto G57 Power and Moto G67 Power (MP.cz)."
@@ -19637,6 +19948,14 @@
    {
     "name": "mpouzdra.cz (Wozinsky): Wozinsky celoplošné tvrzené sklo na mobil Xiaomi Redmi Note 11 Pro/11 Pro+ - černé",
     "url": "https://mpouzdra.cz/wozinsky-celoplosne-tvrzene-sklo-na-mobil-xiaomi-redmi-note-11-pro-11-pro-cerne.html"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi Note 11 Pro/11 Pro+",
+    "url": "https://www.mobilego.hu/mg-full-glue-super-tough-uvegfolia-xiaomi-redmi-note-11-pro---11-pro-plus--fekete-dWOZ38752.htm"
+   },
+   {
+    "name": "Wozinsky (themobilestore.se): Xiaomi Redmi Note 11 Pro/11 Pro Plus",
+    "url": "https://www.themobilestore.se/wozinsky-xiaomi-redmi-note-11-pro-11-pro-plus-skarmskydd-hardat-glas"
    }
   ],
   "note": "PanzerGlass sells one glass for the Redmi Note 11 Pro and Redmi Note 11 Pro+ 5G (MP.cz)."
@@ -19830,6 +20149,10 @@
    {
     "name": "ArmorStandart: ArmorStandart Icon tempered glass for Xiaomi Redmi 10C/Redmi 12C",
     "url": "https://armorstandart.ua/icon-glass-4803"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Xiaomi Redmi 10C/12C",
+    "url": "https://www.telefontok.hu/Xiaomi-Redmi-10C-12C-Glass-Gold-kijelzovedo-uvegfo"
    }
   ],
   "note": "PanzerGlass sells one glass for the Redmi 10C and Redmi 12C (MP.cz)."
@@ -19871,6 +20194,10 @@
    {
     "name": "GSMpunt: OtterBox Trusted Glass Samsung Galaxy A13 5G / A04s Screen Protector",
     "url": "https://www.gsmpunt.nl/screen-protectors/otterbox-trusted-glass-samsung-galaxy-a13-5g-a04s-screen-protector"
+   },
+   {
+    "name": "MTP (mobile24.fr): Samsung Galaxy A04s/A13 5G",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-complet-samsung-galaxy-a04s-a13-5g-verre-trempe-9d-312883p.html"
    }
   ],
   "note": "PanzerGlass sells one glass for the Galaxy A04s and Galaxy A13 5G (MP.cz)."
@@ -19890,6 +20217,10 @@
    {
     "name": "OEM (thikishop.gr): Xiaomi Poco X5 Pro 5G/Redmi Note 12 Pro 5G/Redmi Note 12 Pro+",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-xiaomi-poco-x5-pro-5g-redmi-note-12-pro-5g-redmi-note-12-pro-full-glue-sg-37824/"
+   },
+   {
+    "name": "Techsuit (telefontok.hu): /Xiaomi Redmi Note 12 Pro 5G/12 Pro+/Poco X5 Pro",
+    "url": "https://www.telefontok.hu/spd/KF2312418/Techsuit-111D-Teljes-Fedes-Teljes-Ragasztas-Uveg-X"
    }
   ],
   "note": "PanzerGlass sells one glass for the Poco X5 Pro, Redmi Note 12 Pro and Redmi Note 12 Pro+ (MP.cz)."
@@ -20190,6 +20521,10 @@
    {
     "name": "Lux-case: HAT PRINCE 0.26mm Xiaomi Redmi Note 13 / Xiaomi Redmi Note 13 Pro glass screen protector",
     "url": "https://lux-case.co.uk/products/hat-prince-0-26mm-xiaomi-redmi-note-13-xiaomi-redmi-note-13-pro-glass-screen-protector-lcs24-296-642"
+   },
+   {
+    "name": "Imak (mobile24.fr): Xiaomi Redmi Note 13/13 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-note-13-verre-trempe-imak-pro-plus-319250p.html"
    }
   ],
   "note": "Displex sells one glass for the Redmi Note 13 and Redmi Note 13 Pro (displex.com)."
@@ -20234,6 +20569,10 @@
    {
     "name": "Displex: Galaxy A02/A02s A03/A03s",
     "url": "https://www.displex.com/en/panzerglas/samsung-galaxy-a03-a03s-a02-a02s"
+   },
+   {
+    "name": "MG (mobilego.hu): Samsung Galaxy A02/A02S/A03/A03S",
+    "url": "https://www.mobilego.hu/mg-hard-2-5d-uvegfolia-samsung-galaxy-a02---a02s---a03---a03s---a03-core-dTOP401179.htm"
    }
   ],
   "note": "Displex sells one glass for the Galaxy A02, Galaxy A02s, Galaxy A03 and Galaxy A03s (displex.com)."
@@ -20486,6 +20825,14 @@
    {
     "name": "PanzerGlass: PanzerGlass® Screen Protector Xiaomi Redmi Note13 5G | 13 Pro 4G | Ultra-Wide Fit",
     "url": "https://panzerglass.com/products/panzerglass%C2%AE-screen-protector-xiaomi-redmi-note13-5g-13-pro-4g-ultra-wide-fit"
+   },
+   {
+    "name": "Hofi (mobilego.hu): Xiaomi Redmi Note 13 5G/13 Pro 4G 5G",
+    "url": "https://www.mobilego.hu/hofi-glass-pro-full-screen-2x-ochranne-sklo-na-xiaomi-redmi-note-13-5g---13-pro-4g-5g--cierne-dHOF305292.htm"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi Note 13 5G/Note 13 Pro 4G",
+    "url": "https://www.mobilego.hu/mg-full-glue-matne-ochranne-sklo-na-xiaomi-redmi-note-13-5g---note-13-pro-4g--cierne-dTOP469766.htm"
    }
   ],
   "note": "PanzerGlass sells one glass for the Redmi Note 13 and Redmi Note 13 Pro 4G (panzerglass.com)."
@@ -20683,6 +21030,42 @@
    {
     "name": "OEM (thikishop.gr): Samsung Galaxy A36 5G/Galaxy A56 5G",
     "url": "https://thikishop.gr/thikes-kinitwn/tempered-glass-full-glue-samsung-galaxy-a36-5g-galaxy-a56-5g-38973/"
+   },
+   {
+    "name": "Tech-Protect (mobilego.hu): Samsung Galaxy A36/A56 5G",
+    "url": "https://www.mobilego.hu/tech-protect-glass-fit-2x-ochranne-sklo-na-samsung-galaxy-a36---a56-5g--cierne-dTEC362059.htm"
+   },
+   {
+    "name": "OG (mobilonline.sk): Samsung Galaxy A56 5G/A36 5G",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-og-premium-samsung-galaxy-a56-5g-a36-5g-celotvarove-cierne"
+   },
+   {
+    "name": "Nillkin (mobilonline.sk): Samsung Galaxy A36 5G/A56 5G",
+    "url": "https://www.mobilonline.sk/produkt/nillkin-tvrzene-sklo-2-5d-cp-pro-black-pro-samsung-galaxy-a36-5g-a56-5g"
+   },
+   {
+    "name": "Wozinsky (themobilestore.se): Galaxy A56/A36",
+    "url": "https://www.themobilestore.se/wozinsky-galaxy-a56/a36-hardat-glas-skarmskydd-clear"
+   },
+   {
+    "name": "Wozinsky (themobilestore.se): Galaxy A56/A36",
+    "url": "https://www.themobilestore.se/wozinsky-galaxy-a56/a36-hardat-glas-skarmskydd-full-glue-svart"
+   },
+   {
+    "name": "Veason (telefontok.hu): Samsung Galaxy A36 5G/A56 5G",
+    "url": "https://www.telefontok.hu/6D-Pro-Veason-uveg-Samsung-Galaxy-A36-5G-A56-5G-fe"
+   },
+   {
+    "name": "Tech-Protect (telefontok.hu): Set+ Galaxy A36/A56 5G",
+    "url": "https://www.telefontok.hu/Edzett-Uveg-Tech-protect-Glass-Set-Galaxy-A36-A56"
+   },
+   {
+    "name": "Tech-Protect (mobile24.fr): Samsung Galaxy A36/A56",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-samsung-galaxy-a36-a56-tech-protect-glass-fit-plus-351158p.html"
+   },
+   {
+    "name": "Amorus (mobile24.fr): Samsung Galaxy A36/A56",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a36-a56-verre-trempe-amorus-354832p.html"
    }
   ],
   "note": "Tech-Protect sells one glass for the Galaxy A36 and Galaxy A56 (tech-protect.eu)."
@@ -20742,6 +21125,18 @@
    {
     "name": "Obal:Me (mobigo.lt): Samsung Galaxy A37 5G/A57 5G",
     "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-ekrano-stikliukas-samsung-galaxy-a37-5g-a57-5g-obalme-2-5d-glass-screen-protector/"
+   },
+   {
+    "name": "Tech-Protect (mobilonline.sk): Galaxy A37/A57 5G",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-tech-protect-glass-fit-galaxy-a37-a57-5g-2-ks"
+   },
+   {
+    "name": "Tech-Protect (mobile24.fr): Samsung Galaxy A37/A57",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a37-a57-tech-protect-glass-fit-plus-370262p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Samsung Galaxy A37/A57",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a37-a57-verre-trempe-couverture-complete-368081p.html"
    }
   ],
   "note": "Tech-Protect sells one glass for the Galaxy A37 and Galaxy A57 (tech-protect.eu)."
@@ -21206,6 +21601,14 @@
    {
     "name": "Lux-case: IMAK Pro+ OnePlus Ace 5 Ultra / OnePlus Nord 5 tempered glass screen protector",
     "url": "https://lux-case.co.uk/products/imak-pro-oneplus-ace-5-ultra-oneplus-nord-5-tempered-glass-screen-protector"
+   },
+   {
+    "name": "MTP (mobile24.fr): OnePlus Ace 5 Ultra/Nord 5",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oneplus-ace-5-ultra-verre-trempe-356903p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): OnePlus Ace 5 Ultra/Nord 5",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oneplus-ace-5-ultra-verre-trempe-couverture-complete-357465p.html"
    }
   ],
   "note": "POPIO sells one edge-to-edge glass for the OnePlus Ace 5 Ultra and OnePlus Nord 5 (popio.in)."
@@ -21514,6 +21917,14 @@
    {
     "name": "GSMpunt: Rosso Samsung Galaxy A56 / S24 FE Tempered Glass met Installatietray (2-Pack)",
     "url": "https://www.gsmpunt.nl/screen-protectors/rosso-samsung-galaxy-a56-s24-fe-tempered-glass-met-installatietray-2-pack"
+   },
+   {
+    "name": "Spigen (themobilestore.se): Galaxy A56 5G/S24 FE",
+    "url": "https://www.themobilestore.se/2-pack-spigen-galaxy-s24-fe-hardat-glas-skarmskydd-ez-fit"
+   },
+   {
+    "name": "Spigen (mobile24.fr): Samsung Galaxy S24 FE/A56",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-s24-fe-spigen-glas-tr-ez-fit-345965p.html"
    }
   ],
   "note": "Rosso and Spigen sell one glass for the Galaxy A56 and Galaxy S24 FE (GSMpunt)."
@@ -21638,6 +22049,18 @@
    {
     "name": "Spigen (mobigo.lt): Samsung Galaxy A36 5G/A37 5G",
     "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-stikliukas-samsung-galaxy-a36-5g-spigen-glas-tr-ez-fit-2-pack/"
+   },
+   {
+    "name": "5D (mobilonline.sk): Samsung Galaxy A37 5G/A36 5G",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-2-5d-glass-premium-samsung-galaxy-a37-5g-a36-5g"
+   },
+   {
+    "name": "Spigen (mobile24.fr): Samsung Galaxy A36/A37",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a36-spigen-glas-tr-ez-fit-351972p.html"
+   },
+   {
+    "name": "Spigen (mobile24.fr): Samsung Galaxy A36/A37",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a36-spigen-glas-tr-ez-fit-374035p.html"
    }
   ],
   "note": "Spigen sells one glass for the Galaxy A36 and Galaxy A37 (GSMpunt)."
@@ -25382,6 +25805,10 @@
    {
     "name": "Home Screen (Bizon): Bizon Glass Edge Samsung Galaxy M13 / M23 5G black",
     "url": "https://homescreen.pl/en/galaxy-m23/92988-bizon-glass-edge-samsung-galaxy-m13-m23-5g-black-5904665395479.html"
+   },
+   {
+    "name": "Glass Pro (mobilonline.sk): Samsung Galaxy M13 4G/M23 5G",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-glass-pro-9h-samsung-galaxy-m13-4g-m23-5g"
    }
   ],
   "note": "Bizon sells one glass for the Galaxy M13, Galaxy M23 (Home Screen)."
@@ -26126,6 +26553,14 @@
    {
     "name": "Lux-case: IMAK H Oppo A79 / Oppo A2 tempered glass screen protector",
     "url": "https://lux-case.co.uk/products/imak-h-oppo-a79-oppo-a2-tempered-glass-screen-protector-lcs28-173-162"
+   },
+   {
+    "name": "MTP (mobile24.fr): Oppo A79/A2",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oppo-a79-a2-verre-trempe-full-cover-322905p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Oppo A79/A2",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oppo-a79-a2-verre-trempe-320478p.html"
    }
   ],
   "note": "Imak sells one tempered glass for the Oppo A2, Oppo A79 (Lux-case)."
@@ -26220,6 +26655,14 @@
    {
     "name": "Lux-case: HAT PRINCE 0.26mm OnePlus Nord CE 3 Lite / OnePlus Nord N30 glass screen protector",
     "url": "https://lux-case.co.uk/products/hat-prince-0-26mm-oneplus-nord-ce-3-lite-oneplus-nord-n30-glass-screen-protector"
+   },
+   {
+    "name": "PanzerGlass (mobile24.fr): OnePlus Nord CE 3 Lite/N30",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oneplus-nord-ce-3-lite-n30-panzerglass-ultra-wide-fit-323731p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): OnePlus Nord CE 3 Lite/N30",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-oneplus-nord-ce-3-lite-307976p.html"
    }
   ],
   "note": "Hat Prince sells one tempered glass for the OnePlus Nord CE 3 Lite, OnePlus Nord N30 (Lux-case)."
@@ -26248,6 +26691,10 @@
    {
     "name": "Lux-case: IMAK H Samsung Galaxy F16 5G / Samsung Galaxy M16 tempered glass screen protector",
     "url": "https://lux-case.co.uk/products/imak-h-samsung-galaxy-f16-5g-samsung-galaxy-m16-tempered-glass-screen-protector"
+   },
+   {
+    "name": "MTP (mobile24.fr): Samsung Galaxy M16/F16",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-m16-verre-trempe-352729p.html"
    }
   ],
   "note": "Imak sells one tempered glass for the Galaxy F16, Galaxy M16 (Lux-case)."
@@ -26296,6 +26743,14 @@
    {
     "name": "Lux-case: IMAK Pro+ OnePlus Ace 6 / OnePlus Ace 6T / OnePlus 15R tempered glass screen protector",
     "url": "https://lux-case.co.uk/products/imak-pro-oneplus-ace-6-oneplus-ace-6t-oneplus-15r-tempered-glass-screen-protector"
+   },
+   {
+    "name": "MTP (mobile24.fr): OnePlus Ace 6/6T/15R",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oneplus-ace-6-verre-trempe-365909p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): OnePlus Ace 6/6T/15R",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oneplus-ace-6-verre-trempe-couverture-complete-365910p.html"
    }
   ],
   "note": "Imak sells one tempered glass for the OnePlus 15R, OnePlus Ace 6, OnePlus Ace 6T (Lux-case)."
@@ -26890,6 +27345,26 @@
    {
     "name": "mpouzdra.cz (Mocolo): MCL celoplošné tvrzené sklo na mobil Xiaomi Redmi Note 9S/9 Pro",
     "url": "https://mpouzdra.cz/mcl-celoplosne-tvrzene-sklo-na-mobil-xiaomi-redmi-note-9s-9-pro.html"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi Note 9s/Note 9 Pro",
+    "url": "https://www.mobilego.hu/mg-hard-full-glue-uvegfolia-xiaomi-redmi-note-9s---note-9-pro--fekete-dTOP365785.htm"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi Note 9 Pro/Redmi Note 9s",
+    "url": "https://www.mobilego.hu/mg-full-glue-super-tough-2x-uvegfolia-xiaomi-redmi-note-9-pro---redmi-note-9s--fekete-dWOZ15817.htm"
+   },
+   {
+    "name": "Blue Star (themobilestore.se): Xiaomi Redmi Note 9S/9 Pro",
+    "url": "https://www.themobilestore.se/xiaomi-redmi-note-9s/9-pro-skarmskydd-av-hardat-glas-blue-star"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Xiaomi Redmi Note 9s/Note 9 Pro",
+    "url": "https://www.telefontok.hu/Xiaomi-Redmi-Note-9s-Note-9-Pro-Glass-Gold-kijelzo"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Xiaomi Redmi Note 9s/Note 9 Pro",
+    "url": "https://www.telefontok.hu/spd/TEL28765/Xiaomi-Redmi-Note-9s-Note-9-Pro-Glass-Gold-kijelzo"
    }
   ],
   "note": "Gelius sells one Pro 3D/4D tempered glass for the Redmi Note 9 Pro and Redmi Note 9S."
@@ -27937,6 +28412,10 @@
    {
     "name": "Obal:Me (mobigo.lt): Xiaomi Redmi Pad Pro/Pad 2 Pro",
     "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-ekrano-stikliukas-xiaomi-redmi-pad-pro-pad-2-pro-obalme-2-5d-glass-screen-protector/"
+   },
+   {
+    "name": "Tech-Protect (themobilestore.se): Xiaomi Redmi Pad Pro/Pad 2 Pro",
+    "url": "https://www.themobilestore.se/2-packtech-protect-xiaomi-redmi-pad-pro-pad-2-pro-hardat-glas-skarmskydd"
    }
   ],
   "note": "Tech-Protect sells one tempered glass for the Redmi Pad 2 Pro and Redmi Pad Pro."
@@ -27973,6 +28452,10 @@
    {
     "name": "Haffner24: Haffner tempered glass for Xiaomi Redmi 9T/Poco M3",
     "url": "https://haffner24.hu/spd/PT-6003/Xiaomi-Redmi-9T-Poco-M3-uveg-kepernyovedo-folia-Te"
+   },
+   {
+    "name": "Nillkin (telefontok.hu): Xiaomi Poco M3/Redmi 9T",
+    "url": "https://www.telefontok.hu/Nillkin-2-5D-CP-PRO-kijelzovedo-9H-uvegfolia-Xiaom"
    }
   ],
   "note": "MyScreen and Haffner sell one tempered glass for the Poco M3 and Redmi 9T."
@@ -28009,6 +28492,10 @@
    {
     "name": "Haffner24: Haffner tempered glass for Xiaomi Redmi Note 10 Pro/10 Pro Max",
     "url": "https://haffner24.hu/spd/PT-6139/Haffner-Tempered-Glass-Xiaomi-Redmi-Note-10-Pro-10"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi Note 10 Pro/Note 10 Pro Max",
+    "url": "https://www.mobilego.hu/mg-hard-2-5d-uvegfolia-xiaomi-redmi-note-10-pro---note-10-pro-max-dTOP908883.htm"
    }
   ],
   "note": "MyScreen and Haffner sell one tempered glass for the Redmi Note 10 Pro and Redmi Note 10 Pro Max."
@@ -28083,6 +28570,10 @@
    {
     "name": "Haffner24: Haffner tempered glass for Samsung Galaxy A50/A30s",
     "url": "https://haffner24.hu/TEMPERED-GLASS-SAM-A50"
+   },
+   {
+    "name": "5D (mobilonline.sk): Samsung Galaxy A30S/A50",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-5d-glass-9h-samsung-galaxy-a30s-a50-a505-celotvarove-full-glue-cierne"
    }
   ],
   "note": "Haffner sells one tempered glass for the Galaxy A30s and Galaxy A50."
@@ -28159,6 +28650,10 @@
    {
     "name": "Haffner24: Haffner tempered glass for Realme C11 (2021)/C21",
     "url": "https://haffner24.hu/Realme-C21-uveg-kepernyovedo-folia-Tempered-Glass"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Realme C21/C11 2021",
+    "url": "https://www.telefontok.hu/Realme-C21-C11-2021-Glass-Gold-kijelzovedo-uvegfol"
    }
   ],
   "note": "Haffner sells one tempered glass for the Realme C11 (2021) and Realme C21."
@@ -28242,6 +28737,10 @@
    {
     "name": "Obal:Me (mobigo.lt): Xiaomi Redmi Note 12 4G/5G",
     "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-ekrano-stikliukas-xiaomi-redmi-note-12-4g-5g-obalme-2-5d-glass-screen-protector/"
+   },
+   {
+    "name": "Veason (telefontok.hu): Xiaomi Redmi Note 12 4G/Note 12 5G",
+    "url": "https://www.telefontok.hu/6D-Pro-Veason-uvegfolia-Xiaomi-Redmi-Note-12-4G-No"
    }
   ],
   "note": "Aligator sells one tempered glass for the Redmi Note 12 and Redmi Note 12 4G."
@@ -28306,6 +28805,10 @@
    {
     "name": "mpouzdra.cz (Wozinsky): Wozinsky celoplošné tvrzené sklo na Xiaomi Redmi Note 10 5G/Poco M3 Pro 4G/5G - černé - 2 ks",
     "url": "https://mpouzdra.cz/wozinsky-celoplosne-tvrzene-sklo-na-xiaomi-redmi-note-10-5g-poco-m3-pro-4g-5g-cerne-2-ks.html"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi Note 10 5G/Poco M3 Pro",
+    "url": "https://www.mobilego.hu/mg-full-glue-super-tough-uvegfolia-xiaomi-redmi-note-10-5g---poco-m3-pro--fekete-dWOZ39387.htm"
    }
   ],
   "note": "Tvrzenaskla.eu sells one tempered glass for the Poco M3 Pro and Redmi Note 10 5G."
@@ -29199,6 +29702,10 @@
    {
     "name": "mpouzdra.cz (Pinwuyo): PNW celoplošné tvrzené sklo na mobil Vivo Y76 5G/Y76s",
     "url": "https://mpouzdra.cz/pnw-celoplosne-tvrzene-sklo-na-mobil-vivo-y76-5g-y76s.html"
+   },
+   {
+    "name": "MG (mobilego.hu): Vivo Y76 5G/Y76s",
+    "url": "https://www.mobilego.hu/mg-full-glue-super-tough-uvegfolia-vivo-y76-5g---y76s---y74s--fekete-dWOZ245736.htm"
    }
   ],
   "note": "Pinwuyo sells one tempered glass for the vivo Y76 5G and vivo Y76s."
@@ -29223,6 +29730,10 @@
    {
     "name": "Obal:Me (mobigo.lt): Samsung Galaxy M12/A32 5G/A12/A02s",
     "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-ekrano-stikliukas-samsung-galaxy-m12-a32-5g-a12-a02s-obalme-2-5d-glass-screen-protector/"
+   },
+   {
+    "name": "Obal:Me (mobilonline.sk): Samsung Galaxy M12/A32 5G/A12/A02S",
+    "url": "https://www.mobilonline.sk/produkt/obal-me-5d-tvrzene-sklo-pro-samsung-galaxy-m12-a32-5g-a12-a02s-black"
    }
   ],
   "note": "Tactical sells one tempered glass for the Galaxy A02s, Galaxy A12, Galaxy A32 5G and Galaxy M12."
@@ -29867,6 +30378,10 @@
    {
     "name": "Obal:Me (mobigo.lt): Samsung Galaxy A17 4G/5G",
     "url": "https://www.mobigo.lt/product/juodas-apsauginis-ekrano-stikliukas-samsung-galaxy-a17-4g-5g-obalme-5d-glass-screen-protector/"
+   },
+   {
+    "name": "Tactical (telefontok.hu): Shield Samsung Galaxy A17 4G/5G",
+    "url": "https://www.telefontok.hu/Tactical-Glass-Shield-2-5D-Samsung-Galaxy-A17-4G-5"
    }
   ],
   "note": "Obal:Me and Tactical each sell one tempered glass for the Galaxy A17 and Galaxy A17 4G."
@@ -30124,5 +30639,1046 @@
    }
   ],
   "note": "SAFE by PanzerGlass sells one tempered glass for the Honor 200 Smart, X7c 4G and Play 60 Plus, whose bodies match within 0.1 mm."
+ },
+ {
+  "models": [
+   "Realme C30",
+   "Realme Narzo 50i Prime"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Dux Ducis (mobilego.hu): Realme C30/Realme Narzo 50i Prime",
+    "url": "https://www.mobilego.hu/dux-ducis-all-glass-full-screen-uvegfolia-realme-c30---realme-narzo-50i-prime--fekete-dDUX034118.htm"
+   },
+   {
+    "name": "MG (mobilego.hu): Realme C30/Realme Narzo 50i Prime",
+    "url": "https://www.mobilego.hu/mg-full-glue-uvegfolia-realme-c30---realme-narzo-50i-prime--fekete-dWOZ263303.htm"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Realme C30 and Realme Narzo 50i Prime."
+ },
+ {
+  "models": [
+   "Galaxy A17 4G",
+   "Galaxy A26"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobilego.hu): Samsung Galaxy A16 4G 5G/A26 5G/A17 4G 5G",
+    "url": "https://www.mobilego.hu/tech-protect-glass-fit-2x-ochranne-sklo-na-samsung-galaxy-a16-4g-5g---a26-5g---a17-4g-5g--cierne-dTEC332373.htm"
+   }
+  ],
+  "note": "Tech-Protect sells one tempered glass for the Galaxy A17 4G and Galaxy A26."
+ },
+ {
+  "models": [
+   "Redmi Note 14 Pro 5G",
+   "Redmi Note 14 Pro+ 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobilego.hu): Xiaomi Redmi Note 14 Pro 5G/14 Pro+ 5G",
+    "url": "https://www.mobilego.hu/tech-protect-hydroflex-fit-2x-ochranne-sklo-na-xiaomi-redmi-note-14-pro-5g---14-pro-plus-5g---poco-x7-5g-dTEC361434.htm"
+   }
+  ],
+  "note": "Tech-Protect sells one tempered glass for the Redmi Note 14 Pro 5G and Redmi Note 14 Pro+ 5G."
+ },
+ {
+  "models": [
+   "Redmi 9",
+   "Redmi 9 Prime",
+   "Redmi 9A",
+   "Redmi 9AT"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi 9/9 Prime/9A/9At",
+    "url": "https://www.mobilego.hu/mg-antiglare-ochranne-sklo-na-xiaomi-redmi-9---9-prime---9a---9at---9c---9i-dTEL104226.htm"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Redmi 9, Redmi 9 Prime, Redmi 9A and Redmi 9AT."
+ },
+ {
+  "models": [
+   "Galaxy A16",
+   "Galaxy A17",
+   "Galaxy A26",
+   "Galaxy M16"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MG (mobilego.hu): Samsung Galaxy A16/A17 5G/A26 5G/M16 5G",
+    "url": "https://www.mobilego.hu/mg-full-glue-matne-ochranne-sklo-na-samsung-galaxy-a16---a17-5g---a26-5g---m16-5g---a07--cierne-dTOP469612.htm"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Galaxy A16, Galaxy A17, Galaxy A26 and Galaxy M16."
+ },
+ {
+  "models": [
+   "Galaxy A03",
+   "Galaxy A03 Core",
+   "Galaxy A03s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MG (mobilego.hu): Samsung Galaxy A03/A03S/A03 Core",
+    "url": "https://www.mobilego.hu/mg-hard-2-5d-uvegfolia-samsung-galaxy-a03---a03s---a03-core---a02---a02s-dTOP908807.htm"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Galaxy A03, Galaxy A03 Core and Galaxy A03s."
+ },
+ {
+  "models": [
+   "Moto G10",
+   "Moto G10 Power",
+   "Moto G20"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MG (mobilego.hu): Motorola Moto G10/G10 Power/G20",
+    "url": "https://www.mobilego.hu/mg-hard-ceramic-uvegfolia-motorola-moto-g10---g10-power---g20---g30--fekete-dTOP908920.htm"
+   },
+   {
+    "name": "MG (mobilego.hu): Motorola Moto G10/G10 Power/G20",
+    "url": "https://www.mobilego.hu/mg-hard-full-glue-uvegfolia-motorola-moto-g10---g10-power---g20---g30--fekete-dTOP909101.htm"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Moto G10, Moto G10 Power and Moto G20."
+ },
+ {
+  "models": [
+   "Galaxy A02",
+   "Galaxy A03",
+   "Galaxy A03 Core",
+   "Galaxy A03s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MG (mobilego.hu): Samsung Galaxy A03/A03S/A03 Core/A02",
+    "url": "https://www.mobilego.hu/mg-hard-full-glue-uvegfolia-samsung-galaxy-a03---a03s---a03-core---a02---a02s--fekete-dTOP909231.htm"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Galaxy A02, Galaxy A03, Galaxy A03 Core and Galaxy A03s."
+ },
+ {
+  "models": [
+   "Oppo A16",
+   "Oppo A53s 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MG (mobilego.hu): Oppo A16/A53S 5G",
+    "url": "https://www.mobilego.hu/mg-9h-gold-uvegfolia-oppo-a16---a53s-5g---a55-5g-dTOP911982.htm"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Oppo A16 and Oppo A53s 5G."
+ },
+ {
+  "models": [
+   "Galaxy M23",
+   "Galaxy M33"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "5D (mobilonline.sk): Samsung Galaxy A14 4G 5G/A23 4G 5G/M23 5G/M33 5G",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-forever-2-5d-samsung-galaxy-a14-4g-5g-a23-4g-5g-m23-5g-m33-5g"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Galaxy M23 and Galaxy M33."
+ },
+ {
+  "models": [
+   "Galaxy A12",
+   "Galaxy F12",
+   "Galaxy M12"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Veason (mobilonline.sk): Samsung Galaxy A12/M12/F12",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-veason-6d-samsung-galaxy-a12-m12-f12-celotvarove-cierne"
+   }
+  ],
+  "note": "Veason sells one tempered glass for the Galaxy A12, Galaxy F12 and Galaxy M12."
+ },
+ {
+  "models": [
+   "Huawei P40 lite",
+   "Huawei P40 lite E"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "5D (mobilonline.sk): Huawei P40 Lite E/P40 Lite/Y7P Honor 9C Samsung Galaxy/A51/A51 5G",
+    "url": "https://www.mobilonline.sk/produkt/tempered-glass-2-5d-for-huawei-p40-lite-e-p40-lite-y7p-honor-9c-samsung-galaxy-a51-a51-5g"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Huawei P40 lite and Huawei P40 lite E."
+ },
+ {
+  "models": [
+   "Realme C11 (2021)",
+   "Realme C20"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "5D (mobilonline.sk): Realme C11 2021/C20",
+    "url": "https://www.mobilonline.sk/produkt/forever-tempered-glass-2-5d-for-realme-c11-2021-c20"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Realme C11 (2021) and Realme C20."
+ },
+ {
+  "models": [
+   "Galaxy A17",
+   "Galaxy A26"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobilonline.sk): Galaxy A16 4G 5G/A26 5G/A17",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-tech-protect-glass-fit-galaxy-a16-4g-5g-a26-5g-a17-2-ks-cierne"
+   }
+  ],
+  "note": "Tech-Protect sells one tempered glass for the Galaxy A17 and Galaxy A26."
+ },
+ {
+  "models": [
+   "Oppo A94 5G",
+   "Oppo F19 Pro+ 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Glass Pro (mobilonline.sk): Oppo A94 5G/A95 5G Reno 5 Z 5G/F19 Pro+ 5G",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-glass-pro-9h-oppo-a94-5g-a95-5g-reno-5-z-5g-f19-pro-plus-5g"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Oppo A94 5G and Oppo F19 Pro+ 5G."
+ },
+ {
+  "models": [
+   "Moto E22s",
+   "Moto E32",
+   "Moto E32s",
+   "Moto G22"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Veason (mobilonline.sk): Motorola Moto G22/E22S/E32/E32S",
+    "url": "https://www.mobilonline.sk/produkt/6d-pro-veason-glass-for-motorola-g22-e22s-e32-e32s-black"
+   }
+  ],
+  "note": "Veason sells one tempered glass for the Moto E22s, Moto E32, Moto E32s and Moto G22."
+ },
+ {
+  "models": [
+   "Galaxy A06",
+   "Galaxy A06 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Veason (mobilonline.sk): Samsung Galaxy A06 4G/A06 5G",
+    "url": "https://www.mobilonline.sk/produkt/6d-pro-veason-glass-for-samsung-galaxy-a06-4g-a06-5g-black"
+   }
+  ],
+  "note": "Veason sells one tempered glass for the Galaxy A06 and Galaxy A06 5G."
+ },
+ {
+  "models": [
+   "Galaxy A16",
+   "Galaxy A16 5G",
+   "Galaxy A17",
+   "Galaxy A17 4G",
+   "Galaxy M16"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Veason (mobilonline.sk): Samsung Galaxy A17 4G/A17 5G/A16 4G/A16 5G/M16 5G",
+    "url": "https://www.mobilonline.sk/produkt/6d-pro-veason-glass-for-samsung-galaxy-a17-4g-a17-5g-a16-4g-a16-5g-m16-5g-black"
+   }
+  ],
+  "note": "Veason sells one tempered glass for the Galaxy A16, Galaxy A16 5G, Galaxy A17, Galaxy A17 4G and Galaxy M16."
+ },
+ {
+  "models": [
+   "Huawei MatePad Pro 10.8 (2019)",
+   "Huawei MatePad Pro 10.8 (2021)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Wozinsky (themobilestore.se): Huawei MatePad Pro 10.8 (2021/2019)",
+    "url": "https://www.themobilestore.se/wozinsky-hardat-glas-9h-huawei-matepad-pro-10.8-2021/2019"
+   }
+  ],
+  "note": "Wozinsky sells one tempered glass for the Huawei MatePad Pro 10.8 (2019) and Huawei MatePad Pro 10.8 (2021)."
+ },
+ {
+  "models": [
+   "Oppo A76",
+   "Realme 9i"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Wozinsky (themobilestore.se): Realme 9i/Oppo A76/A36 Glue",
+    "url": "https://www.themobilestore.se/wozinsky-realme-9i-oppo-a76-a36-skarmskydd-i-hardat-glas-glue"
+   }
+  ],
+  "note": "Wozinsky sells one tempered glass for the Oppo A76 and Realme 9i."
+ },
+ {
+  "models": [
+   "Galaxy A37",
+   "Galaxy A57",
+   "Galaxy S25 FE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Tech-Protect (themobilestore.se): Galaxy A37/A57/S25 FE",
+    "url": "https://www.themobilestore.se/2-pack-tech-protect-hardat-glas-skarmskydd-for-galaxy-a37/a57/s25-fe"
+   }
+  ],
+  "note": "Tech-Protect sells one tempered glass for the Galaxy A37, Galaxy A57 and Galaxy S25 FE."
+ },
+ {
+  "models": [
+   "Oppo A57",
+   "Oppo A57 4G",
+   "Oppo A77"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Glass Gold (telefontok.hu): Oppo A57 4G/A57 5G/A77",
+    "url": "https://www.telefontok.hu/Oppo-A57-4G-A57-5G-A77-Glass-Gold-kijelzovedo-uveg"
+   }
+  ],
+  "note": "Glass Gold sells one tempered glass for the Oppo A57, Oppo A57 4G and Oppo A77."
+ },
+ {
+  "models": [
+   "Redmi A1",
+   "Redmi A1+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Glass Gold (telefontok.hu): Xiaomi Redmi A1/A1 Plus",
+    "url": "https://www.telefontok.hu/Xiaomi-Redmi-A1-A1-Plus-Glass-Gold-kijelzovedo-uve"
+   }
+  ],
+  "note": "Glass Gold sells one tempered glass for the Redmi A1 and Redmi A1+."
+ },
+ {
+  "models": [
+   "Redmi Note 7",
+   "Redmi Note 7 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Glass Gold (telefontok.hu): Xiaomi Redmi Note 7/Note 7 Pro",
+    "url": "https://www.telefontok.hu/Xiaomi-Redmi-Note-7-Note-7-Pro-Max-Glass-Gold-kije"
+   },
+   {
+    "name": "Glass Gold (telefontok.hu): Xiaomi Redmi Note 7/Note 7 Pro",
+    "url": "https://www.telefontok.hu/spd/TEL41165/Xiaomi-Redmi-Note-7-Note-7-Pro-Max-Glass-Gold-kije"
+   }
+  ],
+  "note": "Glass Gold sells one tempered glass for the Redmi Note 7 and Redmi Note 7 Pro."
+ },
+ {
+  "models": [
+   "Oppo A6x 4G",
+   "Oppo A6x 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Techsuit (telefontok.hu): Oppo A6x 4G/A6x 5G",
+    "url": "https://www.telefontok.hu/Techsuit-111D-Teljes-Fedes-Teljes-Ragasztas-Uveg-O"
+   }
+  ],
+  "note": "Techsuit sells one tempered glass for the Oppo A6x 4G and Oppo A6x 5G."
+ },
+ {
+  "models": [
+   "Huawei MediaPad M5 10",
+   "Huawei MediaPad M5 10 (Pro)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Huawei MediaPad M5 10/M5 10 (Pro)",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-huawei-mediapad-m5-10-pro-227917p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Huawei MediaPad M5 10 and Huawei MediaPad M5 10 (Pro)."
+ },
+ {
+  "models": [
+   "Huawei nova 11 Pro",
+   "Huawei nova 11 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Huawei Nova 11 Pro/11 Ultra",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-full-cover-huawei-nova-11-pro-ultra-311409p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Huawei nova 11 Pro and Huawei nova 11 Ultra."
+ },
+ {
+  "models": [
+   "Poco M5s",
+   "Redmi Note 10"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Poco M5s/Redmi Note 10",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-poco-m5s-redmi-note-10-verre-trempe-297777p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Poco M5s and Redmi Note 10."
+ },
+ {
+  "models": [
+   "Honor 90 Lite",
+   "Honor X50i"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Honor 90 Lite/X50i",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-90-lite-verre-trempe-312794p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Honor 90 Lite and Honor X50i."
+ },
+ {
+  "models": [
+   "vivo S18",
+   "vivo S18 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): vivo S18/S18 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-vivo-s18-pro-verre-trempe-full-cover-336687p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the vivo S18 and vivo S18 Pro."
+ },
+ {
+  "models": [
+   "Realme GT5",
+   "Realme GT5 240W"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Realme GT5/GT5 240W",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-realme-gt5-240w-verre-trempe-336705p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Realme GT5 and Realme GT5 240W."
+ },
+ {
+  "models": [
+   "vivo iQOO 11",
+   "vivo iQOO 11S"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): vivo iQOO 11/11S",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-vivo-vivo-iqoo-11-11s-verre-trempe-336748p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the vivo iQOO 11 and vivo iQOO 11S."
+ },
+ {
+  "models": [
+   "vivo S17",
+   "vivo S17 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): vivo S17/S17 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-vivo-s17-pro-verre-trempe-full-cover-336750p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the vivo S17 and vivo S17 Pro."
+ },
+ {
+  "models": [
+   "Poco F6 Pro",
+   "Redmi K70",
+   "Redmi K70 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi K70/K70 Pro/Poco F6 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-k70-pro-verre-trempe-full-cover-323256p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Poco F6 Pro, Redmi K70 and Redmi K70 Pro."
+ },
+ {
+  "models": [
+   "Huawei nova 12 Pro",
+   "Huawei nova 12 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Huawei Nova 12 Pro/12 Ultra",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-huawei-nova-12-pro-ultra-verre-trempe-326262p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Huawei nova 12 Pro and Huawei nova 12 Ultra."
+ },
+ {
+  "models": [
+   "Poco Pad",
+   "Redmi Pad Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi Pad Pro/Poco Pad",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-pad-pro-verre-trempe-330753p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Poco Pad and Redmi Pad Pro."
+ },
+ {
+  "models": [
+   "Huawei Mate 60 Pro",
+   "Huawei Mate 60 Pro+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Huawei Mate 60 Pro/60 Pro+",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-huawei-mate-60-pro-plus-verre-trempe-full-cover-336699p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Huawei Mate 60 Pro and Huawei Mate 60 Pro+."
+ },
+ {
+  "models": [
+   "Honor X5b",
+   "Honor X5b Plus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Honor X5b/X5b Plus",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-x5b-plus-verre-trempe-full-cover-347747p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Honor X5b and Honor X5b Plus."
+ },
+ {
+  "models": [
+   "Galaxy F56",
+   "Galaxy M56"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Samsung Galaxy M56/F56",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-m56-verre-trempe-354109p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Galaxy F56 and Galaxy M56."
+ },
+ {
+  "models": [
+   "Poco X7",
+   "Redmi Note 14 Pro",
+   "Redmi Note 14 Pro 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi Note 14 Pro/14 Pro 5G/Poco X7",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-note-14-pro-5g-poco-x7-verre-trempe-full-cover-344320p.html"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Poco X7, Redmi Note 14 Pro and Redmi Note 14 Pro 5G."
+ },
+ {
+  "models": [
+   "Poco C75",
+   "Redmi 14C",
+   "Redmi 14R"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi 14R/14C/Poco C75",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-14r-14c-verre-trempe-344324p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Poco C75, Redmi 14C and Redmi 14R."
+ },
+ {
+  "models": [
+   "Poco F7 Pro",
+   "Poco F7 Ultra",
+   "Redmi K80",
+   "Redmi K80 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi K80/K80 Pro/Poco F7 Ultra/Poco F7 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-k80-pro-verre-trempe-346802p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Poco F7 Pro, Poco F7 Ultra, Redmi K80 and Redmi K80 Pro."
+ },
+ {
+  "models": [
+   "Galaxy A17",
+   "Galaxy A18",
+   "Galaxy A26"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Samsung Galaxy A18/A17/A26",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a17-a26-verre-trempe-359582p.html"
+   }
+  ],
+  "note": "A shop sells one tempered glass for the Galaxy A17, Galaxy A18 and Galaxy A26."
+ },
+ {
+  "models": [
+   "Galaxy A06",
+   "Galaxy A07 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Samsung Galaxy A07 4G/A06",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a07-4g-a06-verre-trempe-359672p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Samsung Galaxy A07 4G/A06",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-a07-4g-a06-verre-trempe-couverture-complete-359675p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Galaxy A06 and Galaxy A07 4G."
+ },
+ {
+  "models": [
+   "Poco F8 Pro",
+   "Redmi K90"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi K90/Poco F8 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-k90-poco-f8-pro-verre-trempe-couverture-complete-366714p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi K90/Poco F8 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-k90-poco-f8-pro-verre-trempe-366713p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Poco F8 Pro and Redmi K90."
+ },
+ {
+  "models": [
+   "Poco F8 Ultra",
+   "Redmi K90 Pro Max"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Xiaomi Redmi K90 Pro Max/Poco F8 Ultra",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-k90-pro-max-poco-f8-ultra-verre-trempe-367840p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Poco F8 Ultra and Redmi K90 Pro Max."
+ },
+ {
+  "models": [
+   "Huawei Enjoy 90",
+   "Huawei Enjoy 90 Plus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (mobile24.fr): Huawei Enjoy 90/90 Plus",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-huawei-enjoy-90-verre-trempe-imak-pro-plus-374805p.html"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Huawei Enjoy 90 and Huawei Enjoy 90 Plus."
+ },
+ {
+  "models": [
+   "OnePlus Nord 6",
+   "OnePlus Turbo 6"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): OnePlus Turbo 6/Nord 6",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oneplus-turbo-6-verre-trempe-369733p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the OnePlus Nord 6 and OnePlus Turbo 6."
+ },
+ {
+  "models": [
+   "Honor X5d",
+   "Honor X5d Plus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MTP (mobile24.fr): Honor X5d/X5d Plus",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-x5d-plus-verre-trempe-374595p.html"
+   },
+   {
+    "name": "MTP (mobile24.fr): Honor X5d/X5d Plus",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-x5d-plus-verre-trempe-couverture-complete-374929p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Honor X5d and Honor X5d Plus."
+ },
+ {
+  "models": [
+   "Motorola Edge 70 Fusion",
+   "Motorola Edge 70 Fusion+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobilego.hu): Edge 70 Fusion / 70 Fusion+",
+    "url": "https://www.mobilego.hu/tech-protect-hydro-flex-2x-ochranne-sklo-na-motorola-edge-70-fusion---70-fusion-plus-5g-dTEC340118.htm"
+   }
+  ],
+  "note": "Tech-Protect sells one tempered glass for the Motorola Edge 70 Fusion and Edge 70 Fusion+, which have the same body."
+ },
+ {
+  "models": [
+   "Huawei Y5II",
+   "Huawei Y6II Compact"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Glass Pro (mobilonline.sk): Huawei Y5 II, Y6 II Compact",
+    "url": "https://www.mobilonline.sk/produkt/tvrdene-sklo-huawei-y5-ii-y6-ii-compact-glass-pro-tvrdost-9h-245317"
+   }
+  ],
+  "note": "One tempered glass is sold for the Huawei Y5II and Y6II Compact, which have the same body."
+ },
+ {
+  "models": [
+   "Poco X7 Pro",
+   "Redmi Turbo 4"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak and MyTrendyPhone (mobile24.fr): Turbo 4/Poco X7 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-turbo-4-poco-x7-pro-verre-trempe-349455p.html"
+   },
+   {
+    "name": "Imak and MyTrendyPhone (mobile24.fr): Turbo 4/Poco X7 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-turbo-4-verre-trempe-imak-pro-plus-349459p.html"
+   }
+  ],
+  "note": "Imak and MyTrendyPhone each sell one tempered glass for the Poco X7 Pro and Redmi Turbo 4, whose bodies match within 0.2 mm."
+ },
+ {
+  "models": [
+   "Motorola Edge 40 Pro",
+   "Moto X40"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Edge 40 Pro/Moto X40",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-motorola-edge-40-pro-moto-x40-verre-trempe-full-cover-334619p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Motorola Edge 40 Pro and Moto X40, which have the same body."
+ },
+ {
+  "models": [
+   "Huawei Mate 70 Pro",
+   "Huawei Mate 70 Pro+",
+   "Huawei Mate 70 RS Ultimate"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Mate 70 Pro/70 Pro+/70 RS",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-huawei-mate-70-pro-verre-trempe-full-cover-346695p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Huawei Mate 70 Pro, Mate 70 Pro+ and Mate 70 RS Ultimate, which have the same body."
+ },
+ {
+  "models": [
+   "Moto G85",
+   "Motorola S50 Neo"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): G85/S50 Neo",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-motorola-moto-g85-verre-trempe-full-cover-337565p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Moto G85 and Motorola S50 Neo, which have the same body."
+ },
+ {
+  "models": [
+   "Honor X70",
+   "Honor X9d",
+   "Honor Magic8 Lite"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): X70/X9d/Magic8 Lite",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-x70-verre-trempe-358517p.html"
+   },
+   {
+    "name": "MyTrendyPhone (mobile24.fr): X70/X9d/Magic8 Lite",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-x70-x9d-magic8-lite-verre-trempe-couverture-complete-369443p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the Honor X70, X9d and Magic8 Lite, which have the same body."
+ },
+ {
+  "models": [
+   "Honor 200 Smart",
+   "Honor X7c",
+   "Honor X7c 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): 200 Smart/X7c",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-200-smart-x7c-verre-trempe-full-cover-345680p.html"
+   },
+   {
+    "name": "MyTrendyPhone (mobile24.fr): 200 Smart/X7c",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-200-smart-verre-trempe-340933p.html"
+   }
+  ],
+  "note": "MyTrendyPhone and ThikiShop each sell one tempered glass for the Honor 200 Smart and X7c, which have the same body."
+ },
+ {
+  "models": [
+   "OnePlus Ace 2V",
+   "OnePlus Nord 3"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Ace 2V/Nord 3",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oneplus-ace-2v-verre-trempe-306373p.html"
+   },
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Ace 2V/Nord 3",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-verre-trempe-full-cover-oneplus-ace-2v-nord-3-323041p.html"
+   }
+  ],
+  "note": "MyTrendyPhone sells one tempered glass for the OnePlus Ace 2V and Nord 3, the same phone sold under two names."
+ },
+ {
+  "models": [
+   "Huawei Enjoy 90 Pro Max",
+   "Huawei Pura 90"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Imak (mobile24.fr): Enjoy 90 Pro Max/Pura 90",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-huawei-enjoy-90-pro-max-verre-trempe-imak-pro-plus-374806p.html"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Huawei Enjoy 90 Pro Max and Pura 90, whose bodies match within 0.2 mm."
+ },
+ {
+  "models": [
+   "Galaxy Watch5 Pro 45mm"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "PanzerGlass (mobile24.fr): Samsung Galaxy Watch5 Pro 45mm",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-watch5-pro-panzerglass-antibacterial-301844p.html"
+   },
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Samsung Galaxy Watch5 Pro 45mm",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-samsung-galaxy-watch5-pro-verre-trempe-293151p.html"
+   }
+  ],
+  "note": "PanzerGlass and MyTrendyPhone each sell a tempered glass made only for the Galaxy Watch5 Pro 45mm."
+ },
+ {
+  "models": [
+   "Huawei Watch Fit 4 Pro"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Huawei Watch Fit 4 Pro",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-huawei-watch-fit-4-pro-verre-trempe-354986p.html"
+   },
+   {
+    "name": "Tech-Protect (mobilego.hu): Huawei Watch Fit 4 Pro",
+    "url": "https://www.mobilego.hu/tech-protect-glass-fit-2x-ochranne-sklo-na-huawei-watch-fit-4-pro-dTEC368518.htm"
+   }
+  ],
+  "note": "MyTrendyPhone and Tech-Protect each sell a tempered glass made only for the Huawei Watch Fit 4 Pro."
+ },
+ {
+  "models": [
+   "Huawei Watch Fit 5 Pro"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobilego.hu): Huawei Watch Fit 5 Pro",
+    "url": "https://www.mobilego.hu/tech-protect-glass-flex-2x-ochranne-sklo-na-huawei-watch-fit-5-pro--cierne-dTEC323340.htm"
+   }
+  ],
+  "note": "Tech-Protect sells a tempered glass made only for the Huawei Watch Fit 5 Pro."
+ },
+ {
+  "models": [
+   "Xiaomi Pad 6 Max 14"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "MyTrendyPhone (mobile24.fr): Xiaomi Pad 6 Max 14",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-pad-6-max-14-verre-trempe-full-cover-315319p.html"
+   },
+   {
+    "name": "Hofi (mobilego.hu): Xiaomi Pad 6 Max 14",
+    "url": "https://www.mobilego.hu/hofi-glass-pro-ochranne-sklo-na-xiaomi-pad-6-max-14---dHOF607253.htm"
+   }
+  ],
+  "note": "MyTrendyPhone and Hofi each sell a tempered glass made only for the Xiaomi Pad 6 Max 14."
+ },
+ {
+  "models": [
+   "Redmi Watch 4"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "Hofi (mobilego.hu): Xiaomi Redmi Watch 4",
+    "url": "https://www.mobilego.hu/hofi-glass-pro-watch-ochranne-sklo-na-xiaomi-redmi-watch-4-dHOF300457.htm"
+   },
+   {
+    "name": "MG (mobilego.hu): Xiaomi Redmi Watch 4",
+    "url": "https://www.mobilego.hu/mg-watch-full-glue-2x-ochranne-sklo-na-xiaomi-redmi-watch-4--cierne-dWOZ366352.htm"
+   }
+  ],
+  "note": "Hofi and Wozinsky each sell a tempered glass made only for the Redmi Watch 4."
+ },
+ {
+  "models": [
+   "Redmi Watch 6"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobilego.hu): Xiaomi Redmi Watch 6",
+    "url": "https://www.mobilego.hu/tech-protect-glass-flex-2x-ochranne-sklo-na-xiaomi-redmi-watch-6--cierne-dTEC323449.htm"
+   }
+  ],
+  "note": "Tech-Protect sells a tempered glass made only for the Redmi Watch 6."
+ },
+ {
+  "models": [
+   "Huawei Watch GT Runner 2"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "Tech-Protect (mobilonline.sk): Huawei Watch Gt Runner 2",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-tech-protect-glass-flex-huawei-watch-gt-runner-2-2-ks-cierne"
+   },
+   {
+    "name": "Tech-Protect (mobilego.hu): Huawei Watch Gt Runner 2",
+    "url": "https://www.mobilego.hu/tech-protect-glass-flex-2x-ochranne-sklo-na-huawei-watch-gt-runner-2--cierne-dTEC339792.htm"
+   }
+  ],
+  "note": "Tech-Protect sells a tempered glass made only for the Huawei Watch GT Runner 2."
+ },
+ {
+  "models": [
+   "Nokia 1 Plus"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "MG (mobilego.hu): Nokia 1+",
+    "url": "https://www.mobilego.hu/mg-9h-uvegfolia-nokia-1-plus-dWOZ71263.htm"
+   }
+  ],
+  "note": "Wozinsky sells a tempered glass made only for the Nokia 1 Plus."
+ },
+ {
+  "models": [
+   "Realme Pad Mini"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "MG (mobilego.hu): Realme Pad Mini",
+    "url": "https://www.mobilego.hu/mg-9h-uvegfolia-realme-pad-mini-dWOZ254172.htm"
+   }
+  ],
+  "note": "Wozinsky sells a tempered glass made only for the Realme Pad Mini."
+ },
+ {
+  "models": [
+   "Amazfit Neo"
+  ],
+  "fit": "own",
+  "sources": [
+   {
+    "name": "MG (mobilego.hu): Xiaomi Amazfit Neo",
+    "url": "https://www.mobilego.hu/mg-watch-glass-uvegfolia-xiaomi-amazfit-neo--fekete-dWOZ262115.htm"
+   }
+  ],
+  "note": "Wozinsky sells a tempered glass made only for the Amazfit Neo."
  }
 ]
