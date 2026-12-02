@@ -1249,7 +1249,8 @@ Oppo Reno3 Pro 5G,OPP-1089,Oppo,Phone,2019-12,"PCRM00, PCRT00, CPH2009",6.5in,15
 Oppo Find X2 Neo,OPP-1089,Oppo,Phone,2020-04,CPH2009,6.5in,159.4 x 72.4 x 7.7
 Oppo Reno3 Pro,OPP-1090,Oppo,Phone,2020-03,"CPH2035, CPH2037, CPH2036",6.4in,158.8 x 73.4 x 8.1
 Oppo Find X2,OPP-1091,Oppo,Phone,2020-03,"CPH2023, PDEM10",6.7in,164.9 x 74.5 x 8
-Oppo Find X2 Pro,OPP-1092,Oppo,Phone,2020-03,"CPH2025, PDEM30, OPG01",6.7in,165.2 x 74.4 x 8.8
+Oppo Find X2 Pro,OPP-1092,Oppo + OnePlus,Phone,2020-03,"CPH2025, PDEM30, OPG01",6.7in,165.2 x 74.4 x 8.8
+OnePlus 8 Pro,OPP-1092,Oppo + OnePlus,Phone,2020-04,"IN2023, IN2020, IN2021, IN2025",6.78in,165.3 x 74.4 x 8.5
 Oppo Ace2,OPP-1093,Oppo,Phone,2020-04,PDHM00,6.55in,160 x 75.4 x 8.6
 Oppo A12,OPP-1094,Oppo,Phone,2020-04,"CPH2083, CPH2077",6.22in,155.9 x 75.5 x 8.3
 Oppo A11k,OPP-1094,Oppo,Phone,2020-06,"CPH2083, CPH2071",6.22in,155.9 x 75.5 x 8.3
@@ -1562,77 +1563,76 @@ OnePlus 7T,ONE-1010,OnePlus,Phone,2019-09,"HD1901, HD1903, HD1900, HD1907, HD190
 OnePlus 8 5G (T-Mobile),ONE-1011,OnePlus,Phone,2020-04,,6.55in,160.2 x 72.9 x 8
 OnePlus 8 5G UW (Verizon),ONE-1011,OnePlus,Phone,2020-04,,6.55in,160.2 x 72.9 x 8
 OnePlus 8,ONE-1011,OnePlus,Phone,2020-04,"IN2013, IN2017, IN2010, IN2019, IN2011",6.55in,160.2 x 72.9 x 8
-OnePlus 8 Pro,ONE-1012,OnePlus,Phone,2020-04,"IN2023, IN2020, IN2021, IN2025",6.78in,165.3 x 74.4 x 8.5
-OnePlus Nord,ONE-1013,OnePlus,Phone,2020-07,"AC2001, AC2003",6.44in,158.3 x 73.3 x 8.2
-OnePlus 8T+ 5G,ONE-1014,OnePlus,Phone,2020-10,KB2007,6.55in,160.7 x 74.1 x 8.4
-OnePlus 8T,ONE-1014,OnePlus,Phone,2020-10,"KB2001, KB2000, KB2003, KB2005",6.55in,160.7 x 74.1 x 8.4
-OnePlus Nord N100,ONE-1015,OnePlus,Phone,2020-10,"BE2013, BE2015, BE2011, BE2012",6.52in,164.9 x 75.1 x 8.5
-OnePlus Nord N10 5G,ONE-1016,OnePlus,Phone,2020-10,"BE2029, BE2025, BE2026, BE2028",6.49in,163 x 74.7 x 9
-OnePlus Nord N200 5G,ONE-1016,OnePlus,Phone,2021-06,"DE2118, DE2117",6.49in,163.1 x 74.9 x 8.3
-OnePlus 9R,ONE-1017,OnePlus,Phone,2021-03,"LE2101, LE2100",6.55in,161 x 74.1 x 8.4
-OnePlus 9,ONE-1018,OnePlus,Phone,2021-03,"LE2113, LE2111, LE2110, LE2117, LE2115",6.55in,160 x 74.2 x 8.7
-OnePlus 9 Pro,ONE-1019,OnePlus,Phone,2021-03,"LE2121, LE2125, LE2123, LE2120, LE2127",6.7in,163.2 x 73.6 x 8.7
-OnePlus 10 Pro,ONE-1019,OnePlus,Phone,2022-01,"NE2210, NE2211, NE2213, NE2215, NE2217",6.7in,163 x 73.9 x 8.6
-OnePlus 11,ONE-1019,OnePlus,Phone,2023-01,"PHB110, CPH2449, CPH2447, CPH2451",6.7in,163.1 x 74.1 x 8.5
-OnePlus Nord CE 5G,ONE-1020,OnePlus,Phone,2021-06,"EB2101, EB2103",6.43in,159.2 x 73.5 x 7.9
-OnePlus Nord 2 5G,ONE-1020,OnePlus,Phone,2021-07,"DN2101, DN2103",6.43in,159.1 x 73.3 x 8.3
-OnePlus 9RT 5G,ONE-1021,OnePlus,Phone,2021-10,"MT2110, MT2111",6.62in,162.2 x 74.6 x 8.3
-OnePlus Nord CE 2 5G,ONE-1022,OnePlus + Oppo,Phone,2022-02,IV2201,6.43in,160.6 x 73.2 x 7.8
-Oppo Reno7 5G,ONE-1022,OnePlus + Oppo,Phone,2022-02,CPH2371,6.43in,160.6 x 73.2 x 7.8
-Oppo Find X5 Lite,ONE-1022,OnePlus + Oppo,Phone,2022-02,CPH2371,6.43in,160.6 x 73.2 x 7.8
-OnePlus Ace,ONE-1023,OnePlus,Phone,2022-04,PGKM10,6.7in,163.3 x 75.5 x 8.2
-OnePlus 10R,ONE-1023,OnePlus,Phone,2022-04,CPH2411,6.7in,163.3 x 75.5 x 8.2
-OnePlus 10R 150W,ONE-1023,OnePlus,Phone,2022-04,,6.7in,163.3 x 75.5 x 8.2
-OnePlus 10T,ONE-1023,OnePlus,Phone,2022-08,"CPH2415, CPH2413, CPH2417, CPH2419",6.7in,163 x 75.4 x 8.8
-OnePlus Ace Pro,ONE-1023,OnePlus,Phone,2022-08,PGP110,6.7in,163 x 75.4 x 8.8
-OnePlus Nord 2T,ONE-1024,OnePlus,Phone,2022-05,"CPH2399, CPH2401",6.43in,159.1 x 73.2 x 8.2
-OnePlus Ace 2,ONE-1025,OnePlus,Phone,2023-02,PHK110,6.74in,163.4 x 74.3 x 8.7
-OnePlus 11R,ONE-1025,OnePlus,Phone,2023-02,CPH2487,6.74in,163.4 x 74.3 x 8.7
-OnePlus Ace 2V,ONE-1026,OnePlus,Phone,2023-03,PHP110,6.74in,162.6 x 75.1 x 8.2
-OnePlus Nord 3,ONE-1026,OnePlus,Phone,2023-07,"CPH2491, CPH2493",6.74in,162 x 75.1 x 8.2
-OnePlus Nord 4,ONE-1026,OnePlus,Phone,2024-07,"CPH2663, CPH2661",6.74in,162.6 x 75 x 8
-OnePlus Nord CE3,ONE-1027,OnePlus,Phone,2023-07,CPH2569,6.7in,162.7 x 75.5 x 8.2
-OnePlus Ace 2 Pro,ONE-1028,OnePlus,Phone,2023-08,PJA110,6.74in,163.1 x 74.2 x 9
-OnePlus Open,ONE-1029,OnePlus + Oppo,Phone,2023-10,CPH2551,6.31in,153.4 x 73.3 x 11.7
-Oppo Find N3,ONE-1029,OnePlus + Oppo,Phone,2023-10,"CPH2499, PHN110",6.31in,153.4 x 73.3 x 11.7
-OnePlus 12,ONE-1030,OnePlus,Phone,2023-12,"PJD110, CPH2573, CPH2581, CPH2583",6.82in,164.3 x 75.8 x 9.2
-OnePlus Ace 3,ONE-1031,OnePlus,Phone,2024-01,PJE110,6.78in,163.3 x 75.3 x 8.8
-OnePlus 12R,ONE-1031,OnePlus,Phone,2024-01,"CPH2609, CPH2585, CPH2611",6.78in,163.3 x 75.3 x 8.8
-OnePlus Ace 3 Pro,ONE-1031,OnePlus,Phone,2024-06,PJX110,6.78in,163.3 x 75.3 x 8.7
-OnePlus Ace 3V,ONE-1032,OnePlus,Phone,2024-03,PJF110,6.74in,162.7 x 75.2 x 8.5
-OnePlus Nord CE4,ONE-1033,OnePlus + Oppo,Phone,2024-04,CPH2613,6.7in,162.5 x 75.3 x 8.4
-Oppo K12,ONE-1033,OnePlus + Oppo,Phone,2024-04,PJR110,6.7in,162.5 x 75.3 x 8.4
-Oppo K12 Plus,ONE-1033,OnePlus + Oppo,Phone,2024-10,PKS110,6.7in,162.5 x 75.3 x 8.4
-OnePlus 13,ONE-1034,OnePlus,Phone,2024-10,"CPH2655, CPH2653, PJZ110, CPH2649",6.82in,162.9 x 76.5 x 8.5
-OnePlus Ace 5,ONE-1035,OnePlus,Phone,2024-12,PKG110,6.78in,161.7 x 75.8 x 8.1
-OnePlus Ace 5 Pro,ONE-1035,OnePlus,Phone,2024-12,PKR110,6.78in,161.7 x 75.8 x 8.1
-OnePlus 13R,ONE-1035,OnePlus,Phone,2025-01,"CPH2645, CPH2691, CPH2647",6.78in,161.7 x 75.8 x 8
-OnePlus 13T,ONE-1036,OnePlus,Phone,2025-04,PKX110,6.32in,150.8 x 71.7 x 8.2
-OnePlus 13s,ONE-1036,OnePlus,Phone,2025-06,CPH2723,6.32in,150.8 x 71.7 x 8.2
-OnePlus Ace 5 Ultra,ONE-1037,OnePlus,Phone,2025-05,PLC110,6.83in,163.4 x 77 x 8.1
-OnePlus Nord 5,ONE-1037,OnePlus,Phone,2025-07,"CPH2709, CPH2707",6.83in,163.4 x 77 x 8.1
-OnePlus Ace 6,ONE-1037,OnePlus,Phone,2025-10,PLQ110,6.83in,163.4 x 77 x 8.3
-OnePlus 15R,ONE-1037,OnePlus,Phone,2025-12,"CPH2769, CPH2767",6.83in,163.4 x 77 x 8.1
-OnePlus Ace 6T,ONE-1037,OnePlus,Phone,2025-12,PLR110,6.83in,163.4 x 77 x 8.1
-OnePlus Ace 5 Racing,ONE-1038,OnePlus,Phone,2025-05,PLF110,6.77in,163.6 x 76 x 8.2
-OnePlus Nord CE5,ONE-1038,OnePlus,Phone,2025-07,CPH2719,6.77in,163.6 x 76 x 8.2
-OnePlus 15,ONE-1039,OnePlus,Phone,2025-10,"CPH2747, CPH2745, PLK110, CPH2749",6.78in,161.4 x 76.7 x 8.1
-OnePlus Turbo 6,ONE-1040,OnePlus,Phone,2026-01,PLU110,6.78in,162.5 x 77.5 x 8.5
-OnePlus Turbo 6V,ONE-1040,OnePlus,Phone,2026-01,PLY110,6.78in,162.5 x 77.5 x 8.5
-OnePlus Nord 6,ONE-1040,OnePlus,Phone,2026-04,"CPH2795, CPH2793",6.78in,162.5 x 77.5 x 8.5
-OnePlus Ace 6 Ultra,ONE-1040,OnePlus,Phone,2026-04,,6.78in,162.5 x 77.5 x 8.5
-OnePlus Nord CE6,ONE-1040,OnePlus,Phone,2026-05,,6.78in,162.5 x 77.5 x 8.5
-OnePlus 15T,ONE-1041,OnePlus,Phone,2026-03,PLZ110,6.32in,150.6 x 71.8 x 8.4
-OnePlus Nord CE6 Lite,ONE-1042,OnePlus,Phone,2026-05,,6.72in,165.9 x 76 x 8.5
-OnePlus N6,ONE-1043,OnePlus,Phone,2026-06,,6.8in,166.5 x 78.2 x 8.9
-OnePlus N6x,ONE-1043,OnePlus,Phone,2026-07,,6.8in,166.4 x 78.13 x 8.65
-OnePlus N6 Lite,ONE-1044,OnePlus,Phone,2026-06,,,
-OnePlus Turbo 6X,ONE-1045,OnePlus,Phone,2026-06,,6.72in,165.9 x 76 x 9
-OnePlus Turbo 6X Pro,ONE-1046,OnePlus,Phone,2026-06,,6.78in,162.6 x 77.6 x 8.8
-OnePlus 16,ONE-1047,OnePlus,Phone,2026-10,,6.78in,161.42 x 76.67 x 8.55
-OnePlus Ace 7 Pro,ONE-1048,OnePlus,Phone,2026-10,,,
-OnePlus Ace 7,ONE-1049,OnePlus,Phone,2026-10,,6.78in,162.3 x 77.37 x 8.5
-OnePlus Turbo 6Vs,ONE-1050,OnePlus,Phone,2026-11,,6.78in,162.46 x 77.45 x 8.5
+OnePlus Nord,ONE-1012,OnePlus,Phone,2020-07,"AC2001, AC2003",6.44in,158.3 x 73.3 x 8.2
+OnePlus 8T+ 5G,ONE-1013,OnePlus,Phone,2020-10,KB2007,6.55in,160.7 x 74.1 x 8.4
+OnePlus 8T,ONE-1013,OnePlus,Phone,2020-10,"KB2001, KB2000, KB2003, KB2005",6.55in,160.7 x 74.1 x 8.4
+OnePlus Nord N100,ONE-1014,OnePlus,Phone,2020-10,"BE2013, BE2015, BE2011, BE2012",6.52in,164.9 x 75.1 x 8.5
+OnePlus Nord N10 5G,ONE-1015,OnePlus,Phone,2020-10,"BE2029, BE2025, BE2026, BE2028",6.49in,163 x 74.7 x 9
+OnePlus Nord N200 5G,ONE-1015,OnePlus,Phone,2021-06,"DE2118, DE2117",6.49in,163.1 x 74.9 x 8.3
+OnePlus 9R,ONE-1016,OnePlus,Phone,2021-03,"LE2101, LE2100",6.55in,161 x 74.1 x 8.4
+OnePlus 9,ONE-1017,OnePlus,Phone,2021-03,"LE2113, LE2111, LE2110, LE2117, LE2115",6.55in,160 x 74.2 x 8.7
+OnePlus 9 Pro,ONE-1018,OnePlus,Phone,2021-03,"LE2121, LE2125, LE2123, LE2120, LE2127",6.7in,163.2 x 73.6 x 8.7
+OnePlus 10 Pro,ONE-1018,OnePlus,Phone,2022-01,"NE2210, NE2211, NE2213, NE2215, NE2217",6.7in,163 x 73.9 x 8.6
+OnePlus 11,ONE-1018,OnePlus,Phone,2023-01,"PHB110, CPH2449, CPH2447, CPH2451",6.7in,163.1 x 74.1 x 8.5
+OnePlus Nord CE 5G,ONE-1019,OnePlus,Phone,2021-06,"EB2101, EB2103",6.43in,159.2 x 73.5 x 7.9
+OnePlus Nord 2 5G,ONE-1019,OnePlus,Phone,2021-07,"DN2101, DN2103",6.43in,159.1 x 73.3 x 8.3
+OnePlus 9RT 5G,ONE-1020,OnePlus,Phone,2021-10,"MT2110, MT2111",6.62in,162.2 x 74.6 x 8.3
+OnePlus Nord CE 2 5G,ONE-1021,OnePlus + Oppo,Phone,2022-02,IV2201,6.43in,160.6 x 73.2 x 7.8
+Oppo Reno7 5G,ONE-1021,OnePlus + Oppo,Phone,2022-02,CPH2371,6.43in,160.6 x 73.2 x 7.8
+Oppo Find X5 Lite,ONE-1021,OnePlus + Oppo,Phone,2022-02,CPH2371,6.43in,160.6 x 73.2 x 7.8
+OnePlus Ace,ONE-1022,OnePlus,Phone,2022-04,PGKM10,6.7in,163.3 x 75.5 x 8.2
+OnePlus 10R,ONE-1022,OnePlus,Phone,2022-04,CPH2411,6.7in,163.3 x 75.5 x 8.2
+OnePlus 10R 150W,ONE-1022,OnePlus,Phone,2022-04,,6.7in,163.3 x 75.5 x 8.2
+OnePlus 10T,ONE-1022,OnePlus,Phone,2022-08,"CPH2415, CPH2413, CPH2417, CPH2419",6.7in,163 x 75.4 x 8.8
+OnePlus Ace Pro,ONE-1022,OnePlus,Phone,2022-08,PGP110,6.7in,163 x 75.4 x 8.8
+OnePlus Nord 2T,ONE-1023,OnePlus,Phone,2022-05,"CPH2399, CPH2401",6.43in,159.1 x 73.2 x 8.2
+OnePlus Ace 2,ONE-1024,OnePlus,Phone,2023-02,PHK110,6.74in,163.4 x 74.3 x 8.7
+OnePlus 11R,ONE-1024,OnePlus,Phone,2023-02,CPH2487,6.74in,163.4 x 74.3 x 8.7
+OnePlus Ace 2V,ONE-1025,OnePlus,Phone,2023-03,PHP110,6.74in,162.6 x 75.1 x 8.2
+OnePlus Nord 3,ONE-1025,OnePlus,Phone,2023-07,"CPH2491, CPH2493",6.74in,162 x 75.1 x 8.2
+OnePlus Nord 4,ONE-1025,OnePlus,Phone,2024-07,"CPH2663, CPH2661",6.74in,162.6 x 75 x 8
+OnePlus Nord CE3,ONE-1026,OnePlus,Phone,2023-07,CPH2569,6.7in,162.7 x 75.5 x 8.2
+OnePlus Ace 2 Pro,ONE-1027,OnePlus,Phone,2023-08,PJA110,6.74in,163.1 x 74.2 x 9
+OnePlus Open,ONE-1028,OnePlus + Oppo,Phone,2023-10,CPH2551,6.31in,153.4 x 73.3 x 11.7
+Oppo Find N3,ONE-1028,OnePlus + Oppo,Phone,2023-10,"CPH2499, PHN110",6.31in,153.4 x 73.3 x 11.7
+OnePlus 12,ONE-1029,OnePlus,Phone,2023-12,"PJD110, CPH2573, CPH2581, CPH2583",6.82in,164.3 x 75.8 x 9.2
+OnePlus Ace 3,ONE-1030,OnePlus,Phone,2024-01,PJE110,6.78in,163.3 x 75.3 x 8.8
+OnePlus 12R,ONE-1030,OnePlus,Phone,2024-01,"CPH2609, CPH2585, CPH2611",6.78in,163.3 x 75.3 x 8.8
+OnePlus Ace 3 Pro,ONE-1030,OnePlus,Phone,2024-06,PJX110,6.78in,163.3 x 75.3 x 8.7
+OnePlus Ace 3V,ONE-1031,OnePlus,Phone,2024-03,PJF110,6.74in,162.7 x 75.2 x 8.5
+OnePlus Nord CE4,ONE-1032,OnePlus + Oppo,Phone,2024-04,CPH2613,6.7in,162.5 x 75.3 x 8.4
+Oppo K12,ONE-1032,OnePlus + Oppo,Phone,2024-04,PJR110,6.7in,162.5 x 75.3 x 8.4
+Oppo K12 Plus,ONE-1032,OnePlus + Oppo,Phone,2024-10,PKS110,6.7in,162.5 x 75.3 x 8.4
+OnePlus 13,ONE-1033,OnePlus,Phone,2024-10,"CPH2655, CPH2653, PJZ110, CPH2649",6.82in,162.9 x 76.5 x 8.5
+OnePlus Ace 5,ONE-1034,OnePlus,Phone,2024-12,PKG110,6.78in,161.7 x 75.8 x 8.1
+OnePlus Ace 5 Pro,ONE-1034,OnePlus,Phone,2024-12,PKR110,6.78in,161.7 x 75.8 x 8.1
+OnePlus 13R,ONE-1034,OnePlus,Phone,2025-01,"CPH2645, CPH2691, CPH2647",6.78in,161.7 x 75.8 x 8
+OnePlus 13T,ONE-1035,OnePlus,Phone,2025-04,PKX110,6.32in,150.8 x 71.7 x 8.2
+OnePlus 13s,ONE-1035,OnePlus,Phone,2025-06,CPH2723,6.32in,150.8 x 71.7 x 8.2
+OnePlus Ace 5 Ultra,ONE-1036,OnePlus,Phone,2025-05,PLC110,6.83in,163.4 x 77 x 8.1
+OnePlus Nord 5,ONE-1036,OnePlus,Phone,2025-07,"CPH2709, CPH2707",6.83in,163.4 x 77 x 8.1
+OnePlus Ace 6,ONE-1036,OnePlus,Phone,2025-10,PLQ110,6.83in,163.4 x 77 x 8.3
+OnePlus 15R,ONE-1036,OnePlus,Phone,2025-12,"CPH2769, CPH2767",6.83in,163.4 x 77 x 8.1
+OnePlus Ace 6T,ONE-1036,OnePlus,Phone,2025-12,PLR110,6.83in,163.4 x 77 x 8.1
+OnePlus Ace 5 Racing,ONE-1037,OnePlus,Phone,2025-05,PLF110,6.77in,163.6 x 76 x 8.2
+OnePlus Nord CE5,ONE-1037,OnePlus,Phone,2025-07,CPH2719,6.77in,163.6 x 76 x 8.2
+OnePlus 15,ONE-1038,OnePlus,Phone,2025-10,"CPH2747, CPH2745, PLK110, CPH2749",6.78in,161.4 x 76.7 x 8.1
+OnePlus Turbo 6,ONE-1039,OnePlus,Phone,2026-01,PLU110,6.78in,162.5 x 77.5 x 8.5
+OnePlus Turbo 6V,ONE-1039,OnePlus,Phone,2026-01,PLY110,6.78in,162.5 x 77.5 x 8.5
+OnePlus Nord 6,ONE-1039,OnePlus,Phone,2026-04,"CPH2795, CPH2793",6.78in,162.5 x 77.5 x 8.5
+OnePlus Ace 6 Ultra,ONE-1039,OnePlus,Phone,2026-04,,6.78in,162.5 x 77.5 x 8.5
+OnePlus Nord CE6,ONE-1039,OnePlus,Phone,2026-05,,6.78in,162.5 x 77.5 x 8.5
+OnePlus 15T,ONE-1040,OnePlus,Phone,2026-03,PLZ110,6.32in,150.6 x 71.8 x 8.4
+OnePlus Nord CE6 Lite,ONE-1041,OnePlus,Phone,2026-05,,6.72in,165.9 x 76 x 8.5
+OnePlus N6,ONE-1042,OnePlus,Phone,2026-06,,6.8in,166.5 x 78.2 x 8.9
+OnePlus N6x,ONE-1042,OnePlus,Phone,2026-07,,6.8in,166.4 x 78.13 x 8.65
+OnePlus N6 Lite,ONE-1043,OnePlus,Phone,2026-06,,,
+OnePlus Turbo 6X,ONE-1044,OnePlus,Phone,2026-06,,6.72in,165.9 x 76 x 9
+OnePlus Turbo 6X Pro,ONE-1045,OnePlus,Phone,2026-06,,6.78in,162.6 x 77.6 x 8.8
+OnePlus 16,ONE-1046,OnePlus,Phone,2026-10,,6.78in,161.42 x 76.67 x 8.55
+OnePlus Ace 7 Pro,ONE-1047,OnePlus,Phone,2026-10,,,
+OnePlus Ace 7,ONE-1048,OnePlus,Phone,2026-10,,6.78in,162.3 x 77.37 x 8.5
+OnePlus Turbo 6Vs,ONE-1049,OnePlus,Phone,2026-11,,6.78in,162.46 x 77.45 x 8.5
 OnePlus Pad,ONE-2001,OnePlus + Oppo,Tablet,2023-02,,11.61in,258 x 189.4 x 6.5
 Oppo Pad 2,ONE-2001,OnePlus + Oppo,Tablet,2023-03,"OPD2201, X22N2",11.61in,258 x 189.4 x 6.5
 OnePlus Pad Go,ONE-2002,OnePlus + Oppo,Tablet,2023-10,,11.35in,255.1 x 188 x 6.9
@@ -3236,6 +3236,7 @@ Redmi 10,XIA-1094,Xiaomi / Redmi / Poco,Phone,2021-08,"21061119AG, 21061119DG, 2
 Redmi 10 Prime,XIA-1094,Xiaomi / Redmi / Poco,Phone,2021-09,21061119BI,6.5in,162 x 75.6 x 9.6
 Redmi Note 11 4G,XIA-1094,Xiaomi / Redmi / Poco,Phone,2021-11,21121119SC,6.5in,162 x 75.5 x 8.9
 Redmi 10 2022,XIA-1094,Xiaomi / Redmi / Poco,Phone,2022-02,"21121119SG, 22011119UY, 21121119VL",6.5in,162 x 75.5 x 8.9
+Redmi 10 Prime 2022,XIA-1094,Xiaomi / Redmi / Poco,Phone,2022-05,22011119TI,6.5in,162 x 75.5 x 9.6
 Redmi Note 11SE,XIA-1094,Xiaomi / Redmi / Poco,Phone,2022-05,,6.5in,161.8 x 75.3 x 8.9
 Xiaomi Mi 10S,XIA-1095,Xiaomi / Redmi / Poco,Phone,2021-03,M2102J2SC,6.67in,162.6 x 74.8 x 9
 Xiaomi Mi 11 Lite,XIA-1096,Xiaomi / Redmi / Poco,Phone,2021-03,"M2101K9AG, M2101K9AI",6.55in,160.5 x 75.7 x 6.8
@@ -3304,214 +3305,213 @@ Black Shark 5,XIA-1115,Xiaomi / Redmi / Poco,Phone,2022-03,SHARK PAR-A0,6.67in,1
 Black Shark 5 Pro,XIA-1116,Xiaomi / Redmi / Poco,Phone,2022-03,SHARK KTUS-H0,6.67in,163.9 x 76.5 x 9.5
 Poco M4 5G (India),XIA-1117,Xiaomi / Redmi / Poco,Phone,2022-04,"MZB0BRZIN, 22041219PI",6.58in,164 x 76.1 x 8.9
 Poco M5 (India),XIA-1117,Xiaomi / Redmi / Poco,Phone,2022-09,22071219CI,6.58in,164 x 76.1 x 8.9
-Redmi 10 Prime 2022,XIA-1118,Xiaomi / Redmi / Poco,Phone,2022-05,22011119TI,6.5in,162 x 75.5 x 9.6
-Redmi Note 11T Pro,XIA-1119,Xiaomi / Redmi / Poco,Phone,2022-05,22041216C,6.6in,163.6 x 74.3 x 8.9
-Redmi Note 11T Pro+,XIA-1119,Xiaomi / Redmi / Poco,Phone,2022-05,22041216UC,6.6in,163.6 x 74.3 x 8.9
-Poco X4 GT,XIA-1119,Xiaomi / Redmi / Poco,Phone,2022-06,"22041216G, 22041216UG",6.6in,163.6 x 74.3 x 8.9
-Redmi K50i,XIA-1119,Xiaomi / Redmi / Poco,Phone,2022-07,22041216I,6.6in,163.6 x 74.3 x 8.9
-Redmi Note 12T Pro,XIA-1119,Xiaomi / Redmi / Poco,Phone,2023-05,23054RA19C,6.6in,163.6 x 74.3 x 8.9
-Xiaomi 12S Ultra,XIA-1120,Xiaomi / Redmi / Poco,Phone,2022-07,2203121C,6.73in,163.2 x 75 x 9.1
-Xiaomi 12 Lite,XIA-1121,Xiaomi / Redmi / Poco,Phone,2022-07,2203129G,6.55in,159.3 x 73.7 x 7.3
-Xiaomi Mix Fold 2,XIA-1122,Xiaomi / Redmi / Poco,Phone,2022-08,22061218C,6.56in,161.1 x 73.9 x 11.2
-Redmi K50 Ultra,XIA-1123,Xiaomi / Redmi / Poco,Phone,2022-08,22081212C,6.67in,163.1 x 75.9 x 8.6
-Xiaomi 12T,XIA-1123,Xiaomi / Redmi / Poco,Phone,2022-10,22071212AG,6.67in,163.1 x 75.9 x 8.6
-Xiaomi 12T Pro,XIA-1123,Xiaomi / Redmi / Poco,Phone,2022-10,"22081212UG, 22081212G",6.67in,163.1 x 75.9 x 8.6
-Redmi A1,XIA-1124,Xiaomi / Redmi / Poco,Phone,2022-09,"220733SI, 220733SG, 220733SL, 220743FI, 220733SH",6.52in,164.9 x 76.8 x 9.1
-Redmi A1+,XIA-1124,Xiaomi / Redmi / Poco,Phone,2022-09,220733SFG,6.52in,164.9 x 76.8 x 9.1
-Poco C50,XIA-1124,Xiaomi / Redmi / Poco,Phone,2023-01,"MZB0D3DIN, 220733SPI, 220733SPH",6.52in,164.9 x 76.8 x 9.1
-Redmi A2,XIA-1124,Xiaomi / Redmi / Poco,Phone,2023-03,"23028RN4DG, 23026RN54G",6.52in,164.9 x 76.8 x 9.1
-Redmi A2+,XIA-1124,Xiaomi / Redmi / Poco,Phone,2023-03,"23028RNCAG, 23028RN4DI, 23028RNCAI, 23028RN4DH",6.52in,164.9 x 76.8 x 9.1
-Poco C51,XIA-1124,Xiaomi / Redmi / Poco,Phone,2023-04,"MZB0E6DIN, MZB0DXKIN, 2302EPCC4I, 2305EPCC4G, 2302EPCC4H",6.52in,164.9 x 76.8 x 9.1
-Xiaomi Civi 2,XIA-1125,Xiaomi / Redmi / Poco,Phone,2022-09,2209129SC,6.55in,159.2 x 72.7 x 7.2
-Xiaomi 13 Lite,XIA-1125,Xiaomi / Redmi / Poco,Phone,2023-02,,6.55in,159.2 x 72.7 x 7.2
-Redmi Note 12 (China),XIA-1126,Xiaomi / Redmi / Poco,Phone,2022-10,22101317C,6.67in,165.9 x 76.2 x 8
-Redmi Note 12,XIA-1126,Xiaomi / Redmi / Poco,Phone,2022-10,"22111317I, 22111317G",6.67in,165.9 x 76.2 x 8
-Poco X5,XIA-1126,Xiaomi / Redmi / Poco,Phone,2023-02,"22111317PG, 22111317PI",6.67in,165.9 x 76.2 x 8
-Redmi Note 12 4G,XIA-1126,Xiaomi / Redmi / Poco,Phone,2023-03,"23021RAAEG, 23021RAA2Y, 23027RAD4I, 23028RA60L",6.67in,165.7 x 76 x 7.9
-Redmi Note 12R Pro,XIA-1126,Xiaomi / Redmi / Poco,Phone,2023-06,22101317C,6.67in,165.9 x 76.2 x 8
-Redmi Note 12 Pro,XIA-1127,Xiaomi / Redmi / Poco,Phone,2022-10,"22101316C, 22101316I, 23013RK75C, 22101316G",6.67in,163 x 76 x 8
-Redmi Note 12 Pro+,XIA-1127,Xiaomi / Redmi / Poco,Phone,2022-10,"22101316UCP, 22101316UG",6.67in,162.9 x 76 x 8.9
-Redmi Note 12 Pro Speed,XIA-1127,Xiaomi / Redmi / Poco,Phone,2022-12,22101320C,6.67in,162.9 x 76 x 7.9
-Poco X5 Pro,XIA-1127,Xiaomi / Redmi / Poco,Phone,2023-02,"22101320G, 22101320I",6.67in,162.9 x 76 x 7.9
-Redmi Note 12 Discovery,XIA-1128,Xiaomi / Redmi / Poco,Phone,2022-10,22101316UP,6.67in,162.9 x 76 x 9
-Redmi K60,XIA-1129,Xiaomi / Redmi / Poco,Phone,2022-12,,6.67in,162.8 x 75.4 x 8.6
-Redmi K60 Pro,XIA-1129,Xiaomi / Redmi / Poco,Phone,2022-12,22127RK46C,6.67in,162.8 x 75.4 x 8.6
-Redmi Note 12 Turbo,XIA-1129,Xiaomi / Redmi / Poco,Phone,2023-03,23049RAD8C,6.67in,161.1 x 75 x 7.9
-Poco F5,XIA-1129,Xiaomi / Redmi / Poco,Phone,2023-05,"23049PCD8G, 23049PCD8I",6.67in,161.1 x 75 x 7.9
-Poco F5 Pro,XIA-1129,Xiaomi / Redmi / Poco,Phone,2023-05,23013PC75G,6.67in,162.8 x 75.4 x 8.6
-Xiaomi 13,XIA-1130,Xiaomi / Redmi / Poco,Phone,2022-12,"2211133C, 2211133G",6.36in,152.8 x 71.5 x 8.0
-Xiaomi 14,XIA-1130,Xiaomi / Redmi / Poco,Phone,2023-10,"23127PN0CC, 23127PN0CG",6.36in,152.8 x 71.5 x 8.2
-Xiaomi 13 Ultra,XIA-1131,Xiaomi / Redmi / Poco,Phone,2023-04,"2304FPN6DC, 2304FPN6DG",6.73in,163.2 x 74.6 x 9.1
-Xiaomi Civi 3,XIA-1132,Xiaomi / Redmi / Poco,Phone,2023-05,23046PNC9C,6.55in,158.7 x 71.7 x 7.6
-Redmi 12,XIA-1133,Xiaomi / Redmi / Poco,Phone,2023-06,"23053RN02A, 23053RN02Y, 23053RN02I, 23053RN02L, 23077RABDC",6.79in,168.6 x 76.3 x 8.2
-Redmi Note 12R,XIA-1133,Xiaomi / Redmi / Poco,Phone,2023-06,23076RA4BC,6.79in,168.6 x 76.3 x 8.2
-Redmi 12 5G,XIA-1133,Xiaomi / Redmi / Poco,Phone,2023-08,"23076RN4BI, 23076RN8DY, 2AFZZRN8DY",6.79in,168.6 x 76.3 x 8.2
-Poco M6 Pro 5G,XIA-1133,Xiaomi / Redmi / Poco,Phone,2023-08,,6.79in,168.6 x 76.2 x 8.1
-Poco M6 Pro,XIA-1133,Xiaomi / Redmi / Poco,Phone,2024-01,23076PC4BI,6.79in,168.6 x 76.3 x 8.2
-Redmi Note 13R,XIA-1133,Xiaomi / Redmi / Poco,Phone,2024-05,2406ERN9CC,6.79in,168.6 x 76.3 x 8.2
-Redmi 13,XIA-1133,Xiaomi / Redmi / Poco,Phone,2024-06,"2404ARN45A, 24040RN64Y",6.79in,168.6 x 76.3 x 8.3
-Poco M6 4G,XIA-1133,Xiaomi / Redmi / Poco,Phone,2024-06,2404APC5FG,6.79in,168.6 x 76.3 x 8.3
-Redmi 13 5G,XIA-1133,Xiaomi / Redmi / Poco,Phone,2024-07,2406ERN9CI,6.79in,168.6 x 76.3 x 8.3
-Poco M6 Plus,XIA-1133,Xiaomi / Redmi / Poco,Phone,2024-08,,6.79in,168.6 x 76.3 x 8.3
-Redmi 13x,XIA-1133,Xiaomi / Redmi / Poco,Phone,2025-03,24049RN28L,6.79in,168.6 x 76.3 x 8.3
-Xiaomi Mix Fold 3,XIA-1134,Xiaomi / Redmi / Poco,Phone,2023-08,2308CPXD0C,6.56in,161.2 x 73.5 x 10.9
-Redmi K60 Ultra,XIA-1135,Xiaomi / Redmi / Poco,Phone,2023-08,23078RKD5C,6.67in,162.2 x 75.7 x 8.5
-Xiaomi 13T,XIA-1135,Xiaomi / Redmi / Poco,Phone,2023-09,2306EPN60G,6.67in,162.2 x 75.7 x 8.5
-Xiaomi 13T Pro,XIA-1135,Xiaomi / Redmi / Poco,Phone,2023-09,23078PND5G,6.67in,162.2 x 75.7 x 8.5
-Redmi Note 13 (China),XIA-1136,Xiaomi / Redmi / Poco,Phone,2023-09,2312DRAABC,6.67in,161.1 x 75 x 7.6
-Redmi Note 13 Pro,XIA-1136,Xiaomi / Redmi / Poco,Phone,2023-09,"2312DRA50C, 2312CRAD3C, 2312DRA50G, 2312DRA50I",6.67in,161.2 x 74.2 x 8
-Redmi K70E,XIA-1136,Xiaomi / Redmi / Poco,Phone,2023-11,2311DRK48C,6.67in,160.5 x 74.3 x 8.1
-Poco X6,XIA-1136,Xiaomi / Redmi / Poco,Phone,2024-01,"23122PCD1G, 23122PCD1I",6.67in,161.2 x 74.3 x 8
-Poco X6 Pro,XIA-1136,Xiaomi / Redmi / Poco,Phone,2024-01,"2311DRK48G, 2311DRK48I",6.67in,160.5 x 74.3 x 8.3
-Redmi Note 13,XIA-1136,Xiaomi / Redmi / Poco,Phone,2024-01,"2312DRAABG, 2312DRAABI",6.67in,161.1 x 75 x 7.6
-Redmi Note 13 Pro 4G,XIA-1136,Xiaomi / Redmi / Poco,Phone,2024-01,"23117RA68G, 2312FPCA6G",6.67in,161.1 x 75 x 8
-Poco M6 Pro 4G,XIA-1136,Xiaomi / Redmi / Poco,Phone,2024-01,2312FPCA6G,6.67in,161.1 x 75 x 8
-Poco X7 Pro,XIA-1136,Xiaomi / Redmi / Poco,Phone,2025-01,"2412DPC0AG, 2412DPC0AI",6.67in,160.8 x 75.2 x 8.3
-Redmi Turbo 4,XIA-1136,Xiaomi / Redmi / Poco,Phone,2025-01,24129RT7CC,6.67in,161 x 75.2 x 8.1
-Redmi Note 14S,XIA-1136,Xiaomi / Redmi / Poco,Phone,2025-03,2502FRA65G,6.67in,161.1 x 75 x 8
-Redmi Note 13 Pro+,XIA-1137,Xiaomi / Redmi / Poco,Phone,2023-09,"23090RA98C, 23090RA98G, 23090RA98I",6.67in,161.4 x 74.2 x 8.9
-Redmi Note 14 Pro 5G,XIA-1137,Xiaomi / Redmi / Poco,Phone,2024-09,24090RA29G,6.67in,162.3 x 74.4 x 8.4
-Redmi Note 14 Pro+ 5G,XIA-1137,Xiaomi / Redmi / Poco,Phone,2024-09,24115RA8EG,6.67in,162.5 x 74.7 x 8.8
-Redmi Note 14 Pro+ 5G (India),XIA-1137,Xiaomi / Redmi / Poco,Phone,2024-09,"24115RA8EC, 24115RA8EI",6.67in,162.5 x 74.7 x 8.8
-Redmi Note 14 Pro,XIA-1137,Xiaomi / Redmi / Poco,Phone,2025-01,,6.67in,162.16 x 74.92 x 8.24
-Poco X7,XIA-1137,Xiaomi / Redmi / Poco,Phone,2025-01,24095PCADG,6.67in,162.3 x 74.4 x 8.4
-Redmi Note 14 Pro 4G,XIA-1137,Xiaomi / Redmi / Poco,Phone,2025-01,24116RACCG,6.67in,162.2 x 74.9 x 8.2
-Xiaomi 14 Pro,XIA-1138,Xiaomi / Redmi / Poco,Phone,2023-10,23116PN5BC,6.73in,161.4 x 75.3 x 8.5
-Xiaomi 14 Ultra,XIA-1138,Xiaomi / Redmi / Poco,Phone,2024-02,"24031PN0DC, 24030PN60G",6.73in,161.4 x 75.3 x 9.2
-Poco C65,XIA-1139,Xiaomi / Redmi / Poco,Phone,2023-11,"2310FPCA4G, 2310FPCA4I",6.74in,168 x 78 x 8.1
-Redmi 13C,XIA-1139,Xiaomi / Redmi / Poco,Phone,2023-11,"23100RN82L, 23106RN0DA, 23108RN04Y, 2311DRN14I",6.74in,168 x 78 x 8.1
-Redmi 13C 5G,XIA-1139,Xiaomi / Redmi / Poco,Phone,2023-12,"23124RN87G, 23124RN87I, 23124RN87C",6.74in,168.1 x 77.9 x 8.2
-Redmi 13R,XIA-1139,Xiaomi / Redmi / Poco,Phone,2023-12,,6.74in,168.1 x 77.9 x 8.2
-Poco M6,XIA-1139,Xiaomi / Redmi / Poco,Phone,2023-12,23128PC33I,6.74in,168 x 78 x 8.1
-Redmi Note 13R Pro,XIA-1140,Xiaomi / Redmi / Poco,Phone,2023-11,2311FRAFDC,6.67in,161.1 x 75 x 7.7
-Poco X6 Neo,XIA-1140,Xiaomi / Redmi / Poco,Phone,2024-03,"MZB0GGWIN, 2312FRAFDI",6.67in,161.1 x 75 x 7.7
-Redmi K70,XIA-1141,Xiaomi / Redmi / Poco,Phone,2023-11,23113RKC6C,6.67in,160.9 x 75 x 8.2
-Redmi K70 Pro,XIA-1141,Xiaomi / Redmi / Poco,Phone,2023-11,23117RK66C,6.67in,160.9 x 75 x 8.2
-Poco F6 Pro,XIA-1141,Xiaomi / Redmi / Poco,Phone,2024-05,23113RKC6G,6.67in,160.9 x 75 x 8.2
-Redmi Note 13 4G,XIA-1142,Xiaomi / Redmi / Poco,Phone,2024-01,"23129RAA4G, 23124RA7EO, 23129RA5FL",6.67in,162.3 x 75.6 x 8
-Redmi A3,XIA-1143,Xiaomi / Redmi / Poco,Phone,2024-02,"23129RN51X, 23129RN51H",6.71in,168.3 x 76.3 x 8.3
-Poco C61,XIA-1143,Xiaomi / Redmi / Poco,Phone,2024-03,"2312BPC51H, 2312BPC51X",6.71in,168.4 x 76.3 x 8.3
-Redmi A3x,XIA-1143,Xiaomi / Redmi / Poco,Phone,2024-05,"24048RN6CG, 24048RN6CI",6.71in,168.4 x 76.3 x 8.3
-Xiaomi Civi 4 Pro,XIA-1144,Xiaomi / Redmi / Poco,Phone,2024-03,24053PY09C,6.55in,157.2 x 72.8 x 7.5
-Xiaomi 14 Civi,XIA-1144,Xiaomi / Redmi / Poco,Phone,2024-06,24053PY09I,6.55in,157.2 x 72.8 x 7.5
-Redmi Turbo 3,XIA-1145,Xiaomi / Redmi / Poco,Phone,2024-04,24069RA21C,6.67in,160.5 x 74.4 x 7.8
-Poco F6,XIA-1145,Xiaomi / Redmi / Poco,Phone,2024-05,"24069PC21G, 24069PC21I",6.67in,160.5 x 74.5 x 8
-Xiaomi Mix Fold 4,XIA-1146,Xiaomi / Redmi / Poco,Phone,2024-07,,6.56in,159.4 x 73.1 x 9.5
-Redmi K70 Ultra,XIA-1147,Xiaomi / Redmi / Poco,Phone,2024-07,2407FRK8EC,6.67in,160.4 x 75.1 x 8.4
-Xiaomi 14T,XIA-1147,Xiaomi / Redmi / Poco,Phone,2024-09,2406APNFAG,6.67in,160.5 x 75.1 x 7.8
-Xiaomi 14T Pro,XIA-1147,Xiaomi / Redmi / Poco,Phone,2024-09,2407FPN8EG,6.67in,160.4 x 75.1 x 8.4
-Xiaomi Mix Flip,XIA-1148,Xiaomi / Redmi / Poco,Phone,2024-07,"2405CPX3DC, 2405CPX3DG",4in,74 x 74 x 16
-Redmi 14C,XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-08,"2411DRN47C, 2409BRN2CA, 2409BRN2CG, 2409BRN2CY",6.88in,171.9 x 77.8 x 8.2
-Redmi 14R,XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-09,,6.88in,171.9 x 77.8 x 8.2
-Redmi A4 5G,XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-10,,,
-Poco C75,XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-10,2410FPCC5G,6.88in,171.9 x 77.8 x 8.2
-Redmi A3 Pro,XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-10,2409BRN2CG,6.88in,171.9 x 77.8 x 8.2
-Redmi A4,XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-10,24116RNC1I,6.88in,171.9 x 77.8 x 8.2
-Poco C75 5G,XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-12,MZB0IDJIN,6.88in,171.9 x 77.8 x 8.2
-Redmi 14C (China),XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-12,,6.88in,171.9 x 77.8 x 8.2
-Redmi 14C 5G,XIA-1149,Xiaomi / Redmi / Poco,Phone,2025-01,2411DRN47I,6.88in,171.9 x 77.8 x 8.2
-Redmi A5,XIA-1149,Xiaomi / Redmi / Poco,Phone,2025-03,"25028PC03G, 25028RN03A, 25028RN03I, 25028RN03Y",6.88in,171.7 x 77.8 x 8.3
-Poco M7,XIA-1149,Xiaomi / Redmi / Poco,Phone,2025-03,"24108PCE2I, MZB0KE1IN",6.88in,171.9 x 77.8 x 8.2
-Poco M7 5G,XIA-1149,Xiaomi / Redmi / Poco,Phone,2025-03,,,
-Poco C71,XIA-1149,Xiaomi / Redmi / Poco,Phone,2025-04,"25028PC03I, 25028PC03G",6.88in,171.8 x 77.8 x 8.3
-Poco C81x,XIA-1149,Xiaomi / Redmi / Poco,Phone,2026-04,,6.88in,171.8 x 77.8 x 8.3
-Redmi 17C,XIA-1149,Xiaomi / Redmi / Poco,Phone,2026-06,,6.88in,171.9 x 77.8 x 8.2
-Redmi Note 14 5G,XIA-1150,Xiaomi / Redmi / Poco,Phone,2024-09,24094RAD4G,6.67in,162.4 x 75.7 x 8
-Redmi Note 14 5G (China),XIA-1150,Xiaomi / Redmi / Poco,Phone,2024-09,24094RAD4C,6.67in,162.4 x 75.7 x 8
-Poco M7 Pro 5G,XIA-1150,Xiaomi / Redmi / Poco,Phone,2024-12,"2409FPCC4G, 2409FPCC4I",6.67in,162.4 x 75.7 x 8
-Redmi Note 14 5G (India),XIA-1150,Xiaomi / Redmi / Poco,Phone,2024-12,24094RAD4I,6.67in,162.4 x 75.7 x 8
-Redmi Note 14,XIA-1150,Xiaomi / Redmi / Poco,Phone,2025-01,,6.67in,162.4 x 75.7 x 8
-Redmi Note 14 4G,XIA-1150,Xiaomi / Redmi / Poco,Phone,2025-01,"24117RN76G, 24117RN76O, 24117RN76E",6.67in,163.3 x 76.6 x 8.2
-Redmi Note 14 Pro 5G (India),XIA-1151,Xiaomi / Redmi / Poco,Phone,2024-09,"24090RA29C, 24090RA29I",6.67in,162.3 x 74.4 x 8.2
-Xiaomi 15,XIA-1152,Xiaomi / Redmi / Poco,Phone,2024-10,"24129PN74G, 24129PN74I, 24129PN74C",6.36in,152.3 x 71.2 x 8.1
-Xiaomi 15 Pro,XIA-1153,Xiaomi / Redmi / Poco,Phone,2024-10,"24101PNB7C, 2410DPN6CC",6.73in,161.3 x 75.3 x 8.4
-Xiaomi 15 Ultra,XIA-1153,Xiaomi / Redmi / Poco,Phone,2025-02,25010PN30G,6.73in,161.3 x 75.3 x 9.4
-Xiaomi 15S Pro,XIA-1153,Xiaomi / Redmi / Poco,Phone,2025-05,,6.73in,161.3 x 75.3 x 8.3
-Redmi K80,XIA-1154,Xiaomi / Redmi / Poco,Phone,2024-11,24117RK2CC,6.67in,160.3 x 75 x 8.1
-Redmi K80 Pro,XIA-1154,Xiaomi / Redmi / Poco,Phone,2024-11,24122RKC7C,6.67in,160.3 x 75 x 8.4
-Poco F7 Pro,XIA-1154,Xiaomi / Redmi / Poco,Phone,2025-03,24117RK2CG,6.67in,160.3 x 75 x 8.1
-Poco F7 Ultra,XIA-1154,Xiaomi / Redmi / Poco,Phone,2025-03,24122RKC7G,6.67in,160.3 x 75 x 8.4
-Redmi Turbo 4 Pro,XIA-1155,Xiaomi / Redmi / Poco,Phone,2025-04,25053RT47C,6.83in,163.1 x 77.9 x 8
-Poco F7,XIA-1155,Xiaomi / Redmi / Poco,Phone,2025-06,"25053PC47G, 25053PC47I",6.83in,163.1 x 77.9 x 8.2
-Redmi K80 Ultra,XIA-1155,Xiaomi / Redmi / Poco,Phone,2025-06,,6.83in,163.1 x 77.9 x 8.2
-Xiaomi Civi 5 Pro,XIA-1156,Xiaomi / Redmi / Poco,Phone,2025-05,,6.55in,157.1 x 73.2 x 7.5
-Xiaomi Mix Flip 2,XIA-1157,Xiaomi / Redmi / Poco,Phone,2025-06,2505APX7BC,4in,86.1 x 73.8 x 15.9
-Redmi 15,XIA-1158,Xiaomi / Redmi / Poco,Phone,2025-08,25057RN09E,6.9in,169.5 x 80.5 x 8.4
-Redmi 15 5G,XIA-1159,Xiaomi / Redmi / Poco,Phone,2025-08,,6.9in,171.1 x 82.1 x 8.6
-Redmi 15 4G,XIA-1159,Xiaomi / Redmi / Poco,Phone,2025-08,"24129PN74G, 25062RN2DE, 25062RN2DA",6.9in,171.1 x 82.1 x 8.6
-Poco M7 Plus,XIA-1160,Xiaomi / Redmi / Poco,Phone,2025-08,,6.9in,168.5 x 80.5 x 8.4
-Redmi Note 15,XIA-1161,Xiaomi / Redmi / Poco,Phone,2025-08,"25096RA9BG, 25098RA98G",6.77in,164 x 75.4 x 7.4
-Redmi Note 15 5G,XIA-1161,Xiaomi / Redmi / Poco,Phone,2025-12,,6.77in,164 x 75.42 x 7.35
-Redmi Note 15 4G,XIA-1161,Xiaomi / Redmi / Poco,Phone,2025-12,"2510DRA23E, 2510DRA23G",6.77in,164 x 75.4 x 7.9
-Poco M8,XIA-1161,Xiaomi / Redmi / Poco,Phone,2026-01,25118PC98G,6.77in,164 x 75.4 x 7.4
-Poco M8 5G,XIA-1161,Xiaomi / Redmi / Poco,Phone,2026-01,,6.77in,164 x 75.42 x 7.35
-Redmi Note 15 Pro,XIA-1162,Xiaomi / Redmi / Poco,Phone,2025-08,"25060RABDG, 25080RABDG",6.83in,163.6 x 78.1 x 8
-Redmi Note 15 Pro 5G,XIA-1162,Xiaomi / Redmi / Poco,Phone,2025-12,,6.83in,163.6 x 78.1 x 8
-Redmi Note 17 Pro,XIA-1162,Xiaomi / Redmi / Poco,Phone,2026-09,,6.83in,163.45 x 78.27 x 8.6
-Redmi Note 17 Pro Max,XIA-1162,Xiaomi / Redmi / Poco,Phone,2026-09,,6.83in,163.44 x 78.27 x 8.65
-Redmi Note 15 Pro+,XIA-1163,Xiaomi / Redmi / Poco,Phone,2025-08,2510ERA8BG,6.83in,163.3 x 78.3 x 8.2
-Poco M8 Pro 5G,XIA-1163,Xiaomi / Redmi / Poco,Phone,2026-01,,6.83in,163.34 x 78.31 x 8.31
-Poco M8 Pro,XIA-1163,Xiaomi / Redmi / Poco,Phone,2026-01,2510EPC8BG,6.83in,163.3 x 78.3 x 8.3
-Poco M7 4G,XIA-1164,Xiaomi / Redmi / Poco,Phone,2025-08,25062PC34E,6.9in,171.1 x 80.5 x 8.6
-Redmi 15C 4G,XIA-1165,Xiaomi / Redmi / Poco,Phone,2025-08,"25078RA3EA, 25078RA3EL, 25078RA3EY",6.9in,171.6 x 79.5 x 8
-Redmi 15C 5G,XIA-1165,Xiaomi / Redmi / Poco,Phone,2025-09,,6.9in,173.2 x 81.1 x 8.2
-Poco C85 4G,XIA-1165,Xiaomi / Redmi / Poco,Phone,2025-09,25078PC3EE,6.9in,171.6 x 79.5 x 8
-Redmi Note 15 (China),XIA-1166,Xiaomi / Redmi / Poco,Phone,2025-08,,6.77in,165 x 75.4 x 7.4
-Redmi Note 15 Pro+ (China),XIA-1167,Xiaomi / Redmi / Poco,Phone,2025-08,,6.83in,163.3 x 78.3 x 7.9
-Redmi Note 15 Pro (China),XIA-1168,Xiaomi / Redmi / Poco,Phone,2025-08,,6.83in,163.6 x 78.1 x 7.8
-Redmi 15C,XIA-1169,Xiaomi / Redmi / Poco,Phone,2025-09,"2508CRN2BE, 2508CRN2BC, 2508CRN2BG",6.9in,173.2 x 81.1 x 8.2
-Poco C85,XIA-1169,Xiaomi / Redmi / Poco,Phone,2025-09,,6.9in,173.2 x 81.1 x 8
-Xiaomi 15T,XIA-1170,Xiaomi / Redmi / Poco,Phone,2025-09,25069PTEBG,6.83in,163.2 x 78 x 7.5
-Xiaomi 15T Pro,XIA-1170,Xiaomi / Redmi / Poco,Phone,2025-09,2506BPN68G,6.83in,162.7 x 77.9 x 8
-Xiaomi 17,XIA-1171,Xiaomi / Redmi / Poco,Phone,2025-09,25113PN0EG,6.3in,151.1 x 71.8 x 8.1
-Xiaomi 17 Pro,XIA-1171,Xiaomi / Redmi / Poco,Phone,2025-09,25098PN5AC,6.3in,151.1 x 71.8 x 8
-Xiaomi 17 Pro Max,XIA-1172,Xiaomi / Redmi / Poco,Phone,2025-09,2509FPN0BC,6.9in,162.9 x 77.6 x 8
-Xiaomi 17 Ultra,XIA-1172,Xiaomi / Redmi / Poco,Phone,2025-12,"25128PNA1G, 2512BPNDAG",6.9in,162.9 x 77.6 x 8.3
-Xiaomi 17 Ultra (China),XIA-1172,Xiaomi / Redmi / Poco,Phone,2025-12,25128PNA1C,6.9in,162.9 x 77.6 x 8.3
-Redmi K90,XIA-1173,Xiaomi / Redmi / Poco,Phone,2025-10,2510DRK44C,6.59in,157.5 x 75.3 x 8
-Poco F8 Pro,XIA-1173,Xiaomi / Redmi / Poco,Phone,2025-11,2510DPC44G,6.59in,157.5 x 75.3 x 8
-Redmi K90 Pro Max,XIA-1174,Xiaomi / Redmi / Poco,Phone,2025-10,,6.9in,163.3 x 77.8 x 7.9
-Poco F8 Ultra,XIA-1174,Xiaomi / Redmi / Poco,Phone,2025-11,25102PCBEG,6.9in,163.3 x 77.8 x 7.9
-Redmi Note 15 Pro 4G,XIA-1175,Xiaomi / Redmi / Poco,Phone,2025-12,25100RA69G,6.77in,163.2 x 76.3 x 8
-Redmi Turbo 5,XIA-1176,Xiaomi / Redmi / Poco,Phone,2026-01,2511FRT34C,6.59in,157.5 x 75.2 x 8.2
-Poco X8 Pro,XIA-1176,Xiaomi / Redmi / Poco,Phone,2026-03,2511FPC34G,6.59in,157.5 x 75.2 x 8.4
-Redmi Turbo 5 Max,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-01,,6.83in,163 x 77.9 x 8.2
-Poco X8 Pro Max,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-03,2602BPC18G,6.83in,162.9 x 77.9 x 8.2
-Redmi K90 Max,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-05,,6.83in,162.9 x 77.9 x 8.2
-Redmi K90 Ultra,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-06,2604FRK1EC,6.83in,162.9 x 77.9 x 8.2
-Redmi A7 Pro 4G,XIA-1178,Xiaomi / Redmi / Poco,Phone,2026-02,"25128RN17Y, 25128RN17A, 25128RN17L",6.9in,171.6 x 79.5 x 8.2
-Poco C85x,XIA-1178,Xiaomi / Redmi / Poco,Phone,2026-03,,6.9in,171.6 x 79.5 x 8.2
-Redmi 15a,XIA-1178,Xiaomi / Redmi / Poco,Phone,2026-03,,6.9in,171.6 x 79.5 x 8.2
-Redmi A7 Pro,XIA-1178,Xiaomi / Redmi / Poco,Phone,2026-04,,6.9in,171.5 x 79.5 x 8.2
-Poco C81,XIA-1178,Xiaomi / Redmi / Poco,Phone,2026-04,25128RN17G,6.9in,171.6 x 79.5 x 8.2
-Poco C81 Pro,XIA-1178,Xiaomi / Redmi / Poco,Phone,2026-04,25128PC17G,6.9in,171.6 x 79.5 x 8.2
-Redmi R70,XIA-1178,Xiaomi / Redmi / Poco,Phone,2026-04,,6.9in,171.6 x 79.5 x 8.2
-Redmi R70m,XIA-1178,Xiaomi / Redmi / Poco,Phone,2026-04,,6.9in,171.6 x 79.5 x 8.2
-Poco M8s,XIA-1179,Xiaomi / Redmi / Poco,Phone,2026-04,,6.9in,169.4 x 80.4 x 8.4
-Redmi A7,XIA-1180,Xiaomi / Redmi / Poco,Phone,2026-04,26020RNB4A,6.88in,171.8 x 79.8 x 8.3
-Redmi Note 15 Special,XIA-1181,Xiaomi / Redmi / Poco,Phone,2026-04,,6.77in,164.0 x 75.4 x 7.4
-Xiaomi 17 Max,XIA-1182,Xiaomi / Redmi / Poco,Phone,2026-06,2605EPN8EC,6.9in,162.9 x 77.6 x 8.2
-Xiaomi 17T,XIA-1183,Xiaomi / Redmi / Poco,Phone,2026-07,"2602DPT53G, 2602DPT53I",6.59in,157.6 x 75.2 x 8.2
-Xiaomi 17T Pro,XIA-1184,Xiaomi / Redmi / Poco,Phone,2026-07,2602EPTC0G,6.83in,162.2 x 77.5 x 8.3
-Redmi 17C 4G,XIA-1185,Xiaomi / Redmi / Poco,Phone,2026-07,,,
-Redmi Note 17 (China),XIA-1186,Xiaomi / Redmi / Poco,Phone,2026-07,26021RN18C,7.0in,169.7 x 79.1 x 8.3
-Redmi Note 17 Pro (China),XIA-1187,Xiaomi / Redmi / Poco,Phone,2026-07,2607DRA18C,6.83in,163.5 x 78.3 x 8.5
-Poco F9 Pro,XIA-1188,Xiaomi / Redmi / Poco,Phone,2026-08,,6.59in,157.49 x 75.25 x 8.79
-Redmi K100 Pro,XIA-1188,Xiaomi / Redmi / Poco,Phone,2026-08,,6.59in,157.49 x 75.25 x 8.55
-Poco F9 Ultra,XIA-1189,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,163.49 x 77.94 x 8.74
-Redmi K100 Pro Max,XIA-1189,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,163.49 x 77.94 x 8.45
-Poco M8 Power,XIA-1190,Xiaomi / Redmi / Poco,Phone,2026-08,,7in,169.7 x 79.1 x 8.5
-Poco M8x,XIA-1191,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,170.1 x 78.4 x 8.8
-Redmi Note 17,XIA-1192,Xiaomi / Redmi / Poco,Phone,2026-08,,6.99in,169.7 x 79.14 x 8.45
-Xiaomi 18 Pro,XIA-1193,Xiaomi / Redmi / Poco,Phone,2026-09,,6.4in,151.8 x 72 x 8.46
-Xiaomi 18 Pro Max,XIA-1194,Xiaomi / Redmi / Poco,Phone,2026-09,,6.9in,163.39 x 77.6 x 8.39
-Xiaomi 18 Fold,XIA-1195,Xiaomi / Redmi / Poco,Phone,2026-09,,,
-Poco X8,XIA-1196,Xiaomi / Redmi / Poco,Phone,2026-09,,6.83in,163.45 x 78.27 x 8.6
-Poco X8 Power,XIA-1197,Xiaomi / Redmi / Poco,Phone,2026-09,,,
-Redmi 17 5G,XIA-1198,Xiaomi / Redmi / Poco,Phone,2026-09,,6.9in,170.12 x 78.42 x 8.8
-Poco X8s,XIA-1199,Xiaomi / Redmi / Poco,Phone,2026-10,,6.35in,151.1 x 71.8 x 8.06
-Redmi 17C 5G,XIA-1200,Xiaomi / Redmi / Poco,Phone,2026-10,,6.9in,171.6 x 79.5 x 8.1
-Redmi K100,XIA-1201,Xiaomi / Redmi / Poco,Phone,2026-10,,6.83in,162.91 x 77.93 x 8.65
+Redmi Note 11T Pro,XIA-1118,Xiaomi / Redmi / Poco,Phone,2022-05,22041216C,6.6in,163.6 x 74.3 x 8.9
+Redmi Note 11T Pro+,XIA-1118,Xiaomi / Redmi / Poco,Phone,2022-05,22041216UC,6.6in,163.6 x 74.3 x 8.9
+Poco X4 GT,XIA-1118,Xiaomi / Redmi / Poco,Phone,2022-06,"22041216G, 22041216UG",6.6in,163.6 x 74.3 x 8.9
+Redmi K50i,XIA-1118,Xiaomi / Redmi / Poco,Phone,2022-07,22041216I,6.6in,163.6 x 74.3 x 8.9
+Redmi Note 12T Pro,XIA-1118,Xiaomi / Redmi / Poco,Phone,2023-05,23054RA19C,6.6in,163.6 x 74.3 x 8.9
+Xiaomi 12S Ultra,XIA-1119,Xiaomi / Redmi / Poco,Phone,2022-07,2203121C,6.73in,163.2 x 75 x 9.1
+Xiaomi 12 Lite,XIA-1120,Xiaomi / Redmi / Poco,Phone,2022-07,2203129G,6.55in,159.3 x 73.7 x 7.3
+Xiaomi Mix Fold 2,XIA-1121,Xiaomi / Redmi / Poco,Phone,2022-08,22061218C,6.56in,161.1 x 73.9 x 11.2
+Redmi K50 Ultra,XIA-1122,Xiaomi / Redmi / Poco,Phone,2022-08,22081212C,6.67in,163.1 x 75.9 x 8.6
+Xiaomi 12T,XIA-1122,Xiaomi / Redmi / Poco,Phone,2022-10,22071212AG,6.67in,163.1 x 75.9 x 8.6
+Xiaomi 12T Pro,XIA-1122,Xiaomi / Redmi / Poco,Phone,2022-10,"22081212UG, 22081212G",6.67in,163.1 x 75.9 x 8.6
+Redmi A1,XIA-1123,Xiaomi / Redmi / Poco,Phone,2022-09,"220733SI, 220733SG, 220733SL, 220743FI, 220733SH",6.52in,164.9 x 76.8 x 9.1
+Redmi A1+,XIA-1123,Xiaomi / Redmi / Poco,Phone,2022-09,220733SFG,6.52in,164.9 x 76.8 x 9.1
+Poco C50,XIA-1123,Xiaomi / Redmi / Poco,Phone,2023-01,"MZB0D3DIN, 220733SPI, 220733SPH",6.52in,164.9 x 76.8 x 9.1
+Redmi A2,XIA-1123,Xiaomi / Redmi / Poco,Phone,2023-03,"23028RN4DG, 23026RN54G",6.52in,164.9 x 76.8 x 9.1
+Redmi A2+,XIA-1123,Xiaomi / Redmi / Poco,Phone,2023-03,"23028RNCAG, 23028RN4DI, 23028RNCAI, 23028RN4DH",6.52in,164.9 x 76.8 x 9.1
+Poco C51,XIA-1123,Xiaomi / Redmi / Poco,Phone,2023-04,"MZB0E6DIN, MZB0DXKIN, 2302EPCC4I, 2305EPCC4G, 2302EPCC4H",6.52in,164.9 x 76.8 x 9.1
+Xiaomi Civi 2,XIA-1124,Xiaomi / Redmi / Poco,Phone,2022-09,2209129SC,6.55in,159.2 x 72.7 x 7.2
+Xiaomi 13 Lite,XIA-1124,Xiaomi / Redmi / Poco,Phone,2023-02,,6.55in,159.2 x 72.7 x 7.2
+Redmi Note 12 (China),XIA-1125,Xiaomi / Redmi / Poco,Phone,2022-10,22101317C,6.67in,165.9 x 76.2 x 8
+Redmi Note 12,XIA-1125,Xiaomi / Redmi / Poco,Phone,2022-10,"22111317I, 22111317G",6.67in,165.9 x 76.2 x 8
+Poco X5,XIA-1125,Xiaomi / Redmi / Poco,Phone,2023-02,"22111317PG, 22111317PI",6.67in,165.9 x 76.2 x 8
+Redmi Note 12 4G,XIA-1125,Xiaomi / Redmi / Poco,Phone,2023-03,"23021RAAEG, 23021RAA2Y, 23027RAD4I, 23028RA60L",6.67in,165.7 x 76 x 7.9
+Redmi Note 12R Pro,XIA-1125,Xiaomi / Redmi / Poco,Phone,2023-06,22101317C,6.67in,165.9 x 76.2 x 8
+Redmi Note 12 Pro,XIA-1126,Xiaomi / Redmi / Poco,Phone,2022-10,"22101316C, 22101316I, 23013RK75C, 22101316G",6.67in,163 x 76 x 8
+Redmi Note 12 Pro+,XIA-1126,Xiaomi / Redmi / Poco,Phone,2022-10,"22101316UCP, 22101316UG",6.67in,162.9 x 76 x 8.9
+Redmi Note 12 Pro Speed,XIA-1126,Xiaomi / Redmi / Poco,Phone,2022-12,22101320C,6.67in,162.9 x 76 x 7.9
+Poco X5 Pro,XIA-1126,Xiaomi / Redmi / Poco,Phone,2023-02,"22101320G, 22101320I",6.67in,162.9 x 76 x 7.9
+Redmi Note 12 Discovery,XIA-1127,Xiaomi / Redmi / Poco,Phone,2022-10,22101316UP,6.67in,162.9 x 76 x 9
+Redmi K60,XIA-1128,Xiaomi / Redmi / Poco,Phone,2022-12,,6.67in,162.8 x 75.4 x 8.6
+Redmi K60 Pro,XIA-1128,Xiaomi / Redmi / Poco,Phone,2022-12,22127RK46C,6.67in,162.8 x 75.4 x 8.6
+Redmi Note 12 Turbo,XIA-1128,Xiaomi / Redmi / Poco,Phone,2023-03,23049RAD8C,6.67in,161.1 x 75 x 7.9
+Poco F5,XIA-1128,Xiaomi / Redmi / Poco,Phone,2023-05,"23049PCD8G, 23049PCD8I",6.67in,161.1 x 75 x 7.9
+Poco F5 Pro,XIA-1128,Xiaomi / Redmi / Poco,Phone,2023-05,23013PC75G,6.67in,162.8 x 75.4 x 8.6
+Xiaomi 13,XIA-1129,Xiaomi / Redmi / Poco,Phone,2022-12,"2211133C, 2211133G",6.36in,152.8 x 71.5 x 8.0
+Xiaomi 14,XIA-1129,Xiaomi / Redmi / Poco,Phone,2023-10,"23127PN0CC, 23127PN0CG",6.36in,152.8 x 71.5 x 8.2
+Xiaomi 13 Ultra,XIA-1130,Xiaomi / Redmi / Poco,Phone,2023-04,"2304FPN6DC, 2304FPN6DG",6.73in,163.2 x 74.6 x 9.1
+Xiaomi Civi 3,XIA-1131,Xiaomi / Redmi / Poco,Phone,2023-05,23046PNC9C,6.55in,158.7 x 71.7 x 7.6
+Redmi 12,XIA-1132,Xiaomi / Redmi / Poco,Phone,2023-06,"23053RN02A, 23053RN02Y, 23053RN02I, 23053RN02L, 23077RABDC",6.79in,168.6 x 76.3 x 8.2
+Redmi Note 12R,XIA-1132,Xiaomi / Redmi / Poco,Phone,2023-06,23076RA4BC,6.79in,168.6 x 76.3 x 8.2
+Redmi 12 5G,XIA-1132,Xiaomi / Redmi / Poco,Phone,2023-08,"23076RN4BI, 23076RN8DY, 2AFZZRN8DY",6.79in,168.6 x 76.3 x 8.2
+Poco M6 Pro 5G,XIA-1132,Xiaomi / Redmi / Poco,Phone,2023-08,,6.79in,168.6 x 76.2 x 8.1
+Poco M6 Pro,XIA-1132,Xiaomi / Redmi / Poco,Phone,2024-01,23076PC4BI,6.79in,168.6 x 76.3 x 8.2
+Redmi Note 13R,XIA-1132,Xiaomi / Redmi / Poco,Phone,2024-05,2406ERN9CC,6.79in,168.6 x 76.3 x 8.2
+Redmi 13,XIA-1132,Xiaomi / Redmi / Poco,Phone,2024-06,"2404ARN45A, 24040RN64Y",6.79in,168.6 x 76.3 x 8.3
+Poco M6 4G,XIA-1132,Xiaomi / Redmi / Poco,Phone,2024-06,2404APC5FG,6.79in,168.6 x 76.3 x 8.3
+Redmi 13 5G,XIA-1132,Xiaomi / Redmi / Poco,Phone,2024-07,2406ERN9CI,6.79in,168.6 x 76.3 x 8.3
+Poco M6 Plus,XIA-1132,Xiaomi / Redmi / Poco,Phone,2024-08,,6.79in,168.6 x 76.3 x 8.3
+Redmi 13x,XIA-1132,Xiaomi / Redmi / Poco,Phone,2025-03,24049RN28L,6.79in,168.6 x 76.3 x 8.3
+Xiaomi Mix Fold 3,XIA-1133,Xiaomi / Redmi / Poco,Phone,2023-08,2308CPXD0C,6.56in,161.2 x 73.5 x 10.9
+Redmi K60 Ultra,XIA-1134,Xiaomi / Redmi / Poco,Phone,2023-08,23078RKD5C,6.67in,162.2 x 75.7 x 8.5
+Xiaomi 13T,XIA-1134,Xiaomi / Redmi / Poco,Phone,2023-09,2306EPN60G,6.67in,162.2 x 75.7 x 8.5
+Xiaomi 13T Pro,XIA-1134,Xiaomi / Redmi / Poco,Phone,2023-09,23078PND5G,6.67in,162.2 x 75.7 x 8.5
+Redmi Note 13 (China),XIA-1135,Xiaomi / Redmi / Poco,Phone,2023-09,2312DRAABC,6.67in,161.1 x 75 x 7.6
+Redmi Note 13 Pro,XIA-1135,Xiaomi / Redmi / Poco,Phone,2023-09,"2312DRA50C, 2312CRAD3C, 2312DRA50G, 2312DRA50I",6.67in,161.2 x 74.2 x 8
+Redmi K70E,XIA-1135,Xiaomi / Redmi / Poco,Phone,2023-11,2311DRK48C,6.67in,160.5 x 74.3 x 8.1
+Poco X6,XIA-1135,Xiaomi / Redmi / Poco,Phone,2024-01,"23122PCD1G, 23122PCD1I",6.67in,161.2 x 74.3 x 8
+Poco X6 Pro,XIA-1135,Xiaomi / Redmi / Poco,Phone,2024-01,"2311DRK48G, 2311DRK48I",6.67in,160.5 x 74.3 x 8.3
+Redmi Note 13,XIA-1135,Xiaomi / Redmi / Poco,Phone,2024-01,"2312DRAABG, 2312DRAABI",6.67in,161.1 x 75 x 7.6
+Redmi Note 13 Pro 4G,XIA-1135,Xiaomi / Redmi / Poco,Phone,2024-01,"23117RA68G, 2312FPCA6G",6.67in,161.1 x 75 x 8
+Poco M6 Pro 4G,XIA-1135,Xiaomi / Redmi / Poco,Phone,2024-01,2312FPCA6G,6.67in,161.1 x 75 x 8
+Poco X7 Pro,XIA-1135,Xiaomi / Redmi / Poco,Phone,2025-01,"2412DPC0AG, 2412DPC0AI",6.67in,160.8 x 75.2 x 8.3
+Redmi Turbo 4,XIA-1135,Xiaomi / Redmi / Poco,Phone,2025-01,24129RT7CC,6.67in,161 x 75.2 x 8.1
+Redmi Note 14S,XIA-1135,Xiaomi / Redmi / Poco,Phone,2025-03,2502FRA65G,6.67in,161.1 x 75 x 8
+Redmi Note 13 Pro+,XIA-1136,Xiaomi / Redmi / Poco,Phone,2023-09,"23090RA98C, 23090RA98G, 23090RA98I",6.67in,161.4 x 74.2 x 8.9
+Redmi Note 14 Pro 5G,XIA-1136,Xiaomi / Redmi / Poco,Phone,2024-09,24090RA29G,6.67in,162.3 x 74.4 x 8.4
+Redmi Note 14 Pro+ 5G,XIA-1136,Xiaomi / Redmi / Poco,Phone,2024-09,24115RA8EG,6.67in,162.5 x 74.7 x 8.8
+Redmi Note 14 Pro+ 5G (India),XIA-1136,Xiaomi / Redmi / Poco,Phone,2024-09,"24115RA8EC, 24115RA8EI",6.67in,162.5 x 74.7 x 8.8
+Redmi Note 14 Pro,XIA-1136,Xiaomi / Redmi / Poco,Phone,2025-01,,6.67in,162.16 x 74.92 x 8.24
+Poco X7,XIA-1136,Xiaomi / Redmi / Poco,Phone,2025-01,24095PCADG,6.67in,162.3 x 74.4 x 8.4
+Redmi Note 14 Pro 4G,XIA-1136,Xiaomi / Redmi / Poco,Phone,2025-01,24116RACCG,6.67in,162.2 x 74.9 x 8.2
+Xiaomi 14 Pro,XIA-1137,Xiaomi / Redmi / Poco,Phone,2023-10,23116PN5BC,6.73in,161.4 x 75.3 x 8.5
+Xiaomi 14 Ultra,XIA-1137,Xiaomi / Redmi / Poco,Phone,2024-02,"24031PN0DC, 24030PN60G",6.73in,161.4 x 75.3 x 9.2
+Poco C65,XIA-1138,Xiaomi / Redmi / Poco,Phone,2023-11,"2310FPCA4G, 2310FPCA4I",6.74in,168 x 78 x 8.1
+Redmi 13C,XIA-1138,Xiaomi / Redmi / Poco,Phone,2023-11,"23100RN82L, 23106RN0DA, 23108RN04Y, 2311DRN14I",6.74in,168 x 78 x 8.1
+Redmi 13C 5G,XIA-1138,Xiaomi / Redmi / Poco,Phone,2023-12,"23124RN87G, 23124RN87I, 23124RN87C",6.74in,168.1 x 77.9 x 8.2
+Redmi 13R,XIA-1138,Xiaomi / Redmi / Poco,Phone,2023-12,,6.74in,168.1 x 77.9 x 8.2
+Poco M6,XIA-1138,Xiaomi / Redmi / Poco,Phone,2023-12,23128PC33I,6.74in,168 x 78 x 8.1
+Redmi Note 13R Pro,XIA-1139,Xiaomi / Redmi / Poco,Phone,2023-11,2311FRAFDC,6.67in,161.1 x 75 x 7.7
+Poco X6 Neo,XIA-1139,Xiaomi / Redmi / Poco,Phone,2024-03,"MZB0GGWIN, 2312FRAFDI",6.67in,161.1 x 75 x 7.7
+Redmi K70,XIA-1140,Xiaomi / Redmi / Poco,Phone,2023-11,23113RKC6C,6.67in,160.9 x 75 x 8.2
+Redmi K70 Pro,XIA-1140,Xiaomi / Redmi / Poco,Phone,2023-11,23117RK66C,6.67in,160.9 x 75 x 8.2
+Poco F6 Pro,XIA-1140,Xiaomi / Redmi / Poco,Phone,2024-05,23113RKC6G,6.67in,160.9 x 75 x 8.2
+Redmi Note 13 4G,XIA-1141,Xiaomi / Redmi / Poco,Phone,2024-01,"23129RAA4G, 23124RA7EO, 23129RA5FL",6.67in,162.3 x 75.6 x 8
+Redmi A3,XIA-1142,Xiaomi / Redmi / Poco,Phone,2024-02,"23129RN51X, 23129RN51H",6.71in,168.3 x 76.3 x 8.3
+Poco C61,XIA-1142,Xiaomi / Redmi / Poco,Phone,2024-03,"2312BPC51H, 2312BPC51X",6.71in,168.4 x 76.3 x 8.3
+Redmi A3x,XIA-1142,Xiaomi / Redmi / Poco,Phone,2024-05,"24048RN6CG, 24048RN6CI",6.71in,168.4 x 76.3 x 8.3
+Xiaomi Civi 4 Pro,XIA-1143,Xiaomi / Redmi / Poco,Phone,2024-03,24053PY09C,6.55in,157.2 x 72.8 x 7.5
+Xiaomi 14 Civi,XIA-1143,Xiaomi / Redmi / Poco,Phone,2024-06,24053PY09I,6.55in,157.2 x 72.8 x 7.5
+Redmi Turbo 3,XIA-1144,Xiaomi / Redmi / Poco,Phone,2024-04,24069RA21C,6.67in,160.5 x 74.4 x 7.8
+Poco F6,XIA-1144,Xiaomi / Redmi / Poco,Phone,2024-05,"24069PC21G, 24069PC21I",6.67in,160.5 x 74.5 x 8
+Xiaomi Mix Fold 4,XIA-1145,Xiaomi / Redmi / Poco,Phone,2024-07,,6.56in,159.4 x 73.1 x 9.5
+Redmi K70 Ultra,XIA-1146,Xiaomi / Redmi / Poco,Phone,2024-07,2407FRK8EC,6.67in,160.4 x 75.1 x 8.4
+Xiaomi 14T,XIA-1146,Xiaomi / Redmi / Poco,Phone,2024-09,2406APNFAG,6.67in,160.5 x 75.1 x 7.8
+Xiaomi 14T Pro,XIA-1146,Xiaomi / Redmi / Poco,Phone,2024-09,2407FPN8EG,6.67in,160.4 x 75.1 x 8.4
+Xiaomi Mix Flip,XIA-1147,Xiaomi / Redmi / Poco,Phone,2024-07,"2405CPX3DC, 2405CPX3DG",4in,74 x 74 x 16
+Redmi 14C,XIA-1148,Xiaomi / Redmi / Poco,Phone,2024-08,"2411DRN47C, 2409BRN2CA, 2409BRN2CG, 2409BRN2CY",6.88in,171.9 x 77.8 x 8.2
+Redmi 14R,XIA-1148,Xiaomi / Redmi / Poco,Phone,2024-09,,6.88in,171.9 x 77.8 x 8.2
+Redmi A4 5G,XIA-1148,Xiaomi / Redmi / Poco,Phone,2024-10,,,
+Poco C75,XIA-1148,Xiaomi / Redmi / Poco,Phone,2024-10,2410FPCC5G,6.88in,171.9 x 77.8 x 8.2
+Redmi A3 Pro,XIA-1148,Xiaomi / Redmi / Poco,Phone,2024-10,2409BRN2CG,6.88in,171.9 x 77.8 x 8.2
+Redmi A4,XIA-1148,Xiaomi / Redmi / Poco,Phone,2024-10,24116RNC1I,6.88in,171.9 x 77.8 x 8.2
+Poco C75 5G,XIA-1148,Xiaomi / Redmi / Poco,Phone,2024-12,MZB0IDJIN,6.88in,171.9 x 77.8 x 8.2
+Redmi 14C (China),XIA-1148,Xiaomi / Redmi / Poco,Phone,2024-12,,6.88in,171.9 x 77.8 x 8.2
+Redmi 14C 5G,XIA-1148,Xiaomi / Redmi / Poco,Phone,2025-01,2411DRN47I,6.88in,171.9 x 77.8 x 8.2
+Redmi A5,XIA-1148,Xiaomi / Redmi / Poco,Phone,2025-03,"25028PC03G, 25028RN03A, 25028RN03I, 25028RN03Y",6.88in,171.7 x 77.8 x 8.3
+Poco M7,XIA-1148,Xiaomi / Redmi / Poco,Phone,2025-03,"24108PCE2I, MZB0KE1IN",6.88in,171.9 x 77.8 x 8.2
+Poco M7 5G,XIA-1148,Xiaomi / Redmi / Poco,Phone,2025-03,,,
+Poco C71,XIA-1148,Xiaomi / Redmi / Poco,Phone,2025-04,"25028PC03I, 25028PC03G",6.88in,171.8 x 77.8 x 8.3
+Poco C81x,XIA-1148,Xiaomi / Redmi / Poco,Phone,2026-04,,6.88in,171.8 x 77.8 x 8.3
+Redmi 17C,XIA-1148,Xiaomi / Redmi / Poco,Phone,2026-06,,6.88in,171.9 x 77.8 x 8.2
+Redmi Note 14 5G,XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-09,24094RAD4G,6.67in,162.4 x 75.7 x 8
+Redmi Note 14 5G (China),XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-09,24094RAD4C,6.67in,162.4 x 75.7 x 8
+Poco M7 Pro 5G,XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-12,"2409FPCC4G, 2409FPCC4I",6.67in,162.4 x 75.7 x 8
+Redmi Note 14 5G (India),XIA-1149,Xiaomi / Redmi / Poco,Phone,2024-12,24094RAD4I,6.67in,162.4 x 75.7 x 8
+Redmi Note 14,XIA-1149,Xiaomi / Redmi / Poco,Phone,2025-01,,6.67in,162.4 x 75.7 x 8
+Redmi Note 14 4G,XIA-1149,Xiaomi / Redmi / Poco,Phone,2025-01,"24117RN76G, 24117RN76O, 24117RN76E",6.67in,163.3 x 76.6 x 8.2
+Redmi Note 14 Pro 5G (India),XIA-1150,Xiaomi / Redmi / Poco,Phone,2024-09,"24090RA29C, 24090RA29I",6.67in,162.3 x 74.4 x 8.2
+Xiaomi 15,XIA-1151,Xiaomi / Redmi / Poco,Phone,2024-10,"24129PN74G, 24129PN74I, 24129PN74C",6.36in,152.3 x 71.2 x 8.1
+Xiaomi 15 Pro,XIA-1152,Xiaomi / Redmi / Poco,Phone,2024-10,"24101PNB7C, 2410DPN6CC",6.73in,161.3 x 75.3 x 8.4
+Xiaomi 15 Ultra,XIA-1152,Xiaomi / Redmi / Poco,Phone,2025-02,25010PN30G,6.73in,161.3 x 75.3 x 9.4
+Xiaomi 15S Pro,XIA-1152,Xiaomi / Redmi / Poco,Phone,2025-05,,6.73in,161.3 x 75.3 x 8.3
+Redmi K80,XIA-1153,Xiaomi / Redmi / Poco,Phone,2024-11,24117RK2CC,6.67in,160.3 x 75 x 8.1
+Redmi K80 Pro,XIA-1153,Xiaomi / Redmi / Poco,Phone,2024-11,24122RKC7C,6.67in,160.3 x 75 x 8.4
+Poco F7 Pro,XIA-1153,Xiaomi / Redmi / Poco,Phone,2025-03,24117RK2CG,6.67in,160.3 x 75 x 8.1
+Poco F7 Ultra,XIA-1153,Xiaomi / Redmi / Poco,Phone,2025-03,24122RKC7G,6.67in,160.3 x 75 x 8.4
+Redmi Turbo 4 Pro,XIA-1154,Xiaomi / Redmi / Poco,Phone,2025-04,25053RT47C,6.83in,163.1 x 77.9 x 8
+Poco F7,XIA-1154,Xiaomi / Redmi / Poco,Phone,2025-06,"25053PC47G, 25053PC47I",6.83in,163.1 x 77.9 x 8.2
+Redmi K80 Ultra,XIA-1154,Xiaomi / Redmi / Poco,Phone,2025-06,,6.83in,163.1 x 77.9 x 8.2
+Xiaomi Civi 5 Pro,XIA-1155,Xiaomi / Redmi / Poco,Phone,2025-05,,6.55in,157.1 x 73.2 x 7.5
+Xiaomi Mix Flip 2,XIA-1156,Xiaomi / Redmi / Poco,Phone,2025-06,2505APX7BC,4in,86.1 x 73.8 x 15.9
+Redmi 15,XIA-1157,Xiaomi / Redmi / Poco,Phone,2025-08,25057RN09E,6.9in,169.5 x 80.5 x 8.4
+Redmi 15 5G,XIA-1158,Xiaomi / Redmi / Poco,Phone,2025-08,,6.9in,171.1 x 82.1 x 8.6
+Redmi 15 4G,XIA-1158,Xiaomi / Redmi / Poco,Phone,2025-08,"24129PN74G, 25062RN2DE, 25062RN2DA",6.9in,171.1 x 82.1 x 8.6
+Poco M7 Plus,XIA-1159,Xiaomi / Redmi / Poco,Phone,2025-08,,6.9in,168.5 x 80.5 x 8.4
+Redmi Note 15,XIA-1160,Xiaomi / Redmi / Poco,Phone,2025-08,"25096RA9BG, 25098RA98G",6.77in,164 x 75.4 x 7.4
+Redmi Note 15 5G,XIA-1160,Xiaomi / Redmi / Poco,Phone,2025-12,,6.77in,164 x 75.42 x 7.35
+Redmi Note 15 4G,XIA-1160,Xiaomi / Redmi / Poco,Phone,2025-12,"2510DRA23E, 2510DRA23G",6.77in,164 x 75.4 x 7.9
+Poco M8,XIA-1160,Xiaomi / Redmi / Poco,Phone,2026-01,25118PC98G,6.77in,164 x 75.4 x 7.4
+Poco M8 5G,XIA-1160,Xiaomi / Redmi / Poco,Phone,2026-01,,6.77in,164 x 75.42 x 7.35
+Redmi Note 15 Pro,XIA-1161,Xiaomi / Redmi / Poco,Phone,2025-08,"25060RABDG, 25080RABDG",6.83in,163.6 x 78.1 x 8
+Redmi Note 15 Pro 5G,XIA-1161,Xiaomi / Redmi / Poco,Phone,2025-12,,6.83in,163.6 x 78.1 x 8
+Redmi Note 17 Pro,XIA-1161,Xiaomi / Redmi / Poco,Phone,2026-09,,6.83in,163.45 x 78.27 x 8.6
+Redmi Note 17 Pro Max,XIA-1161,Xiaomi / Redmi / Poco,Phone,2026-09,,6.83in,163.44 x 78.27 x 8.65
+Redmi Note 15 Pro+,XIA-1162,Xiaomi / Redmi / Poco,Phone,2025-08,2510ERA8BG,6.83in,163.3 x 78.3 x 8.2
+Poco M8 Pro 5G,XIA-1162,Xiaomi / Redmi / Poco,Phone,2026-01,,6.83in,163.34 x 78.31 x 8.31
+Poco M8 Pro,XIA-1162,Xiaomi / Redmi / Poco,Phone,2026-01,2510EPC8BG,6.83in,163.3 x 78.3 x 8.3
+Poco M7 4G,XIA-1163,Xiaomi / Redmi / Poco,Phone,2025-08,25062PC34E,6.9in,171.1 x 80.5 x 8.6
+Redmi 15C 4G,XIA-1164,Xiaomi / Redmi / Poco,Phone,2025-08,"25078RA3EA, 25078RA3EL, 25078RA3EY",6.9in,171.6 x 79.5 x 8
+Redmi 15C 5G,XIA-1164,Xiaomi / Redmi / Poco,Phone,2025-09,,6.9in,173.2 x 81.1 x 8.2
+Poco C85 4G,XIA-1164,Xiaomi / Redmi / Poco,Phone,2025-09,25078PC3EE,6.9in,171.6 x 79.5 x 8
+Redmi Note 15 (China),XIA-1165,Xiaomi / Redmi / Poco,Phone,2025-08,,6.77in,165 x 75.4 x 7.4
+Redmi Note 15 Pro+ (China),XIA-1166,Xiaomi / Redmi / Poco,Phone,2025-08,,6.83in,163.3 x 78.3 x 7.9
+Redmi Note 15 Pro (China),XIA-1167,Xiaomi / Redmi / Poco,Phone,2025-08,,6.83in,163.6 x 78.1 x 7.8
+Redmi 15C,XIA-1168,Xiaomi / Redmi / Poco,Phone,2025-09,"2508CRN2BE, 2508CRN2BC, 2508CRN2BG",6.9in,173.2 x 81.1 x 8.2
+Poco C85,XIA-1168,Xiaomi / Redmi / Poco,Phone,2025-09,,6.9in,173.2 x 81.1 x 8
+Xiaomi 15T,XIA-1169,Xiaomi / Redmi / Poco,Phone,2025-09,25069PTEBG,6.83in,163.2 x 78 x 7.5
+Xiaomi 15T Pro,XIA-1169,Xiaomi / Redmi / Poco,Phone,2025-09,2506BPN68G,6.83in,162.7 x 77.9 x 8
+Xiaomi 17,XIA-1170,Xiaomi / Redmi / Poco,Phone,2025-09,25113PN0EG,6.3in,151.1 x 71.8 x 8.1
+Xiaomi 17 Pro,XIA-1170,Xiaomi / Redmi / Poco,Phone,2025-09,25098PN5AC,6.3in,151.1 x 71.8 x 8
+Xiaomi 17 Pro Max,XIA-1171,Xiaomi / Redmi / Poco,Phone,2025-09,2509FPN0BC,6.9in,162.9 x 77.6 x 8
+Xiaomi 17 Ultra,XIA-1171,Xiaomi / Redmi / Poco,Phone,2025-12,"25128PNA1G, 2512BPNDAG",6.9in,162.9 x 77.6 x 8.3
+Xiaomi 17 Ultra (China),XIA-1171,Xiaomi / Redmi / Poco,Phone,2025-12,25128PNA1C,6.9in,162.9 x 77.6 x 8.3
+Redmi K90,XIA-1172,Xiaomi / Redmi / Poco,Phone,2025-10,2510DRK44C,6.59in,157.5 x 75.3 x 8
+Poco F8 Pro,XIA-1172,Xiaomi / Redmi / Poco,Phone,2025-11,2510DPC44G,6.59in,157.5 x 75.3 x 8
+Redmi K90 Pro Max,XIA-1173,Xiaomi / Redmi / Poco,Phone,2025-10,,6.9in,163.3 x 77.8 x 7.9
+Poco F8 Ultra,XIA-1173,Xiaomi / Redmi / Poco,Phone,2025-11,25102PCBEG,6.9in,163.3 x 77.8 x 7.9
+Redmi Note 15 Pro 4G,XIA-1174,Xiaomi / Redmi / Poco,Phone,2025-12,25100RA69G,6.77in,163.2 x 76.3 x 8
+Redmi Turbo 5,XIA-1175,Xiaomi / Redmi / Poco,Phone,2026-01,2511FRT34C,6.59in,157.5 x 75.2 x 8.2
+Poco X8 Pro,XIA-1175,Xiaomi / Redmi / Poco,Phone,2026-03,2511FPC34G,6.59in,157.5 x 75.2 x 8.4
+Redmi Turbo 5 Max,XIA-1176,Xiaomi / Redmi / Poco,Phone,2026-01,,6.83in,163 x 77.9 x 8.2
+Poco X8 Pro Max,XIA-1176,Xiaomi / Redmi / Poco,Phone,2026-03,2602BPC18G,6.83in,162.9 x 77.9 x 8.2
+Redmi K90 Max,XIA-1176,Xiaomi / Redmi / Poco,Phone,2026-05,,6.83in,162.9 x 77.9 x 8.2
+Redmi K90 Ultra,XIA-1176,Xiaomi / Redmi / Poco,Phone,2026-06,2604FRK1EC,6.83in,162.9 x 77.9 x 8.2
+Redmi A7 Pro 4G,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-02,"25128RN17Y, 25128RN17A, 25128RN17L",6.9in,171.6 x 79.5 x 8.2
+Poco C85x,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-03,,6.9in,171.6 x 79.5 x 8.2
+Redmi 15a,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-03,,6.9in,171.6 x 79.5 x 8.2
+Redmi A7 Pro,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-04,,6.9in,171.5 x 79.5 x 8.2
+Poco C81,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-04,25128RN17G,6.9in,171.6 x 79.5 x 8.2
+Poco C81 Pro,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-04,25128PC17G,6.9in,171.6 x 79.5 x 8.2
+Redmi R70,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-04,,6.9in,171.6 x 79.5 x 8.2
+Redmi R70m,XIA-1177,Xiaomi / Redmi / Poco,Phone,2026-04,,6.9in,171.6 x 79.5 x 8.2
+Poco M8s,XIA-1178,Xiaomi / Redmi / Poco,Phone,2026-04,,6.9in,169.4 x 80.4 x 8.4
+Redmi A7,XIA-1179,Xiaomi / Redmi / Poco,Phone,2026-04,26020RNB4A,6.88in,171.8 x 79.8 x 8.3
+Redmi Note 15 Special,XIA-1180,Xiaomi / Redmi / Poco,Phone,2026-04,,6.77in,164.0 x 75.4 x 7.4
+Xiaomi 17 Max,XIA-1181,Xiaomi / Redmi / Poco,Phone,2026-06,2605EPN8EC,6.9in,162.9 x 77.6 x 8.2
+Xiaomi 17T,XIA-1182,Xiaomi / Redmi / Poco,Phone,2026-07,"2602DPT53G, 2602DPT53I",6.59in,157.6 x 75.2 x 8.2
+Xiaomi 17T Pro,XIA-1183,Xiaomi / Redmi / Poco,Phone,2026-07,2602EPTC0G,6.83in,162.2 x 77.5 x 8.3
+Redmi 17C 4G,XIA-1184,Xiaomi / Redmi / Poco,Phone,2026-07,,,
+Redmi Note 17 (China),XIA-1185,Xiaomi / Redmi / Poco,Phone,2026-07,26021RN18C,7.0in,169.7 x 79.1 x 8.3
+Redmi Note 17 Pro (China),XIA-1186,Xiaomi / Redmi / Poco,Phone,2026-07,2607DRA18C,6.83in,163.5 x 78.3 x 8.5
+Poco F9 Pro,XIA-1187,Xiaomi / Redmi / Poco,Phone,2026-08,,6.59in,157.49 x 75.25 x 8.79
+Redmi K100 Pro,XIA-1187,Xiaomi / Redmi / Poco,Phone,2026-08,,6.59in,157.49 x 75.25 x 8.55
+Poco F9 Ultra,XIA-1188,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,163.49 x 77.94 x 8.74
+Redmi K100 Pro Max,XIA-1188,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,163.49 x 77.94 x 8.45
+Poco M8 Power,XIA-1189,Xiaomi / Redmi / Poco,Phone,2026-08,,7in,169.7 x 79.1 x 8.5
+Poco M8x,XIA-1190,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,170.1 x 78.4 x 8.8
+Redmi Note 17,XIA-1191,Xiaomi / Redmi / Poco,Phone,2026-08,,6.99in,169.7 x 79.14 x 8.45
+Xiaomi 18 Pro,XIA-1192,Xiaomi / Redmi / Poco,Phone,2026-09,,6.4in,151.8 x 72 x 8.46
+Xiaomi 18 Pro Max,XIA-1193,Xiaomi / Redmi / Poco,Phone,2026-09,,6.9in,163.39 x 77.6 x 8.39
+Xiaomi 18 Fold,XIA-1194,Xiaomi / Redmi / Poco,Phone,2026-09,,,
+Poco X8,XIA-1195,Xiaomi / Redmi / Poco,Phone,2026-09,,6.83in,163.45 x 78.27 x 8.6
+Poco X8 Power,XIA-1196,Xiaomi / Redmi / Poco,Phone,2026-09,,,
+Redmi 17 5G,XIA-1197,Xiaomi / Redmi / Poco,Phone,2026-09,,6.9in,170.12 x 78.42 x 8.8
+Poco X8s,XIA-1198,Xiaomi / Redmi / Poco,Phone,2026-10,,6.35in,151.1 x 71.8 x 8.06
+Redmi 17C 5G,XIA-1199,Xiaomi / Redmi / Poco,Phone,2026-10,,6.9in,171.6 x 79.5 x 8.1
+Redmi K100,XIA-1200,Xiaomi / Redmi / Poco,Phone,2026-10,,6.83in,162.91 x 77.93 x 8.65
 Xiaomi Mi Pad 7.9,XIA-2001,Xiaomi / Redmi / Poco,Tablet,2014-03,,7.9in,202 x 135.4 x 8.5
 Xiaomi Mi Pad 2,XIA-2002,Xiaomi / Redmi / Poco,Tablet,2015-11,,7.9in,200.4 x 132.6 x 7
 Xiaomi Mi Pad 3,XIA-2002,Xiaomi / Redmi / Poco,Tablet,2017-04,,7.9in,200.4 x 132.6 x 7
@@ -3839,6 +3839,7 @@ Nokia G10,NOK-1180,Nokia / HMD,Phone,2021-04,"TA-1334, TA-1351, TA-1346, TA-1338
 Nokia G20,NOK-1180,Nokia / HMD,Phone,2021-04,"TA-1336, TA-1343, TA-1347, TA-1372, TA-1365",6.52in,164.9 x 76 x 9.2
 Nokia G11,NOK-1180,Nokia / HMD,Phone,2022-02,TA-1401,6.5in,164.6 x 75.9 x 8.5
 Nokia G21,NOK-1180,Nokia / HMD,Phone,2022-02,"TA-1418, TA-1477, TA-1415, TA-1405, TA-1404, TA-1412",6.5in,164.6 x 75.9 x 8.5
+Nokia G11 Plus,NOK-1180,Nokia / HMD,Phone,2022-06,,6.52in,164.8 x 75.9 x 8.6
 Nokia G22,NOK-1180,Nokia / HMD,Phone,2023-02,,6.5in,165 x 76.2 x 8.5
 Nokia X10,NOK-1181,Nokia / HMD,Phone,2021-04,"TA-1350, TA-1332",6.67in,168.9 x 79.7 x 9.1
 Nokia X20,NOK-1181,Nokia / HMD,Phone,2021-04,"TA-1341, TA-1344",6.67in,168.9 x 79.7 x 9.1
@@ -3854,44 +3855,43 @@ Nokia C100,NOK-1189,Nokia / HMD,Phone,2022-01,"TA-1484, TA-1520, N152DL",5.45in,
 Nokia C200,NOK-1190,Nokia / HMD,Phone,2022-01,"TA-1437, TA-1510",6.09in,156.5 x 73.1 x 8.8
 Nokia G400,NOK-1191,Nokia / HMD,Phone,2022-01,"TA-1530, TA-1448, TA-1476, N1530DL",6.58in,166.4 x 76.7 x 8.8
 Nokia C21 Plus,NOK-1192,Nokia / HMD,Phone,2022-02,"TA-1433, TA-1431, TA-1426, TA-1424",6.52in,164.8 x 75.9 x 8.6
+Nokia C22,NOK-1192,Nokia / HMD,Phone,2023-02,,6.5in,164.6 x 75.9 x 8.6
+Nokia C32,NOK-1192,Nokia / HMD,Phone,2023-02,,6.5in,164.6 x 75.9 x 8.6
 Nokia C2 2nd Edition,NOK-1193,Nokia / HMD,Phone,2022-02,"TA-1468, TA-1454",5.7in,154 x 75.9 x 10
 Nokia 2760 Flip,NOK-1194,Nokia / HMD,Phone,2022-03,"TA-1398, TA-1451",2.8in,202.1 x 58 x 11.5
-Nokia G11 Plus,NOK-1195,Nokia / HMD,Phone,2022-06,,6.52in,164.8 x 75.9 x 8.6
-Nokia C31,NOK-1196,Nokia / HMD,Phone,2022-09,"TA-1499, TA-1497, TA-1493",6.75in,169.2 x 78 x 8.6
-Nokia G100,NOK-1197,Nokia / HMD,Phone,2022-09,,6.52in,166.6 x 76.7 x 8.9
-Nokia G60,NOK-1198,Nokia / HMD,Phone,2022-09,"TA-1490, TA-1481, TA-1479, TA-1475",6.58in,166 x 75.9 x 8.6
-Nokia X30,NOK-1199,Nokia / HMD,Phone,2022-09,"TA-1450, TA-1443",6.43in,158.9 x 73.9 x 8
-Nokia 2780 Flip,NOK-1200,Nokia / HMD,Phone,2022-11,,2.7in,202.1 x 58 x 11.5
-Nokia C12,NOK-1201,Nokia / HMD,Phone,2023-01,,6.3in,160.6 x 74.3 x 8.8
-Nokia C12 Pro,NOK-1201,Nokia / HMD,Phone,2023-03,,6.3in,160.6 x 74.3 x 8.8
-Nokia C02,NOK-1202,Nokia / HMD,Phone,2023-02,,5.45in,148.7 x 71.2 x 10
-Nokia C22,NOK-1203,Nokia / HMD,Phone,2023-02,,6.5in,164.6 x 75.9 x 8.6
-Nokia C32,NOK-1203,Nokia / HMD,Phone,2023-02,,6.5in,164.6 x 75.9 x 8.6
-Nokia C110,NOK-1204,Nokia / HMD,Phone,2023-06,N156DL,6.3in,160.8 x 74 x 8.5
-Nokia C300,NOK-1205,Nokia / HMD,Phone,2023-06,,6.52in,166.7 x 76.6 x 8.6
-Nokia G42,NOK-1206,Nokia / HMD,Phone,2023-06,,6.56in,165 x 75.8 x 8.6
-Nokia C210,NOK-1207,Nokia / HMD,Phone,2023-08,,6.3in,159.5 x 73.9 x 8.6
-Nokia G310,NOK-1208,Nokia / HMD,Phone,2023-08,,6.56in,165.1 x 75.7 x 8.6
-HMD Pulse+,NOK-1209,Nokia / HMD,Phone,2024-04,,6.65in,163.2 x 75 x 8.5
-HMD Pulse,NOK-1209,Nokia / HMD,Phone,2024-04,,6.65in,163.2 x 75 x 8.5
-HMD Pulse Pro,NOK-1209,Nokia / HMD,Phone,2024-04,,6.65in,163.2 x 75 x 8.6
-HMD Vibe 4G,NOK-1210,Nokia / HMD,Phone,2024-04,,6.56in,163.8 x 75.2 x 8.4
-HMD Aura,NOK-1211,Nokia / HMD,Phone,2024-05,,6.56in,163.9 x 75.5 x 8.9
-HMD XR21,NOK-1212,Nokia / HMD,Phone,2024-05,,6.49in,168 x 78.6 x 10.5
-HMD Crest,NOK-1213,Nokia / HMD,Phone,2024-07,,6.67in,163.9 x 76.4 x 8.4
-HMD Crest Max,NOK-1213,Nokia / HMD,Phone,2024-07,,6.67in,163.9 x 76.4 x 8.4
-HMD Skyline,NOK-1214,Nokia / HMD,Phone,2024-07,TA-1600,6.55in,159.8 x 76 x 8.9
-HMD Barbie,NOK-1215,Nokia / HMD,Phone,2024-08,TA-1681,2.8in,201 x 55.1 x 10.9
-HMD Fusion,NOK-1216,Nokia / HMD,Phone,2024-09,,6.56in,164.2 x 75.5 x 8.3
-HMD Arc,NOK-1217,Nokia / HMD,Phone,2024-12,,6.52in,166.4 x 76.9 x 9
-HMD Key,NOK-1217,Nokia / HMD,Phone,2025-01,,6.52in,166.4 x 76.9 x 9
-HMD Aura 2,NOK-1217,Nokia / HMD,Phone,2025-02,,6.52in,166.4 x 76.9 x 9
-HMD Ivalo XE,NOK-1218,Nokia / HMD,Phone,2025-09,,6.32in,
-HMD Vibe,NOK-1219,Nokia / HMD,Phone,2025-09,,6.67in,165 x 75.8 x 8.7
-HMD Luma,NOK-1220,Nokia / HMD,Phone,2026-02,,6.67in,165.7 x 76.5 x 8.7
-HMD Vibe2,NOK-1221,Nokia / HMD,Phone,2026-05,TA-1764,6.75in,168 x 77.7 x 8.6
-HMD Arc 2,NOK-1222,Nokia / HMD,Phone,2026-07,,6.52in,
-HMD Vibe 2 Pro 5G,NOK-1223,Nokia / HMD,Phone,2026-09,,,
+Nokia C31,NOK-1195,Nokia / HMD,Phone,2022-09,"TA-1499, TA-1497, TA-1493",6.75in,169.2 x 78 x 8.6
+Nokia G100,NOK-1196,Nokia / HMD,Phone,2022-09,,6.52in,166.6 x 76.7 x 8.9
+Nokia G60,NOK-1197,Nokia / HMD,Phone,2022-09,"TA-1490, TA-1481, TA-1479, TA-1475",6.58in,166 x 75.9 x 8.6
+Nokia X30,NOK-1198,Nokia / HMD,Phone,2022-09,"TA-1450, TA-1443",6.43in,158.9 x 73.9 x 8
+Nokia 2780 Flip,NOK-1199,Nokia / HMD,Phone,2022-11,,2.7in,202.1 x 58 x 11.5
+Nokia C12,NOK-1200,Nokia / HMD,Phone,2023-01,,6.3in,160.6 x 74.3 x 8.8
+Nokia C12 Pro,NOK-1200,Nokia / HMD,Phone,2023-03,,6.3in,160.6 x 74.3 x 8.8
+Nokia C02,NOK-1201,Nokia / HMD,Phone,2023-02,,5.45in,148.7 x 71.2 x 10
+Nokia C110,NOK-1202,Nokia / HMD,Phone,2023-06,N156DL,6.3in,160.8 x 74 x 8.5
+Nokia C300,NOK-1203,Nokia / HMD,Phone,2023-06,,6.52in,166.7 x 76.6 x 8.6
+Nokia G42,NOK-1204,Nokia / HMD,Phone,2023-06,,6.56in,165 x 75.8 x 8.6
+Nokia C210,NOK-1205,Nokia / HMD,Phone,2023-08,,6.3in,159.5 x 73.9 x 8.6
+Nokia G310,NOK-1206,Nokia / HMD,Phone,2023-08,,6.56in,165.1 x 75.7 x 8.6
+HMD Pulse+,NOK-1207,Nokia / HMD,Phone,2024-04,,6.65in,163.2 x 75 x 8.5
+HMD Pulse,NOK-1207,Nokia / HMD,Phone,2024-04,,6.65in,163.2 x 75 x 8.5
+HMD Pulse Pro,NOK-1207,Nokia / HMD,Phone,2024-04,,6.65in,163.2 x 75 x 8.6
+HMD Vibe 4G,NOK-1208,Nokia / HMD,Phone,2024-04,,6.56in,163.8 x 75.2 x 8.4
+HMD Aura,NOK-1209,Nokia / HMD,Phone,2024-05,,6.56in,163.9 x 75.5 x 8.9
+HMD XR21,NOK-1210,Nokia / HMD,Phone,2024-05,,6.49in,168 x 78.6 x 10.5
+HMD Crest,NOK-1211,Nokia / HMD,Phone,2024-07,,6.67in,163.9 x 76.4 x 8.4
+HMD Crest Max,NOK-1211,Nokia / HMD,Phone,2024-07,,6.67in,163.9 x 76.4 x 8.4
+HMD Skyline,NOK-1212,Nokia / HMD,Phone,2024-07,TA-1600,6.55in,159.8 x 76 x 8.9
+HMD Barbie,NOK-1213,Nokia / HMD,Phone,2024-08,TA-1681,2.8in,201 x 55.1 x 10.9
+HMD Fusion,NOK-1214,Nokia / HMD,Phone,2024-09,,6.56in,164.2 x 75.5 x 8.3
+HMD Arc,NOK-1215,Nokia / HMD,Phone,2024-12,,6.52in,166.4 x 76.9 x 9
+HMD Key,NOK-1215,Nokia / HMD,Phone,2025-01,,6.52in,166.4 x 76.9 x 9
+HMD Aura 2,NOK-1215,Nokia / HMD,Phone,2025-02,,6.52in,166.4 x 76.9 x 9
+HMD Ivalo XE,NOK-1216,Nokia / HMD,Phone,2025-09,,6.32in,
+HMD Vibe,NOK-1217,Nokia / HMD,Phone,2025-09,,6.67in,165 x 75.8 x 8.7
+HMD Luma,NOK-1218,Nokia / HMD,Phone,2026-02,,6.67in,165.7 x 76.5 x 8.7
+HMD Vibe2,NOK-1219,Nokia / HMD,Phone,2026-05,TA-1764,6.75in,168 x 77.7 x 8.6
+HMD Arc 2,NOK-1220,Nokia / HMD,Phone,2026-07,,6.52in,
+HMD Vibe 2 Pro 5G,NOK-1221,Nokia / HMD,Phone,2026-09,,,
 Nokia Lumia 2520,NOK-2001,Nokia / HMD,Tablet,2013-10,,10.1in,267 x 168 x 8.9
 Nokia N1,NOK-2002,Nokia / HMD,Tablet,2014-11,,7.9in,200.7 x 138.6 x 6.9
 Nokia T20,NOK-2003,Nokia / HMD,Tablet,2021-10,"TA-1397, TA-1394, TA-1392",10.4in,247.6 x 157.5 x 7.8
@@ -5003,6 +5003,7 @@ Huawei Mate 20 X (5G),HUA-1146,Huawei,Phone,2019-05,"EVR-N29, EVR-AN00",7.2in,17
 Huawei P Smart Z,HUA-1147,Huawei + Honor,Phone,2019-05,STK-LX1,6.59in,163.5 x 77.3 x 8.8
 Honor 9X (China),HUA-1147,Huawei + Honor,Phone,2019-07,"HLK-AL00, HLK-TL00",6.59in,163.1 x 77.2 x 8.8
 Honor 9X Pro,HUA-1147,Huawei + Honor,Phone,2019-07,"HLK-AL10, HLK-TL10, HLK-L41, HLK-L42",6.59in,163.5 x 77.3 x 8.8
+Huawei Y9 Prime (2019),HUA-1147,Huawei + Honor,Phone,2019-08,"STK-L21, STK-L22, STK-LX3",6.59in,163.5 x 77.3 x 8.9
 Huawei Enjoy 10 Plus,HUA-1147,Huawei + Honor,Phone,2019-09,"STK-AL00, STK-TL00",6.59in,163.5 x 77.3 x 8.8
 Honor 9X,HUA-1147,Huawei + Honor,Phone,2019-10,STK-LX1,6.59in,163.5 x 77.3 x 8.8
 Huawei Y9s,HUA-1147,Huawei + Honor,Phone,2019-11,"STK-L21, STK-LX3, STK-L22",6.59in,163.1 x 77.2 x 8.8
@@ -5022,167 +5023,166 @@ Honor 9C,HUA-1149,Huawei + Honor,Phone,2020-04,AKA-L29,6.39in,159.8 x 76.1 x 8.1
 Honor Play 4T,HUA-1149,Huawei + Honor,Phone,2020-04,"AKA-AL10, AKA-TL10",6.39in,159.8 x 76.1 x 8.1
 Huawei nova 5i Pro,HUA-1150,Huawei,Phone,2019-07,"SPN-AL00, SPN-TL00",6.26in,156.1 x 73.9 x 8.3
 Huawei nova 5z,HUA-1150,Huawei,Phone,2019-10,"SPN-AL00, SPN-TL00",6.26in,156.1 x 73.9 x 8.3
-Huawei Y9 Prime (2019),HUA-1151,Huawei,Phone,2019-08,"STK-L21, STK-L22, STK-LX3",6.59in,163.5 x 77.3 x 8.9
-Huawei Mate 30,HUA-1152,Huawei,Phone,2019-09,"TAS-L09, TAS-L29, TAS-AL00, TAS-TL00",6.62in,160.8 x 76.1 x 8.4
-Huawei Mate 30 5G,HUA-1152,Huawei,Phone,2019-09,"TAS-AN00, TAS-TN00",6.62in,160.8 x 76.1 x 8.4
-Huawei Mate 30 Pro,HUA-1153,Huawei,Phone,2019-09,"LIO-L09, LIO-L29, LIO-AL00, LIO-TL00",6.53in,158.1 x 73.1 x 8.8
-Huawei Mate 30 Pro 5G,HUA-1153,Huawei,Phone,2019-09,"LIO-N29, LIO-AL10, LIO-TL10",6.53in,158.1 x 73.1 x 8.8
-Huawei Mate 30E Pro 5G,HUA-1153,Huawei,Phone,2020-10,LIO-AN00m,6.53in,158.1 x 73.1 x 8.8
-Huawei Mate 30 RS Porsche Design,HUA-1154,Huawei,Phone,2019-09,"LIO-N29, LIO-AN00P, LIO-AN00",6.53in,158.1 x 73.1 x 9.3
-Huawei Enjoy 10s,HUA-1155,Huawei + Honor,Phone,2019-10,"AQM-AL00, AQM-TL00",6.3in,157.4 x 73.2 x 7.8
-Honor Play 4T Pro,HUA-1155,Huawei + Honor,Phone,2020-04,"AQM-AL10, AQM-TL10",6.3in,157.4 x 73.2 x 7.8
-Huawei Y8p,HUA-1155,Huawei + Honor,Phone,2020-05,AQM-LX1,6.3in,157.4 x 73.2 x 7.8
-Huawei P Smart S,HUA-1155,Huawei + Honor,Phone,2020-06,,6.3in,157.4 x 73.2 x 7.8
-Huawei nova 6,HUA-1156,Huawei,Phone,2019-12,"WLZ-AL10, WLZ-TL10",6.57in,162.6 x 75.7 x 8.6
-Huawei nova 6 5G,HUA-1157,Huawei,Phone,2019-12,"WLZ-AN00, WLZ-TN00",6.57in,162.7 x 75.8 x 9
-Huawei Enjoy 10e,HUA-1158,Huawei + Honor,Phone,2020-03,"MED-AL00, MED-AL20, MED-TL00",6.3in,159.1 x 74.1 x 9
-Honor 9A,HUA-1158,Huawei + Honor,Phone,2020-04,MOA-LX9N,6.3in,159.1 x 74.1 x 9
-Huawei Y6p,HUA-1158,Huawei + Honor,Phone,2020-05,"MED-LX9, MED-LX9N",6.3in,159.1 x 74.1 x 9
-Huawei Enjoy 20e,HUA-1158,Huawei + Honor,Phone,2021-10,MLD-AL10,6.3in,159.1 x 74.1 x 9
-Huawei P40,HUA-1159,Huawei,Phone,2020-03,"ANA-AN00, ANA-TN00, ANA-NX9, ANA-LX4",6.1in,148.9 x 71.1 x 8.5
-Huawei P40 4G,HUA-1159,Huawei,Phone,2021-02,ANA-AL00,6.1in,148.9 x 71.1 x 8.5
-Huawei P40 Pro+,HUA-1160,Huawei,Phone,2020-03,"ELS-N39, ELS-AN10",6.58in,158.2 x 72.6 x 9
-Huawei P40 Pro,HUA-1160,Huawei,Phone,2020-03,"ELS-NX9, ELS-N04, ELS-AN00, ELS-TN00",6.58in,158.2 x 72.6 x 9
-Huawei nova 7 5G,HUA-1161,Huawei,Phone,2020-04,"JEF-TN00, JEF-AN00, JEF-NX9, JEF-AN20",6.53in,160.6 x 74.3 x 8
-Huawei nova 7 Pro 5G,HUA-1162,Huawei,Phone,2020-04,"JER-AN10, JER-AN20",6.57in,160.4 x 73.7 x 8
-Huawei Enjoy Z 5G,HUA-1163,Huawei + Honor,Phone,2020-05,DVC-AN00,6.5in,160 x 75.3 x 8.4
-Huawei Enjoy 20 Pro,HUA-1163,Huawei + Honor,Phone,2020-06,DVC-AN20,6.5in,160 x 75.3 x 8.4
-Honor 30 Youth,HUA-1163,Huawei + Honor,Phone,2020-07,MXW-AN00,6.5in,160 x 75.3 x 8.4
-Huawei Enjoy 20 5G,HUA-1164,Huawei + Honor,Phone,2020-09,WKG-AN00,6.6in,165.2 x 76 x 9.2
-Honor Play 5T Youth,HUA-1164,Huawei + Honor,Phone,2021-04,"NZA-AL00, KOZ-AL40",6.6in,165.2 x 76 x 9.2
-Huawei nova Y60,HUA-1164,Huawei + Honor,Phone,2021-09,"WKG-LX9, Wukong-L29A",6.6in,165.2 x 76 x 9.2
-Huawei Enjoy 20 Plus 5G,HUA-1165,Huawei,Phone,2020-09,FRL-AN00a,6.63in,163.5 x 76.5 x 9
-Huawei Y9a,HUA-1165,Huawei,Phone,2020-09,"FRL-22, FRL-23, FRL-L22, FRL-L23",6.63in,163.5 x 76.5 x 9
-Huawei P smart 2021,HUA-1166,Huawei + Honor,Phone,2020-09,"PPA-LX1, PPA-LX2",6.67in,165.7 x 76.9 x 9.3
-Honor 10X Lite,HUA-1166,Huawei + Honor,Phone,2020-10,DNN-LX9,6.67in,165.7 x 76.9 x 9.3
-Huawei Y7a,HUA-1166,Huawei + Honor,Phone,2020-10,PPA-LX3,6.67in,165.7 x 76.9 x 9.3
-Huawei Enjoy 20 SE,HUA-1166,Huawei + Honor,Phone,2020-12,PPA-AL20,6.67in,165.7 x 76.9 x 9.3
-Huawei Mate 40,HUA-1167,Huawei,Phone,2020-10,OCE-AN10,6.5in,158.6 x 72.5 x 8.8
-Huawei Mate 40E,HUA-1167,Huawei,Phone,2021-03,OCE-AN50,6.5in,158.6 x 72.5 x 8.8
-Huawei Mate 40E 4G,HUA-1167,Huawei,Phone,2021-06,OCE-AL50,6.5in,158.6 x 72.5 x 8.8
-Huawei Mate 40 Pro+,HUA-1168,Huawei,Phone,2020-10,NOP-AN00,6.76in,162.9 x 75.5 x 8.8
-Huawei Mate 40 Pro,HUA-1169,Huawei,Phone,2020-10,"NOH-NX9, NOH-AN00, NOH-AN01",6.76in,162.9 x 75.5 x 9.1
-Huawei Mate 40 Pro 4G,HUA-1169,Huawei,Phone,2021-06,"NOH-AL00, NOH-AL10",6.76in,162.9 x 75.5 x 9.1
-Huawei Mate 40 RS Porsche Design,HUA-1170,Huawei,Phone,2020-10,NOP-AN00,6.76in,162.9 x 75.5 x 10.1
-Huawei nova 8 SE,HUA-1171,Huawei,Phone,2020-11,JSC-AN00,6.53in,161.1 x 74.8 x 7.5
-Huawei nova 8 5G,HUA-1172,Huawei + Honor,Phone,2020-12,ANG-AN00,6.57in,160.1 x 74.1 x 7.6
-Honor V40 Lite,HUA-1172,Huawei + Honor,Phone,2021-03,ALA-AN70,6.57in,160.1 x 74.1 x 7.6
-Huawei nova 8,HUA-1172,Huawei + Honor,Phone,2021-08,"ANG-L02B, ANG-L21B, ANG-L22B, ANG-LX1, ANG-LX2",6.57in,160.1 x 74.1 x 7.6
-Huawei nova 8 Pro 5G,HUA-1173,Huawei,Phone,2020-12,"BRQ-AN00, BRQ-AL00",6.72in,163.3 x 74.1 x 7.9
-Huawei nova 8 Pro 4G,HUA-1173,Huawei,Phone,2021-04,BRQ-AN00,6.72in,163.3 x 74.1 x 7.9
-Huawei Mate X2,HUA-1174,Huawei,Phone,2021-02,TET-AN00,6.45in,161.8 x 74.6 x 14.7
-Huawei Mate X2 4G,HUA-1174,Huawei,Phone,2021-06,TET-AL00,6.45in,161.8 x 74.6 x 14.7
-Huawei nova 8 SE Youth,HUA-1175,Huawei,Phone,2021-07,CHL-AL60,6.6in,160.7 x 73.3 x 8.4
-Huawei nova 8i,HUA-1176,Huawei + Honor,Phone,2021-07,"NEN-L22, NEN-LX1, NEN-LX3",6.67in,161.9 x 74.7 x 8.6
-Honor X20,HUA-1176,Huawei + Honor,Phone,2021-08,NTN-AN20,6.67in,161.8 x 74.7 x 8.5
-Honor 50 Lite,HUA-1176,Huawei + Honor,Phone,2021-10,"NTN-L22, NTN-LX1, NTN-LX3",6.67in,161.8 x 74.7 x 8.5
-Honor Play5 Youth,HUA-1176,Huawei + Honor,Phone,2021-10,NEW-AN90,6.67in,161.8 x 74.7 x 8.5
-Huawei P50,HUA-1177,Huawei,Phone,2021-07,"ABR-AL00, ABR-LX9",6.5in,156.5 x 73.8 x 7.9
-Huawei P50E,HUA-1177,Huawei,Phone,2022-03,ABR-AL60,6.5in,156.5 x 73.8 x 7.9
-Huawei P50 Pro,HUA-1178,Huawei,Phone,2021-07,"JAD-AL50, JAD-LX9, JAD-AL00",6.6in,158.8 x 72.8 x 8.5
-Huawei nova 9 Pro,HUA-1179,Huawei,Phone,2021-09,"RTE-AL00, Hebe-BD00",6.72in,163.4 x 74.4 x 8
-Huawei nova 8 SE 4G,HUA-1180,Huawei,Phone,2021-11,JSC-AL50,6.5in,161.5 x 74.8 x 7.5
-Huawei P50 Pocket,HUA-1181,Huawei,Phone,2021-12,"BAL-AL00, BAL-L49",,87.3 x 75.5 x 15.2
-Huawei Pocket S,HUA-1181,Huawei,Phone,2022-11,BAL-AL60,,87.3 x 75.5 x 15.2
-Huawei nova 9 SE,HUA-1182,Huawei,Phone,2022-03,"JLN-LX1, JLN-LX3, JuliaQN-L01B, JuliaQN-L21B, JuliaQN-L23A, RMX2190, FIO-BD00, JLN-AL00",6.78in,164.6 x 75.6 x 7.9
-Huawei Mate Xs 2,HUA-1183,Huawei,Phone,2022-04,"PAL-AL00, PAL-LX9",6.5in,156.5 x 75.5 x 11.1
-Huawei nova 9 SE 5G,HUA-1184,Huawei,Phone,2022-04,,6.78in,164.6 x 75.6 x 7.9
-Huawei nova 10,HUA-1185,Huawei,Phone,2022-07,"NCO-AL00, NCO-LX1, NCO-LX3",6.67in,162.2 x 73.9 x 6.9
-Huawei nova 10 Pro,HUA-1186,Huawei,Phone,2022-07,"GLA-AL00, GLA-LX1",6.78in,164.2 x 74.5 x 7.9
-Huawei Mate 50,HUA-1187,Huawei,Phone,2022-09,"CET-AL00, CET-LX9",6.7in,161.5 x 76.1 x 8
-Huawei Mate 50E,HUA-1187,Huawei,Phone,2022-09,CET-AL60,6.7in,161.5 x 76.1 x 8
-Huawei Mate 50 Pro,HUA-1188,Huawei,Phone,2022-09,"DCO-AL00, DCO-LX9",6.74in,162.1 x 75.5 x 8.5
-Huawei Mate 50 RS Porsche Design,HUA-1189,Huawei,Phone,2022-09,DCO-AL00,6.74in,162.1 x 75.5 x 9.9
-Huawei nova 10z,HUA-1190,Huawei,Phone,2022-09,CHA-AL80,6.6in,160.7 x 73.3 x 8.4
-Huawei Enjoy 50z,HUA-1191,Huawei,Phone,2022-12,EVE-AL00,6.52in,164.3 x 75.8 x 8.9
-Huawei Enjoy 60,HUA-1192,Huawei,Phone,2023-03,MGA-AL40,6.75in,168.3 x 77.7 x 9
-Huawei Mate X3,HUA-1193,Huawei,Phone,2023-03,"ALT-AL00, ALT-L29",6.4in,156.9 x 72.4 x 11.1
-Huawei Mate X5,HUA-1193,Huawei,Phone,2023-09,ALT-AL10,6.4in,156.9 x 72.4 x 11.1
-Huawei nova 10 Youth,HUA-1194,Huawei,Phone,2023-03,JLN-AL00,6.78in,164.6 x 75.6 x 7.9
-Huawei P60,HUA-1195,Huawei,Phone,2023-03,"LNA-AL00, LNA-LX9",6.67in,161 x 74.5 x 8.3
-Huawei P60 Art,HUA-1195,Huawei,Phone,2023-03,MNA-AL00,6.67in,161 x 74.5 x 8.3
-Huawei P60 Pro,HUA-1195,Huawei,Phone,2023-03,"MNA-AL00, MNA-LX9",6.67in,161 x 74.5 x 8.3
-Huawei Enjoy 60X,HUA-1196,Huawei,Phone,2023-04,STG-AL00,6.95in,171.6 x 79.9 x 8.9
-Huawei nova 11,HUA-1197,Huawei,Phone,2023-04,"FOA-AL00, FOA-LX9",6.7in,161.3 x 75 x 6.9
-Huawei nova 12 Lite,HUA-1197,Huawei,Phone,2023-12,"FIN-AL60, FIN-AL60a",6.7in,161.3 x 75 x 6.9
-Huawei nova 11 Pro,HUA-1198,Huawei,Phone,2023-04,"GOA-AL80, GOA-LX9",6.78in,164.3 x 74.4 x 7.9
-Huawei nova 11 Ultra,HUA-1198,Huawei,Phone,2023-04,GOA-AL80U,6.78in,164.3 x 74.4 x 7.9
-Huawei Enjoy 60 Pro,HUA-1199,Huawei,Phone,2023-05,MAO-AL00,6.8in,164.6 x 75.6 x 8.6
-Huawei Mate 60,HUA-1200,Huawei,Phone,2023-08,"ALN-AL00, BRA-AL00",6.69in,161.4 x 76 x 8
-Huawei Mate 60 Pro,HUA-1201,Huawei,Phone,2023-08,"ALN-AL00, ALN-AL80",6.82in,163.7 x 79 x 8.1
-Huawei Mate 60 Pro+,HUA-1201,Huawei,Phone,2023-09,ALN-AL10,6.82in,163.7 x 79 x 8.1
-Huawei Mate 60 RS Ultimate,HUA-1201,Huawei,Phone,2023-09,ALN-AL10,6.82in,163.7 x 79 x 8.1
-Huawei nova 11 SE,HUA-1202,Huawei,Phone,2023-10,BON-AL00,6.67in,162.4 x 75.5 x 7.4
-Huawei Enjoy 70,HUA-1203,Huawei,Phone,2023-12,FGD-AL00,6.75in,168.3 x 77.7 x 8.9
-Huawei nova Y72,HUA-1203,Huawei,Phone,2024-01,MGA-LX3,6.75in,168.3 x 77.7 x 8.9
-Huawei Nova Y72S,HUA-1203,Huawei,Phone,2025-04,GFY-LX1,6.75in,168.3 x 77.7 x 8.9
-Huawei Nova Y63,HUA-1203,Huawei,Phone,2025-05,GFY-LX1,6.75in,168.3 x 77.7 x 8.9
-Huawei nova 12,HUA-1204,Huawei,Phone,2023-12,BLK-AL00,6.7in,161.5 x 75.4 x 7
-Huawei nova 12 Pro,HUA-1205,Huawei,Phone,2023-12,ADA-AL00,6.76in,163.1 x 75 x 7.7
-Huawei nova 12 Ultra,HUA-1205,Huawei,Phone,2023-12,ADA-AL00U,6.76in,163.1 x 75 x 7.7
-Huawei Enjoy 70z,HUA-1206,Huawei,Phone,2024-02,MGA-AL40,6.75in,168.3 x 77.7 x 9
-Huawei Pocket 2,HUA-1207,Huawei,Phone,2024-02,LEM-AL00,,87.8 x 75.5 x 15.3
-Huawei Pura 70,HUA-1208,Huawei,Phone,2024-04,"ADY-LX9, ADY-AL00, ADY-AL10",6.6in,157.6 x 74.3 x 8
-Huawei Pura 70 Pro+,HUA-1209,Huawei,Phone,2024-04,"HBN-AL10, HBN-AL80",6.8in,162.6 x 75.1 x 8.4
-Huawei Pura 70 Pro,HUA-1209,Huawei,Phone,2024-04,"HBN-LX9, HBN-AL00",6.8in,162.6 x 75.1 x 8.4
-Huawei Pura 70 Ultra,HUA-1209,Huawei,Phone,2024-04,"HBP-LX9, HBP-AL00",6.8in,162.6 x 75.1 x 8.4
-Huawei nova Flip,HUA-1210,Huawei,Phone,2024-08,PSD-AL00,2.14in,87.6 x 75.4 x 15.1
-Huawei nova Flip S,HUA-1210,Huawei,Phone,2025-10,PSD-AL80,,87.8 x 75.4 x 15.1
-Huawei Mate XT Ultimate,HUA-1211,Huawei,Phone,2024-09,"GRL-LX9, GRL-AL10",6.4in,156.7 x 73.5 x 12.8
-Huawei Mate XTs Ultimate,HUA-1211,Huawei,Phone,2025-09,GRL-AL20,6.4in,156.7 x 73.5 x 12.8
-Huawei nova 13,HUA-1212,Huawei,Phone,2024-10,"BLK-AL80, BLK-LX9",6.7in,161.4 x 75.3 x 7
-Huawei nova 13 Pro,HUA-1213,Huawei,Phone,2024-10,MIS-AL00,6.76in,163.4 x 74.9 x 7.8
-Huawei Mate 70,HUA-1214,Huawei,Phone,2024-11,CLS-AL00,6.7in,160.9 x 75.9 x 7.8
-Huawei Mate 70 Pro+,HUA-1215,Huawei,Phone,2024-11,PLA-AL10,6.9in,164.6 x 79.5 x 8.3
-Huawei Mate 70 Pro,HUA-1215,Huawei,Phone,2024-11,"PLR-AL00, PLR-AL50",6.9in,164.6 x 79.5 x 8.2
-Huawei Mate 70 RS Ultimate,HUA-1215,Huawei,Phone,2024-11,PLU-AL10,6.9in,164.6 x 79.5 x 8.3
-Huawei Mate X6,HUA-1216,Huawei,Phone,2024-11,"ICL-AL10, ICL-LX9",6.45in,156.6 x 73.8 x 9.9
-Huawei Enjoy 70X,HUA-1217,Huawei,Phone,2025-01,"BRE-AL80, BRE-AL80a",6.78in,164 x 74.9 x 8
-Huawei Enjoy 70X Energy,HUA-1217,Huawei,Phone,2025-04,"BRE-AL00a, BRE-AL00b",6.78in,164 x 74.9 x 8
-Huawei Pura X,HUA-1218,Huawei,Phone,2025-03,VDE-AL00,3.5in,91.7 x 74.3 x 15.1
-Huawei Enjoy 80,HUA-1219,Huawei,Phone,2025-04,JUY-AL00,6.67in,166 x 76.6 x 8.3
-Huawei nova 14,HUA-1220,Huawei,Phone,2025-05,TLR-AL00,6.7in,161.7 x 75.5 x 7.2
-Huawei nova 14 Pro,HUA-1221,Huawei,Phone,2025-05,MIA-AL00,6.78in,163.4 x 75 x 7.8
-Huawei nova 14 Ultra,HUA-1222,Huawei,Phone,2025-05,MRT-AL10,6.81in,163.4 x 75.6 x 7.8
-Huawei Nova Y73,HUA-1223,Huawei,Phone,2025-05,MGA-LX3,6.67in,166.1 x 76.6 x 8.3
-Huawei Enjoy 90,HUA-1223,Huawei,Phone,2026-03,JUY-AL80,6.67in,166.1 x 76.6 x 8.3
-Huawei Enjoy 90 Plus,HUA-1223,Huawei,Phone,2026-03,JUY-AL50,6.67in,166.1 x 76.6 x 8.3
-Huawei Enjoy 90m Plus,HUA-1223,Huawei,Phone,2026-04,,6.67in,166.1 x 76.6 x 8.3
-Huawei Pura 80,HUA-1224,Huawei,Phone,2025-06,HED-LX9,6.6in,157.7 x 74.4 x 8.2
-Huawei Pura 80 Pro+,HUA-1225,Huawei,Phone,2025-06,LMR-AL10,6.8in,163 x 76.1 x 8.3
-Huawei Pura 80 Pro,HUA-1225,Huawei,Phone,2025-06,"LMR-AL00, LMR-LX9",6.8in,163 x 76.1 x 8.3
-Huawei Pura 80 Ultra,HUA-1225,Huawei,Phone,2025-06,"LMR-AL10, LMU-LX9",6.8in,163 x 76.1 x 8.3
-Huawei nova 14 Lite,HUA-1226,Huawei,Phone,2025-10,TYR-AL00,6.7in,161.8 x 75.5 x 7.2
-Huawei nova 16z,HUA-1226,Huawei,Phone,2026-06,PKN-AL00,6.7in,161.8 x 75.5 x 7.2
-Huawei Mate 70 Air,HUA-1227,Huawei,Phone,2025-11,SUP-AL90,7.0in,165 x 81.5 x 6.6
-Huawei Mate 80,HUA-1228,Huawei,Phone,2025-11,VYG-AL00,6.75in,161.9 x 76 x 8
-Huawei Mate 80 Pro,HUA-1228,Huawei,Phone,2025-11,"SGT-AL50, SGT-LX9",6.75in,161.9 x 76 x 8
-Huawei Mate 80 Pro Max,HUA-1229,Huawei,Phone,2025-11,SGT-AL10,6.9in,164.4 x 79 x 8.3
-Huawei Mate 80 RS Ultimate,HUA-1229,Huawei,Phone,2025-11,SGU-AL10,6.9in,164.4 x 79 x 8.3
-Huawei Mate 80 Pro Max Wind,HUA-1229,Huawei,Phone,2026-03,SGT-AL10,6.9in,164.4 x 79 x 8.3
-Huawei Mate X7,HUA-1230,Huawei,Phone,2025-11,"DEL-AL10, DEL-LX9",6.49in,156.8 x 73.8 x 9.5
-Huawei nova 15,HUA-1231,Huawei,Phone,2025-12,PSN-AL00,6.7in,161.9 x 75.5 x 7.2
-Huawei nova 15 Pro,HUA-1232,Huawei,Phone,2025-12,KLE-AL00U,6.84in,163 x 78 x 6.9
-Huawei nova 15 Ultra,HUA-1233,Huawei,Phone,2025-12,SLY-AL00,6.84in,163 x 78 x 6.8
-Huawei Enjoy 90 Pro Max,HUA-1234,Huawei,Phone,2026-03,CHZ-AL00,6.84in,163.3 x 78 x 8
-Huawei Pura 90,HUA-1234,Huawei,Phone,2026-04,KEE-AL00,6.8in,163.1 x 78.1 x 7
-Huawei Pura 90 Pro,HUA-1235,Huawei,Phone,2026-04,MLN-AL00,6.6in,157.8 x 74.5 x 8.2
-Huawei Pura 90s Pro,HUA-1235,Huawei,Phone,2026-07,MLN-LX9,6.6in,157.8 x 74.5 x 8.2
-Huawei Pura 90 Pro Max,HUA-1236,Huawei,Phone,2026-04,SCA-AL00,6.9in,164 x 77.1 x 8.1
-Huawei Pura 90s Pro Max,HUA-1236,Huawei,Phone,2026-07,SCA-LX9,6.9in,164 x 77.1 x 8.1
-Huawei nova 16,HUA-1237,Huawei,Phone,2026-06,EMA-AL00U,6.68in,159.6 x 75.5 x 7.3
-Huawei nova 16 Pro,HUA-1238,Huawei,Phone,2026-06,CRS-AL00,6.84in,163 x 78 x 7.1
-Huawei nova 16 Ultra,HUA-1238,Huawei,Phone,2026-06,HIP-AL00,6.84in,163 x 78 x 7.1
-Huawei nova 16 SE,HUA-1239,Huawei,Phone,2026-08,,,
-Huawei Mate XT2,HUA-1240,Huawei,Phone,2026-09,,,
-Huawei Pura X View,HUA-1241,Huawei,Phone,2026-09,,,
-Huawei nova 16s,HUA-1242,Huawei,Phone,2026-09,,,
-Huawei nova 16s Pro,HUA-1243,Huawei,Phone,2026-09,,,
-Huawei Mate 90,HUA-1244,Huawei,Phone,2026-10,,,
-Huawei Mate 90 Pro,HUA-1245,Huawei,Phone,2026-10,,,
-Huawei Mate 90 Pro Max,HUA-1246,Huawei,Phone,2026-10,,,
-Huawei Mate 90 RS Ultimate Design,HUA-1247,Huawei,Phone,2026-10,,,
-Huawei OSTA O1 Pro,HUA-1248,Huawei,Phone,2026-11,,,
+Huawei Mate 30,HUA-1151,Huawei,Phone,2019-09,"TAS-L09, TAS-L29, TAS-AL00, TAS-TL00",6.62in,160.8 x 76.1 x 8.4
+Huawei Mate 30 5G,HUA-1151,Huawei,Phone,2019-09,"TAS-AN00, TAS-TN00",6.62in,160.8 x 76.1 x 8.4
+Huawei Mate 30 Pro,HUA-1152,Huawei,Phone,2019-09,"LIO-L09, LIO-L29, LIO-AL00, LIO-TL00",6.53in,158.1 x 73.1 x 8.8
+Huawei Mate 30 Pro 5G,HUA-1152,Huawei,Phone,2019-09,"LIO-N29, LIO-AL10, LIO-TL10",6.53in,158.1 x 73.1 x 8.8
+Huawei Mate 30E Pro 5G,HUA-1152,Huawei,Phone,2020-10,LIO-AN00m,6.53in,158.1 x 73.1 x 8.8
+Huawei Mate 30 RS Porsche Design,HUA-1153,Huawei,Phone,2019-09,"LIO-N29, LIO-AN00P, LIO-AN00",6.53in,158.1 x 73.1 x 9.3
+Huawei Enjoy 10s,HUA-1154,Huawei + Honor,Phone,2019-10,"AQM-AL00, AQM-TL00",6.3in,157.4 x 73.2 x 7.8
+Honor Play 4T Pro,HUA-1154,Huawei + Honor,Phone,2020-04,"AQM-AL10, AQM-TL10",6.3in,157.4 x 73.2 x 7.8
+Huawei Y8p,HUA-1154,Huawei + Honor,Phone,2020-05,AQM-LX1,6.3in,157.4 x 73.2 x 7.8
+Huawei P Smart S,HUA-1154,Huawei + Honor,Phone,2020-06,,6.3in,157.4 x 73.2 x 7.8
+Huawei nova 6,HUA-1155,Huawei,Phone,2019-12,"WLZ-AL10, WLZ-TL10",6.57in,162.6 x 75.7 x 8.6
+Huawei nova 6 5G,HUA-1156,Huawei,Phone,2019-12,"WLZ-AN00, WLZ-TN00",6.57in,162.7 x 75.8 x 9
+Huawei Enjoy 10e,HUA-1157,Huawei + Honor,Phone,2020-03,"MED-AL00, MED-AL20, MED-TL00",6.3in,159.1 x 74.1 x 9
+Honor 9A,HUA-1157,Huawei + Honor,Phone,2020-04,MOA-LX9N,6.3in,159.1 x 74.1 x 9
+Huawei Y6p,HUA-1157,Huawei + Honor,Phone,2020-05,"MED-LX9, MED-LX9N",6.3in,159.1 x 74.1 x 9
+Huawei Enjoy 20e,HUA-1157,Huawei + Honor,Phone,2021-10,MLD-AL10,6.3in,159.1 x 74.1 x 9
+Huawei P40,HUA-1158,Huawei,Phone,2020-03,"ANA-AN00, ANA-TN00, ANA-NX9, ANA-LX4",6.1in,148.9 x 71.1 x 8.5
+Huawei P40 4G,HUA-1158,Huawei,Phone,2021-02,ANA-AL00,6.1in,148.9 x 71.1 x 8.5
+Huawei P40 Pro+,HUA-1159,Huawei,Phone,2020-03,"ELS-N39, ELS-AN10",6.58in,158.2 x 72.6 x 9
+Huawei P40 Pro,HUA-1159,Huawei,Phone,2020-03,"ELS-NX9, ELS-N04, ELS-AN00, ELS-TN00",6.58in,158.2 x 72.6 x 9
+Huawei nova 7 5G,HUA-1160,Huawei,Phone,2020-04,"JEF-TN00, JEF-AN00, JEF-NX9, JEF-AN20",6.53in,160.6 x 74.3 x 8
+Huawei nova 7 Pro 5G,HUA-1161,Huawei,Phone,2020-04,"JER-AN10, JER-AN20",6.57in,160.4 x 73.7 x 8
+Huawei Enjoy Z 5G,HUA-1162,Huawei + Honor,Phone,2020-05,DVC-AN00,6.5in,160 x 75.3 x 8.4
+Huawei Enjoy 20 Pro,HUA-1162,Huawei + Honor,Phone,2020-06,DVC-AN20,6.5in,160 x 75.3 x 8.4
+Honor 30 Youth,HUA-1162,Huawei + Honor,Phone,2020-07,MXW-AN00,6.5in,160 x 75.3 x 8.4
+Huawei Enjoy 20 5G,HUA-1163,Huawei + Honor,Phone,2020-09,WKG-AN00,6.6in,165.2 x 76 x 9.2
+Honor Play 5T Youth,HUA-1163,Huawei + Honor,Phone,2021-04,"NZA-AL00, KOZ-AL40",6.6in,165.2 x 76 x 9.2
+Huawei nova Y60,HUA-1163,Huawei + Honor,Phone,2021-09,"WKG-LX9, Wukong-L29A",6.6in,165.2 x 76 x 9.2
+Huawei Enjoy 20 Plus 5G,HUA-1164,Huawei,Phone,2020-09,FRL-AN00a,6.63in,163.5 x 76.5 x 9
+Huawei Y9a,HUA-1164,Huawei,Phone,2020-09,"FRL-22, FRL-23, FRL-L22, FRL-L23",6.63in,163.5 x 76.5 x 9
+Huawei P smart 2021,HUA-1165,Huawei + Honor,Phone,2020-09,"PPA-LX1, PPA-LX2",6.67in,165.7 x 76.9 x 9.3
+Honor 10X Lite,HUA-1165,Huawei + Honor,Phone,2020-10,DNN-LX9,6.67in,165.7 x 76.9 x 9.3
+Huawei Y7a,HUA-1165,Huawei + Honor,Phone,2020-10,PPA-LX3,6.67in,165.7 x 76.9 x 9.3
+Huawei Enjoy 20 SE,HUA-1165,Huawei + Honor,Phone,2020-12,PPA-AL20,6.67in,165.7 x 76.9 x 9.3
+Huawei Mate 40,HUA-1166,Huawei,Phone,2020-10,OCE-AN10,6.5in,158.6 x 72.5 x 8.8
+Huawei Mate 40E,HUA-1166,Huawei,Phone,2021-03,OCE-AN50,6.5in,158.6 x 72.5 x 8.8
+Huawei Mate 40E 4G,HUA-1166,Huawei,Phone,2021-06,OCE-AL50,6.5in,158.6 x 72.5 x 8.8
+Huawei Mate 40 Pro+,HUA-1167,Huawei,Phone,2020-10,NOP-AN00,6.76in,162.9 x 75.5 x 8.8
+Huawei Mate 40 Pro,HUA-1168,Huawei,Phone,2020-10,"NOH-NX9, NOH-AN00, NOH-AN01",6.76in,162.9 x 75.5 x 9.1
+Huawei Mate 40 Pro 4G,HUA-1168,Huawei,Phone,2021-06,"NOH-AL00, NOH-AL10",6.76in,162.9 x 75.5 x 9.1
+Huawei Mate 40 RS Porsche Design,HUA-1169,Huawei,Phone,2020-10,NOP-AN00,6.76in,162.9 x 75.5 x 10.1
+Huawei nova 8 SE,HUA-1170,Huawei,Phone,2020-11,JSC-AN00,6.53in,161.1 x 74.8 x 7.5
+Huawei nova 8 5G,HUA-1171,Huawei + Honor,Phone,2020-12,ANG-AN00,6.57in,160.1 x 74.1 x 7.6
+Honor V40 Lite,HUA-1171,Huawei + Honor,Phone,2021-03,ALA-AN70,6.57in,160.1 x 74.1 x 7.6
+Huawei nova 8,HUA-1171,Huawei + Honor,Phone,2021-08,"ANG-L02B, ANG-L21B, ANG-L22B, ANG-LX1, ANG-LX2",6.57in,160.1 x 74.1 x 7.6
+Huawei nova 8 Pro 5G,HUA-1172,Huawei,Phone,2020-12,"BRQ-AN00, BRQ-AL00",6.72in,163.3 x 74.1 x 7.9
+Huawei nova 8 Pro 4G,HUA-1172,Huawei,Phone,2021-04,BRQ-AN00,6.72in,163.3 x 74.1 x 7.9
+Huawei Mate X2,HUA-1173,Huawei,Phone,2021-02,TET-AN00,6.45in,161.8 x 74.6 x 14.7
+Huawei Mate X2 4G,HUA-1173,Huawei,Phone,2021-06,TET-AL00,6.45in,161.8 x 74.6 x 14.7
+Huawei nova 8 SE Youth,HUA-1174,Huawei,Phone,2021-07,CHL-AL60,6.6in,160.7 x 73.3 x 8.4
+Huawei nova 8i,HUA-1175,Huawei + Honor,Phone,2021-07,"NEN-L22, NEN-LX1, NEN-LX3",6.67in,161.9 x 74.7 x 8.6
+Honor X20,HUA-1175,Huawei + Honor,Phone,2021-08,NTN-AN20,6.67in,161.8 x 74.7 x 8.5
+Honor 50 Lite,HUA-1175,Huawei + Honor,Phone,2021-10,"NTN-L22, NTN-LX1, NTN-LX3",6.67in,161.8 x 74.7 x 8.5
+Honor Play5 Youth,HUA-1175,Huawei + Honor,Phone,2021-10,NEW-AN90,6.67in,161.8 x 74.7 x 8.5
+Huawei P50,HUA-1176,Huawei,Phone,2021-07,"ABR-AL00, ABR-LX9",6.5in,156.5 x 73.8 x 7.9
+Huawei P50E,HUA-1176,Huawei,Phone,2022-03,ABR-AL60,6.5in,156.5 x 73.8 x 7.9
+Huawei P50 Pro,HUA-1177,Huawei,Phone,2021-07,"JAD-AL50, JAD-LX9, JAD-AL00",6.6in,158.8 x 72.8 x 8.5
+Huawei nova 9 Pro,HUA-1178,Huawei,Phone,2021-09,"RTE-AL00, Hebe-BD00",6.72in,163.4 x 74.4 x 8
+Huawei nova 8 SE 4G,HUA-1179,Huawei,Phone,2021-11,JSC-AL50,6.5in,161.5 x 74.8 x 7.5
+Huawei P50 Pocket,HUA-1180,Huawei,Phone,2021-12,"BAL-AL00, BAL-L49",,87.3 x 75.5 x 15.2
+Huawei Pocket S,HUA-1180,Huawei,Phone,2022-11,BAL-AL60,,87.3 x 75.5 x 15.2
+Huawei nova 9 SE,HUA-1181,Huawei,Phone,2022-03,"JLN-LX1, JLN-LX3, JuliaQN-L01B, JuliaQN-L21B, JuliaQN-L23A, RMX2190, FIO-BD00, JLN-AL00",6.78in,164.6 x 75.6 x 7.9
+Huawei Mate Xs 2,HUA-1182,Huawei,Phone,2022-04,"PAL-AL00, PAL-LX9",6.5in,156.5 x 75.5 x 11.1
+Huawei nova 9 SE 5G,HUA-1183,Huawei,Phone,2022-04,,6.78in,164.6 x 75.6 x 7.9
+Huawei nova 10,HUA-1184,Huawei,Phone,2022-07,"NCO-AL00, NCO-LX1, NCO-LX3",6.67in,162.2 x 73.9 x 6.9
+Huawei nova 10 Pro,HUA-1185,Huawei,Phone,2022-07,"GLA-AL00, GLA-LX1",6.78in,164.2 x 74.5 x 7.9
+Huawei Mate 50,HUA-1186,Huawei,Phone,2022-09,"CET-AL00, CET-LX9",6.7in,161.5 x 76.1 x 8
+Huawei Mate 50E,HUA-1186,Huawei,Phone,2022-09,CET-AL60,6.7in,161.5 x 76.1 x 8
+Huawei Mate 50 Pro,HUA-1187,Huawei,Phone,2022-09,"DCO-AL00, DCO-LX9",6.74in,162.1 x 75.5 x 8.5
+Huawei Mate 50 RS Porsche Design,HUA-1188,Huawei,Phone,2022-09,DCO-AL00,6.74in,162.1 x 75.5 x 9.9
+Huawei nova 10z,HUA-1189,Huawei,Phone,2022-09,CHA-AL80,6.6in,160.7 x 73.3 x 8.4
+Huawei Enjoy 50z,HUA-1190,Huawei,Phone,2022-12,EVE-AL00,6.52in,164.3 x 75.8 x 8.9
+Huawei Enjoy 60,HUA-1191,Huawei,Phone,2023-03,MGA-AL40,6.75in,168.3 x 77.7 x 9
+Huawei Mate X3,HUA-1192,Huawei,Phone,2023-03,"ALT-AL00, ALT-L29",6.4in,156.9 x 72.4 x 11.1
+Huawei Mate X5,HUA-1192,Huawei,Phone,2023-09,ALT-AL10,6.4in,156.9 x 72.4 x 11.1
+Huawei nova 10 Youth,HUA-1193,Huawei,Phone,2023-03,JLN-AL00,6.78in,164.6 x 75.6 x 7.9
+Huawei P60,HUA-1194,Huawei,Phone,2023-03,"LNA-AL00, LNA-LX9",6.67in,161 x 74.5 x 8.3
+Huawei P60 Art,HUA-1194,Huawei,Phone,2023-03,MNA-AL00,6.67in,161 x 74.5 x 8.3
+Huawei P60 Pro,HUA-1194,Huawei,Phone,2023-03,"MNA-AL00, MNA-LX9",6.67in,161 x 74.5 x 8.3
+Huawei Enjoy 60X,HUA-1195,Huawei,Phone,2023-04,STG-AL00,6.95in,171.6 x 79.9 x 8.9
+Huawei nova 11,HUA-1196,Huawei,Phone,2023-04,"FOA-AL00, FOA-LX9",6.7in,161.3 x 75 x 6.9
+Huawei nova 12 Lite,HUA-1196,Huawei,Phone,2023-12,"FIN-AL60, FIN-AL60a",6.7in,161.3 x 75 x 6.9
+Huawei nova 11 Pro,HUA-1197,Huawei,Phone,2023-04,"GOA-AL80, GOA-LX9",6.78in,164.3 x 74.4 x 7.9
+Huawei nova 11 Ultra,HUA-1197,Huawei,Phone,2023-04,GOA-AL80U,6.78in,164.3 x 74.4 x 7.9
+Huawei Enjoy 60 Pro,HUA-1198,Huawei,Phone,2023-05,MAO-AL00,6.8in,164.6 x 75.6 x 8.6
+Huawei Mate 60,HUA-1199,Huawei,Phone,2023-08,"ALN-AL00, BRA-AL00",6.69in,161.4 x 76 x 8
+Huawei Mate 60 Pro,HUA-1200,Huawei,Phone,2023-08,"ALN-AL00, ALN-AL80",6.82in,163.7 x 79 x 8.1
+Huawei Mate 60 Pro+,HUA-1200,Huawei,Phone,2023-09,ALN-AL10,6.82in,163.7 x 79 x 8.1
+Huawei Mate 60 RS Ultimate,HUA-1200,Huawei,Phone,2023-09,ALN-AL10,6.82in,163.7 x 79 x 8.1
+Huawei nova 11 SE,HUA-1201,Huawei,Phone,2023-10,BON-AL00,6.67in,162.4 x 75.5 x 7.4
+Huawei Enjoy 70,HUA-1202,Huawei,Phone,2023-12,FGD-AL00,6.75in,168.3 x 77.7 x 8.9
+Huawei nova Y72,HUA-1202,Huawei,Phone,2024-01,MGA-LX3,6.75in,168.3 x 77.7 x 8.9
+Huawei Nova Y72S,HUA-1202,Huawei,Phone,2025-04,GFY-LX1,6.75in,168.3 x 77.7 x 8.9
+Huawei Nova Y63,HUA-1202,Huawei,Phone,2025-05,GFY-LX1,6.75in,168.3 x 77.7 x 8.9
+Huawei nova 12,HUA-1203,Huawei,Phone,2023-12,BLK-AL00,6.7in,161.5 x 75.4 x 7
+Huawei nova 12 Pro,HUA-1204,Huawei,Phone,2023-12,ADA-AL00,6.76in,163.1 x 75 x 7.7
+Huawei nova 12 Ultra,HUA-1204,Huawei,Phone,2023-12,ADA-AL00U,6.76in,163.1 x 75 x 7.7
+Huawei Enjoy 70z,HUA-1205,Huawei,Phone,2024-02,MGA-AL40,6.75in,168.3 x 77.7 x 9
+Huawei Pocket 2,HUA-1206,Huawei,Phone,2024-02,LEM-AL00,,87.8 x 75.5 x 15.3
+Huawei Pura 70,HUA-1207,Huawei,Phone,2024-04,"ADY-LX9, ADY-AL00, ADY-AL10",6.6in,157.6 x 74.3 x 8
+Huawei Pura 70 Pro+,HUA-1208,Huawei,Phone,2024-04,"HBN-AL10, HBN-AL80",6.8in,162.6 x 75.1 x 8.4
+Huawei Pura 70 Pro,HUA-1208,Huawei,Phone,2024-04,"HBN-LX9, HBN-AL00",6.8in,162.6 x 75.1 x 8.4
+Huawei Pura 70 Ultra,HUA-1208,Huawei,Phone,2024-04,"HBP-LX9, HBP-AL00",6.8in,162.6 x 75.1 x 8.4
+Huawei nova Flip,HUA-1209,Huawei,Phone,2024-08,PSD-AL00,2.14in,87.6 x 75.4 x 15.1
+Huawei nova Flip S,HUA-1209,Huawei,Phone,2025-10,PSD-AL80,,87.8 x 75.4 x 15.1
+Huawei Mate XT Ultimate,HUA-1210,Huawei,Phone,2024-09,"GRL-LX9, GRL-AL10",6.4in,156.7 x 73.5 x 12.8
+Huawei Mate XTs Ultimate,HUA-1210,Huawei,Phone,2025-09,GRL-AL20,6.4in,156.7 x 73.5 x 12.8
+Huawei nova 13,HUA-1211,Huawei,Phone,2024-10,"BLK-AL80, BLK-LX9",6.7in,161.4 x 75.3 x 7
+Huawei nova 13 Pro,HUA-1212,Huawei,Phone,2024-10,MIS-AL00,6.76in,163.4 x 74.9 x 7.8
+Huawei Mate 70,HUA-1213,Huawei,Phone,2024-11,CLS-AL00,6.7in,160.9 x 75.9 x 7.8
+Huawei Mate 70 Pro+,HUA-1214,Huawei,Phone,2024-11,PLA-AL10,6.9in,164.6 x 79.5 x 8.3
+Huawei Mate 70 Pro,HUA-1214,Huawei,Phone,2024-11,"PLR-AL00, PLR-AL50",6.9in,164.6 x 79.5 x 8.2
+Huawei Mate 70 RS Ultimate,HUA-1214,Huawei,Phone,2024-11,PLU-AL10,6.9in,164.6 x 79.5 x 8.3
+Huawei Mate X6,HUA-1215,Huawei,Phone,2024-11,"ICL-AL10, ICL-LX9",6.45in,156.6 x 73.8 x 9.9
+Huawei Enjoy 70X,HUA-1216,Huawei,Phone,2025-01,"BRE-AL80, BRE-AL80a",6.78in,164 x 74.9 x 8
+Huawei Enjoy 70X Energy,HUA-1216,Huawei,Phone,2025-04,"BRE-AL00a, BRE-AL00b",6.78in,164 x 74.9 x 8
+Huawei Pura X,HUA-1217,Huawei,Phone,2025-03,VDE-AL00,3.5in,91.7 x 74.3 x 15.1
+Huawei Enjoy 80,HUA-1218,Huawei,Phone,2025-04,JUY-AL00,6.67in,166 x 76.6 x 8.3
+Huawei nova 14,HUA-1219,Huawei,Phone,2025-05,TLR-AL00,6.7in,161.7 x 75.5 x 7.2
+Huawei nova 14 Pro,HUA-1220,Huawei,Phone,2025-05,MIA-AL00,6.78in,163.4 x 75 x 7.8
+Huawei nova 14 Ultra,HUA-1221,Huawei,Phone,2025-05,MRT-AL10,6.81in,163.4 x 75.6 x 7.8
+Huawei Nova Y73,HUA-1222,Huawei,Phone,2025-05,MGA-LX3,6.67in,166.1 x 76.6 x 8.3
+Huawei Enjoy 90,HUA-1222,Huawei,Phone,2026-03,JUY-AL80,6.67in,166.1 x 76.6 x 8.3
+Huawei Enjoy 90 Plus,HUA-1222,Huawei,Phone,2026-03,JUY-AL50,6.67in,166.1 x 76.6 x 8.3
+Huawei Enjoy 90m Plus,HUA-1222,Huawei,Phone,2026-04,,6.67in,166.1 x 76.6 x 8.3
+Huawei Pura 80,HUA-1223,Huawei,Phone,2025-06,HED-LX9,6.6in,157.7 x 74.4 x 8.2
+Huawei Pura 80 Pro+,HUA-1224,Huawei,Phone,2025-06,LMR-AL10,6.8in,163 x 76.1 x 8.3
+Huawei Pura 80 Pro,HUA-1224,Huawei,Phone,2025-06,"LMR-AL00, LMR-LX9",6.8in,163 x 76.1 x 8.3
+Huawei Pura 80 Ultra,HUA-1224,Huawei,Phone,2025-06,"LMR-AL10, LMU-LX9",6.8in,163 x 76.1 x 8.3
+Huawei nova 14 Lite,HUA-1225,Huawei,Phone,2025-10,TYR-AL00,6.7in,161.8 x 75.5 x 7.2
+Huawei nova 16z,HUA-1225,Huawei,Phone,2026-06,PKN-AL00,6.7in,161.8 x 75.5 x 7.2
+Huawei Mate 70 Air,HUA-1226,Huawei,Phone,2025-11,SUP-AL90,7.0in,165 x 81.5 x 6.6
+Huawei Mate 80,HUA-1227,Huawei,Phone,2025-11,VYG-AL00,6.75in,161.9 x 76 x 8
+Huawei Mate 80 Pro,HUA-1227,Huawei,Phone,2025-11,"SGT-AL50, SGT-LX9",6.75in,161.9 x 76 x 8
+Huawei Mate 80 Pro Max,HUA-1228,Huawei,Phone,2025-11,SGT-AL10,6.9in,164.4 x 79 x 8.3
+Huawei Mate 80 RS Ultimate,HUA-1228,Huawei,Phone,2025-11,SGU-AL10,6.9in,164.4 x 79 x 8.3
+Huawei Mate 80 Pro Max Wind,HUA-1228,Huawei,Phone,2026-03,SGT-AL10,6.9in,164.4 x 79 x 8.3
+Huawei Mate X7,HUA-1229,Huawei,Phone,2025-11,"DEL-AL10, DEL-LX9",6.49in,156.8 x 73.8 x 9.5
+Huawei nova 15,HUA-1230,Huawei,Phone,2025-12,PSN-AL00,6.7in,161.9 x 75.5 x 7.2
+Huawei nova 15 Pro,HUA-1231,Huawei,Phone,2025-12,KLE-AL00U,6.84in,163 x 78 x 6.9
+Huawei nova 15 Ultra,HUA-1232,Huawei,Phone,2025-12,SLY-AL00,6.84in,163 x 78 x 6.8
+Huawei Enjoy 90 Pro Max,HUA-1233,Huawei,Phone,2026-03,CHZ-AL00,6.84in,163.3 x 78 x 8
+Huawei Pura 90,HUA-1233,Huawei,Phone,2026-04,KEE-AL00,6.8in,163.1 x 78.1 x 7
+Huawei Pura 90 Pro,HUA-1234,Huawei,Phone,2026-04,MLN-AL00,6.6in,157.8 x 74.5 x 8.2
+Huawei Pura 90s Pro,HUA-1234,Huawei,Phone,2026-07,MLN-LX9,6.6in,157.8 x 74.5 x 8.2
+Huawei Pura 90 Pro Max,HUA-1235,Huawei,Phone,2026-04,SCA-AL00,6.9in,164 x 77.1 x 8.1
+Huawei Pura 90s Pro Max,HUA-1235,Huawei,Phone,2026-07,SCA-LX9,6.9in,164 x 77.1 x 8.1
+Huawei nova 16,HUA-1236,Huawei,Phone,2026-06,EMA-AL00U,6.68in,159.6 x 75.5 x 7.3
+Huawei nova 16 Pro,HUA-1237,Huawei,Phone,2026-06,CRS-AL00,6.84in,163 x 78 x 7.1
+Huawei nova 16 Ultra,HUA-1237,Huawei,Phone,2026-06,HIP-AL00,6.84in,163 x 78 x 7.1
+Huawei nova 16 SE,HUA-1238,Huawei,Phone,2026-08,,,
+Huawei Mate XT2,HUA-1239,Huawei,Phone,2026-09,,,
+Huawei Pura X View,HUA-1240,Huawei,Phone,2026-09,,,
+Huawei nova 16s,HUA-1241,Huawei,Phone,2026-09,,,
+Huawei nova 16s Pro,HUA-1242,Huawei,Phone,2026-09,,,
+Huawei Mate 90,HUA-1243,Huawei,Phone,2026-10,,,
+Huawei Mate 90 Pro,HUA-1244,Huawei,Phone,2026-10,,,
+Huawei Mate 90 Pro Max,HUA-1245,Huawei,Phone,2026-10,,,
+Huawei Mate 90 RS Ultimate Design,HUA-1246,Huawei,Phone,2026-10,,,
+Huawei OSTA O1 Pro,HUA-1247,Huawei,Phone,2026-11,,,
 Huawei IDEOS S7,HUA-2001,Huawei,Tablet,2010-01,,7.0in,209 x 108 x 15.5
 Huawei IDEOS S7 Slim,HUA-2002,Huawei,Tablet,2011-02,,7.0in,200 x 109.5 x 12.5
 Huawei IDEOS S7 Slim CDMA,HUA-2002,Huawei,Tablet,2011-02,,7.0in,200 x 109.5 x 12.5
@@ -8325,74 +8325,74 @@ Infinix Zero 20,INF-1073,Infinix,Phone,2022-10,X6821,6.7in,164.4 x 76.7 x 8
 Infinix Zero Ultra,INF-1074,Infinix,Phone,2022-10,X6820,6.8in,165.5 x 74.5 x 8.8
 Infinix Zero 5G 2023,INF-1075,Infinix,Phone,2022-11,"X6815C, X6815D",6.78in,168.7 x 76.5 x 8.9
 Infinix Smart 7,INF-1076,Infinix,Phone,2023-02,X6515,6.6in,163.8 x 75.6 x 8.7
+Infinix Smart 7 HD,INF-1076,Infinix,Phone,2023-04,X6516,6.6in,163.9 x 75.5 x 8.7
 Infinix Smart 7 (India),INF-1077,Infinix,Phone,2023-02,X6517,6.6in,164.2 x 75.6 x 9.4
 Infinix Hot 30,INF-1078,Infinix,Phone,2023-03,X6831,6.78in,168.7 x 76.6 x 8.4
 Infinix Hot 30i,INF-1079,Infinix,Phone,2023-03,"X669, X669D",6.56in,164 x 75.8 x 8.4
 Infinix Hot 30i (50 MP),INF-1079,Infinix,Phone,2023-03,X669C,6.56in,164 x 75.8 x 8.4
-Infinix Smart 7 HD,INF-1080,Infinix,Phone,2023-04,X6516,6.6in,163.9 x 75.5 x 8.7
-Infinix Hot 30 Play NFC,INF-1081,Infinix,Phone,2023-05,"X6835B, X6835",6.82in,170.6 x 77.5 x 8.6
-Infinix Note 30,INF-1082,Infinix,Phone,2023-05,"X6833B, X6716B",6.78in,168.6 x 76.6 x 8.6
-Infinix Note 30 5G,INF-1083,Infinix,Phone,2023-05,X6711,6.78in,168.5 x 76.5 x 8.5
-Infinix Note 30 Pro,INF-1084,Infinix,Phone,2023-05,X678B,6.67in,162.7 x 76 x 8.2
-Infinix Note 30i,INF-1085,Infinix,Phone,2023-05,X6716,6.66in,164.5 x 76.7 x 8.2
-Infinix Note 30 VIP,INF-1086,Infinix,Phone,2023-06,X6710,6.67in,162.7 x 75.9 x 8.2
-Infinix Hot 30 5G,INF-1087,Infinix,Phone,2023-07,X6832,6.78in,168.5 x 76.5 x 9.2
-Infinix GT 10 Pro,INF-1088,Infinix,Phone,2023-08,X6739,6.67in,162.7 x 75.9 x 8.1
-Infinix Zero 30,INF-1089,Infinix,Phone,2023-09,X6731,6.78in,164.5 x 75 x 7.9
-Infinix Zero 30 4G,INF-1089,Infinix,Phone,2023-10,X6731B,6.78in,164.5 x 75 x 7.9
-Infinix Smart 8,INF-1090,Infinix,Phone,2023-11,"X6525, X6525D",6.6in,163.6 x 75.6 x 8.5
-Infinix Smart 8 HD,INF-1090,Infinix,Phone,2023-12,X6525,6.6in,163.6 x 75.6 x 8.5
-Infinix Smart 8 (India),INF-1090,Infinix,Phone,2024-01,X6525B,6.6in,163.6 x 75.6 x 8.5
-Infinix Smart 8 Pro,INF-1090,Infinix,Phone,2024-01,X6525B,6.6in,163.6 x 75.6 x 8.5
-Infinix Smart 10 HD,INF-1090,Infinix,Phone,2025-06,X6525D,6.6in,163.6 x 75.6 x 8.5
-Infinix Hot 40,INF-1091,Infinix,Phone,2023-12,X6836,6.78in,168.6 x 76.6 x 8.3
-Infinix Hot 40 Pro,INF-1091,Infinix,Phone,2023-12,X6837,6.78in,168.6 x 76.6 x 8.3
-Infinix Hot 40i,INF-1092,Infinix,Phone,2023-12,X6528B,6.56in,163.6 x 75.6 x 8.3
-Infinix Smart 8 Plus,INF-1093,Infinix,Phone,2024-01,X6526,6.6in,163.7 x 75.7 x 9
-Infinix Note 40,INF-1094,Infinix,Phone,2024-03,X6853,6.78in,164.1 x 74.5 x 7.8
-Infinix Note 40 Pro+,INF-1095,Infinix,Phone,2024-03,X6851B,6.78in,164.3 x 74.5 x 8.1
-Infinix Note 40 Pro,INF-1095,Infinix,Phone,2024-03,X6851,6.78in,164.3 x 74.5 x 8.1
-Infinix Note 40 Pro 4G,INF-1096,Infinix,Phone,2024-03,X6850,6.78in,164.4 x 74.6 x 7.8
-Infinix GT 20 Pro,INF-1097,Infinix,Phone,2024-04,X6871,6.78in,164.3 x 75.4 x 8.2
-Infinix Note 40 5G,INF-1098,Infinix,Phone,2024-05,X6852,6.78in,165.5 x 75.9 x 7.9
-Infinix Note 40X 5G,INF-1099,Infinix,Phone,2024-08,X6838,6.78in,168.9 x 76.5 x 8.3
-Infinix Zero 40,INF-1100,Infinix,Phone,2024-08,X6861,6.78in,164.3 x 74.8 x 7.9
-Infinix Zero 40 4G,INF-1101,Infinix,Phone,2024-08,X6860,6.78in,164.3 x 74.6 x 7.7
-Infinix Hot 50,INF-1102,Infinix,Phone,2024-09,X6720,6.7in,165.7 x 77.1 x 7.8
-Infinix Hot 50 4G,INF-1103,Infinix,Phone,2024-09,"X6882, X6882B",6.78in,167.9 x 75.6 x 7.7
-Infinix Hot 50i,INF-1104,Infinix,Phone,2024-09,"X6531, X6531B",6.7in,165.7 x 77.1 x 8.1
-Infinix Smart 9,INF-1104,Infinix,Phone,2024-09,X6532,6.7in,165.7 x 77.1 x 8.4
-Infinix Smart 9 HD,INF-1104,Infinix,Phone,2024-11,X6532C,6.7in,165.7 x 77.1 x 8.4
-Infinix Note 40S,INF-1105,Infinix,Phone,2024-09,X6850B,6.78in,164.1 x 74.6 x 7.8
-Infinix Zero Flip,INF-1106,Infinix,Phone,2024-09,X6962,3.64in,87.5 x 73.4 x 16
-Infinix Hot 50 Pro+ 4G,INF-1107,Infinix,Phone,2024-10,X6880,6.78in,164.1 x 74.4 x 6.8
-Infinix Hot 50 Pro 4G,INF-1108,Infinix,Phone,2024-10,X6881,6.78in,167 x 76.4 x 7.4
-Infinix Note 50 4G,INF-1109,Infinix,Phone,2025-03,X6858,6.78in,163.3 x 74.4 x 7.6
-Infinix Note 50 Pro+,INF-1109,Infinix,Phone,2025-03,X6856,6.78in,163.4 x 74.5 x 8
-Infinix Note 50 Pro 4G,INF-1109,Infinix,Phone,2025-03,X6855,6.78in,163.3 x 74.4 x 7.3
-Infinix Note 50x,INF-1110,Infinix,Phone,2025-03,X6857B,6.67in,165.4 x 76.4 x 8.0
-Infinix Note 50s,INF-1111,Infinix,Phone,2025-04,X6870,6.78in,164.3 x 74.5 x 7.6
-Infinix GT 30 Pro,INF-1112,Infinix,Phone,2025-05,X6873,6.78in,163.7 x 75.8 x 8
-Infinix GT 30,INF-1112,Infinix,Phone,2025-08,X6876,6.78in,163.7 x 75.8 x 8
-Infinix Smart 10,INF-1113,Infinix + Tecno,Phone,2025-06,X6725,6.67in,165.6 x 77 x 8.3
-Infinix Smart 10 Plus,INF-1113,Infinix + Tecno,Phone,2025-06,"X6725B_C, X6725B",6.67in,165.6 x 77 x 8
-Tecno Spark Go 2,INF-1113,Infinix + Tecno,Phone,2025-06,KM4,6.67in,165.6 x 77 x 8.3
-Tecno Spark 40 4G,INF-1113,Infinix + Tecno,Phone,2025-07,KM5,6.67in,165.6 x 77 x 7.7
-Infinix Hot 60,INF-1114,Infinix,Phone,2025-07,X6726,6.7in,166 x 76.8 x 7.8
-Infinix Hot 60 Pro+,INF-1115,Infinix,Phone,2025-07,X6886,6.78in,164 x 75.8 x 6
-Infinix Hot 60 Pro,INF-1116,Infinix,Phone,2025-07,X6885,6.78in,163.5 x 75.9 x 6.6
-Infinix Hot 60i 4G,INF-1117,Infinix,Phone,2025-07,"X6728, X6728B",6.7in,166 x 76.6 x 7.7
-Infinix Hot 60i,INF-1118,Infinix,Phone,2025-08,X6730,6.75in,167.4 x 77.7 x 8.1
-Infinix Note Edge,INF-1119,Infinix,Phone,2026-01,X6887,6.78in,163.1 x 77.4 x 7.2
-Infinix Note 60,INF-1120,Infinix + Tecno,Phone,2026-02,X6879,6.78in,162.4 x 77.2 x 7.5
-Infinix Note 60 Pro,INF-1120,Infinix + Tecno,Phone,2026-02,X6878,6.78in,162.4 x 77.2 x 7.4
-Tecno Camon 50 4G,INF-1120,Infinix + Tecno,Phone,2026-02,CN5,6.78in,162.4 x 77.2 x 7.5
-Infinix Note 60 Ultra,INF-1121,Infinix,Phone,2026-03,X6877,6.78in,162.3 x 77.2 x 7.9
-Infinix Smart 20,INF-1122,Infinix,Phone,2026-03,"X6840, X6840B",6.78in,167.7 x 78.8 x 7.7
-Infinix GT 50 Pro,INF-1123,Infinix,Phone,2026-04,X6891,6.78in,162.4 x 77.2 x 8.2
-Infinix Hot 70,INF-1124,Infinix,Phone,2026-05,X6895B,6.78in,167.9 x 79.1 x 7.5
-Infinix Hot 70 Pro,INF-1125,Infinix,Phone,2026-07,X6896,6.76in,166.9 x 79.5 x 7.9
-Infinix Smart 20 HD,INF-1126,Infinix,Phone,2026-10,,,
+Infinix Hot 30 Play NFC,INF-1080,Infinix,Phone,2023-05,"X6835B, X6835",6.82in,170.6 x 77.5 x 8.6
+Infinix Note 30,INF-1081,Infinix,Phone,2023-05,"X6833B, X6716B",6.78in,168.6 x 76.6 x 8.6
+Infinix Note 30 5G,INF-1082,Infinix,Phone,2023-05,X6711,6.78in,168.5 x 76.5 x 8.5
+Infinix Note 30 Pro,INF-1083,Infinix,Phone,2023-05,X678B,6.67in,162.7 x 76 x 8.2
+Infinix Note 30i,INF-1084,Infinix,Phone,2023-05,X6716,6.66in,164.5 x 76.7 x 8.2
+Infinix Note 30 VIP,INF-1085,Infinix,Phone,2023-06,X6710,6.67in,162.7 x 75.9 x 8.2
+Infinix Hot 30 5G,INF-1086,Infinix,Phone,2023-07,X6832,6.78in,168.5 x 76.5 x 9.2
+Infinix GT 10 Pro,INF-1087,Infinix,Phone,2023-08,X6739,6.67in,162.7 x 75.9 x 8.1
+Infinix Zero 30,INF-1088,Infinix,Phone,2023-09,X6731,6.78in,164.5 x 75 x 7.9
+Infinix Zero 30 4G,INF-1088,Infinix,Phone,2023-10,X6731B,6.78in,164.5 x 75 x 7.9
+Infinix Smart 8,INF-1089,Infinix,Phone,2023-11,"X6525, X6525D",6.6in,163.6 x 75.6 x 8.5
+Infinix Smart 8 HD,INF-1089,Infinix,Phone,2023-12,X6525,6.6in,163.6 x 75.6 x 8.5
+Infinix Smart 8 (India),INF-1089,Infinix,Phone,2024-01,X6525B,6.6in,163.6 x 75.6 x 8.5
+Infinix Smart 8 Pro,INF-1089,Infinix,Phone,2024-01,X6525B,6.6in,163.6 x 75.6 x 8.5
+Infinix Smart 10 HD,INF-1089,Infinix,Phone,2025-06,X6525D,6.6in,163.6 x 75.6 x 8.5
+Infinix Hot 40,INF-1090,Infinix,Phone,2023-12,X6836,6.78in,168.6 x 76.6 x 8.3
+Infinix Hot 40 Pro,INF-1090,Infinix,Phone,2023-12,X6837,6.78in,168.6 x 76.6 x 8.3
+Infinix Hot 40i,INF-1091,Infinix,Phone,2023-12,X6528B,6.56in,163.6 x 75.6 x 8.3
+Infinix Smart 8 Plus,INF-1092,Infinix,Phone,2024-01,X6526,6.6in,163.7 x 75.7 x 9
+Infinix Note 40,INF-1093,Infinix,Phone,2024-03,X6853,6.78in,164.1 x 74.5 x 7.8
+Infinix Note 40 Pro+,INF-1094,Infinix,Phone,2024-03,X6851B,6.78in,164.3 x 74.5 x 8.1
+Infinix Note 40 Pro,INF-1094,Infinix,Phone,2024-03,X6851,6.78in,164.3 x 74.5 x 8.1
+Infinix Note 40 Pro 4G,INF-1095,Infinix,Phone,2024-03,X6850,6.78in,164.4 x 74.6 x 7.8
+Infinix GT 20 Pro,INF-1096,Infinix,Phone,2024-04,X6871,6.78in,164.3 x 75.4 x 8.2
+Infinix Note 40 5G,INF-1097,Infinix,Phone,2024-05,X6852,6.78in,165.5 x 75.9 x 7.9
+Infinix Note 40X 5G,INF-1098,Infinix,Phone,2024-08,X6838,6.78in,168.9 x 76.5 x 8.3
+Infinix Zero 40,INF-1099,Infinix,Phone,2024-08,X6861,6.78in,164.3 x 74.8 x 7.9
+Infinix Zero 40 4G,INF-1100,Infinix,Phone,2024-08,X6860,6.78in,164.3 x 74.6 x 7.7
+Infinix Hot 50,INF-1101,Infinix,Phone,2024-09,X6720,6.7in,165.7 x 77.1 x 7.8
+Infinix Hot 50 4G,INF-1102,Infinix,Phone,2024-09,"X6882, X6882B",6.78in,167.9 x 75.6 x 7.7
+Infinix Hot 50i,INF-1103,Infinix,Phone,2024-09,"X6531, X6531B",6.7in,165.7 x 77.1 x 8.1
+Infinix Smart 9,INF-1103,Infinix,Phone,2024-09,X6532,6.7in,165.7 x 77.1 x 8.4
+Infinix Smart 9 HD,INF-1103,Infinix,Phone,2024-11,X6532C,6.7in,165.7 x 77.1 x 8.4
+Infinix Note 40S,INF-1104,Infinix,Phone,2024-09,X6850B,6.78in,164.1 x 74.6 x 7.8
+Infinix Zero Flip,INF-1105,Infinix,Phone,2024-09,X6962,3.64in,87.5 x 73.4 x 16
+Infinix Hot 50 Pro+ 4G,INF-1106,Infinix,Phone,2024-10,X6880,6.78in,164.1 x 74.4 x 6.8
+Infinix Hot 50 Pro 4G,INF-1107,Infinix,Phone,2024-10,X6881,6.78in,167 x 76.4 x 7.4
+Infinix Note 50 4G,INF-1108,Infinix,Phone,2025-03,X6858,6.78in,163.3 x 74.4 x 7.6
+Infinix Note 50 Pro+,INF-1108,Infinix,Phone,2025-03,X6856,6.78in,163.4 x 74.5 x 8
+Infinix Note 50 Pro 4G,INF-1108,Infinix,Phone,2025-03,X6855,6.78in,163.3 x 74.4 x 7.3
+Infinix Note 50x,INF-1109,Infinix,Phone,2025-03,X6857B,6.67in,165.4 x 76.4 x 8.0
+Infinix Note 50s,INF-1110,Infinix,Phone,2025-04,X6870,6.78in,164.3 x 74.5 x 7.6
+Infinix GT 30 Pro,INF-1111,Infinix,Phone,2025-05,X6873,6.78in,163.7 x 75.8 x 8
+Infinix GT 30,INF-1111,Infinix,Phone,2025-08,X6876,6.78in,163.7 x 75.8 x 8
+Infinix Smart 10,INF-1112,Infinix + Tecno,Phone,2025-06,X6725,6.67in,165.6 x 77 x 8.3
+Infinix Smart 10 Plus,INF-1112,Infinix + Tecno,Phone,2025-06,"X6725B_C, X6725B",6.67in,165.6 x 77 x 8
+Tecno Spark Go 2,INF-1112,Infinix + Tecno,Phone,2025-06,KM4,6.67in,165.6 x 77 x 8.3
+Tecno Spark 40 4G,INF-1112,Infinix + Tecno,Phone,2025-07,KM5,6.67in,165.6 x 77 x 7.7
+Infinix Hot 60,INF-1113,Infinix,Phone,2025-07,X6726,6.7in,166 x 76.8 x 7.8
+Infinix Hot 60 Pro+,INF-1114,Infinix,Phone,2025-07,X6886,6.78in,164 x 75.8 x 6
+Infinix Hot 60 Pro,INF-1115,Infinix,Phone,2025-07,X6885,6.78in,163.5 x 75.9 x 6.6
+Infinix Hot 60i 4G,INF-1116,Infinix,Phone,2025-07,"X6728, X6728B",6.7in,166 x 76.6 x 7.7
+Infinix Hot 60i,INF-1117,Infinix,Phone,2025-08,X6730,6.75in,167.4 x 77.7 x 8.1
+Infinix Note Edge,INF-1118,Infinix,Phone,2026-01,X6887,6.78in,163.1 x 77.4 x 7.2
+Infinix Note 60,INF-1119,Infinix + Tecno,Phone,2026-02,X6879,6.78in,162.4 x 77.2 x 7.5
+Infinix Note 60 Pro,INF-1119,Infinix + Tecno,Phone,2026-02,X6878,6.78in,162.4 x 77.2 x 7.4
+Tecno Camon 50 4G,INF-1119,Infinix + Tecno,Phone,2026-02,CN5,6.78in,162.4 x 77.2 x 7.5
+Infinix Note 60 Ultra,INF-1120,Infinix,Phone,2026-03,X6877,6.78in,162.3 x 77.2 x 7.9
+Infinix Smart 20,INF-1121,Infinix,Phone,2026-03,"X6840, X6840B",6.78in,167.7 x 78.8 x 7.7
+Infinix GT 50 Pro,INF-1122,Infinix,Phone,2026-04,X6891,6.78in,162.4 x 77.2 x 8.2
+Infinix Hot 70,INF-1123,Infinix,Phone,2026-05,X6895B,6.78in,167.9 x 79.1 x 7.5
+Infinix Hot 70 Pro,INF-1124,Infinix,Phone,2026-07,X6896,6.76in,166.9 x 79.5 x 7.9
+Infinix Smart 20 HD,INF-1125,Infinix,Phone,2026-10,,,
 Infinix Xpad,INF-2001,Infinix,Tablet,2024-08,X1101,11.0in,257 x 168.6 x 7.6
 Infinix Xpad 20,INF-2002,Infinix,Tablet,2025-05,,11.0in,257.7 x 169.2 x 7.9
 Infinix Xpad GT,INF-2003,Infinix,Tablet,2025-05,X1301,13.0in,291.7 x 191.1 x 6.5
@@ -9954,97 +9954,97 @@ Tecno Pop 5S,TEC-1073,Tecno,Phone,2022-02,,5.7in,148 x 72.3 x 9.9
 Tecno Pop 6 Go,TEC-1074,Tecno,Phone,2022-05,BE6j,6.0in,160.3 x 78.8 x 10.9
 Tecno Pova 3,TEC-1075,Tecno,Phone,2022-05,LF7n,6.9in,173.1 x 78.5 x 9.4
 Tecno Camon 19,TEC-1076,Tecno,Phone,2022-06,CI6n,6.8in,166.6 x 74.4 x 8.3
+Tecno Camon 19 Pro,TEC-1076,Tecno,Phone,2022-06,"CI8, CI8n",6.8in,166.8 x 74.6 x 8.6
 Tecno Camon 19 Neo,TEC-1077,Tecno,Phone,2022-06,CH6i,6.8in,168.8 x 76.9 x 8.5
-Tecno Camon 19 Pro,TEC-1078,Tecno,Phone,2022-06,"CI8, CI8n",6.8in,166.8 x 74.6 x 8.6
-Tecno Camon 19 Pro 5G,TEC-1079,Tecno,Phone,2022-06,CI7n,6.8in,166.7 x 74.3 x 8.6
-Tecno Pop 6,TEC-1080,Tecno,Phone,2022-06,BE7,6.1in,157.8 x 73.8 x 9.7
-Tecno Spark 9 Pro,TEC-1081,Tecno,Phone,2022-06,"KH7, KH7n",6.6in,164.2 x 75.6 x 8.4
-Tecno Spark 9T,TEC-1082,Tecno,Phone,2022-06,KH6,6.6in,164.3 x 75.6 x 8.7
-Tecno Spark 9,TEC-1083,Tecno,Phone,2022-07,KG5p,6.6in,164.6 x 76 x 9
-Tecno Pop 6 Pro,TEC-1084,Tecno,Phone,2022-09,BE8,6.56in,164.9 x 76.3 x 8.8
-Tecno Pova Neo 2,TEC-1085,Tecno,Phone,2022-09,LG6n,6.82in,170.9 x 77.8 x 9.6
-Tecno Pova Neo 5G,TEC-1086,Tecno,Phone,2022-09,LE6j,6.8in,170.8 x 77.9 x 9.5
-Tecno Pova 4,TEC-1087,Tecno,Phone,2022-10,LG7n,6.82in,170.6 x 77.5 x 8.7
-Tecno Pova 4 Pro,TEC-1088,Tecno,Phone,2022-10,LG8n,6.66in,164.8 x 77 x 9.2
-Tecno Phantom X2,TEC-1089,Tecno,Phone,2022-12,AD8,6.8in,164.6 x 72.7 x 8.9
-Tecno Phantom X2 Pro,TEC-1090,Tecno,Phone,2022-12,AD9,6.8in,164.6 x 72.7 x 9
-Tecno Pop 7 Pro,TEC-1091,Tecno,Phone,2023-01,"BF7, BF7h",6.6in,163.9 x 75.5 x 8.9
-Tecno Spark Go 2023,TEC-1092,Tecno,Phone,2023-01,BF7n,6.6in,163.9 x 75.5 x 8.9
-Tecno Pop 7,TEC-1092,Tecno,Phone,2023-03,BF6,6.6in,163.9 x 75.5 x 8.9
-Tecno Phantom V Fold,TEC-1093,Tecno,Phone,2023-02,AD10,6.42in,159.4 x 72 x 14.2
-Tecno Spark 10,TEC-1094,Tecno,Phone,2023-03,KI5q,6.6in,163.9 x 75.4 x 8.4
-Tecno Spark 10 5G,TEC-1095,Tecno,Phone,2023-03,KI8,6.6in,164.4 x 75.5 x 8.4
-Tecno Spark 10 Pro,TEC-1096,Tecno,Phone,2023-03,KI7,6.8in,168.4 x 76.2 x 8.4
-Tecno Spark 10C,TEC-1097,Tecno,Phone,2023-03,"KI5k, KI5m",6.6in,163.9 x 75.5 x 8.5
-Tecno Camon 20,TEC-1098,Tecno,Phone,2023-05,"CK6, CK6n",6.67in,163.4 x 76.7 x 7.8
-Tecno Camon 20 Pro,TEC-1098,Tecno,Phone,2023-05,CK7n,6.67in,163.4 x 76.7 x 7.8
-Tecno Camon 20 Premier,TEC-1099,Tecno,Phone,2023-05,CK9n,6.67in,161.9 x 74.3 x 8.2
-Tecno Camon 20 Pro 5G,TEC-1100,Tecno,Phone,2023-05,CK8n,6.67in,162.7 x 75.9 x 7.8
-Tecno Camon 20s Pro 5G,TEC-1100,Tecno,Phone,2023-11,CK8nB,6.67in,162.7 x 75.9 x 7.8
-Tecno Pova 5,TEC-1101,Tecno,Phone,2023-06,LH7n,6.78in,168.6 x 76.6 x 9
-Tecno Pova Neo 3,TEC-1102,Tecno,Phone,2023-06,LH6n,6.82in,170.7 x 77.6 x 9.3
-Tecno Pova 5 Pro,TEC-1103,Tecno,Phone,2023-08,LH8n,6.78in,168.5 x 76.5 x 9
-Tecno Phantom V Flip,TEC-1104,Tecno,Phone,2023-09,AD11,1.32in,88.8 x 74.1 x 15
-Tecno Pop 8,TEC-1105,Tecno,Phone,2023-10,"BG6h, BG6i",6.6in,163.7 x 75.6 x 8.6
-Tecno Spark 20C,TEC-1105,Tecno,Phone,2023-11,"BG7n, BG7",6.6in,163.7 x 75.6 x 8.6
-Tecno Spark Go 2024,TEC-1105,Tecno,Phone,2023-11,BG6,6.6in,163.7 x 75.6 x 8.6
-Tecno Spark 20,TEC-1105,Tecno,Phone,2023-12,"KJ5, KJ5n",6.6in,163.7 x 75.6 x 8.5
-Tecno Spark 20P,TEC-1105,Tecno,Phone,2024-06,,6.6in,163.7 x 75.6 x 8.6
-Tecno Spark 20 Pro+,TEC-1106,Tecno,Phone,2023-12,KJ7,6.78in,164.7 x 75 x 7.6
-Tecno Spark 20 Pro,TEC-1107,Tecno,Phone,2023-12,KJ6,6.78in,168.6 x 76.6 x 8.4
-Tecno Camon 30,TEC-1108,Tecno,Phone,2024-02,"CL6, CL6k",6.78in,165.3 x 75.3 x 7.7
-Tecno Camon 30 5G,TEC-1109,Tecno,Phone,2024-02,"CL7, CL7k",6.78in,165.4 x 75.9 x 7.8
-Tecno Camon 30 Premier,TEC-1110,Tecno,Phone,2024-02,CL9,6.77in,162.7 x 76.2 x 7.9
-Tecno Camon 30 Pro,TEC-1111,Tecno,Phone,2024-02,CL8,6.78in,164 x 74.5 x 7.7
-Tecno Pova 6 Pro,TEC-1112,Tecno,Phone,2024-02,LI9,6.78in,165.5 x 76.1 x 7.9
-Tecno Pova 6,TEC-1113,Tecno,Phone,2024-04,,6.78in,166.2 x 76.8 x 7.9
-Tecno Pova 6 Neo,TEC-1114,Tecno,Phone,2024-04,,6.78in,168.6 x 76.6 x 9.2
-Tecno Spark 20 Pro 5G,TEC-1115,Tecno,Phone,2024-06,KJ8,6.78in,168.5 x 76.2 x 8.3
-Tecno Camon 30S Pro,TEC-1116,Tecno,Phone,2024-07,CLA6,6.78in,164.6 x 74.6 x 7.8
-Tecno Spark Go 1,TEC-1117,Tecno,Phone,2024-08,,6.67in,165.6 x 77 x 8.4
-Tecno Spark Go 1S,TEC-1117,Tecno,Phone,2025-01,KL4h,6.67in,165.6 x 77 x 8.4
-Tecno Spark 40C,TEC-1117,Tecno,Phone,2025-07,KM4k,6.67in,165.6 x 77 x 8.4
-Tecno Phantom V Flip2,TEC-1118,Tecno,Phone,2024-09,,3.64in,87.8 x 73.4 x 16
-Tecno Phantom V Fold2,TEC-1119,Tecno,Phone,2024-09,AE10,6.42in,159 x 72.2 x 11.8
-Tecno Pop 9,TEC-1120,Tecno,Phone,2024-09,KL4,6.6in,165 x 77 x 8
-Tecno Pova 6 Neo 5G,TEC-1121,Tecno,Phone,2024-09,,6.67in,165.4 x 76.8 x 7.8
-Tecno Spark 30 5G,TEC-1121,Tecno,Phone,2024-10,KL8,6.67in,165.4 x 76.8 x 7.8
-Tecno Spark 30,TEC-1122,Tecno,Phone,2024-09,KL6,6.78in,168 x 76.4 x 7.7
-Tecno Spark 30 Pro,TEC-1123,Tecno,Phone,2024-09,KL7,6.78in,166.6 x 77 x 7.4
-Tecno Spark 30C,TEC-1124,Tecno,Phone,2024-09,"kl5, kl5n",6.67in,
-Tecno Camon 30S,TEC-1125,Tecno,Phone,2024-10,CLA5,6.78in,164.5 x 74.6 x 7.6
-Tecno Spark 30C 5G,TEC-1126,Tecno,Phone,2024-10,KL8H,6.67in,165 x 77 x 8
-Tecno Pop 9 4G,TEC-1127,Tecno,Phone,2024-11,KL4h,6.67in,166 x 77 x 8
-Tecno Camon 40,TEC-1128,Tecno,Phone,2025-03,CM5,6.78in,164.1 x 74.6 x 7.3
-Tecno Camon 40 Premier,TEC-1129,Tecno,Phone,2025-03,CM8,6.67in,161 x 75 x 7.7
-Tecno Camon 40 Pro 4G,TEC-1130,Tecno,Phone,2025-03,CM6,6.78in,164.4 x 74.3 x 7.3
-Tecno Camon 40 Pro,TEC-1131,Tecno,Phone,2025-03,CM7,6.78in,164.3 x 74.6 x 7.3
-Tecno Pova Curve,TEC-1132,Tecno,Phone,2025-05,LJ8k,6.78in,164.3 x 74.6 x 7.5
-Tecno Pova 7 4G,TEC-1133,Tecno,Phone,2025-06,LJ6,6.78in,168.6 x 76.6 x 9.3
-Tecno Pova 7 Ultra,TEC-1134,Tecno,Phone,2025-06,LJ9,6.67in,160 x 75.2 x 8.9
-Tecno Pova 7,TEC-1135,Tecno,Phone,2025-07,LJ7,6.78in,167.3 x 75.6 x 8.9
-Tecno Pova 7 Pro,TEC-1136,Tecno,Phone,2025-07,LJ8,6.78in,163.5 x 75.9 x 8.2
-Tecno Spark 40 Pro+,TEC-1137,Tecno,Phone,2025-07,KM7,6.78in,163.9 x 75.8 x 6.5
-Tecno Spark 40 Pro,TEC-1138,Tecno,Phone,2025-07,KM6,6.78in,163.7 x 75.9 x 6.7
-Tecno Spark 40,TEC-1139,Tecno,Phone,2025-08,,6.75in,167.7 x 77.9 x 8
-Tecno Spark Go,TEC-1139,Tecno,Phone,2025-08,KM8,6.75in,167.7 x 77.9 x 8
-Tecno Pova Slim,TEC-1140,Tecno,Phone,2025-09,KM9,6.78in,164.2 x 75.9 x 6
-Tecno Spark Slim,TEC-1141,Tecno,Phone,2025-09,KM7k,6.78in,164.2 x 75.9 x 5.9
-Tecno Spark Go 3,TEC-1142,Tecno,Phone,2026-01,KN3,6.74in,167.7 x 77.8 x 8.1
-Tecno Pop X 4G,TEC-1142,Tecno,Phone,2026-03,,6.74in,167.7 x 77.8 x 8.1
-Tecno Camon 50 Pro 4G,TEC-1143,Tecno,Phone,2026-02,CN5c,6.78in,162.4 x 77 x 7.4
-Tecno Pova Curve 2,TEC-1144,Tecno,Phone,2026-02,LK7K,6.78in,162.7 x 77.2 x 7.4
-Tecno Camon 50 Pro,TEC-1145,Tecno,Phone,2026-03,CN7c,6.78in,162.4 x 77 x 7.8
-Tecno Camon 50 Ultra,TEC-1145,Tecno,Phone,2026-03,CN7c,6.78in,162.4 x 77 x 7.8
-Tecno Spark 50,TEC-1146,Tecno,Phone,2026-03,,6.78in,167.9 x 79.3 x 8.2
-Tecno Pop X,TEC-1146,Tecno,Phone,2026-04,,6.78in,167.9 x 79.3 x 8.2
-Tecno Spark 50 4G,TEC-1147,Tecno,Phone,2026-04,,6.78in,167.8 x 79.2 x 8.2
-Tecno Camon Slim,TEC-1148,Tecno,Phone,2026-06,CN6c,6.78in,162.8 x 77.7 x 6.4
-Tecno Pova 8,TEC-1149,Tecno,Phone,2026-06,LK6,6.76in,165.7 x 78.5 x 8.8
-Tecno Spark 50 Pro,TEC-1150,Tecno,Phone,2026-06,KO5,6.78in,167.8 x 79.2 x 7.8
-Tecno Pova 8 Pro,TEC-1151,Tecno,Phone,2026-08,,6.78in,162.48 x 77.27 x 7.39
-Tecno Spark Go 3 Pro,TEC-1152,Tecno,Phone,2026-08,,6.78in,168.32 x 79.22 x 8.04
-Tecno Spark 50s,TEC-1153,Tecno,Phone,2026-10,,,
+Tecno Camon 19 Pro 5G,TEC-1078,Tecno,Phone,2022-06,CI7n,6.8in,166.7 x 74.3 x 8.6
+Tecno Pop 6,TEC-1079,Tecno,Phone,2022-06,BE7,6.1in,157.8 x 73.8 x 9.7
+Tecno Spark 9 Pro,TEC-1080,Tecno,Phone,2022-06,"KH7, KH7n",6.6in,164.2 x 75.6 x 8.4
+Tecno Spark 9T,TEC-1081,Tecno,Phone,2022-06,KH6,6.6in,164.3 x 75.6 x 8.7
+Tecno Spark 9,TEC-1082,Tecno,Phone,2022-07,KG5p,6.6in,164.6 x 76 x 9
+Tecno Pop 6 Pro,TEC-1083,Tecno,Phone,2022-09,BE8,6.56in,164.9 x 76.3 x 8.8
+Tecno Pova Neo 2,TEC-1084,Tecno,Phone,2022-09,LG6n,6.82in,170.9 x 77.8 x 9.6
+Tecno Pova Neo 5G,TEC-1085,Tecno,Phone,2022-09,LE6j,6.8in,170.8 x 77.9 x 9.5
+Tecno Pova 4,TEC-1086,Tecno,Phone,2022-10,LG7n,6.82in,170.6 x 77.5 x 8.7
+Tecno Pova 4 Pro,TEC-1087,Tecno,Phone,2022-10,LG8n,6.66in,164.8 x 77 x 9.2
+Tecno Phantom X2,TEC-1088,Tecno,Phone,2022-12,AD8,6.8in,164.6 x 72.7 x 8.9
+Tecno Phantom X2 Pro,TEC-1089,Tecno,Phone,2022-12,AD9,6.8in,164.6 x 72.7 x 9
+Tecno Pop 7 Pro,TEC-1090,Tecno,Phone,2023-01,"BF7, BF7h",6.6in,163.9 x 75.5 x 8.9
+Tecno Spark Go 2023,TEC-1091,Tecno,Phone,2023-01,BF7n,6.6in,163.9 x 75.5 x 8.9
+Tecno Pop 7,TEC-1091,Tecno,Phone,2023-03,BF6,6.6in,163.9 x 75.5 x 8.9
+Tecno Phantom V Fold,TEC-1092,Tecno,Phone,2023-02,AD10,6.42in,159.4 x 72 x 14.2
+Tecno Spark 10,TEC-1093,Tecno,Phone,2023-03,KI5q,6.6in,163.9 x 75.4 x 8.4
+Tecno Spark 10 5G,TEC-1094,Tecno,Phone,2023-03,KI8,6.6in,164.4 x 75.5 x 8.4
+Tecno Spark 10 Pro,TEC-1095,Tecno,Phone,2023-03,KI7,6.8in,168.4 x 76.2 x 8.4
+Tecno Spark 10C,TEC-1096,Tecno,Phone,2023-03,"KI5k, KI5m",6.6in,163.9 x 75.5 x 8.5
+Tecno Camon 20,TEC-1097,Tecno,Phone,2023-05,"CK6, CK6n",6.67in,163.4 x 76.7 x 7.8
+Tecno Camon 20 Pro,TEC-1097,Tecno,Phone,2023-05,CK7n,6.67in,163.4 x 76.7 x 7.8
+Tecno Camon 20 Premier,TEC-1098,Tecno,Phone,2023-05,CK9n,6.67in,161.9 x 74.3 x 8.2
+Tecno Camon 20 Pro 5G,TEC-1099,Tecno,Phone,2023-05,CK8n,6.67in,162.7 x 75.9 x 7.8
+Tecno Camon 20s Pro 5G,TEC-1099,Tecno,Phone,2023-11,CK8nB,6.67in,162.7 x 75.9 x 7.8
+Tecno Pova 5,TEC-1100,Tecno,Phone,2023-06,LH7n,6.78in,168.6 x 76.6 x 9
+Tecno Pova Neo 3,TEC-1101,Tecno,Phone,2023-06,LH6n,6.82in,170.7 x 77.6 x 9.3
+Tecno Pova 5 Pro,TEC-1102,Tecno,Phone,2023-08,LH8n,6.78in,168.5 x 76.5 x 9
+Tecno Phantom V Flip,TEC-1103,Tecno,Phone,2023-09,AD11,1.32in,88.8 x 74.1 x 15
+Tecno Pop 8,TEC-1104,Tecno,Phone,2023-10,"BG6h, BG6i",6.6in,163.7 x 75.6 x 8.6
+Tecno Spark 20C,TEC-1104,Tecno,Phone,2023-11,"BG7n, BG7",6.6in,163.7 x 75.6 x 8.6
+Tecno Spark Go 2024,TEC-1104,Tecno,Phone,2023-11,BG6,6.6in,163.7 x 75.6 x 8.6
+Tecno Spark 20,TEC-1104,Tecno,Phone,2023-12,"KJ5, KJ5n",6.6in,163.7 x 75.6 x 8.5
+Tecno Spark 20P,TEC-1104,Tecno,Phone,2024-06,,6.6in,163.7 x 75.6 x 8.6
+Tecno Spark 20 Pro+,TEC-1105,Tecno,Phone,2023-12,KJ7,6.78in,164.7 x 75 x 7.6
+Tecno Spark 20 Pro,TEC-1106,Tecno,Phone,2023-12,KJ6,6.78in,168.6 x 76.6 x 8.4
+Tecno Camon 30,TEC-1107,Tecno,Phone,2024-02,"CL6, CL6k",6.78in,165.3 x 75.3 x 7.7
+Tecno Camon 30 5G,TEC-1108,Tecno,Phone,2024-02,"CL7, CL7k",6.78in,165.4 x 75.9 x 7.8
+Tecno Camon 30 Premier,TEC-1109,Tecno,Phone,2024-02,CL9,6.77in,162.7 x 76.2 x 7.9
+Tecno Camon 30 Pro,TEC-1110,Tecno,Phone,2024-02,CL8,6.78in,164 x 74.5 x 7.7
+Tecno Pova 6 Pro,TEC-1111,Tecno,Phone,2024-02,LI9,6.78in,165.5 x 76.1 x 7.9
+Tecno Pova 6,TEC-1112,Tecno,Phone,2024-04,,6.78in,166.2 x 76.8 x 7.9
+Tecno Pova 6 Neo,TEC-1113,Tecno,Phone,2024-04,,6.78in,168.6 x 76.6 x 9.2
+Tecno Spark 20 Pro 5G,TEC-1114,Tecno,Phone,2024-06,KJ8,6.78in,168.5 x 76.2 x 8.3
+Tecno Camon 30S Pro,TEC-1115,Tecno,Phone,2024-07,CLA6,6.78in,164.6 x 74.6 x 7.8
+Tecno Spark Go 1,TEC-1116,Tecno,Phone,2024-08,,6.67in,165.6 x 77 x 8.4
+Tecno Spark Go 1S,TEC-1116,Tecno,Phone,2025-01,KL4h,6.67in,165.6 x 77 x 8.4
+Tecno Spark 40C,TEC-1116,Tecno,Phone,2025-07,KM4k,6.67in,165.6 x 77 x 8.4
+Tecno Phantom V Flip2,TEC-1117,Tecno,Phone,2024-09,,3.64in,87.8 x 73.4 x 16
+Tecno Phantom V Fold2,TEC-1118,Tecno,Phone,2024-09,AE10,6.42in,159 x 72.2 x 11.8
+Tecno Pop 9,TEC-1119,Tecno,Phone,2024-09,KL4,6.6in,165 x 77 x 8
+Tecno Pova 6 Neo 5G,TEC-1120,Tecno,Phone,2024-09,,6.67in,165.4 x 76.8 x 7.8
+Tecno Spark 30 5G,TEC-1120,Tecno,Phone,2024-10,KL8,6.67in,165.4 x 76.8 x 7.8
+Tecno Spark 30,TEC-1121,Tecno,Phone,2024-09,KL6,6.78in,168 x 76.4 x 7.7
+Tecno Spark 30 Pro,TEC-1122,Tecno,Phone,2024-09,KL7,6.78in,166.6 x 77 x 7.4
+Tecno Spark 30C,TEC-1123,Tecno,Phone,2024-09,"kl5, kl5n",6.67in,
+Tecno Camon 30S,TEC-1124,Tecno,Phone,2024-10,CLA5,6.78in,164.5 x 74.6 x 7.6
+Tecno Spark 30C 5G,TEC-1125,Tecno,Phone,2024-10,KL8H,6.67in,165 x 77 x 8
+Tecno Pop 9 4G,TEC-1126,Tecno,Phone,2024-11,KL4h,6.67in,166 x 77 x 8
+Tecno Camon 40,TEC-1127,Tecno,Phone,2025-03,CM5,6.78in,164.1 x 74.6 x 7.3
+Tecno Camon 40 Premier,TEC-1128,Tecno,Phone,2025-03,CM8,6.67in,161 x 75 x 7.7
+Tecno Camon 40 Pro 4G,TEC-1129,Tecno,Phone,2025-03,CM6,6.78in,164.4 x 74.3 x 7.3
+Tecno Camon 40 Pro,TEC-1130,Tecno,Phone,2025-03,CM7,6.78in,164.3 x 74.6 x 7.3
+Tecno Pova Curve,TEC-1131,Tecno,Phone,2025-05,LJ8k,6.78in,164.3 x 74.6 x 7.5
+Tecno Pova 7 4G,TEC-1132,Tecno,Phone,2025-06,LJ6,6.78in,168.6 x 76.6 x 9.3
+Tecno Pova 7 Ultra,TEC-1133,Tecno,Phone,2025-06,LJ9,6.67in,160 x 75.2 x 8.9
+Tecno Pova 7,TEC-1134,Tecno,Phone,2025-07,LJ7,6.78in,167.3 x 75.6 x 8.9
+Tecno Pova 7 Pro,TEC-1135,Tecno,Phone,2025-07,LJ8,6.78in,163.5 x 75.9 x 8.2
+Tecno Spark 40 Pro+,TEC-1136,Tecno,Phone,2025-07,KM7,6.78in,163.9 x 75.8 x 6.5
+Tecno Spark 40 Pro,TEC-1137,Tecno,Phone,2025-07,KM6,6.78in,163.7 x 75.9 x 6.7
+Tecno Spark 40,TEC-1138,Tecno,Phone,2025-08,,6.75in,167.7 x 77.9 x 8
+Tecno Spark Go,TEC-1138,Tecno,Phone,2025-08,KM8,6.75in,167.7 x 77.9 x 8
+Tecno Pova Slim,TEC-1139,Tecno,Phone,2025-09,KM9,6.78in,164.2 x 75.9 x 6
+Tecno Spark Slim,TEC-1140,Tecno,Phone,2025-09,KM7k,6.78in,164.2 x 75.9 x 5.9
+Tecno Spark Go 3,TEC-1141,Tecno,Phone,2026-01,KN3,6.74in,167.7 x 77.8 x 8.1
+Tecno Pop X 4G,TEC-1141,Tecno,Phone,2026-03,,6.74in,167.7 x 77.8 x 8.1
+Tecno Camon 50 Pro 4G,TEC-1142,Tecno,Phone,2026-02,CN5c,6.78in,162.4 x 77 x 7.4
+Tecno Pova Curve 2,TEC-1143,Tecno,Phone,2026-02,LK7K,6.78in,162.7 x 77.2 x 7.4
+Tecno Camon 50 Pro,TEC-1144,Tecno,Phone,2026-03,CN7c,6.78in,162.4 x 77 x 7.8
+Tecno Camon 50 Ultra,TEC-1144,Tecno,Phone,2026-03,CN7c,6.78in,162.4 x 77 x 7.8
+Tecno Spark 50,TEC-1145,Tecno,Phone,2026-03,,6.78in,167.9 x 79.3 x 8.2
+Tecno Pop X,TEC-1145,Tecno,Phone,2026-04,,6.78in,167.9 x 79.3 x 8.2
+Tecno Spark 50 4G,TEC-1146,Tecno,Phone,2026-04,,6.78in,167.8 x 79.2 x 8.2
+Tecno Camon Slim,TEC-1147,Tecno,Phone,2026-06,CN6c,6.78in,162.8 x 77.7 x 6.4
+Tecno Pova 8,TEC-1148,Tecno,Phone,2026-06,LK6,6.76in,165.7 x 78.5 x 8.8
+Tecno Spark 50 Pro,TEC-1149,Tecno,Phone,2026-06,KO5,6.78in,167.8 x 79.2 x 7.8
+Tecno Pova 8 Pro,TEC-1150,Tecno,Phone,2026-08,,6.78in,162.48 x 77.27 x 7.39
+Tecno Spark Go 3 Pro,TEC-1151,Tecno,Phone,2026-08,,6.78in,168.32 x 79.22 x 8.04
+Tecno Spark 50s,TEC-1152,Tecno,Phone,2026-10,,,
 Tecno Megapad,TEC-2001,Tecno,Tablet,2024-10,,10.1in,240.7 x 159.5 x 7.4
 Tecno Megapad 11,TEC-2002,Tecno,Tablet,2024-12,,11.0in,257.1 x 168.7 x 7.6
 Tecno Megapad Pro,TEC-2003,Tecno,Tablet,2025-09,,12.0in,
