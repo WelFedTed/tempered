@@ -17973,6 +17973,10 @@
    {
     "name": "Prom.ua, kiwi-shop: Захисне скло G-Rhino Glass для Samsung Galaxy A16 4G/5G Протиударне скло З ОЛЕОФОБКОЮ на самсунг галаксі А16",
     "url": "https://prom.ua/ua/p2538481531-zahisne-sklo-rhino.html"
+   },
+   {
+    "name": "PriceRunner: OtterBox Glass Skärmskydd för Samsung Galaxy A16/A16 5G",
+    "url": "https://www.pricerunner.se/pl/10061-3390158917/Skaermskydd/OtterBox-Glass-Skaermskydd-foer-Samsung-Galaxy-A16-A16-5G-priser"
    }
   ],
   "note": "MyScreen sells one glass for the Galaxy A16 and Galaxy A16 5G (Homescreen.pl)."
@@ -20158,6 +20162,10 @@
    {
     "name": "MP.cz: Tvrzené sklo PanzerGlass Samsung Galaxy A13/A23/M13/M23 5G/M33 5G",
     "url": "https://www.mp.cz/tvrzene-sklo-panzerglass-samsung-galaxy-a13-a23-m13-m23-5g-m33-5g-p-141133"
+   },
+   {
+    "name": "PriceRunner: PanzerGlass Edge-To-Edge Case Friendly Screen Protector for Galaxy A13/A23/M13/M23 5G/M33 5G",
+    "url": "https://www.pricerunner.dk/pl/10061-3201079880/Panserglas-Skaermfiltre/PanzerGlass-Case-Friendly-Screen-Protector-for-Galaxy-A13-A23-M23-5G-M33-5G-Sammenlign-Priser"
    }
   ],
   "note": "PanzerGlass sells one glass for the Galaxy A13, Galaxy A23, Galaxy M13, Galaxy M23 and Galaxy M33 (MP.cz)."
@@ -36533,5 +36541,23 @@
   ],
   "note": "A Prom.ua shop sells one unbranded tempered glass for the Galaxy S8 and Galaxy S9.",
   "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A13",
+   "Galaxy A23",
+   "Galaxy A23 5G",
+   "Galaxy M13",
+   "Galaxy M23",
+   "Galaxy M33"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "PriceRunner: SAFE. by PanzerGlass Edge-To-Edge Case Friendly Screen Protector for Galaxy A13/A23/M13/M23 5G/M33 5G/A23 5G",
+    "url": "https://www.pricerunner.dk/pl/10061-3202023258/Panserglas-Skaermfiltre/SAFE.-by-PanzerGlass-Edge-To-Edge-Case-Friendly-Screen-Protector-for-Galaxy-A13-A23-M13-M23-5G-M33-5G-A23-5G-Sammenlign-Priser"
+   }
+  ],
+  "note": "SAFE. by PanzerGlass sells one screen protector listed for the Galaxy A13, Galaxy A23, Galaxy A23 5G, Galaxy M13, Galaxy M23 and Galaxy M33 (PriceRunner)."
  }
 ]
