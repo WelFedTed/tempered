@@ -12631,7 +12631,7 @@
 "2019-09"
 ],
 "check": "Confirmed",
-"note": "GORILLA PRO, EITANSHA CREATION, GORILLA FIVE and G-tel on Flipkart sell one glass for A70 and A70s",
+"note": "GORILLA PRO, EITANSHA CREATION, GORILLA FIVE and G-tel on Flipkart sell one glass for A70 and A70s. Ventarent sells one tempered glass for the Galaxy A70 and Galaxy A90 5G (MediaMarkt)",
 "device": "Phone",
 "sources": [
 [
@@ -12645,6 +12645,14 @@
 [
 "Flipkart G-tel",
 "https://www.flipkart.com/g-tel-edge-tempered-glass-11d-samsung-a70-a70s/p/itm776f6c8485da3"
+],
+[
+"MediaMarkt (product name in its sitemap): Ventarent glass for Samsung Galaxy A70 / Galaxy A70 5G / Galaxy A90 5G",
+"https://www.mediamarkt.de/de/product/_ventarent-2-x-9h-displayschutz-schutzglasfur-samsung-galaxy-a70-or-galaxy-a70-5g-or-galaxy-a90-5g-141308796.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Ventarent glass for Samsung Galaxy A90 5G / Galaxy A70",
+"https://www.mediamarkt.de/de/product/_ventarent-2-x-9h-displayschutz-schutzglasfur-samsung-galaxy-a90-5g-or-galaxy-a70-141308722.html"
 ]
 ],
 "codes": [
@@ -12758,12 +12766,20 @@
 "2019-09"
 ],
 "check": "Confirmed",
-"note": "Crong sells one hybrid glass for the Galaxy A80 and Galaxy A90 5G (Homescreen.pl)",
+"note": "Crong sells one hybrid glass for the Galaxy A80 and Galaxy A90 5G (Homescreen.pl). Ventarent sells one tempered glass for the Galaxy A70 and Galaxy A90 5G (MediaMarkt)",
 "device": "Phone",
 "sources": [
 [
 "Homescreen.pl: Crong 7D Nano Flexible Glass Samsung Galaxy A80/A90",
 "https://homescreen.pl/en/galaxy-a80/48505-crong-7d-nano-flexible-glass-samsung-galaxy-a80-a90-5907731981057.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Ventarent glass for Samsung Galaxy A70 / Galaxy A70 5G / Galaxy A90 5G",
+"https://www.mediamarkt.de/de/product/_ventarent-2-x-9h-displayschutz-schutzglasfur-samsung-galaxy-a70-or-galaxy-a70-5g-or-galaxy-a90-5g-141308796.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Ventarent glass for Samsung Galaxy A90 5G / Galaxy A70",
+"https://www.mediamarkt.de/de/product/_ventarent-2-x-9h-displayschutz-schutzglasfur-samsung-galaxy-a90-5g-or-galaxy-a70-141308722.html"
 ]
 ],
 "codes": [
@@ -13114,7 +13130,7 @@
 "2024-09"
 ],
 "check": "Confirmed",
-"note": "Olixar sells A71 tempered glass at MobileFun (Flipkart Gorilla sellers also pair it with M51/F62/M62). Nillkin sells one CP+ Pro glass for the Galaxy A71, Note10 Lite, M51, F62, M62 and M52 5G. It also lists the A71 5G, whose body is about 1 mm shorter: test that one. POPIO sells one edge-to-edge glass for the Galaxy A71, Galaxy F55, Galaxy F62, Galaxy M51, Galaxy M52 5G, Galaxy M55, Galaxy M62 and Galaxy Note10 Lite (popio.in). ArmorStandart and POPIO each sell one tempered glass for the Galaxy A71 and A73 5G, whose bodies match within 0.1 mm. COOL sells one tempered glass for the Galaxy A71, Galaxy A72, Galaxy Note10 Lite, Galaxy S10 Lite and Poco M4 Pro 5G. Gorilla-branded Flipkart sellers sell one glass for M51, F62 and M62 (also naming A71, M52, S10 Lite, Note10 Lite); sellers may be related: test fit. POPIO sells one edge-to-edge glass for the Galaxy M52 5G and Galaxy M53 (popio.in). Several Flipkart sellers (CEDO XPRO, ArmourPro, MD care, kursa hub, EITANSHA) sell one glass for M55, F55 and M55s; Galaxy C55 not named in any glass listing seen. Imak sells one tempered glass for the Galaxy C55, Galaxy F55, Galaxy M55 (Lux-case)",
+"note": "Olixar sells A71 tempered glass at MobileFun (Flipkart Gorilla sellers also pair it with M51/F62/M62). Nillkin sells one CP+ Pro glass for the Galaxy A71, Note10 Lite, M51, F62, M62 and M52 5G. It also lists the A71 5G, whose body is about 1 mm shorter: test that one. POPIO sells one edge-to-edge glass for the Galaxy A71, Galaxy F55, Galaxy F62, Galaxy M51, Galaxy M52 5G, Galaxy M55, Galaxy M62 and Galaxy Note10 Lite (popio.in). ArmorStandart and POPIO each sell one tempered glass for the Galaxy A71 and A73 5G, whose bodies match within 0.1 mm. COOL sells one tempered glass for the Galaxy A71, Galaxy A72, Galaxy Note10 Lite, Galaxy S10 Lite and Poco M4 Pro 5G. Gorilla-branded Flipkart sellers sell one glass for M51, F62 and M62 (also naming A71, M52, S10 Lite, Note10 Lite); sellers may be related: test fit. POPIO sells one edge-to-edge glass for the Galaxy M52 5G and Galaxy M53 (popio.in). Selencia sells one tempered glass for the Galaxy A72 and Galaxy M53 (MediaMarkt). Several Flipkart sellers (CEDO XPRO, ArmourPro, MD care, kursa hub, EITANSHA) sell one glass for M55, F55 and M55s; Galaxy C55 not named in any glass listing seen. Imak sells one tempered glass for the Galaxy C55, Galaxy F55, Galaxy M55 (Lux-case)",
 "device": "Phone",
 "sources": [
 [
@@ -13152,6 +13168,14 @@
 [
 "POPIO: Tempered Glass for Samsung Galaxy M52 5G / Samsung Galaxy M53 (Black) Edge to Edge , Pack of 1",
 "https://www.popio.in/products/tempered-glass-for-samsung-galaxy-m52-5g-samsung-galaxy-m53-black-edge-to-edge-pack-of-1"
+],
+[
+"MediaMarkt (product name in its sitemap): Selencia glass for Samsung Galaxy M53 / Galaxy A72",
+"https://www.mediamarkt.de/de/product/_selencia-displayschutz-gehartetes-glas-displayschutz-fur-samsung-galaxy-m53-galaxy-a72-150813445.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Selencia glass for Samsung Galaxy M53 / Galaxy A72",
+"https://www.mediamarkt.de/de/product/_selencia-premium-displayschutz-gehartetes-glas-displayschutz-fur-samsung-galaxy-m53-galaxy-a72-150813485.html"
 ],
 [
 "Flipkart (CEDO XPRO, ArmourPro, MD care, kursa hub listings)",
@@ -14097,7 +14121,7 @@
 "2023-01"
 ],
 "check": "Confirmed",
-"note": "Coyo, GOLKI COVERS and ADI Creations on Flipkart list all nine models on one glass, but these are generic grab-bag listings that also name A12/A13/A23, so likely not full-cover: test fit. Displex sells one glass for the Galaxy A02, Galaxy A02s, Galaxy A03 and Galaxy A03s (displex.com). POPIO sells one edge-to-edge glass for the Galaxy A02, Galaxy A02s, Galaxy F02s, Galaxy M02 and Galaxy M02s (popio.in). Selencia sells one glass for the Galaxy A02s, Galaxy A03 and Galaxy A03s (Smartphonehoesjes.nl). Alogy sells one glass for the Galaxy A02s and Galaxy A03s (alogy.pl). MyScreen sells one tempered glass for the Galaxy A02, Galaxy A02s, Galaxy M02 and Galaxy M02s. Tactical sells one tempered glass for the Galaxy A02s, Galaxy A12, Galaxy A32 5G and Galaxy M12. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A02, Galaxy A02s, Galaxy A12, Galaxy A20s, Galaxy A32 5G and Galaxy M12. Many Flipkart sellers (VAlight, OVOG, Dashmesh, Amoha, Finaux, Matte Guard) sell one glass for A12, M12 and F12; Flipkart does not say which A12/M12 regional variant, and A12 Nacho is not named. Articona and Cellhelmet each sell one glass for the Galaxy A12 and A32 5G (OtterBox also sells an A12/A32 5G glass, seen in search only). Bizon sells one glass for the Galaxy A12 and Galaxy M12 (Homescreen.pl). Deltaco sells one glass for the Galaxy A04s, Galaxy A12, Galaxy A13 5G and Galaxy A32 5G (deltaco.eu). POPIO sells one edge-to-edge glass for the Galaxy A12, Galaxy A32 5G, Galaxy F12, Galaxy M12 and Galaxy M32 5G (popio.in). ArmorStandart sells one tempered glass for the Galaxy A12, Galaxy A12 Nacho and Galaxy M12. Nillkin sells one tempered glass for the Galaxy A12, Galaxy A32 5G and Galaxy M12. Veason sells one tempered glass for the Galaxy A12, Galaxy F12 and Galaxy M12. COOL sells one tempered glass for the Galaxy A03, Galaxy A12, Galaxy A13, Galaxy M12 and Galaxy M33. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A12, Galaxy A13, Galaxy A23, Galaxy M13, Galaxy M23, Galaxy M32 and Galaxy M33. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A12, Galaxy A13 and Galaxy A23. Mobilego.hu sells one tempered glass for the Galaxy A02, Galaxy A03, Galaxy A03 Core and Galaxy A03s. MyScreen sells its Diamond Glass privacy tempered glass for A32 5G/M32 5G as one product (seen in search title; page blocked). PanzerGlass sells one glass for the Galaxy A32 5G and Galaxy M12 (panzerglass.com). Mobilego.hu sells one tempered glass for the Galaxy A03, Galaxy A03 Core and Galaxy A03s. PanzerGlass sells one glass for the Galaxy A04s and Galaxy A13 5G (MP.cz). ArmorStandart sells one tempered glass for the Galaxy A13 5G and Galaxy M13 5G. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A13 and Galaxy A13 5G. Nillkin sells one glass for the Galaxy A04, Galaxy A04e and Galaxy A04s (Homescreen.pl). ArmorStandart sells one tempered glass for the Galaxy A04, Galaxy A04e, Galaxy A04s, Galaxy F04 and Galaxy M04. 2E sells one tempered glass for the Galaxy A04 and Galaxy A04s. A shop sells one tempered glass for the Galaxy A04e and Galaxy F04. Amorus and Hat Prince each sell one tempered glass for the Galaxy A04e, Galaxy F04 and Galaxy M04. Imak sells one tempered glass for the Galaxy A04e and Galaxy M04",
+"note": "Coyo, GOLKI COVERS and ADI Creations on Flipkart list all nine models on one glass, but these are generic grab-bag listings that also name A12/A13/A23, so likely not full-cover: test fit. Displex sells one glass for the Galaxy A02, Galaxy A02s, Galaxy A03 and Galaxy A03s (displex.com). POPIO sells one edge-to-edge glass for the Galaxy A02, Galaxy A02s, Galaxy F02s, Galaxy M02 and Galaxy M02s (popio.in). Selencia sells one glass for the Galaxy A02s, Galaxy A03 and Galaxy A03s (Smartphonehoesjes.nl). Alogy sells one glass for the Galaxy A02s and Galaxy A03s (alogy.pl). MyScreen sells one tempered glass for the Galaxy A02, Galaxy A02s, Galaxy M02 and Galaxy M02s. Tactical sells one tempered glass for the Galaxy A02s, Galaxy A12, Galaxy A32 5G and Galaxy M12. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A02, Galaxy A02s, Galaxy A12, Galaxy A20s, Galaxy A32 5G and Galaxy M12. Many Flipkart sellers (VAlight, OVOG, Dashmesh, Amoha, Finaux, Matte Guard) sell one glass for A12, M12 and F12; Flipkart does not say which A12/M12 regional variant, and A12 Nacho is not named. Articona and Cellhelmet each sell one glass for the Galaxy A12 and A32 5G (OtterBox also sells an A12/A32 5G glass, seen in search only). Bizon sells one glass for the Galaxy A12 and Galaxy M12 (Homescreen.pl). Deltaco sells one glass for the Galaxy A04s, Galaxy A12, Galaxy A13 5G and Galaxy A32 5G (deltaco.eu). POPIO sells one edge-to-edge glass for the Galaxy A12, Galaxy A32 5G, Galaxy F12, Galaxy M12 and Galaxy M32 5G (popio.in). ArmorStandart sells one tempered glass for the Galaxy A12, Galaxy A12 Nacho and Galaxy M12. Nillkin sells one tempered glass for the Galaxy A12, Galaxy A32 5G and Galaxy M12. Veason sells one tempered glass for the Galaxy A12, Galaxy F12 and Galaxy M12. COOL sells one tempered glass for the Galaxy A03, Galaxy A12, Galaxy A13, Galaxy M12 and Galaxy M33. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A12, Galaxy A13, Galaxy A23, Galaxy M13, Galaxy M23, Galaxy M32 and Galaxy M33. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A12, Galaxy A13 and Galaxy A23. Accezz sells one tempered glass for the Galaxy A04, Galaxy A04s, Galaxy A12, Galaxy A13, Galaxy A13 5G and Galaxy A32 5G (MediaMarkt). Mobilego.hu sells one tempered glass for the Galaxy A02, Galaxy A03, Galaxy A03 Core and Galaxy A03s. MyScreen sells its Diamond Glass privacy tempered glass for A32 5G/M32 5G as one product (seen in search title; page blocked). PanzerGlass sells one glass for the Galaxy A32 5G and Galaxy M12 (panzerglass.com). Mobilego.hu sells one tempered glass for the Galaxy A03, Galaxy A03 Core and Galaxy A03s. PanzerGlass sells one glass for the Galaxy A04s and Galaxy A13 5G (MP.cz). ArmorStandart sells one tempered glass for the Galaxy A13 5G and Galaxy M13 5G. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A13 and Galaxy A13 5G. Nillkin sells one glass for the Galaxy A04, Galaxy A04e and Galaxy A04s (Homescreen.pl). ArmorStandart sells one tempered glass for the Galaxy A04, Galaxy A04e, Galaxy A04s, Galaxy F04 and Galaxy M04. 2E sells one tempered glass for the Galaxy A04 and Galaxy A04s. A shop sells one tempered glass for the Galaxy A04e and Galaxy F04. Amorus and Hat Prince each sell one tempered glass for the Galaxy A04e, Galaxy F04 and Galaxy M04. Imak sells one tempered glass for the Galaxy A04e and Galaxy M04",
 "device": "Phone",
 "sources": [
 [
@@ -14235,6 +14259,10 @@
 [
 "Prom.ua, PYATNASHKA: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e iPaky Full Glue 5D \u0434\u043b\u044f Samsung Galaxy A12 / A13 / A23 Black (0.33 mm)",
 "https://prom.ua/ua/p3143184460-zaschitnoe-steklo-ipaky.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Accezz glass for Samsung Galaxy A04 / Samsung Galaxy A32 5G / Samsung Galaxy A13 4G / Samsung Galaxy A13 5G / Samsung Galaxy A12 / Samsung Galaxy A04S",
+"https://www.mediamarkt.de/de/product/_accezz-2-pack-glass-screenprotector-displayschutz-fur-samsung-samsung-galaxy-a04-samsung-galaxy-a32-5g-samsung-galaxy-a13-4g-samsung-galaxy-a13-5g-samsung-galaxy-a12-samsung-galaxy-a04s-154844481.html"
 ],
 [
 "MG (mobilego.hu): Samsung Galaxy A03/A03S/A03 Core/A02",
@@ -14664,7 +14692,7 @@
 "2021-03"
 ],
 "check": "Confirmed",
-"note": "Olixar sells A72-only glass at MobileFun, bundled with a Sentinel case. COOL sells one tempered glass for the Galaxy A71, Galaxy A72, Galaxy Note10 Lite, Galaxy S10 Lite and Poco M4 Pro 5G",
+"note": "Olixar sells A72-only glass at MobileFun, bundled with a Sentinel case. COOL sells one tempered glass for the Galaxy A71, Galaxy A72, Galaxy Note10 Lite, Galaxy S10 Lite and Poco M4 Pro 5G. Selencia sells one tempered glass for the Galaxy A72 and Galaxy M53 (MediaMarkt)",
 "device": "Phone",
 "sources": [
 [
@@ -14674,6 +14702,14 @@
 [
 "COOL (coolaccesorios.com): Samsung Galaxy A71 / A72 / S10 Lite / Note 10 Lite / Poco M4 Pro 5G",
 "https://www.coolaccesorios.com/es/protectores-pantalla/13730-protector-pantalla-cristal-templado-cool-para-samsung-a715-galaxy-a71-a72-s10-lite-note-10-lite-poco-m4-pro-5g-full-3d.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Selencia glass for Samsung Galaxy M53 / Galaxy A72",
+"https://www.mediamarkt.de/de/product/_selencia-displayschutz-gehartetes-glas-displayschutz-fur-samsung-galaxy-m53-galaxy-a72-150813445.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Selencia glass for Samsung Galaxy M53 / Galaxy A72",
+"https://www.mediamarkt.de/de/product/_selencia-premium-displayschutz-gehartetes-glas-displayschutz-fur-samsung-galaxy-m53-galaxy-a72-150813485.html"
 ]
 ],
 "codes": [
@@ -15131,7 +15167,7 @@
 "2022-08"
 ],
 "check": "Check",
-"note": "Sellers confirm Galaxy A13, Galaxy A23, Galaxy M23, Galaxy M33, Galaxy F23, Galaxy M13, Galaxy F13, Galaxy M13 (India), Galaxy A23 5G. The rest match on specs: test before swapping. Several Flipkart sellers (Colorcase, Celzo, FAD-E, Mesquinho, MD care) sell one 6.6in glass for A23 (4G/5G), A13 4G, M23, F23 and M33; marketplace-only: test fit. EITANSHA, OVOG and CORRVIIXA on Flipkart sell one glass for Galaxy A13, F13 and M13 4G (India). PanzerGlass sells one glass for the Galaxy A13, Galaxy A23 5G, Galaxy M13 and Galaxy M23 (MP.cz). PanzerGlass sells one glass for the Galaxy A13, Galaxy A23, Galaxy M13, Galaxy M23 and Galaxy M33 (MP.cz). BeCover sells one tempered glass for the Galaxy A13, Galaxy A23 and Galaxy M23. COOL sells one tempered glass for the Galaxy A03, Galaxy A12, Galaxy A13, Galaxy M12 and Galaxy M33. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A12, Galaxy A13, Galaxy A23, Galaxy M13, Galaxy M23, Galaxy M32 and Galaxy M33. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A12, Galaxy A13 and Galaxy A23. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A13 and Galaxy A13 5G. SAFE. by PanzerGlass sells one screen protector listed for the Galaxy A13, Galaxy A23, Galaxy A23 5G, Galaxy M13, Galaxy M23 and Galaxy M33 (PriceRunner). Shops on PriceRunner list SAFE. by PanzerGlass glass as fitting the Galaxy A13, Galaxy A23, Galaxy M23 and Galaxy M33. Shops on PriceRunner list SAFE. by PanzerGlass glass as fitting the Galaxy A13, Galaxy A23 and Galaxy M13. Shops on PriceRunner list PanzerGlass glass as fitting the Galaxy A13, Galaxy A23, Galaxy A23 5G, Galaxy M23 and Galaxy M33. Shops on PriceRunner list PanzerGlass glass as fitting the Galaxy A13 and Galaxy M23. PanzerGlass sells one glass for A23, M23 5G and M33 5G, and Displex at Digitec lists A23, F13, M23 and M33 together. Bizon sells one glass for the Galaxy A23 and Galaxy A23 5G (Homescreen.pl). Rosso sells one glass for the Galaxy A23 and Galaxy M23 (GSMpunt). Haffner sells one tempered glass for the Galaxy A23, Galaxy A23 5G, Galaxy M23 and Galaxy M33. Dux Ducis sells one tempered glass for the Galaxy A23, Galaxy A23 5G and Galaxy M23. Many Flipkart sellers (MD care, JONVIX, Colorcase, Celzo, Mesquinho, FAD-E) sell one glass for M23 5G and F23 5G. POPIO sells one edge-to-edge glass for the Galaxy F13, Galaxy F23, Galaxy M23 and Galaxy M33 (popio.in). Bizon sells one glass for the Galaxy M13, Galaxy M23 (Home Screen). A shop sells one tempered glass for the Galaxy M23 and Galaxy M33. COOL sells one tempered glass for the Galaxy A23 5G, Galaxy M13 and Galaxy M23. A Prom.ua shop sells one unbranded tempered glass for the Galaxy M13, Galaxy M23 and Galaxy M33",
+"note": "Sellers confirm Galaxy A13, Galaxy A23, Galaxy M23, Galaxy M33, Galaxy F23, Galaxy M13, Galaxy F13, Galaxy M13 (India), Galaxy A23 5G. The rest match on specs: test before swapping. Several Flipkart sellers (Colorcase, Celzo, FAD-E, Mesquinho, MD care) sell one 6.6in glass for A23 (4G/5G), A13 4G, M23, F23 and M33; marketplace-only: test fit. EITANSHA, OVOG and CORRVIIXA on Flipkart sell one glass for Galaxy A13, F13 and M13 4G (India). PanzerGlass sells one glass for the Galaxy A13, Galaxy A23 5G, Galaxy M13 and Galaxy M23 (MP.cz). PanzerGlass sells one glass for the Galaxy A13, Galaxy A23, Galaxy M13, Galaxy M23 and Galaxy M33 (MP.cz). BeCover sells one tempered glass for the Galaxy A13, Galaxy A23 and Galaxy M23. COOL sells one tempered glass for the Galaxy A03, Galaxy A12, Galaxy A13, Galaxy M12 and Galaxy M33. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A12, Galaxy A13, Galaxy A23, Galaxy M13, Galaxy M23, Galaxy M32 and Galaxy M33. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A12, Galaxy A13 and Galaxy A23. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A13 and Galaxy A13 5G. SAFE. by PanzerGlass sells one screen protector listed for the Galaxy A13, Galaxy A23, Galaxy A23 5G, Galaxy M13, Galaxy M23 and Galaxy M33 (PriceRunner). Shops on PriceRunner list SAFE. by PanzerGlass glass as fitting the Galaxy A13, Galaxy A23, Galaxy M23 and Galaxy M33. Shops on PriceRunner list SAFE. by PanzerGlass glass as fitting the Galaxy A13, Galaxy A23 and Galaxy M13. Shops on PriceRunner list PanzerGlass glass as fitting the Galaxy A13, Galaxy A23, Galaxy A23 5G, Galaxy M23 and Galaxy M33. Shops on PriceRunner list PanzerGlass glass as fitting the Galaxy A13 and Galaxy M23. Accezz sells one tempered glass for the Galaxy A04, Galaxy A04s, Galaxy A12, Galaxy A13, Galaxy A13 5G and Galaxy A32 5G (MediaMarkt). PanzerGlass sells one glass for A23, M23 5G and M33 5G, and Displex at Digitec lists A23, F13, M23 and M33 together. Bizon sells one glass for the Galaxy A23 and Galaxy A23 5G (Homescreen.pl). Rosso sells one glass for the Galaxy A23 and Galaxy M23 (GSMpunt). Haffner sells one tempered glass for the Galaxy A23, Galaxy A23 5G, Galaxy M23 and Galaxy M33. Dux Ducis sells one tempered glass for the Galaxy A23, Galaxy A23 5G and Galaxy M23. Many Flipkart sellers (MD care, JONVIX, Colorcase, Celzo, Mesquinho, FAD-E) sell one glass for M23 5G and F23 5G. POPIO sells one edge-to-edge glass for the Galaxy F13, Galaxy F23, Galaxy M23 and Galaxy M33 (popio.in). Bizon sells one glass for the Galaxy M13, Galaxy M23 (Home Screen). A shop sells one tempered glass for the Galaxy M23 and Galaxy M33. COOL sells one tempered glass for the Galaxy A23 5G, Galaxy M13 and Galaxy M23. A Prom.ua shop sells one unbranded tempered glass for the Galaxy M13, Galaxy M23 and Galaxy M33",
 "device": "Phone",
 "sources": [
 [
@@ -15217,6 +15253,10 @@
 [
 "PriceRunner shop offer for PanzerGlass Edge-To-Edge Case Friendly Screen Protector for Galaxy A13/A23/M13/M23 5G/M33 5G: Samsung Galaxy A13 / m23 5g",
 "https://www.pricerunner.dk/pl/10061-3201079880/Panserglas-Skaermfiltre/PanzerGlass-Case-Friendly-Screen-Protector-for-Galaxy-A13-A23-M23-5G-M33-5G-Sammenlign-Priser"
+],
+[
+"MediaMarkt (product name in its sitemap): Accezz glass for Samsung Galaxy A04 / Samsung Galaxy A32 5G / Samsung Galaxy A13 4G / Samsung Galaxy A13 5G / Samsung Galaxy A12 / Samsung Galaxy A04S",
+"https://www.mediamarkt.de/de/product/_accezz-2-pack-glass-screenprotector-displayschutz-fur-samsung-samsung-galaxy-a04-samsung-galaxy-a32-5g-samsung-galaxy-a13-4g-samsung-galaxy-a13-5g-samsung-galaxy-a12-samsung-galaxy-a04s-154844481.html"
 ],
 [
 "PanzerGlass SAFE (A13/A23/M13/M23 5G/M33 5G/A23 5G)",
@@ -16362,7 +16402,7 @@
 "2024-05"
 ],
 "check": "Confirmed",
-"note": "Bizon sells several tempered glasses (Edge Duo, Clear Shadow, Edge Shadow) for M35 5G, A35 5G and A55 5G as one fit. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A35, Galaxy A36, Galaxy A55 and Galaxy M35. Belkin sells A35 and A55 separately; AXS lists A35/A55/A36/A56 as one. See Galaxy A35 note",
+"note": "Bizon sells several tempered glasses (Edge Duo, Clear Shadow, Edge Shadow) for M35 5G, A35 5G and A55 5G as one fit. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A35, Galaxy A36, Galaxy A55 and Galaxy M35. Hama sells one tempered glass for the Galaxy A27, Galaxy A35, Galaxy A36, Galaxy A37, Galaxy A55, Galaxy A56, Galaxy A57, Galaxy S24 FE and Galaxy S25 FE (MediaMarkt). Belkin sells A35 and A55 separately; AXS lists A35/A55/A36/A56 as one. See Galaxy A35 note",
 "device": "Phone",
 "sources": [
 [
@@ -16376,6 +16416,10 @@
 [
 "Prom.ua, \u0406\u043d\u0442\u0435\u0440\u043d\u0435\u0442-\u043c\u0430\u0433\u0430\u0437\u0438\u043d 7\u043a\u0430: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e 9D \u0434\u043b\u044f Samsung A35 / A55 / M35 / A36 5G/ \u041056 / A27 / A37 / S24 FE Black",
 "https://prom.ua/ua/p2502827305-zaschitnoe-steklo-dlya.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Hama glass for Samsung Galaxy A27 / Galaxy A35 / Galaxy A36 / Galaxy A37 / Galaxy A55 / Galaxy A56 / Galaxy A57 / Galaxy S24FE / Galaxy S25FE",
+"https://www.mediamarkt.de/de/product/_hama-2er-pack-g8-displayschutzglas-fur-samsung-galaxy-a27-galaxy-a35-galaxy-a36-galaxy-a37-galaxy-a55-galaxy-a56-galaxy-a57-galaxy-s24fe-galaxy-s25fe-187751046.html"
 ]
 ],
 "codes": [
@@ -16465,7 +16509,7 @@
 "2026-09"
 ],
 "check": "Confirmed",
-"note": "PanzerGlass sells one Ultra-Wide Fit glass for the Galaxy S24 FE, A36 and A56 together (read via a distributor listing of the PanzerGlass product). Displex sells one glass for the Galaxy S24 FE and Galaxy S25 FE (displex.com). Linocell (Kjell & Company) sells one glass for the Galaxy A36, Galaxy A56, Galaxy A57 and Galaxy S24 FE (kjell.com). Tech-Protect sells one glass for the Galaxy A36, Galaxy A37, Galaxy A56, Galaxy S24 FE, Galaxy S25 FE and Galaxy S26 FE (tech-protect.eu). POPIO sells one edge-to-edge glass for the Galaxy A36, Galaxy A56, Galaxy M56 and Galaxy S24 FE (popio.in). Rosso and Spigen sell one glass for the Galaxy A56 and Galaxy S24 FE (GSMpunt). Accezz sells one glass for the Galaxy A36, Galaxy A37, Galaxy A56 and Galaxy S24 FE (Smartphonehoesjes.nl). Bizon sells one glass for the Galaxy A36, Galaxy A56, Galaxy S24 FE, Galaxy S25 FE (Home Screen). Bizon sells one glass for the Galaxy A36, Galaxy S24 FE, Galaxy S25 FE (Home Screen). Bizon sells one glass for the Galaxy A57, Galaxy S24 FE (Home Screen). Crong sells one glass for the Galaxy A36, Galaxy A37, Galaxy A56, Galaxy A57, Galaxy S24 FE, Galaxy S25 FE (Home Screen). Obal:Me sells one tempered glass for the Galaxy S24 FE, Galaxy S25 FE and Galaxy S26 FE. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A27, Galaxy A36, Galaxy A37, Galaxy A56, Galaxy A57, Galaxy S24 FE, Galaxy S25 FE and Galaxy S26 FE. Tech-Protect sells one glass for the Galaxy A36 and Galaxy A56 (tech-protect.eu). Spigen sells one glass for the Galaxy A36 and Galaxy A37 (GSMpunt). Nevox sells one NEVOGLASS tempered glass for the Galaxy A36, Galaxy A37 and Galaxy A56. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A35, Galaxy A36, Galaxy A55 and Galaxy M35. Bizon sells one glass for the Galaxy A37, Galaxy A56 (Home Screen). PanzerGlass PG35953 Ultra-Wide Fit is sold for S25 FE and M56 5G together. MyTrendyPhone sells one tempered glass for the Galaxy F56 and Galaxy M56. Cellularline sells one Impact Glass for the Galaxy A57, S25 FE and S26 FE. 3MK sells one glass for the Galaxy S25 FE and Galaxy S26 FE (Homescreen.pl). Tech-Protect sells one tempered glass for the Galaxy A37, Galaxy A57 and Galaxy S25 FE. Tech-Protect sells one glass for the Galaxy A37 and Galaxy A57 (tech-protect.eu). Nevox sells one NEVOGLASS tempered glass for the Galaxy A57 and Galaxy S26 FE. OtterBox lists A36/A56; retailer lists A37 too. Samsung sells its own A57 glass",
+"note": "PanzerGlass sells one Ultra-Wide Fit glass for the Galaxy S24 FE, A36 and A56 together (read via a distributor listing of the PanzerGlass product). Displex sells one glass for the Galaxy S24 FE and Galaxy S25 FE (displex.com). Linocell (Kjell & Company) sells one glass for the Galaxy A36, Galaxy A56, Galaxy A57 and Galaxy S24 FE (kjell.com). Tech-Protect sells one glass for the Galaxy A36, Galaxy A37, Galaxy A56, Galaxy S24 FE, Galaxy S25 FE and Galaxy S26 FE (tech-protect.eu). POPIO sells one edge-to-edge glass for the Galaxy A36, Galaxy A56, Galaxy M56 and Galaxy S24 FE (popio.in). Rosso and Spigen sell one glass for the Galaxy A56 and Galaxy S24 FE (GSMpunt). Accezz sells one glass for the Galaxy A36, Galaxy A37, Galaxy A56 and Galaxy S24 FE (Smartphonehoesjes.nl). Bizon sells one glass for the Galaxy A36, Galaxy A56, Galaxy S24 FE, Galaxy S25 FE (Home Screen). Bizon sells one glass for the Galaxy A36, Galaxy S24 FE, Galaxy S25 FE (Home Screen). Bizon sells one glass for the Galaxy A57, Galaxy S24 FE (Home Screen). Crong sells one glass for the Galaxy A36, Galaxy A37, Galaxy A56, Galaxy A57, Galaxy S24 FE, Galaxy S25 FE (Home Screen). Obal:Me sells one tempered glass for the Galaxy S24 FE, Galaxy S25 FE and Galaxy S26 FE. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A27, Galaxy A36, Galaxy A37, Galaxy A56, Galaxy A57, Galaxy S24 FE, Galaxy S25 FE and Galaxy S26 FE. Hama sells one tempered glass for the Galaxy A27, Galaxy A35, Galaxy A36, Galaxy A37, Galaxy A55, Galaxy A56, Galaxy A57, Galaxy S24 FE and Galaxy S25 FE (MediaMarkt). Tech-Protect sells one glass for the Galaxy A36 and Galaxy A56 (tech-protect.eu). Spigen sells one glass for the Galaxy A36 and Galaxy A37 (GSMpunt). Nevox sells one NEVOGLASS tempered glass for the Galaxy A36, Galaxy A37 and Galaxy A56. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A35, Galaxy A36, Galaxy A55 and Galaxy M35. Bizon sells one glass for the Galaxy A37, Galaxy A56 (Home Screen). PanzerGlass PG35953 Ultra-Wide Fit is sold for S25 FE and M56 5G together. MyTrendyPhone sells one tempered glass for the Galaxy F56 and Galaxy M56. Cellularline sells one Impact Glass for the Galaxy A57, S25 FE and S26 FE. 3MK sells one glass for the Galaxy S25 FE and Galaxy S26 FE (Homescreen.pl). Tech-Protect sells one tempered glass for the Galaxy A37, Galaxy A57 and Galaxy S25 FE. Tech-Protect sells one glass for the Galaxy A37 and Galaxy A57 (tech-protect.eu). Nevox sells one NEVOGLASS tempered glass for the Galaxy A57 and Galaxy S26 FE. OtterBox lists A36/A56; retailer lists A37 too. Samsung sells its own A57 glass",
 "device": "Phone",
 "sources": [
 [
@@ -16591,6 +16635,10 @@
 [
 "Prom.ua, Cases for mobile: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e iPaky ANTISTATIC \u0434\u043b\u044f Samsung Galaxy S24 FE/ S25 FE/ S26 FE/ A27/ A36/ A37/ A56/ A57",
 "https://prom.ua/ua/p2858568059-zaschitnoe-steklo-ipaky.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Hama glass for Samsung Galaxy A27 / Galaxy A35 / Galaxy A36 / Galaxy A37 / Galaxy A55 / Galaxy A56 / Galaxy A57 / Galaxy S24FE / Galaxy S25FE",
+"https://www.mediamarkt.de/de/product/_hama-2er-pack-g8-displayschutzglas-fur-samsung-galaxy-a27-galaxy-a35-galaxy-a36-galaxy-a37-galaxy-a55-galaxy-a56-galaxy-a57-galaxy-s24fe-galaxy-s25fe-187751046.html"
 ],
 [
 "Tech-Protect: SZK\u0141O HARTOWANE TECH-PROTECT GLASS SET+ 3-PACK GALAXY A36 / A56 5G CLEAR",
@@ -17767,7 +17815,7 @@
 "2026-04"
 ],
 "check": "Confirmed",
-"note": "Samsung and PanzerGlass sell glass made for the Galaxy A27. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A27, Galaxy A36, Galaxy A37, Galaxy A56, Galaxy A57, Galaxy S24 FE, Galaxy S25 FE and Galaxy S26 FE",
+"note": "Samsung and PanzerGlass sell glass made for the Galaxy A27. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A27, Galaxy A36, Galaxy A37, Galaxy A56, Galaxy A57, Galaxy S24 FE, Galaxy S25 FE and Galaxy S26 FE. Hama sells one tempered glass for the Galaxy A27, Galaxy A35, Galaxy A36, Galaxy A37, Galaxy A55, Galaxy A56, Galaxy A57, Galaxy S24 FE and Galaxy S25 FE (MediaMarkt)",
 "device": "Phone",
 "sources": [
 [
@@ -17781,6 +17829,10 @@
 [
 "Prom.ua, Cases for mobile: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e iPaky ANTISTATIC \u0434\u043b\u044f Samsung Galaxy S24 FE/ S25 FE/ S26 FE/ A27/ A36/ A37/ A56/ A57",
 "https://prom.ua/ua/p2858568059-zaschitnoe-steklo-ipaky.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Hama glass for Samsung Galaxy A27 / Galaxy A35 / Galaxy A36 / Galaxy A37 / Galaxy A55 / Galaxy A56 / Galaxy A57 / Galaxy S24FE / Galaxy S25FE",
+"https://www.mediamarkt.de/de/product/_hama-2er-pack-g8-displayschutzglas-fur-samsung-galaxy-a27-galaxy-a35-galaxy-a36-galaxy-a37-galaxy-a55-galaxy-a56-galaxy-a57-galaxy-s24fe-galaxy-s25fe-187751046.html"
 ]
 ],
 "codes": [
@@ -22092,12 +22144,20 @@
 "2022-05"
 ],
 "check": "Confirmed",
-"note": "ZAGG Glass Elite is sold for Pixel 6a only",
+"note": "ZAGG Glass Elite is sold for Pixel 6a only. Protectorking sells one tempered glass for the Pixel 6a and Pixel 7a (MediaMarkt)",
 "device": "Phone",
 "sources": [
 [
 "Google Store (ZAGG)",
 "https://store.google.com/product/invisible_shield_glass_elite_pixel?hl=en-US"
+],
+[
+"MediaMarkt (product name in its sitemap): Protectorking glass for Google Pixel 6a / Pixel 7a",
+"https://www.mediamarkt.de/de/product/_protectorking-1x-3d-a-9h-panzerschutzglas-klar-displayschutzfoliefur-google-pixel-6a-pixel-7a-107380190.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Protectorking glass for Google Pixel 6a / Google Pixel 7a",
+"https://www.mediamarkt.de/de/product/_protectorking-2x-3d-a-9h-panzerschutzglas-klar-displayschutzfoliefur-google-pixel-6a-google-pixel-7a-107380151.html"
 ]
 ],
 "codes": [
@@ -22192,7 +22252,7 @@
 "2023-05"
 ],
 "check": "Confirmed",
-"note": "ZAGG and OtterBox sell 7a-only glass; listings say it does not fit Pixel 7",
+"note": "ZAGG and OtterBox sell 7a-only glass; listings say it does not fit Pixel 7. Protectorking sells one tempered glass for the Pixel 6a and Pixel 7a (MediaMarkt)",
 "device": "Phone",
 "sources": [
 [
@@ -22202,6 +22262,14 @@
 [
 "Google Store (OtterBox)",
 "https://store.google.com/us/product/otterbox_trusted_glass_pixel_7a?hl=en-US"
+],
+[
+"MediaMarkt (product name in its sitemap): Protectorking glass for Google Pixel 6a / Pixel 7a",
+"https://www.mediamarkt.de/de/product/_protectorking-1x-3d-a-9h-panzerschutzglas-klar-displayschutzfoliefur-google-pixel-6a-pixel-7a-107380190.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Protectorking glass for Google Pixel 6a / Google Pixel 7a",
+"https://www.mediamarkt.de/de/product/_protectorking-2x-3d-a-9h-panzerschutzglas-klar-displayschutzfoliefur-google-pixel-6a-google-pixel-7a-107380151.html"
 ]
 ],
 "codes": [
@@ -25767,6 +25835,14 @@
 [
 "Prom.ua, Case24 - \u0447\u043e\u0445\u043b\u0438 \u0442\u0430 \u0430\u043a\u0441\u0435\u0441\u0443\u0430\u0440\u0438 \u0434\u043b\u044f \u0441\u043c\u0430\u0440\u0442\u0444\u043e\u043d\u0456\u0432 \u0442\u0430 \u043f\u043b\u0430\u043d\u0448\u0435\u0442\u0456\u0432: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e \u0434\u043b\u044f OPPO A15/OPPO A15s / \u0447\u043e\u0440\u043d\u0438\u0439",
 "https://prom.ua/ua/p1366242834-zaschitnoe-steklo-dlya.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Cadorabo glass for Oppo A15 / A15S",
+"https://www.mediamarkt.de/de/product/_cadorabo-3x-schutzglas-tempered-glas-schutzfoliefur-oppo-a15-a15s-144307020.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Cadorabo glass for Oppo A15 / A15S",
+"https://www.mediamarkt.de/de/product/_cadorabo-schutzglas-tempered-glas-schutzfoliefur-oppo-a15-a15s-144306116.html"
 ],
 [
 "BeCover (becover.com.ua): OPPO A15 / A16 / A54s / A55 5G",
@@ -58255,6 +58331,14 @@
 "https://armorstandart.ua/pro-glass-1103"
 ],
 [
+"MediaMarkt (product name in its sitemap): Cofi glass for Motorola Moto G32 / G62 5G",
+"https://www.mediamarkt.de/de/product/_cofi-3x-schutzglas-9h-displayschutzfur-motorola-moto-g32-g62-5g-105556672.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Cofi glass for Motorola Moto G32 / G62 5G",
+"https://www.mediamarkt.de/de/product/_cofi-schutzglas-9h-displayschutzfur-motorola-moto-g32-g62-5g-105556670.html"
+],
+[
 "POPIO: Tempered Glass for Motorola Moto G55 / G62 5G , Pack of 1 , Edge to Edge",
 "https://www.popio.in/products/tempered-glass-for-motorola-moto-g55-g62-5g-pack-of-1-edge-to-edge"
 ],
@@ -58297,6 +58381,14 @@
 [
 "PriceRunner shop offer for PanzerGlass Ultra-wide Fit Motorola Moto G54: Motorola Moto G14 / G54 5G",
 "https://www.pricerunner.dk/pl/10061-3219034416/Skaermbeskyttelse-Skaermfiltre/PanzerGlass-Ultra-wide-Fit-Motorola-Moto-G54-Sammenlign-Priser"
+],
+[
+"MediaMarkt (product name in its sitemap): Cofi glass for Motorola Moto G14 / G54 / G74",
+"https://www.mediamarkt.de/de/product/_cofi-5d-schutz-glas-displayschutzfur-motorola-moto-g14-g54-g74-136964153.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Cofi glass for Motorola G14 / G54 / G74",
+"https://www.mediamarkt.de/de/product/_cofi-schutzglas-9d-keramik-displayschutzfur-motorola-g14-g54-g74-137532868.html"
 ],
 [
 "Bizon Glass Clear Duo (Home Screen)",
@@ -58594,6 +58686,10 @@
 [
 "MU Budget (mobile-universe.ch): Motorola Moto E32 4G/E32s 4G",
 "https://www.mobile-universe.ch/weitere-modelle/motorola/motorola-moto-e32s-huellen-zubehoer/motorola-moto-e32s-huellen-displayschutz/motorola-moto-e32-4g-e32s-4g-schutzglas-displayschutz-panzer-glas-0-3mm-dick-transparent_213976_119588"
+],
+[
+"MediaMarkt (product name in its sitemap): Selencia glass for Motorola Moto E32S / Moto E32",
+"https://www.mediamarkt.de/de/product/_selencia-displayschutz-gehartetes-glas-displayschutz-fur-motorola-moto-e32s-moto-e32-143104579.html"
 ],
 [
 "MyScreen Diamond Glass (Home Screen)",
@@ -65538,7 +65634,7 @@
 "2021-07"
 ],
 "check": "Confirmed",
-"note": "Supershieldz sells one tempered glass for the Poco F3 GT and Redmi K40 Gaming",
+"note": "Supershieldz sells one tempered glass for the Poco F3 GT and Redmi K40 Gaming. Protectorking sells one tempered glass for the Poco F3 GT and Poco F4 GT (MediaMarkt)",
 "device": "Phone",
 "sources": [
 [
@@ -65548,6 +65644,14 @@
 [
 "Supershieldz (supershieldz.com): Supershieldz Glass Xiaomi Poco F3 GT / Redmi K40 Gaming Edition",
 "https://www.supershieldz.com/tg-2p-xm-poco-f3-gt-redmi-k40-gaming-edition"
+],
+[
+"MediaMarkt (product name in its sitemap): Protectorking glass for Xiaomi Poco F3 GT / F4 GT",
+"https://www.mediamarkt.de/de/product/_protectorking-1x-echtes-tempered-9h-panzerglas-hd-klar-displayschutz-fur-xiaomi-poco-f3-gt-f4-gt-163466736.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Protectorking glass for Xiaomi Poco F3 GT / F4 GT",
+"https://www.mediamarkt.de/de/product/_protectorking-2x-echtes-tempered-9h-panzerglas-hd-klar-displayschutz-fur-xiaomi-poco-f3-gt-f4-gt-163466088.html"
 ]
 ],
 "codes": [
@@ -66255,12 +66359,20 @@
 "2022-04"
 ],
 "check": "Confirmed",
-"note": "3MK HardGlass Max Lite is sold for Poco F4 GT / Redmi K50 GE as one product",
+"note": "3MK HardGlass Max Lite is sold for Poco F4 GT / Redmi K50 GE as one product. Protectorking sells one tempered glass for the Poco F3 GT and Poco F4 GT (MediaMarkt)",
 "device": "Phone",
 "sources": [
 [
 "3MK via Homescreen.pl",
 "https://homescreen.pl/en/890-poco-f4-gt"
+],
+[
+"MediaMarkt (product name in its sitemap): Protectorking glass for Xiaomi Poco F3 GT / F4 GT",
+"https://www.mediamarkt.de/de/product/_protectorking-1x-echtes-tempered-9h-panzerglas-hd-klar-displayschutz-fur-xiaomi-poco-f3-gt-f4-gt-163466736.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Protectorking glass for Xiaomi Poco F3 GT / F4 GT",
+"https://www.mediamarkt.de/de/product/_protectorking-2x-echtes-tempered-9h-panzerglas-hd-klar-displayschutz-fur-xiaomi-poco-f3-gt-f4-gt-163466088.html"
 ]
 ],
 "codes": [
@@ -66466,6 +66578,10 @@
 [
 "BeCover (becover.com.ua): Xiaomi Redmi 10C / 12C",
 "https://becover.com.ua/catalog/aksessuary_dlya_smartfonov/plenki_smartphone/xiaomia/xiaomi_redmi_10c/10525/"
+],
+[
+"MediaMarkt (product name in its sitemap): Cofi glass for Xiaomi Redmi 10c / 12c",
+"https://www.mediamarkt.de/de/product/_cofi-gehartetes-glass-9h-mit-blaulicht-filter-displayschutzfur-xiaomi-redmi-10c-12c-137533825.html"
 ],
 [
 "Prom.ua, JoiceMobile: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e SKLO \u043d\u0430 Xiaomi Redmi 10C / 12C / A3 / A3x / Poco C40 / C61",
@@ -66935,6 +67051,10 @@
 [
 "Prom.ua, kiwi-shop: \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e 6D Premium \u0434\u043b\u044f Xiaomi REDMI A1 / A2, \u0437\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e G-Rhino \u043d\u0430 \u0440\u0435\u0434\u043c\u0456 a1 / \u04302 \u043f\u0440\u0435\u043c\u0456\u0443\u043c",
 "https://prom.ua/ua/p1880458038-zaschitnoe-steklo-premium.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Cadorabo glass for Redmi A1 / A2",
+"https://www.mediamarkt.de/de/product/_cadorabo-3x-schutzglas-tempered-glas-schutzfoliefur-redmi-a1-a2-144306185.html"
 ],
 [
 "ArmorStandart: ArmorStandart Pro tempered glass for Xiaomi Redmi A1/Redmi A1+/Poco C50",
@@ -68070,6 +68190,14 @@
 "https://lux-case.co.uk/products/imak-h-xiaomi-poco-x6-pro-xiaomi-redmi-k70e-tempered-glass-screen-protector-lcs24-304-734"
 ],
 [
+"MediaMarkt (product name in its sitemap): Wigento glass for Xiaomi Redmi K70E / Poco X6 Pro",
+"https://www.mediamarkt.de/de/product/_wigento-1x-display-h9-full-hart-glas-schutzglasfur-xiaomi-redmi-k70e-poco-x6-pro-136538831.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Wigento glass for Xiaomi Redmi K70E / Poco X6 Pro",
+"https://www.mediamarkt.de/de/product/_wigento-2x-display-h9-full-hart-glas-schutzglasfur-xiaomi-redmi-k70e-poco-x6-pro-136538901.html"
+],
+[
 "Prom.ua, GCase: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e 6D \u0434\u043b\u044f Poco X6/ X6 Pro 5G/Poco F6 5G/ Note 13/13 Pro 5G",
 "https://prom.ua/ua/p2899410153-zaschitnoe-steklo-dlya.html"
 ],
@@ -68257,6 +68385,10 @@
 [
 "Tech-Protect (mobilego.hu): Xiaomi Redmi Note 14 Pro 4G/5G/14 Pro+ 5G",
 "https://www.mobilego.hu/tech-protect-glass-uv-2x-ochranne-sklo-na-xiaomi-redmi-note-14-pro-4g---5g---14-pro-plus-5g---poco-x7-5g-dTEC361410.htm"
+],
+[
+"MediaMarkt (product name in its sitemap): Accezz glass for Xiaomi Xiaomi Redmi Note 14 Pro 4G / Xiaomi Redmi Note 14 Pro 5G / Xiaomi Redmi Note 14 Pro Plus 5G",
+"https://www.mediamarkt.de/de/product/_accezz-gehard-glas-screenprotector-displayschutz-fur-xiaomi-xiaomi-redmi-note-14-pro-4g-xiaomi-redmi-note-14-pro-5g-xiaomi-redmi-note-14-pro-plus-5g-150813359.html"
 ],
 [
 "MP.cz: Tvrzen\u00e9 sklo PanzerGlass Xiaomi Redmi Note 14 Pro/14 Pro 5G/14 Pro+ 5G",
@@ -84361,6 +84493,14 @@
 "https://www.mediamarkt.at/de/product/_cofi-3x-schutz-glas-9h-displayschutzfur-vivo-y16-y02s-105556686"
 ],
 [
+"MediaMarkt (product name in its sitemap): Cofi glass for Vivo Y16 / Y02S",
+"https://www.mediamarkt.de/de/product/_cofi-3x-schutz-glas-9h-displayschutzfur-vivo-y16-y02s-105556686.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Cofi glass for Vivo Y16 / Y02S",
+"https://www.mediamarkt.de/de/product/_cofi-schutzglas-9h-displayschutzfur-vivo-y16-y02s-105556749.html"
+],
+[
 "Flipkart (GDBUY)",
 "https://www.flipkart.com/gdbuy-tempered-glass-guard-vivo-y02t-y02/p/itm32786f00c276f?pid=ACCGKYTQZ5SWEURF"
 ],
@@ -84419,6 +84559,14 @@
 [
 "Tvrzenaskla.eu: Dux Ducis Vivo Y35 / Vivo Y22 / Vivo Y22s tempered glass",
 "https://tvrzenaskla.eu/dux-ducis-9d-tvrzene-sklo-vivo-y35-vivo-y22-vivo-y22s-cerne"
+],
+[
+"MediaMarkt (product name in its sitemap): Cofi glass for Vivo Y35 / Y22",
+"https://www.mediamarkt.de/de/product/_cofi-3x-schutz-glas-9h-displayschutzfur-vivo-y35-y22-105556713.html"
+],
+[
+"MediaMarkt (product name in its sitemap): Cofi glass for Vivo Y35 / Y22",
+"https://www.mediamarkt.de/de/product/_cofi-schutzglas-9h-displayschutzfur-vivo-y35-y22-105556671.html"
 ],
 [
 "Flipkart (Olonga)",
