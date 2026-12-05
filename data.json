@@ -7382,26 +7382,37 @@
 ],
 "models": [
 "Galaxy Grand I9080",
-"Galaxy Grand I9082"
+"Galaxy Grand I9082",
+"Galaxy Grand Neo"
 ],
 "released": [
 "2012-12",
-"2012-12"
+"2012-12",
+"2014-01"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm Galaxy Grand I9082, Galaxy Grand Neo. The rest match on specs: test before swapping. Cadorabo sells one tempered glass for the Galaxy Grand Duos (I9082) and Grand Neo (K\u00e4rkk\u00e4inen)",
 "device": "Phone",
+"sources": [
+[
+"K\u00e4rkk\u00e4inen: Cadorabo Samsung Galaxy Grand Duos / Grand Neo karkaistu suojalasi",
+"https://www.karkkainen.com/verkkokauppa/cadorabo-samsung-galaxy-grand-duos-grand-neo-karkaistu-suojalasi"
+]
+],
 "codes": [
 "GT-I9080, GT-I9080L",
-"GT-I9082, GT-I9082Z, GT-I9082L"
+"GT-I9082, GT-I9082Z, GT-I9082L",
+"GT-I9060I, GT-I9062, GT-I9060, GT-I9060C, GT-I9060M, GT-I9060L, GT-I9168I"
 ],
 "screens": [
 "5.0in",
-"5.0in"
+"5.0in",
+"5.01in"
 ],
 "dims": [
 "143.5 x 76.9 x 9.6 mm",
-"143.5 x 76.9 x 9.6 mm"
+"143.5 x 76.9 x 9.6 mm",
+"143.7 x 77.1 x 9.6 mm"
 ]
 },
 {
@@ -8378,31 +8389,6 @@
 "SAM"
 ],
 "models": [
-"Galaxy Grand Neo"
-],
-"released": [
-"2014-01"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"GT-I9060I, GT-I9062, GT-I9060, GT-I9060C, GT-I9060M, GT-I9060L, GT-I9168I"
-],
-"screens": [
-"5.01in"
-],
-"dims": [
-"143.7 x 77.1 x 9.6 mm"
-]
-},
-{
-"id": "SAM-1225",
-"brand": "Samsung",
-"brands": [
-"SAM"
-],
-"models": [
 "Galaxy Note 3 Neo",
 "Galaxy Note 3 Neo Duos"
 ],
@@ -8427,7 +8413,7 @@
 ]
 },
 {
-"id": "SAM-1226",
+"id": "SAM-1225",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8452,7 +8438,7 @@
 ]
 },
 {
-"id": "SAM-1227",
+"id": "SAM-1226",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8477,7 +8463,7 @@
 ]
 },
 {
-"id": "SAM-1228",
+"id": "SAM-1227",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8527,7 +8513,7 @@
 ]
 },
 {
-"id": "SAM-1229",
+"id": "SAM-1228",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8552,7 +8538,7 @@
 ]
 },
 {
-"id": "SAM-1230",
+"id": "SAM-1229",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8577,7 +8563,7 @@
 ]
 },
 {
-"id": "SAM-1231",
+"id": "SAM-1230",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8602,7 +8588,7 @@
 ]
 },
 {
-"id": "SAM-1232",
+"id": "SAM-1231",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8627,7 +8613,7 @@
 ]
 },
 {
-"id": "SAM-1233",
+"id": "SAM-1232",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8657,7 +8643,7 @@
 ]
 },
 {
-"id": "SAM-1234",
+"id": "SAM-1233",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8682,7 +8668,7 @@
 ]
 },
 {
-"id": "SAM-1235",
+"id": "SAM-1234",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8707,7 +8693,7 @@
 ]
 },
 {
-"id": "SAM-1236",
+"id": "SAM-1235",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8732,7 +8718,7 @@
 ]
 },
 {
-"id": "SAM-1237",
+"id": "SAM-1236",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8757,7 +8743,7 @@
 ]
 },
 {
-"id": "SAM-1238",
+"id": "SAM-1237",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8782,7 +8768,7 @@
 ]
 },
 {
-"id": "SAM-1239",
+"id": "SAM-1238",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8807,7 +8793,7 @@
 ]
 },
 {
-"id": "SAM-1240",
+"id": "SAM-1239",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8832,7 +8818,7 @@
 ]
 },
 {
-"id": "SAM-1241",
+"id": "SAM-1240",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8857,7 +8843,7 @@
 ]
 },
 {
-"id": "SAM-1242",
+"id": "SAM-1241",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8882,7 +8868,7 @@
 ]
 },
 {
-"id": "SAM-1243",
+"id": "SAM-1242",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8912,7 +8898,7 @@
 ]
 },
 {
-"id": "SAM-1244",
+"id": "SAM-1243",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8942,7 +8928,7 @@
 ]
 },
 {
-"id": "SAM-1245",
+"id": "SAM-1244",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -8967,7 +8953,7 @@
 ]
 },
 {
-"id": "SAM-1246",
+"id": "SAM-1245",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9003,7 +8989,7 @@
 ]
 },
 {
-"id": "SAM-1247",
+"id": "SAM-1246",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9028,7 +9014,7 @@
 ]
 },
 {
-"id": "SAM-1248",
+"id": "SAM-1247",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9063,7 +9049,7 @@
 ]
 },
 {
-"id": "SAM-1249",
+"id": "SAM-1248",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9088,7 +9074,7 @@
 ]
 },
 {
-"id": "SAM-1250",
+"id": "SAM-1249",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9118,7 +9104,7 @@
 ]
 },
 {
-"id": "SAM-1251",
+"id": "SAM-1250",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9143,7 +9129,7 @@
 ]
 },
 {
-"id": "SAM-1252",
+"id": "SAM-1251",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9178,7 +9164,7 @@
 ]
 },
 {
-"id": "SAM-1253",
+"id": "SAM-1252",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9209,7 +9195,7 @@
 ]
 },
 {
-"id": "SAM-1254",
+"id": "SAM-1253",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9234,7 +9220,7 @@
 ]
 },
 {
-"id": "SAM-1255",
+"id": "SAM-1254",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9259,7 +9245,7 @@
 ]
 },
 {
-"id": "SAM-1256",
+"id": "SAM-1255",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9284,7 +9270,7 @@
 ]
 },
 {
-"id": "SAM-1257",
+"id": "SAM-1256",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9309,7 +9295,7 @@
 ]
 },
 {
-"id": "SAM-1258",
+"id": "SAM-1257",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9339,7 +9325,7 @@
 ]
 },
 {
-"id": "SAM-1259",
+"id": "SAM-1258",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9369,7 +9355,7 @@
 ]
 },
 {
-"id": "SAM-1260",
+"id": "SAM-1259",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9394,7 +9380,7 @@
 ]
 },
 {
-"id": "SAM-1261",
+"id": "SAM-1260",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9419,7 +9405,7 @@
 ]
 },
 {
-"id": "SAM-1262",
+"id": "SAM-1261",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9444,7 +9430,7 @@
 ]
 },
 {
-"id": "SAM-1263",
+"id": "SAM-1262",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9469,7 +9455,7 @@
 ]
 },
 {
-"id": "SAM-1264",
+"id": "SAM-1263",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9494,7 +9480,7 @@
 ]
 },
 {
-"id": "SAM-1265",
+"id": "SAM-1264",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9524,7 +9510,7 @@
 ]
 },
 {
-"id": "SAM-1266",
+"id": "SAM-1265",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9549,7 +9535,7 @@
 ]
 },
 {
-"id": "SAM-1267",
+"id": "SAM-1266",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9579,7 +9565,7 @@
 ]
 },
 {
-"id": "SAM-1268",
+"id": "SAM-1267",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9609,7 +9595,7 @@
 ]
 },
 {
-"id": "SAM-1269",
+"id": "SAM-1268",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9634,7 +9620,7 @@
 ]
 },
 {
-"id": "SAM-1270",
+"id": "SAM-1269",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9659,7 +9645,7 @@
 ]
 },
 {
-"id": "SAM-1271",
+"id": "SAM-1270",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9684,7 +9670,7 @@
 ]
 },
 {
-"id": "SAM-1272",
+"id": "SAM-1271",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9714,7 +9700,7 @@
 ]
 },
 {
-"id": "SAM-1273",
+"id": "SAM-1272",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9739,7 +9725,7 @@
 ]
 },
 {
-"id": "SAM-1274",
+"id": "SAM-1273",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9764,7 +9750,7 @@
 ]
 },
 {
-"id": "SAM-1275",
+"id": "SAM-1274",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9789,7 +9775,7 @@
 ]
 },
 {
-"id": "SAM-1276",
+"id": "SAM-1275",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9819,7 +9805,7 @@
 ]
 },
 {
-"id": "SAM-1277",
+"id": "SAM-1276",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9844,7 +9830,7 @@
 ]
 },
 {
-"id": "SAM-1278",
+"id": "SAM-1277",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9879,7 +9865,7 @@
 ]
 },
 {
-"id": "SAM-1279",
+"id": "SAM-1278",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9914,7 +9900,7 @@
 ]
 },
 {
-"id": "SAM-1280",
+"id": "SAM-1279",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9939,7 +9925,7 @@
 ]
 },
 {
-"id": "SAM-1281",
+"id": "SAM-1280",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9969,7 +9955,7 @@
 ]
 },
 {
-"id": "SAM-1282",
+"id": "SAM-1281",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -9994,7 +9980,7 @@
 ]
 },
 {
-"id": "SAM-1283",
+"id": "SAM-1282",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10038,7 +10024,7 @@
 ]
 },
 {
-"id": "SAM-1284",
+"id": "SAM-1283",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10073,7 +10059,7 @@
 ]
 },
 {
-"id": "SAM-1285",
+"id": "SAM-1284",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10098,7 +10084,7 @@
 ]
 },
 {
-"id": "SAM-1286",
+"id": "SAM-1285",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10123,7 +10109,7 @@
 ]
 },
 {
-"id": "SAM-1287",
+"id": "SAM-1286",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10148,7 +10134,7 @@
 ]
 },
 {
-"id": "SAM-1288",
+"id": "SAM-1287",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10173,7 +10159,7 @@
 ]
 },
 {
-"id": "SAM-1289",
+"id": "SAM-1288",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10198,7 +10184,7 @@
 ]
 },
 {
-"id": "SAM-1290",
+"id": "SAM-1289",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10223,7 +10209,7 @@
 ]
 },
 {
-"id": "SAM-1291",
+"id": "SAM-1290",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10253,7 +10239,7 @@
 ]
 },
 {
-"id": "SAM-1292",
+"id": "SAM-1291",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10283,7 +10269,7 @@
 ]
 },
 {
-"id": "SAM-1293",
+"id": "SAM-1292",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10308,7 +10294,7 @@
 ]
 },
 {
-"id": "SAM-1294",
+"id": "SAM-1293",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10333,7 +10319,7 @@
 ]
 },
 {
-"id": "SAM-1295",
+"id": "SAM-1294",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10358,7 +10344,7 @@
 ]
 },
 {
-"id": "SAM-1296",
+"id": "SAM-1295",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10383,7 +10369,7 @@
 ]
 },
 {
-"id": "SAM-1297",
+"id": "SAM-1296",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10408,7 +10394,7 @@
 ]
 },
 {
-"id": "SAM-1298",
+"id": "SAM-1297",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10433,7 +10419,7 @@
 ]
 },
 {
-"id": "SAM-1299",
+"id": "SAM-1298",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10458,7 +10444,7 @@
 ]
 },
 {
-"id": "SAM-1300",
+"id": "SAM-1299",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10483,7 +10469,7 @@
 ]
 },
 {
-"id": "SAM-1301",
+"id": "SAM-1300",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10508,7 +10494,7 @@
 ]
 },
 {
-"id": "SAM-1302",
+"id": "SAM-1301",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10530,7 +10516,7 @@
 ]
 },
 {
-"id": "SAM-1303",
+"id": "SAM-1302",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10560,7 +10546,7 @@
 ]
 },
 {
-"id": "SAM-1304",
+"id": "SAM-1303",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10585,7 +10571,7 @@
 ]
 },
 {
-"id": "SAM-1305",
+"id": "SAM-1304",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10610,7 +10596,7 @@
 ]
 },
 {
-"id": "SAM-1306",
+"id": "SAM-1305",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10645,7 +10631,7 @@
 ]
 },
 {
-"id": "SAM-1307",
+"id": "SAM-1306",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10670,7 +10656,7 @@
 ]
 },
 {
-"id": "SAM-1308",
+"id": "SAM-1307",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10723,7 +10709,7 @@
 ]
 },
 {
-"id": "SAM-1309",
+"id": "SAM-1308",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10762,7 +10748,7 @@
 ]
 },
 {
-"id": "SAM-1310",
+"id": "SAM-1309",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10787,7 +10773,7 @@
 ]
 },
 {
-"id": "SAM-1311",
+"id": "SAM-1310",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10812,7 +10798,7 @@
 ]
 },
 {
-"id": "SAM-1312",
+"id": "SAM-1311",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10847,7 +10833,7 @@
 ]
 },
 {
-"id": "SAM-1313",
+"id": "SAM-1312",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10877,7 +10863,7 @@
 ]
 },
 {
-"id": "SAM-1314",
+"id": "SAM-1313",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10902,7 +10888,7 @@
 ]
 },
 {
-"id": "SAM-1315",
+"id": "SAM-1314",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10927,7 +10913,7 @@
 ]
 },
 {
-"id": "SAM-1316",
+"id": "SAM-1315",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10952,7 +10938,7 @@
 ]
 },
 {
-"id": "SAM-1317",
+"id": "SAM-1316",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -10977,7 +10963,7 @@
 ]
 },
 {
-"id": "SAM-1318",
+"id": "SAM-1317",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11002,7 +10988,7 @@
 ]
 },
 {
-"id": "SAM-1319",
+"id": "SAM-1318",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11027,7 +11013,7 @@
 ]
 },
 {
-"id": "SAM-1320",
+"id": "SAM-1319",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11071,7 +11057,7 @@
 ]
 },
 {
-"id": "SAM-1321",
+"id": "SAM-1320",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11096,7 +11082,7 @@
 ]
 },
 {
-"id": "SAM-1322",
+"id": "SAM-1321",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11121,7 +11107,7 @@
 ]
 },
 {
-"id": "SAM-1323",
+"id": "SAM-1322",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11152,7 +11138,7 @@
 ]
 },
 {
-"id": "SAM-1324",
+"id": "SAM-1323",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11177,7 +11163,7 @@
 ]
 },
 {
-"id": "SAM-1325",
+"id": "SAM-1324",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11202,7 +11188,7 @@
 ]
 },
 {
-"id": "SAM-1326",
+"id": "SAM-1325",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11227,7 +11213,7 @@
 ]
 },
 {
-"id": "SAM-1327",
+"id": "SAM-1326",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11252,7 +11238,7 @@
 ]
 },
 {
-"id": "SAM-1328",
+"id": "SAM-1327",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11288,7 +11274,7 @@
 ]
 },
 {
-"id": "SAM-1329",
+"id": "SAM-1328",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11319,7 +11305,7 @@
 ]
 },
 {
-"id": "SAM-1330",
+"id": "SAM-1329",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11344,7 +11330,7 @@
 ]
 },
 {
-"id": "SAM-1331",
+"id": "SAM-1330",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11369,7 +11355,7 @@
 ]
 },
 {
-"id": "SAM-1332",
+"id": "SAM-1331",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11394,7 +11380,7 @@
 ]
 },
 {
-"id": "SAM-1333",
+"id": "SAM-1332",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11419,7 +11405,7 @@
 ]
 },
 {
-"id": "SAM-1334",
+"id": "SAM-1333",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11444,7 +11430,7 @@
 ]
 },
 {
-"id": "SAM-1335",
+"id": "SAM-1334",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11469,7 +11455,7 @@
 ]
 },
 {
-"id": "SAM-1336",
+"id": "SAM-1335",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11494,7 +11480,7 @@
 ]
 },
 {
-"id": "SAM-1337",
+"id": "SAM-1336",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11519,7 +11505,7 @@
 ]
 },
 {
-"id": "SAM-1338",
+"id": "SAM-1337",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11562,7 +11548,7 @@
 ]
 },
 {
-"id": "SAM-1339",
+"id": "SAM-1338",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11597,7 +11583,7 @@
 ]
 },
 {
-"id": "SAM-1340",
+"id": "SAM-1339",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11628,7 +11614,7 @@
 ]
 },
 {
-"id": "SAM-1341",
+"id": "SAM-1340",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11653,7 +11639,7 @@
 ]
 },
 {
-"id": "SAM-1342",
+"id": "SAM-1341",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11678,7 +11664,7 @@
 ]
 },
 {
-"id": "SAM-1343",
+"id": "SAM-1342",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11703,7 +11689,7 @@
 ]
 },
 {
-"id": "SAM-1344",
+"id": "SAM-1343",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11739,7 +11725,7 @@
 ]
 },
 {
-"id": "SAM-1345",
+"id": "SAM-1344",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11770,7 +11756,7 @@
 ]
 },
 {
-"id": "SAM-1346",
+"id": "SAM-1345",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11795,7 +11781,7 @@
 ]
 },
 {
-"id": "SAM-1347",
+"id": "SAM-1346",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11820,7 +11806,7 @@
 ]
 },
 {
-"id": "SAM-1348",
+"id": "SAM-1347",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11845,7 +11831,7 @@
 ]
 },
 {
-"id": "SAM-1349",
+"id": "SAM-1348",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11870,7 +11856,7 @@
 ]
 },
 {
-"id": "SAM-1350",
+"id": "SAM-1349",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11900,7 +11886,7 @@
 ]
 },
 {
-"id": "SAM-1351",
+"id": "SAM-1350",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11935,7 +11921,7 @@
 ]
 },
 {
-"id": "SAM-1352",
+"id": "SAM-1351",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -11979,7 +11965,7 @@
 ]
 },
 {
-"id": "SAM-1353",
+"id": "SAM-1352",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12004,7 +11990,7 @@
 ]
 },
 {
-"id": "SAM-1354",
+"id": "SAM-1353",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12029,7 +12015,7 @@
 ]
 },
 {
-"id": "SAM-1355",
+"id": "SAM-1354",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12045,7 +12031,7 @@
 "device": "Phone"
 },
 {
-"id": "SAM-1356",
+"id": "SAM-1355",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12070,7 +12056,7 @@
 ]
 },
 {
-"id": "SAM-1357",
+"id": "SAM-1356",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12105,7 +12091,7 @@
 ]
 },
 {
-"id": "SAM-1358",
+"id": "SAM-1357",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12152,7 +12138,7 @@
 ]
 },
 {
-"id": "SAM-1359",
+"id": "SAM-1358",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12200,7 +12186,7 @@
 ]
 },
 {
-"id": "SAM-1360",
+"id": "SAM-1359",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12235,7 +12221,7 @@
 ]
 },
 {
-"id": "SAM-1361",
+"id": "SAM-1360",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12454,7 +12440,7 @@
 ]
 },
 {
-"id": "SAM-1362",
+"id": "SAM-1361",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12485,7 +12471,7 @@
 ]
 },
 {
-"id": "SAM-1363",
+"id": "SAM-1362",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12521,7 +12507,7 @@
 ]
 },
 {
-"id": "SAM-1364",
+"id": "SAM-1363",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12559,7 +12545,7 @@
 ]
 },
 {
-"id": "SAM-1365",
+"id": "SAM-1364",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12587,7 +12573,7 @@
 ]
 },
 {
-"id": "SAM-1366",
+"id": "SAM-1365",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12620,7 +12606,7 @@
 ]
 },
 {
-"id": "SAM-1367",
+"id": "SAM-1366",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12659,7 +12645,7 @@
 ]
 },
 {
-"id": "SAM-1368",
+"id": "SAM-1367",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12711,7 +12697,7 @@
 ]
 },
 {
-"id": "SAM-1369",
+"id": "SAM-1368",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12771,7 +12757,7 @@
 ]
 },
 {
-"id": "SAM-1370",
+"id": "SAM-1369",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12815,7 +12801,7 @@
 ]
 },
 {
-"id": "SAM-1371",
+"id": "SAM-1370",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12859,7 +12845,7 @@
 ]
 },
 {
-"id": "SAM-1372",
+"id": "SAM-1371",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12884,7 +12870,7 @@
 ]
 },
 {
-"id": "SAM-1373",
+"id": "SAM-1372",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12940,7 +12926,7 @@
 ]
 },
 {
-"id": "SAM-1374",
+"id": "SAM-1373",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -12973,7 +12959,7 @@
 ]
 },
 {
-"id": "SAM-1375",
+"id": "SAM-1374",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13016,7 +13002,7 @@
 ]
 },
 {
-"id": "SAM-1376",
+"id": "SAM-1375",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13059,7 +13045,7 @@
 ]
 },
 {
-"id": "SAM-1377",
+"id": "SAM-1376",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13084,7 +13070,7 @@
 ]
 },
 {
-"id": "SAM-1378",
+"id": "SAM-1377",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13128,7 +13114,7 @@
 ]
 },
 {
-"id": "SAM-1379",
+"id": "SAM-1378",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13266,7 +13252,7 @@
 ]
 },
 {
-"id": "SAM-1380",
+"id": "SAM-1379",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13301,7 +13287,7 @@
 ]
 },
 {
-"id": "SAM-1381",
+"id": "SAM-1380",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13332,7 +13318,7 @@
 ]
 },
 {
-"id": "SAM-1382",
+"id": "SAM-1381",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13357,7 +13343,7 @@
 ]
 },
 {
-"id": "SAM-1383",
+"id": "SAM-1382",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13390,7 +13376,7 @@
 ]
 },
 {
-"id": "SAM-1384",
+"id": "SAM-1383",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13451,7 +13437,7 @@
 ]
 },
 {
-"id": "SAM-1385",
+"id": "SAM-1384",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13492,7 +13478,7 @@
 ]
 },
 {
-"id": "SAM-1386",
+"id": "SAM-1385",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13540,7 +13526,7 @@
 ]
 },
 {
-"id": "SAM-1387",
+"id": "SAM-1386",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13576,7 +13562,7 @@
 ]
 },
 {
-"id": "SAM-1388",
+"id": "SAM-1387",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13607,7 +13593,7 @@
 ]
 },
 {
-"id": "SAM-1389",
+"id": "SAM-1388",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13681,7 +13667,7 @@
 ]
 },
 {
-"id": "SAM-1390",
+"id": "SAM-1389",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13720,7 +13706,7 @@
 ]
 },
 {
-"id": "SAM-1391",
+"id": "SAM-1390",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13761,7 +13747,7 @@
 ]
 },
 {
-"id": "SAM-1392",
+"id": "SAM-1391",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13800,7 +13786,7 @@
 ]
 },
 {
-"id": "SAM-1393",
+"id": "SAM-1392",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13835,7 +13821,7 @@
 ]
 },
 {
-"id": "SAM-1394",
+"id": "SAM-1393",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13875,7 +13861,7 @@
 ]
 },
 {
-"id": "SAM-1395",
+"id": "SAM-1394",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13941,7 +13927,7 @@
 ]
 },
 {
-"id": "SAM-1396",
+"id": "SAM-1395",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -13980,7 +13966,7 @@
 ]
 },
 {
-"id": "SAM-1397",
+"id": "SAM-1396",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14020,7 +14006,7 @@
 ]
 },
 {
-"id": "SAM-1398",
+"id": "SAM-1397",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14048,7 +14034,7 @@
 ]
 },
 {
-"id": "SAM-1399",
+"id": "SAM-1398",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14073,7 +14059,7 @@
 ]
 },
 {
-"id": "SAM-1400",
+"id": "SAM-1399",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14113,7 +14099,7 @@
 ]
 },
 {
-"id": "SAM-1401",
+"id": "SAM-1400",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14510,7 +14496,7 @@
 ]
 },
 {
-"id": "SAM-1402",
+"id": "SAM-1401",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14544,7 +14530,7 @@
 ]
 },
 {
-"id": "SAM-1403",
+"id": "SAM-1402",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14578,7 +14564,7 @@
 ]
 },
 {
-"id": "SAM-1404",
+"id": "SAM-1403",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14633,7 +14619,7 @@
 ]
 },
 {
-"id": "SAM-1405",
+"id": "SAM-1404",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14658,7 +14644,7 @@
 ]
 },
 {
-"id": "SAM-1406",
+"id": "SAM-1405",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14732,7 +14718,7 @@
 ]
 },
 {
-"id": "SAM-1407",
+"id": "SAM-1406",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14775,7 +14761,7 @@
 ]
 },
 {
-"id": "SAM-1408",
+"id": "SAM-1407",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14803,7 +14789,7 @@
 ]
 },
 {
-"id": "SAM-1409",
+"id": "SAM-1408",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14828,7 +14814,7 @@
 ]
 },
 {
-"id": "SAM-1410",
+"id": "SAM-1409",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14876,7 +14862,7 @@
 ]
 },
 {
-"id": "SAM-1411",
+"id": "SAM-1410",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14927,7 +14913,7 @@
 ]
 },
 {
-"id": "SAM-1412",
+"id": "SAM-1411",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14952,7 +14938,7 @@
 ]
 },
 {
-"id": "SAM-1413",
+"id": "SAM-1412",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -14977,7 +14963,7 @@
 ]
 },
 {
-"id": "SAM-1414",
+"id": "SAM-1413",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15005,7 +14991,7 @@
 ]
 },
 {
-"id": "SAM-1415",
+"id": "SAM-1414",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15033,7 +15019,7 @@
 ]
 },
 {
-"id": "SAM-1416",
+"id": "SAM-1415",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15064,7 +15050,7 @@
 ]
 },
 {
-"id": "SAM-1417",
+"id": "SAM-1416",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15107,7 +15093,7 @@
 ]
 },
 {
-"id": "SAM-1418",
+"id": "SAM-1417",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15146,7 +15132,7 @@
 ]
 },
 {
-"id": "SAM-1419",
+"id": "SAM-1418",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15201,7 +15187,7 @@
 ]
 },
 {
-"id": "SAM-1420",
+"id": "SAM-1419",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15453,7 +15439,7 @@
 ]
 },
 {
-"id": "SAM-1421",
+"id": "SAM-1420",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15496,7 +15482,7 @@
 ]
 },
 {
-"id": "SAM-1422",
+"id": "SAM-1421",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15537,7 +15523,7 @@
 ]
 },
 {
-"id": "SAM-1423",
+"id": "SAM-1422",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15565,7 +15551,7 @@
 ]
 },
 {
-"id": "SAM-1424",
+"id": "SAM-1423",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15608,7 +15594,7 @@
 ]
 },
 {
-"id": "SAM-1425",
+"id": "SAM-1424",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15662,7 +15648,7 @@
 ]
 },
 {
-"id": "SAM-1426",
+"id": "SAM-1425",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15706,7 +15692,7 @@
 ]
 },
 {
-"id": "SAM-1427",
+"id": "SAM-1426",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15745,7 +15731,7 @@
 ]
 },
 {
-"id": "SAM-1428",
+"id": "SAM-1427",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15793,7 +15779,7 @@
 ]
 },
 {
-"id": "SAM-1429",
+"id": "SAM-1428",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15837,7 +15823,7 @@
 ]
 },
 {
-"id": "SAM-1430",
+"id": "SAM-1429",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15906,7 +15892,7 @@
 ]
 },
 {
-"id": "SAM-1431",
+"id": "SAM-1430",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -15978,7 +15964,7 @@
 ]
 },
 {
-"id": "SAM-1432",
+"id": "SAM-1431",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -16245,7 +16231,7 @@
 ]
 },
 {
-"id": "SAM-1433",
+"id": "SAM-1432",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -16308,7 +16294,7 @@
 ]
 },
 {
-"id": "SAM-1434",
+"id": "SAM-1433",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -16351,7 +16337,7 @@
 ]
 },
 {
-"id": "SAM-1435",
+"id": "SAM-1434",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -16415,7 +16401,7 @@
 ]
 },
 {
-"id": "SAM-1436",
+"id": "SAM-1435",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -16462,7 +16448,7 @@
 ]
 },
 {
-"id": "SAM-1437",
+"id": "SAM-1436",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -16515,7 +16501,7 @@
 ]
 },
 {
-"id": "SAM-1438",
+"id": "SAM-1437",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -16557,7 +16543,7 @@
 ]
 },
 {
-"id": "SAM-1439",
+"id": "SAM-1438",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17004,7 +16990,7 @@
 ]
 },
 {
-"id": "SAM-1440",
+"id": "SAM-1439",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17522,7 +17508,7 @@
 ]
 },
 {
-"id": "SAM-1441",
+"id": "SAM-1440",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17550,7 +17536,7 @@
 ]
 },
 {
-"id": "SAM-1442",
+"id": "SAM-1441",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17592,7 +17578,7 @@
 ]
 },
 {
-"id": "SAM-1443",
+"id": "SAM-1442",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17634,7 +17620,7 @@
 ]
 },
 {
-"id": "SAM-1444",
+"id": "SAM-1443",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17693,7 +17679,7 @@
 ]
 },
 {
-"id": "SAM-1445",
+"id": "SAM-1444",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17744,7 +17730,7 @@
 ]
 },
 {
-"id": "SAM-1446",
+"id": "SAM-1445",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17772,7 +17758,7 @@
 ]
 },
 {
-"id": "SAM-1447",
+"id": "SAM-1446",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17806,7 +17792,7 @@
 ]
 },
 {
-"id": "SAM-1448",
+"id": "SAM-1447",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17845,7 +17831,7 @@
 ]
 },
 {
-"id": "SAM-1449",
+"id": "SAM-1448",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17879,7 +17865,7 @@
 ]
 },
 {
-"id": "SAM-1450",
+"id": "SAM-1449",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17922,7 +17908,7 @@
 ]
 },
 {
-"id": "SAM-1451",
+"id": "SAM-1450",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17947,7 +17933,7 @@
 ]
 },
 {
-"id": "SAM-1452",
+"id": "SAM-1451",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -17986,7 +17972,7 @@
 ]
 },
 {
-"id": "SAM-1453",
+"id": "SAM-1452",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18008,7 +17994,7 @@
 ]
 },
 {
-"id": "SAM-1454",
+"id": "SAM-1453",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18044,7 +18030,7 @@
 ]
 },
 {
-"id": "SAM-1455",
+"id": "SAM-1454",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18066,7 +18052,7 @@
 ]
 },
 {
-"id": "SAM-1456",
+"id": "SAM-1455",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18082,7 +18068,7 @@
 "device": "Phone"
 },
 {
-"id": "SAM-1457",
+"id": "SAM-1456",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -123440,29 +123426,40 @@
 ],
 "models": [
 "LG G7 ThinQ",
+"LG G7 Fit",
 "LG G7 One",
 "LG Q9"
 ],
 "released": [
 "2018-05",
 "2018-08",
+"2018-08",
 "2019-01"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm LG G7 ThinQ, LG G7 Fit, LG G7 One. The rest match on specs: test before swapping. Cadorabo sells one tempered glass for the LG G7 ThinQ, G7 Fit and G7 One (K\u00e4rkk\u00e4inen)",
 "device": "Phone",
+"sources": [
+[
+"K\u00e4rkk\u00e4inen: Cadorabo LG G7 ThinQ / Fit / One karkaistu suojalasi",
+"https://www.karkkainen.com/verkkokauppa/cadorabo-lg-g7-thinq-fit-one-karkaistu-suojalasi"
+]
+],
 "codes": [
 "LM-G710, LM-G710N, LM-G710VM, G710, SM-G710, LM-G710V",
+"LM-Q850, LMQ850EM, LMQ850QM, LMQ850EMW",
 "LMQ910UM, LM-Q910, LM-X510K, LM-Q927L, LM-X510S",
 "LM-Q925S, LM-Q925L, LM-Q925K"
 ],
 "screens": [
 "6.1in",
 "6.1in",
+"6.1in",
 "6.1in"
 ],
 "dims": [
 "153.2 x 71.9 x 7.9 mm",
+"153.2 x 71.9 x 8 mm",
 "153.2 x 71.9 x 7.9 mm",
 "153.2 x 71.9 x 7.9 mm"
 ]
@@ -123613,31 +123610,6 @@
 "LGE"
 ],
 "models": [
-"LG G7 Fit"
-],
-"released": [
-"2018-08"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"LM-Q850, LMQ850EM, LMQ850QM, LMQ850EMW"
-],
-"screens": [
-"6.1in"
-],
-"dims": [
-"153.2 x 71.9 x 8 mm"
-]
-},
-{
-"id": "LGE-1204",
-"brand": "LG",
-"brands": [
-"LGE"
-],
-"models": [
 "LG Q8 (2018)"
 ],
 "released": [
@@ -123657,7 +123629,7 @@
 ]
 },
 {
-"id": "LGE-1205",
+"id": "LGE-1204",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123682,7 +123654,7 @@
 ]
 },
 {
-"id": "LGE-1206",
+"id": "LGE-1205",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123707,7 +123679,7 @@
 ]
 },
 {
-"id": "LGE-1207",
+"id": "LGE-1206",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123742,7 +123714,7 @@
 ]
 },
 {
-"id": "LGE-1208",
+"id": "LGE-1207",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123767,7 +123739,7 @@
 ]
 },
 {
-"id": "LGE-1209",
+"id": "LGE-1208",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123802,7 +123774,7 @@
 ]
 },
 {
-"id": "LGE-1210",
+"id": "LGE-1209",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123816,8 +123788,18 @@
 "2019-02"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Cellularline sells one screen protector for the LG K50 and Q60, and an unbranded armoured glass is listed for both (Digitec). Same body size and screen specs: test before swapping",
 "device": "Phone",
+"sources": [
+[
+"Digitec: Cellularline Screen Protector, LG K50/Q60, Black",
+"https://www.digitec.ch/en/s1/product/cellularline-screen-protector-lg-k50q60-black-1-piece-lg-k50-mobile-phone-screen-protectors-60734113"
+],
+[
+"Digitec: OEM SM armoured glass LG Q60 (listed for the LG Q60 and LG K50)",
+"https://www.digitec.ch/en/s1/product/oem-sm-armoured-glass-lg-q60-1-piece-lg-q60-lg-k50-mobile-phone-screen-protectors-34520118"
+]
+],
 "codes": [
 "LMX520BMW, LMX520EMW, LM-X520, 802LG",
 "LMX525EAW, LMX525BAW, LM-X525"
@@ -123832,7 +123814,7 @@
 ]
 },
 {
-"id": "LGE-1211",
+"id": "LGE-1210",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123857,7 +123839,7 @@
 ]
 },
 {
-"id": "LGE-1212",
+"id": "LGE-1211",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123882,7 +123864,7 @@
 ]
 },
 {
-"id": "LGE-1213",
+"id": "LGE-1212",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123907,7 +123889,7 @@
 ]
 },
 {
-"id": "LGE-1214",
+"id": "LGE-1213",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123932,7 +123914,7 @@
 ]
 },
 {
-"id": "LGE-1215",
+"id": "LGE-1214",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123957,7 +123939,7 @@
 ]
 },
 {
-"id": "LGE-1216",
+"id": "LGE-1215",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -123982,7 +123964,7 @@
 ]
 },
 {
-"id": "LGE-1217",
+"id": "LGE-1216",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124007,7 +123989,7 @@
 ]
 },
 {
-"id": "LGE-1218",
+"id": "LGE-1217",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124038,7 +124020,7 @@
 ]
 },
 {
-"id": "LGE-1219",
+"id": "LGE-1218",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124073,7 +124055,7 @@
 ]
 },
 {
-"id": "LGE-1220",
+"id": "LGE-1219",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124086,9 +124068,15 @@
 "2019-09",
 "2019-10"
 ],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"check": "Confirmed",
+"note": "Vultic sells one tempered glass for the LG G8X ThinQ and V50S ThinQ (Best Buy Canada)",
 "device": "Phone",
+"sources": [
+[
+"Best Buy Canada: Vultic Screen Protector (2-Pack) for LG G8X ThinQ / V50S ThinQ",
+"https://www.bestbuy.ca/en-ca/product/vultic-screen-protector-2-pack-for-lg-g8x-thinq-v50s-thinq/19814373"
+]
+],
 "codes": [
 "LMG850EMW, LM-G850, 901LG, LM-G850N",
 "LM-V510N"
@@ -124103,7 +124091,7 @@
 ]
 },
 {
-"id": "LGE-1221",
+"id": "LGE-1220",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124138,7 +124126,7 @@
 ]
 },
 {
-"id": "LGE-1222",
+"id": "LGE-1221",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124169,7 +124157,7 @@
 ]
 },
 {
-"id": "LGE-1223",
+"id": "LGE-1222",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124200,7 +124188,7 @@
 ]
 },
 {
-"id": "LGE-1224",
+"id": "LGE-1223",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124225,7 +124213,7 @@
 ]
 },
 {
-"id": "LGE-1225",
+"id": "LGE-1224",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124260,7 +124248,7 @@
 ]
 },
 {
-"id": "LGE-1226",
+"id": "LGE-1225",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124300,7 +124288,7 @@
 ]
 },
 {
-"id": "LGE-1227",
+"id": "LGE-1226",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124325,7 +124313,7 @@
 ]
 },
 {
-"id": "LGE-1228",
+"id": "LGE-1227",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124350,7 +124338,7 @@
 ]
 },
 {
-"id": "LGE-1229",
+"id": "LGE-1228",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124385,7 +124373,7 @@
 ]
 },
 {
-"id": "LGE-1230",
+"id": "LGE-1229",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124426,7 +124414,7 @@
 ]
 },
 {
-"id": "LGE-1231",
+"id": "LGE-1230",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124451,7 +124439,7 @@
 ]
 },
 {
-"id": "LGE-1232",
+"id": "LGE-1231",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124476,7 +124464,7 @@
 ]
 },
 {
-"id": "LGE-1233",
+"id": "LGE-1232",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124501,7 +124489,7 @@
 ]
 },
 {
-"id": "LGE-1234",
+"id": "LGE-1233",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124559,7 +124547,7 @@
 ]
 },
 {
-"id": "LGE-1235",
+"id": "LGE-1234",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124584,7 +124572,7 @@
 ]
 },
 {
-"id": "LGE-1236",
+"id": "LGE-1235",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124623,7 +124611,7 @@
 ]
 },
 {
-"id": "LGE-1237",
+"id": "LGE-1236",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124648,7 +124636,7 @@
 ]
 },
 {
-"id": "LGE-1238",
+"id": "LGE-1237",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124673,7 +124661,7 @@
 ]
 },
 {
-"id": "LGE-1239",
+"id": "LGE-1238",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124698,7 +124686,7 @@
 ]
 },
 {
-"id": "LGE-1240",
+"id": "LGE-1239",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -124723,7 +124711,7 @@
 ]
 },
 {
-"id": "LGE-1241",
+"id": "LGE-1240",
 "brand": "LG",
 "brands": [
 "LGE"
@@ -147288,9 +147276,15 @@
 "2016-09",
 "2016-09"
 ],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"check": "Confirmed",
+"note": "Cadorabo sells one tempered glass for the BQ Aquaris U and U Lite (K\u00e4rkk\u00e4inen)",
 "device": "Phone",
+"sources": [
+[
+"K\u00e4rkk\u00e4inen: Cadorabo BQ Aquaris U / U Lite karkaistu suojalasi",
+"https://www.karkkainen.com/verkkokauppa/cadorabo-bq-aquaris-u-u-lite-karkaistu-suojalasi"
+]
+],
 "screens": [
 "5.0in",
 "5.0in"
@@ -216353,9 +216347,15 @@
 "2016-09",
 "2017-02"
 ],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"check": "Confirmed",
+"note": "Cadorabo sells one tempered glass for the Xperia XZ and Xperia XZs (K\u00e4rkk\u00e4inen)",
 "device": "Phone",
+"sources": [
+[
+"K\u00e4rkk\u00e4inen: Cadorabo Sony Xperia XZ / XZS 3 kpl karkaistu suojalasi",
+"https://www.karkkainen.com/verkkokauppa/cadorabo-sony-xperia-xz-xzs-3-kpl-karkaistu-suojalasi"
+]
+],
 "codes": [
 "F8331, F8332, SO-01J, SOV34, 601SO",
 "G8232, G8231, SOV35, 602SO, SO-03J"

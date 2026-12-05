@@ -37904,5 +37904,95 @@
    }
   ],
   "note": "Cadorabo sells one tempered glass for the LG V30 and LG V30S ThinQ (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "LG G8X ThinQ",
+   "LG V50S ThinQ 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Best Buy Canada: Vultic Screen Protector (2-Pack) for LG G8X ThinQ / V50S ThinQ",
+    "url": "https://www.bestbuy.ca/en-ca/product/vultic-screen-protector-2-pack-for-lg-g8x-thinq-v50s-thinq/19814373"
+   }
+  ],
+  "note": "Vultic sells one tempered glass for the LG G8X ThinQ and V50S ThinQ (Best Buy Canada)."
+ },
+ {
+  "models": [
+   "LG K50",
+   "LG Q60"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Digitec: Cellularline Screen Protector, LG K50/Q60, Black",
+    "url": "https://www.digitec.ch/en/s1/product/cellularline-screen-protector-lg-k50q60-black-1-piece-lg-k50-mobile-phone-screen-protectors-60734113"
+   },
+   {
+    "name": "Digitec: OEM SM armoured glass LG Q60 (listed for the LG Q60 and LG K50)",
+    "url": "https://www.digitec.ch/en/s1/product/oem-sm-armoured-glass-lg-q60-1-piece-lg-q60-lg-k50-mobile-phone-screen-protectors-34520118"
+   }
+  ],
+  "note": "Cellularline sells one screen protector for the LG K50 and Q60, and an unbranded armoured glass is listed for both (Digitec).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Xperia XZ",
+   "Xperia XZs"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo Sony Xperia XZ / XZS 3 kpl karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-sony-xperia-xz-xzs-3-kpl-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the Xperia XZ and Xperia XZs (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "BQ Aquaris U",
+   "BQ Aquaris U Lite"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo BQ Aquaris U / U Lite karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-bq-aquaris-u-u-lite-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the BQ Aquaris U and U Lite (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "LG G7 ThinQ",
+   "LG G7 Fit",
+   "LG G7 One"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo LG G7 ThinQ / Fit / One karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-lg-g7-thinq-fit-one-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the LG G7 ThinQ, G7 Fit and G7 One (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "Galaxy Grand I9082",
+   "Galaxy Grand Neo"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo Samsung Galaxy Grand Duos / Grand Neo karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-samsung-galaxy-grand-duos-grand-neo-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the Galaxy Grand Duos (I9082) and Grand Neo (Kärkkäinen)."
  }
 ]
