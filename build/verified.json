@@ -36931,5 +36931,43 @@
   ],
   "note": "An unbranded tempered glass is sold for the Redmi Note 11 (China), Redmi Note 11S 5G and Poco M4 Pro 5G (PMC Tech Life).",
   "weak": true
+ },
+ {
+  "models": [
+   "Nokia G60",
+   "Nokia G400"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "eMAG: Folie protectie telefon, Compatibila cu Nokia G60 5G / G400, Sticla securizata, Transparent",
+    "url": "https://www.emag.ro/folie-protectie-telefon-compatibila-cu-nokia-g60-5g-g400-sticla-securizata-transparent-k-5903396251375/pd/DPFB1WMBM/"
+   },
+   {
+    "name": "eMAG: Folie de protectie, Sticla Securizata, pentru Nokia G400 / G60, 9H Cushion Glass",
+    "url": "https://www.emag.ro/folie-de-protectie-sticla-securizata-pentru-nokia-g400-g60-9h-cushion-glass-complete-bonding-case-friendly-transparenta-geo-12718/pd/D0RPY52BM/"
+   }
+  ],
+  "note": "Two unbranded tempered glasses on eMAG are each sold for the Nokia G60 and G400.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Nokia G22",
+   "Nokia G42"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "eMAG: Folie de protectie tempered glass pentru Nokia G22 / G42",
+    "url": "https://www.emag.ro/folie-de-protectie-tempered-glass-pentru-nokia-g22-g42-55519/pd/DJ5T3KYBM/"
+   },
+   {
+    "name": "eMAG: Folie de protectie tempered glass pentru Nokia G22 / G42 full glue black",
+    "url": "https://www.emag.ro/folie-de-protectie-tempered-glass-pentru-nokia-g22-g42-full-glue-black-55520/pd/DS5T3KYBM/"
+   }
+  ],
+  "note": "An unbranded tempered glass on eMAG is sold for the Nokia G22 and G42.",
+  "weak": true
  }
 ]

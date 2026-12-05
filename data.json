@@ -78197,7 +78197,7 @@
 "2023-02"
 ],
 "check": "Confirmed",
-"note": "Selencia sells one glass for the Nokia G10, Nokia G11, Nokia G20, Nokia G21 and Nokia G22 (Smartphonehoesjes.nl). 3MK sells one FlexibleGlass for Nokia G11 / G21; hybrid glass. BeCover sells one tempered glass for the Nokia G11, Nokia G11 Plus and Nokia G21. A desertcart listing sells one screen protector for Nokia C32 / C22 / G22 and an eBay listing names the same three; marketplace only, and 3MK sells them separately: test fit",
+"note": "Selencia sells one glass for the Nokia G10, Nokia G11, Nokia G20, Nokia G21 and Nokia G22 (Smartphonehoesjes.nl). 3MK sells one FlexibleGlass for Nokia G11 / G21; hybrid glass. BeCover sells one tempered glass for the Nokia G11, Nokia G11 Plus and Nokia G21. A desertcart listing sells one screen protector for Nokia C32 / C22 / G22 and an eBay listing names the same three; marketplace only, and 3MK sells them separately: test fit. An unbranded tempered glass on eMAG is sold for the Nokia G22 and G42",
 "device": "Phone",
 "sources": [
 [
@@ -78219,6 +78219,14 @@
 [
 "eBay seller",
 "https://www.ebay.com/itm/275746352391"
+],
+[
+"eMAG: Folie de protectie tempered glass pentru Nokia G22 / G42",
+"https://www.emag.ro/folie-de-protectie-tempered-glass-pentru-nokia-g22-g42-55519/pd/DJ5T3KYBM/"
+],
+[
+"eMAG: Folie de protectie tempered glass pentru Nokia G22 / G42 full glue black",
+"https://www.emag.ro/folie-de-protectie-tempered-glass-pentru-nokia-g22-g42-full-glue-black-55520/pd/DS5T3KYBM/"
 ]
 ],
 "codes": [
@@ -78552,12 +78560,20 @@
 "2022-01"
 ],
 "check": "Confirmed",
-"note": "Supershieldz sells glass for the Nokia G400 5G alone",
+"note": "Supershieldz sells glass for the Nokia G400 5G alone. Two unbranded tempered glasses on eMAG are each sold for the Nokia G60 and G400",
 "device": "Phone",
 "sources": [
 [
 "Supershieldz",
 "https://www.supershieldz.com/nokia/"
+],
+[
+"eMAG: Folie protectie telefon, Compatibila cu Nokia G60 5G / G400, Sticla securizata, Transparent",
+"https://www.emag.ro/folie-protectie-telefon-compatibila-cu-nokia-g60-5g-g400-sticla-securizata-transparent-k-5903396251375/pd/DPFB1WMBM/"
+],
+[
+"eMAG: Folie de protectie, Sticla Securizata, pentru Nokia G400 / G60, 9H Cushion Glass",
+"https://www.emag.ro/folie-de-protectie-sticla-securizata-pentru-nokia-g400-g60-9h-cushion-glass-complete-bonding-case-friendly-transparenta-geo-12718/pd/D0RPY52BM/"
 ]
 ],
 "codes": [
@@ -78753,12 +78769,20 @@
 "2022-09"
 ],
 "check": "Confirmed",
-"note": "3MK sells FlexibleGlass hybrid glass for the Nokia G60 alone; hybrid glass, not tempered",
+"note": "3MK sells FlexibleGlass hybrid glass for the Nokia G60 alone; hybrid glass, not tempered. Two unbranded tempered glasses on eMAG are each sold for the Nokia G60 and G400",
 "device": "Phone",
 "sources": [
 [
 "3MK",
 "https://3mk.pl/p/nietlukace-szklo-hybrydowe-na-nokia-g60-5g-3mk-flexibleglass"
+],
+[
+"eMAG: Folie protectie telefon, Compatibila cu Nokia G60 5G / G400, Sticla securizata, Transparent",
+"https://www.emag.ro/folie-protectie-telefon-compatibila-cu-nokia-g60-5g-g400-sticla-securizata-transparent-k-5903396251375/pd/DPFB1WMBM/"
+],
+[
+"eMAG: Folie de protectie, Sticla Securizata, pentru Nokia G400 / G60, 9H Cushion Glass",
+"https://www.emag.ro/folie-de-protectie-sticla-securizata-pentru-nokia-g400-g60-9h-cushion-glass-complete-bonding-case-friendly-transparenta-geo-12718/pd/D0RPY52BM/"
 ]
 ],
 "codes": [
@@ -78938,12 +78962,20 @@
 "2023-06"
 ],
 "check": "Confirmed",
-"note": "MyScreen sells glass for the Nokia G42 (4G/5G) alone",
+"note": "MyScreen sells glass for the Nokia G42 (4G/5G) alone. An unbranded tempered glass on eMAG is sold for the Nokia G22 and G42",
 "device": "Phone",
 "sources": [
 [
 "MyScreen (Home Screen)",
 "https://homescreen.pl/en/197-nokia"
+],
+[
+"eMAG: Folie de protectie tempered glass pentru Nokia G22 / G42",
+"https://www.emag.ro/folie-de-protectie-tempered-glass-pentru-nokia-g22-g42-55519/pd/DJ5T3KYBM/"
+],
+[
+"eMAG: Folie de protectie tempered glass pentru Nokia G22 / G42 full glue black",
+"https://www.emag.ro/folie-de-protectie-tempered-glass-pentru-nokia-g22-g42-full-glue-black-55520/pd/DS5T3KYBM/"
 ]
 ],
 "screens": [
