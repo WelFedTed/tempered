@@ -6723,6 +6723,10 @@
    {
     "name": "Flipkart CEDO XPRO (M10s/A20/A30)",
     "url": "https://www.flipkart.com/cedo-xpro-tempered-glass-guard-samsung-galaxy-m10s-a20-a30/p/itm0a5c8b8a08e80"
+   },
+   {
+    "name": "Flipkart: Xester Edge To Edge Tempered Glass for Samsung Galaxy M10S, Samsung Galaxy A30, Samsung Galaxy A20",
+    "url": "https://www.flipkart.com/xester-edge-tempered-glass-samsung-galaxy-m10s-a30-a20/p/itm9f00e62d1acde"
    }
   ],
   "note": "Only CEDO XPRO on Flipkart sells one glass for M10s, A20 and A30, while HQ Protection and Gorilla Ace pair M10s with A10s instead: test fit.",
@@ -6785,6 +6789,10 @@
    {
     "name": "Flipkart Prolike",
     "url": "https://www.flipkart.com/prolike-edge-screen-guard-samsung-galaxy-m01-core-a01/p/itm4651db257c21f"
+   },
+   {
+    "name": "Flipkart: Karpine Edge To Edge Tempered Glass for Samsung Galaxy M01 Core, Samsung Galaxy A01 Core",
+    "url": "https://www.flipkart.com/karpine-edge-tempered-glass-samsung-galaxy-m01-core-a01-core/p/itm680dab63bb151"
    }
   ],
   "note": "Only Prolike on Flipkart sells one screen guard for M01 Core and A01 Core: test fit.",
@@ -36968,6 +36976,138 @@
    }
   ],
   "note": "An unbranded tempered glass on eMAG is sold for the Nokia G22 and G42.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo F3",
+   "Oppo A77 (Mediatek)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Giztop: NILLKIN 0.33mm 9H Anti-Explosion Tempered Glass Screen Protector for OPPO A77/F3",
+    "url": "https://www.giztop.com/nillkin-9h-anti-explosion-tempered-glass-screen-protector-for-oppo-a77-f3.html"
+   }
+  ],
+  "note": "Nillkin sells one tempered glass for the Oppo A77 and F3 (Giztop)."
+ },
+ {
+  "models": [
+   "Oppo Reno Ace",
+   "Realme X2 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo Realme x2 Pro/Oppo Reno Ace suojakalvo (a 9H tempered glass)",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-realme-x2-pro-oppo-reno-ace-suojakalvo"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the Realme X2 Pro and Oppo Reno Ace (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "Redmi 5A",
+   "Redmi Go"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Flipkart: Flipkart SmartBuy Tempered Glass Guard for Mi Redmi 5A, Mi Redmi Go",
+    "url": "https://www.flipkart.com/flipkart-smartbuy-tempered-glass-guard-mi-redmi-5a-go/p/itmfez6rkgbshmyg"
+   },
+   {
+    "name": "Flipkart: BLACK GORILLA Tempered Glass Guard for Mi Redmi 5A, Mi Redmi Go",
+    "url": "https://www.flipkart.com/black-gorilla-tempered-glass-guard-mi-redmi-5a/p/itmf6hydezhkaupm"
+   }
+  ],
+  "note": "Flipkart SmartBuy and Black Gorilla each sell one tempered glass for the Redmi 5A and Redmi Go (Flipkart)."
+ },
+ {
+  "models": [
+   "Huawei P40 Pro",
+   "Huawei P40 Pro+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Home Screen: PanzerGlass Curved Super+ Huawei P40 Pro/P40 Pro+ Plus Case Friendly Finger Print black",
+    "url": "https://homescreen.pl/en/p40-pro/55541-panzerglass-curved-super-huawei-p40-pro-p40-pro-plus-case-friendly-finger-print-black-5711724053702.html"
+   }
+  ],
+  "note": "PanzerGlass sells one glass for the Huawei P40 Pro and P40 Pro+ (Home Screen)."
+ },
+ {
+  "models": [
+   "Doogee X98",
+   "Doogee X98 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo Doogee X98 / X98 Pro karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-doogee-x98-x98-pro-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the Doogee X98 and X98 Pro (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "BQ Aquaris U2",
+   "BQ Aquaris U2 Lite"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo BQ Aquaris U2 / U2 Lite karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-bq-aquaris-u2-u2-lite-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the BQ Aquaris U2 and U2 Lite (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "Blackview BV5200",
+   "Blackview BV5200 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo Blackview bv5200/bv5200 Pro karkaistu lasi suojakalvo",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-blackview-bv5200-bv5200-pro-karkaistu-lasi-suojakalvo"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the Blackview BV5200 and BV5200 Pro (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "Oppo Reno3 Pro 5G",
+   "Oppo Find X2 Neo"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Unieuro: Ultra tempered Glass per Oppo Find X2 Neo Reno3 Pro 5G con copertura totale tono su tono",
+    "url": "https://www.unieuro.it/online/Protezione/Ultra-tempered-Glass-per-Oppo-Find-X2-Neo-Reno3-Pro-5G-con-copertura-totale-tono-su-tono-pidAEAPRTA8907GLA3DK"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Oppo Find X2 Neo and Reno3 Pro 5G (Unieuro).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto E6s (2020)",
+   "Moto E6i"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Incover: motorola moto e6i e6s 2020 case friendly arc edge screen protector tempered glass transparent",
+    "url": "https://incover.nl/products/motorola-moto-e6i-e6s-2020-case-friendly-arc-edge-screen-protector-tempered-glass-transparent"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Moto E6i and E6s (2020) (Incover).",
   "weak": true
  }
 ]
