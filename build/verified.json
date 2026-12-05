@@ -37994,5 +37994,335 @@
    }
   ],
   "note": "Cadorabo sells one tempered glass for the Galaxy Grand Duos (I9082) and Grand Neo (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "OnePlus Pad",
+   "Oppo Pad 2"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Incover: OnePlus Pad / Oppo Pad 2 Tempered Glass Screen Protection - Transparent",
+    "url": "https://incover.com/products/oneplus-pad-oppo-pad-2-tempered-glass-screen-protection-transparent"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the OnePlus Pad and Oppo Pad 2 (Incover).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Lenovo Tab 2 A8-50",
+   "Lenovo Tab3 8"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Alza: Tempered Glass Protector 0.3mm for Lenovo TAB 2 A8-50 and Lenovo TAB 3 8",
+    "url": "https://www.alza.at/EN/tempered-glass-protector-0-3-mm-for-lenovo-tab-2-a8-50-d3991290.htm"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Lenovo Tab 2 A8-50 and Tab3 8 (Alza).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy Tab A 9.7",
+   "Galaxy Tab A 9.7 & S Pen"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Newegg: Screen Protector for Samsung Galaxy Tab A 9.7 inch 2015 SM-T550 SM-T555 SM-P550 SM-P555 Tempered Glass Screen Protector Film, S Pen Compatible",
+    "url": "https://www.newegg.com/werleo-12y291g-698/p/2RC-017C-000A2"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy Tab A 9.7 (SM-T550/T555) and Tab A 9.7 & S Pen (SM-P550/P555) (Newegg).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Ulefone Tab A11",
+   "Ulefone Tab A11 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Powerplanetonline: Película de vidro temperado para Ulefone Tab A11 / A11 Pro Original",
+    "url": "https://www.powerplanetonline.com/pt/pelicula-vidro-temperado-ulefone-tab-a11-original"
+   }
+  ],
+  "note": "A tempered glass is sold for the Ulefone Tab A11 and Tab A11 Pro (Powerplanetonline).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Kindle Oasis (2nd gen)",
+   "Kindle Oasis (3rd gen)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Newegg: (2 Pack) Designed for Kindle Oasis Tempered Glass Screen Protector, (10th and 9th Generation, 2019 and 2017 Release)",
+    "url": "https://www.newegg.com/p/18X-01HY-00004"
+   },
+   {
+    "name": "Best Buy Canada: Screen Protector for All-New Kindle Oasis 2019 Release 10th Generation & 9th Generation 2017 Release, 7 inch, 2-Pack, 9H",
+    "url": "https://www.bestbuy.ca/en-ca/product/screen-protector-for-all-new-kindle-oasis-2019-release-10th-generation-9th-generation-2017-release-7-inch-2-pack-9h/19937902"
+   }
+  ],
+  "note": "Unbranded tempered glass on Newegg and a 9H protector on Best Buy Canada are each sold for the Kindle Oasis 2nd gen (2017) and 3rd gen (2019).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Amazon Fire HD 10 (2017)",
+   "Amazon Fire HD 10 (2019)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Newegg: screen protector listed only for the Fire HD 10 (9th / 7th Gen, 2019 / 2017 Release)",
+    "url": "https://www.newegg.com/sakose-ybl781-x/p/2RC-08AY-00004"
+   }
+  ],
+  "note": "An unbranded screen protector is sold for the Fire HD 10 (2017) and Fire HD 10 (2019) (Newegg).",
+  "weak": true
+ },
+ {
+  "models": [
+   "iPad 2",
+   "iPad (3rd gen)",
+   "iPad (4th gen)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo iPad 2 / 3 / 4 karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-ipad-2-3-4-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the iPad 2, iPad (3rd gen) and iPad (4th gen) (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad Air",
+   "iPad Air 2"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo iPad Air 2 2014 / Air 2013 karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-ipad-air-2-2014-air-2013-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the iPad Air and iPad Air 2 (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad mini (1st gen)",
+   "iPad mini 2",
+   "iPad mini 3"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo iPad Mini / Mini 2 / Mini 3 3x karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-ipad-mini-mini-2-mini-3-3x-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the iPad mini (1st gen), iPad mini 2 and iPad mini 3 (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad Pro 11 (2nd gen)",
+   "iPad Pro 11 (3rd gen)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo iPad Pro 11 2020 / 2021 (11\\\") karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-ipad-pro-11-2020-2021-11-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the iPad Pro 11 (2nd gen) and iPad Pro 11 (3rd gen) (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "Surface RT",
+   "Surface 2"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo Microsoft Surface RT / Surface 2 3x karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-microsoft-surface-rt-surface-2-3x-karkaistu-suojalasi"
+   },
+   {
+    "name": "Kärkkäinen: Cadorabo Microsoft Surface RT / Surface 2 karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-microsoft-surface-rt-surface-2-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the Surface RT and Surface 2 (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "Galaxy Note 10.1 (2014)",
+   "Galaxy Tab Pro 10.1"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo Samsung Galaxy Note 10.1 2014 / Tab Pro 10.1 karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-samsung-galaxy-note-10-1-2014-tab-pro-10-1-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the Galaxy Note 10.1 (2014) and Galaxy Tab Pro 10.1 (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "Galaxy Tab S7 FE",
+   "Galaxy Tab S7+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Cadorabo Samsung Galaxy Tab S7 FE / S7 Plus 12.4\\\" karkaistu suojalasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/cadorabo-samsung-galaxy-tab-s7-fe-s7-plus-12-4-karkaistu-suojalasi"
+   }
+  ],
+  "note": "Cadorabo sells one tempered glass for the Galaxy Tab S7 FE and Galaxy Tab S7+ (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad mini (6th gen)",
+   "iPad mini (A17 Pro)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: eSTUFF ES503003 iPad mini 7/6 näytönsuoja",
+    "url": "https://www.karkkainen.com/verkkokauppa/estuff-es503003-ipad-mini-7-6-naytonsuoja"
+   }
+  ],
+  "note": "eSTUFF sells one tempered glass for the iPad mini (6th gen) and iPad mini (A17 Pro) (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad Pro 11 (2nd gen)",
+   "iPad Pro 11 (3rd gen)",
+   "iPad Pro 11 (4th gen)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: eSTUFF iPad Pro 11 2022/2021/2020 näytönsuoja 5 kpl",
+    "url": "https://www.karkkainen.com/verkkokauppa/estuff-ipad-pro-11-2022-2021-2020-naytonsuoja-5-kpl"
+   }
+  ],
+  "note": "eSTUFF sells one tempered glass for the iPad Pro 11 (2nd gen), iPad Pro 11 (3rd gen) and iPad Pro 11 (4th gen) (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad Air (3rd gen)",
+   "iPad Pro 10.5"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: eSTUFF Titan Shield ES503300 näytönsuoja iPad Air 10.5 / Pro 10.5",
+    "url": "https://www.karkkainen.com/verkkokauppa/estuff-titan-shield-es503300-naytonsuoja-ipad-air-10-5-pro-10-5"
+   }
+  ],
+  "note": "eSTUFF sells one tempered glass for the iPad Air (3rd gen) and iPad Pro 10.5 (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad (10th gen)",
+   "iPad (A16)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: eSTUFF Titan Shield iPad 11/10 gen näytönsuoja",
+    "url": "https://www.karkkainen.com/verkkokauppa/estuff-titan-shield-ipad-11-10-gen-naytonsuoja"
+   }
+  ],
+  "note": "eSTUFF sells one tempered glass for the iPad (10th gen) and iPad (A16) (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad Air",
+   "iPad Air 2",
+   "iPad Pro 9.7"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: eSTUFF Titan Shield iPad Air/Air2/Pro 9.7 näytönsuoja",
+    "url": "https://www.karkkainen.com/verkkokauppa/estuff-titan-shield-ipad-air-air2-pro-9-7-naytonsuoja"
+   }
+  ],
+  "note": "eSTUFF sells one tempered glass for the iPad Air, iPad Air 2 and iPad Pro 9.7 (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad (5th gen)",
+   "iPad (6th gen)",
+   "iPad Air",
+   "iPad Air 2",
+   "iPad Pro 9.7"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Gear iPad 2017/2018/Air/Air2/Pro 9,7\\\" Flat Case Friendly 2.5D GOLD panssarilasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/gear-ipad-2017-2018-air-air2-pro-9-7-flat-case-friendly-2-5d-gold-panssarilasi"
+   }
+  ],
+  "note": "Gear sells one tempered glass for the iPad (5th gen), iPad (6th gen), iPad Air, iPad Air 2 and iPad Pro 9.7 (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad Air (4th gen)",
+   "iPad Air (5th gen)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Gear iPad Air 10.9\\\" 20/22 Flat Case Friendly 2.5D GOLD panssarilasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/gear-ipad-air-10-9-20-22-flat-case-friendly-2-5d-gold-panssarilasi"
+   }
+  ],
+  "note": "Gear sells one tempered glass for the iPad Air (4th gen) and iPad Air (5th gen) (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad (10th gen)",
+   "iPad (A16)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Insmat Apple iPad 11\\\" (2026/2025)/10.9\\\" (2022) panssarilasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/insmat-apple-ipad-11-2026-2025-10-9-2022-panssarilasi"
+   }
+  ],
+  "note": "Insmat sells one tempered glass for the iPad (10th gen) and iPad (A16) (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "iPad Air 11 (M2)",
+   "iPad Air 11 (M3)",
+   "iPad Air 11 (M4)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Kärkkäinen: Insmat Apple iPad Air 11\\\" (2026/2025/2024) panssarilasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/insmat-apple-ipad-air-11-2026-2025-2024-panssarilasi"
+   }
+  ],
+  "note": "Insmat sells one tempered glass for the iPad Air 11 (M2), iPad Air 11 (M3) and iPad Air 11 (M4) (Kärkkäinen)."
  }
 ]
