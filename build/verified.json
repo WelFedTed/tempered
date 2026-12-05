@@ -36872,5 +36872,64 @@
   ],
   "note": "Ventarent sells one tempered glass for the Galaxy A70 and Galaxy A90 5G (MediaMarkt).",
   "weak": true
+ },
+ {
+  "models": [
+   "Asus ROG Phone 7",
+   "Asus ROG Phone 6"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "ASUS ROG store: Antibacterial Glass Screen Protector (For ROG Phone 7/6 Series)",
+    "url": "https://rog.asus.com/protection-and-gadgets/cases-and-protection/antibacterial-glass-screen-protector-for-rog-phone-7-6-series/"
+   }
+  ],
+  "note": "ASUS sells one official glass for the ROG Phone 7 and ROG Phone 6 series."
+ },
+ {
+  "models": [
+   "vivo Y76 5G",
+   "vivo Y76s",
+   "vivo Y74s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Proshop (product name in its address): Wozinsky Super Durable Full Glue Tempered Glass ... Vivo Y76 5G Y76s Y74s",
+    "url": "https://www.proshop.se/Mobiltelefontillbehoer-Skyddsfilm/Wozinsky-Super-Durable-Full-Glue-Tempered-Glass-Full-Screen-Protector-with-Frame-Case-Friendly-Vivo-Y76-5G-Y76s-Y74s-Black/3445329"
+   }
+  ],
+  "note": "Wozinsky sells one tempered glass for the vivo Y76 5G, Y76s and Y74s (Proshop)."
+ },
+ {
+  "models": [
+   "Realme GT8 (China)",
+   "Realme GT 8 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Home Screen: Bizon Smart 2.5D Glass Realme GT 8 / GT 8 Pro",
+    "url": "https://homescreen.pl/en/realme-gt8/132609-bizon-smart-25d-glass-realme-gt-8-gt-8-pro-5900415734697.html"
+   }
+  ],
+  "note": "Bizon sells one tempered glass for the Realme GT 8 and GT 8 Pro (Home Screen). The GT 8 was sold only in China."
+ },
+ {
+  "models": [
+   "Redmi Note 11 (China)",
+   "Redmi Note 11S 5G",
+   "Poco M4 Pro 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "PMC Tech Life: For Xiaomi Redmi Note 11 China / Note 11S 5G / Poco M4 Pro 5G 25 PCS Full Glue Full Screen Tempered Glass Film",
+    "url": "https://pmctechlife.co.za/zu/products/for-xiaomi-redmi-note-11-china-note-11s-5g-poco-m4-pro-5g-25-pcs-full-glue-full-screen-tempered-glass-film"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Redmi Note 11 (China), Redmi Note 11S 5G and Poco M4 Pro 5G (PMC Tech Life).",
+  "weak": true
  }
 ]

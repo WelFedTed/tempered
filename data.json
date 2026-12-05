@@ -51056,8 +51056,8 @@
 "2023-04",
 "2023-04"
 ],
-"check": "Check",
-"note": "Sellers confirm Asus ROG Phone 5, Asus ROG Phone 5 Pro, Asus ROG Phone 5 Ultimate, Asus ROG Phone 5s, Asus ROG Phone 5s Pro, Asus ROG Phone 6, Asus ROG Phone 6 Pro; Asus ROG Phone 7, Asus ROG Phone 7 Ultimate. The rest match on specs: test before swapping. Supershieldz sells one glass for ROG Phone 6/6 Pro/5/5s/5 Pro/5s Pro/5 Ultimate. ASUS says its Antibacterial Glass Screen Protector fits the ROG Phone 7, ROG Phone 6 and ROG Phone 6D series; the Batman and Diablo special editions are assumed part of the 6 series: test fit for those. 3MK sells one FlexibleGlass Pro for ROG Phone 7 / 7 Ultimate, agreeing with Supershieldz; hybrid glass",
+"check": "Confirmed",
+"note": "Supershieldz sells one glass for ROG Phone 6/6 Pro/5/5s/5 Pro/5s Pro/5 Ultimate. ASUS says its Antibacterial Glass Screen Protector fits the ROG Phone 7, ROG Phone 6 and ROG Phone 6D series; the Batman and Diablo special editions are assumed part of the 6 series: test fit for those. ASUS sells one official glass for the ROG Phone 7 and ROG Phone 6 series. 3MK sells one FlexibleGlass Pro for ROG Phone 7 / 7 Ultimate, agreeing with Supershieldz; hybrid glass",
 "device": "Phone",
 "sources": [
 [
@@ -51067,6 +51067,10 @@
 [
 "ASUS ROG official",
 "https://rog.asus.com/power-protection-gadgets/cases-and-protection/antibacterial-glass-screen-protector-for-rog-phone-7-6-series"
+],
+[
+"ASUS ROG store: Antibacterial Glass Screen Protector (For ROG Phone 7/6 Series)",
+"https://rog.asus.com/protection-and-gadgets/cases-and-protection/antibacterial-glass-screen-protector-for-rog-phone-7-6-series/"
 ],
 [
 "Supershieldz",
@@ -65841,9 +65845,13 @@
 "2022-03"
 ],
 "check": "Check",
-"note": "Sellers confirm Poco M4 Pro 5G, Redmi Note 11T 5G, Redmi Note 11S 5G. The rest match on specs: test before swapping. Bizon Glass Edge and Clear are sold for Poco M4 Pro 5G / Redmi Note 11S 5G as one product. POPIO sells one edge-to-edge glass for the Poco M4 Pro 5G and Redmi Note 11T 5G (popio.in). COOL sells one tempered glass for the Galaxy A71, Galaxy A72, Galaxy Note10 Lite, Galaxy S10 Lite and Poco M4 Pro 5G. A Prom.ua shop sells one unbranded tempered glass for the Poco F4 and Poco M4 Pro 5G. Armorstandart glass sold on Prom.ua is listed as one tempered glass for the Poco M4 Pro 5G, Redmi Note 11 and Redmi Note 11S 5G. 3MK FlexibleGlass (hybrid glass) is sold for Redmi Note 11S 5G / 11T 5G as one product",
+"note": "Sellers confirm Poco M4 Pro 5G, Redmi Note 11T 5G, Redmi Note 11S 5G. The rest match on specs: test before swapping. An unbranded tempered glass is sold for the Redmi Note 11 (China), Redmi Note 11S 5G and Poco M4 Pro 5G (PMC Tech Life). Bizon Glass Edge and Clear are sold for Poco M4 Pro 5G / Redmi Note 11S 5G as one product. POPIO sells one edge-to-edge glass for the Poco M4 Pro 5G and Redmi Note 11T 5G (popio.in). COOL sells one tempered glass for the Galaxy A71, Galaxy A72, Galaxy Note10 Lite, Galaxy S10 Lite and Poco M4 Pro 5G. A Prom.ua shop sells one unbranded tempered glass for the Poco F4 and Poco M4 Pro 5G. Armorstandart glass sold on Prom.ua is listed as one tempered glass for the Poco M4 Pro 5G, Redmi Note 11 and Redmi Note 11S 5G. 3MK FlexibleGlass (hybrid glass) is sold for Redmi Note 11S 5G / 11T 5G as one product",
 "device": "Phone",
 "sources": [
+[
+"PMC Tech Life: For Xiaomi Redmi Note 11 China / Note 11S 5G / Poco M4 Pro 5G 25 PCS Full Glue Full Screen Tempered Glass Film",
+"https://pmctechlife.co.za/zu/products/for-xiaomi-redmi-note-11-china-note-11s-5g-poco-m4-pro-5g-25-pcs-full-glue-full-screen-tempered-glass-film"
+],
 [
 "Bizon via Homescreen.pl",
 "https://homescreen.pl/en/792-poco-m4-pro-5g"
@@ -83666,10 +83674,14 @@
 "2021-11",
 "2021-11"
 ],
-"check": "Check",
-"note": "Sellers confirm vivo Y76 5G, vivo Y76s. The rest match on specs: test before swapping. Pinwuyo sells one tempered glass for the vivo Y76 5G and vivo Y76s",
+"check": "Confirmed",
+"note": "Wozinsky sells one tempered glass for the vivo Y76 5G, Y76s and Y74s (Proshop). Pinwuyo sells one tempered glass for the vivo Y76 5G and vivo Y76s",
 "device": "Phone",
 "sources": [
+[
+"Proshop (product name in its address): Wozinsky Super Durable Full Glue Tempered Glass ... Vivo Y76 5G Y76s Y74s",
+"https://www.proshop.se/Mobiltelefontillbehoer-Skyddsfilm/Wozinsky-Super-Durable-Full-Glue-Tempered-Glass-Full-Screen-Protector-with-Frame-Case-Friendly-Vivo-Y76-5G-Y76s-Y74s-Black/3445329"
+],
 [
 "mpouzdra.cz (Pinwuyo): PNW celoplo\u0161n\u00e9 tvrzen\u00e9 sklo na mobil Vivo Y76 5G/Y76s",
 "https://mpouzdra.cz/pnw-celoplosne-tvrzene-sklo-na-mobil-vivo-y76-5g-y76s.html"
@@ -93311,9 +93323,15 @@
 "2025-10",
 "2025-10"
 ],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"check": "Confirmed",
+"note": "Bizon sells one tempered glass for the Realme GT 8 and GT 8 Pro (Home Screen). The GT 8 was sold only in China",
 "device": "Phone",
+"sources": [
+[
+"Home Screen: Bizon Smart 2.5D Glass Realme GT 8 / GT 8 Pro",
+"https://homescreen.pl/en/realme-gt8/132609-bizon-smart-25d-glass-realme-gt-8-gt-8-pro-5900415734697.html"
+]
+],
 "codes": [
 "",
 "RMX5210"
