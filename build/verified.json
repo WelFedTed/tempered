@@ -36567,6 +36567,10 @@
    {
     "name": "Prom.ua, Smile Mobile: Захисне скло для Samsung A13 4G/5G повнорозмірне, антистатик, олеофобне, легко клеїться GIRAFFE (в пакованні)",
     "url": "https://prom.ua/ua/p2857224472-zaschitnoe-steklo-dlya.html"
+   },
+   {
+    "name": "TheMobileStore: Forcell Galaxy A13 4G/5G Härdat Glas Skärmskydd Ultra Clear - Svart",
+    "url": "https://www.themobilestore.se/forcell-galaxy-a13-4g/5g-hardat-glas-skarmskydd-ultra-clear-svart"
    }
   ],
   "note": "A Prom.ua shop sells one unbranded tempered glass for the Galaxy A13 and Galaxy A13 5G.",
@@ -37428,6 +37432,10 @@
    {
     "name": "Kärkkäinen: Wave Honor X6a / X6b panssarilasi",
     "url": "https://www.karkkainen.com/verkkokauppa/wave-honor-x6a-x6b-panssarilasi"
+   },
+   {
+    "name": "Verkkokauppa.com: Wave Full Cover - tempered glass, Honor X6a / X6b, black frame",
+    "url": "https://www.verkkokauppa.com/en/product/893110/Wave-Full-Cover-tempered-glass-Honor-X6a-X6b-black-frame"
    }
   ],
   "note": "Swissten and Wave each sell one tempered glass for the Honor X6a and Honor X6b (Kärkkäinen).",
@@ -37712,6 +37720,14 @@
    {
     "name": "Kärkkäinen: Gear Friendly 2.5D Gold Samsung Galaxy A24 4G/A25 5G panssarilasi",
     "url": "https://www.karkkainen.com/verkkokauppa/gear-friendly-2-5d-gold-samsung-galaxy-a24-4g-a25-5g-panssarilasi"
+   },
+   {
+    "name": "TheMobileStore: 3MK Galaxy A24 4G/A25 5G Härdat Glas Skärmskydd - Transparent",
+    "url": "https://www.themobilestore.se/3mk-galaxy-a24-4g/a25-5g-skarmskydd-i-hardat-glas-transparent"
+   },
+   {
+    "name": "TheMobileStore: Forcell Galaxy A24/A25 Härdat Glas Skärmskydd Ultra Clear - Svart",
+    "url": "https://www.themobilestore.se/forcell-galaxy-a24/a25-hardat-glas-skarmskydd-ultra-clear-svart"
    }
   ],
   "note": "Gear sells one tempered glass for the Galaxy A24 4G and Galaxy A25 (Kärkkäinen).",
@@ -37743,6 +37759,10 @@
    {
     "name": "Kärkkäinen: Swissten OnePlus Nord/Nord 2/Nord 2T panssarilasi",
     "url": "https://www.karkkainen.com/verkkokauppa/swissten-oneplus-nord-nord-2-nord-2t-panssarilasi"
+   },
+   {
+    "name": "Verkkokauppa.com: Wave Full Cover - tempered glass, OnePlus Nord / Nord 2 5G / Nord 2T 5G, black",
+    "url": "https://www.verkkokauppa.com/en/product/650428/Wave-Full-Cover-tempered-glass-OnePlus-Nord-Nord-2-5G-Nord-2"
    }
   ],
   "note": "Swissten sells one tempered glass for the OnePlus Nord, OnePlus Nord 2 5G and OnePlus Nord 2T (Kärkkäinen).",
@@ -38246,6 +38266,10 @@
    {
     "name": "Kärkkäinen: eSTUFF Titan Shield iPad 11/10 gen näytönsuoja",
     "url": "https://www.karkkainen.com/verkkokauppa/estuff-titan-shield-ipad-11-10-gen-naytonsuoja"
+   },
+   {
+    "name": "Kärkkäinen: Insmat Apple iPad 11\\\" (2026/2025)/10.9\\\" (2022) panssarilasi",
+    "url": "https://www.karkkainen.com/verkkokauppa/insmat-apple-ipad-11-2026-2025-10-9-2022-panssarilasi"
    }
   ],
   "note": "eSTUFF sells one tempered glass for the iPad (10th gen) and iPad (A16) (Kärkkäinen)."
@@ -38324,5 +38348,189 @@
    }
   ],
   "note": "Insmat sells one tempered glass for the iPad Air 11 (M2), iPad Air 11 (M3) and iPad Air 11 (M4) (Kärkkäinen)."
+ },
+ {
+  "models": [
+   "Galaxy A71",
+   "Galaxy A71 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "TheMobileStore: 5D Härdat Glas till Samsung Galaxy A71 / A71 5G Svart",
+    "url": "https://www.themobilestore.se/5d-hardat-glas-till-samsung-galaxy-a71-/-a71-5g-svart"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A71 and Galaxy A71 5G (TheMobileStore).",
+  "weak": true
+ },
+ {
+  "models": [
+   "OnePlus 15R",
+   "OnePlus Nord 5"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Verkkokauppa.com: Wave Full Cover Tempered Glass, OnePlus Nord 5 5G / OnePlus 15R, Black Frame",
+    "url": "https://www.verkkokauppa.com/en/product/1002895/Wave-Full-Cover-Tempered-Glass-OnePlus-Nord-5-5G-OnePlus-15R"
+   }
+  ],
+  "note": "Wave sells one tempered glass for the OnePlus 15R and OnePlus Nord 5 (Verkkokauppa.com)."
+ },
+ {
+  "models": [
+   "Oppo A7 Pro",
+   "Oppo Reno13",
+   "Oppo Reno16 F"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Verkkokauppa.com: FoneKit Full Cover tempered glass screen protector, Oppo Reno16 F/Reno13/A7 Pro",
+    "url": "https://www.verkkokauppa.com/en/product/1064668/FoneKit-Full-Cover-tempered-glass-screen-protector-Oppo-Reno"
+   }
+  ],
+  "note": "FoneKit sells one tempered glass for the Oppo A7 Pro, Oppo Reno13 and Oppo Reno16 F (Verkkokauppa.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A04s",
+   "Galaxy A12",
+   "Galaxy A13",
+   "Galaxy A13 5G",
+   "Galaxy A32 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Verkkokauppa.com: Insmat Full Screen Tempered Glass for Samsung Galaxy A12 / A13 4G / A13 5G / A32 5G / A04S, Black",
+    "url": "https://www.verkkokauppa.com/en/product/780625/Insmat-Full-Screen-Tempered-Glass-for-Samsung-Galaxy-A12-A13"
+   }
+  ],
+  "note": "Insmat sells one tempered glass for the Galaxy A04s, Galaxy A12, Galaxy A13, Galaxy A13 5G and Galaxy A32 5G (Verkkokauppa.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Xperia Z5 Dual",
+   "Xperia Z5 Premium"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobile Universe: Sony Xperia Z5 Premium/Dual Schutzfolie für Rückseite aus gehärtetem Glas (0.3mm dick)",
+    "url": "https://www.mobile-universe.ch/sony/xperia-z5-premium-premium-dual/xperia-z5-premium-premium-dual-displayschutz/sony-xperia-z5-premium-premium-dual-schutzfolie-aus-gehaertetem-glas-0-3mm-dick_135015_26533"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Xperia Z5 Dual and Xperia Z5 Premium (Mobile Universe).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo F11 Pro",
+   "Oppo Reno 10x zoom"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobile Universe: Imak - OPPO Reno 10x Zoom / F11 Pro Schutzglas Displayschutz - Pro+ Series - Panzer Glas - schwarz",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/oppo/oppo-reno-5g-huellen-zubehoer/imak-oppo-reno-5g-reno-10x-zoom-schutzglas-displayschutz-pro-series-panzer-glas-schwarz_184915_90524"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Oppo F11 Pro and Oppo Reno 10x zoom (Mobile Universe).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi Note 9 5G",
+   "Redmi Note 9T"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobile Universe: Xiaomi Redmi Note 9 5G / Note 9T 5G Schutzglas Displayschutz - Panzer Glas - 0.3mm dick - transparent",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/xiaomi/xiaomi-redmi-note-9t-5g-huellen-zubehoer/xiaomi-redmi-note-9t-5g-schutzfolien-displayschutz/xiaomi-redmi-note-9t-5g-panzerglas/xiaomi-redmi-note-9-5g-note-9t-5g-schutzglas-displayschutz-panzer-glas-0-3mm-dick-transparent_201927_107538"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Redmi Note 9 5G and Redmi Note 9T (Mobile Universe).",
+  "weak": true
+ },
+ {
+  "models": [
+   "vivo Y21",
+   "vivo Y21s",
+   "vivo Y33s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobile Universe: vivo Y21 / Y21s / Y33s Schutzglas Displayschutz - Panzer Glas - 0.3mm dick - transparent",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/vivo-huellen-zubehoer/vivo-y33s-huellen-zubehoer/vivo-y33s-schutzglas-displayschutz-panzer-glas-0-3mm-dick-transparent_208963_114575"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the vivo Y21, vivo Y21s and vivo Y33s (Mobile Universe).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Xiaomi 13 Pro",
+   "Xiaomi 13 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobile Universe: Enkay - Xiaomi 13 Pro / 13 Ultra Schutzglas Displayschutz - 3D Full Glue Panzer Glas - 0.26mm dick - 2 Stück - transparent",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/xiaomi/xiaomi-13-pro-huellen-zubehoer/xiaomi-13-pro-huellen-displayschutz/xiaomi-13-pro-displayschutz/enkay-xiaomi-13-pro-13-ultra-schutzglas-displayschutz-3d-full-glue-panzer-glas-0-26mm-dick-2-stueck-transparent_217212_122824"
+   }
+  ],
+  "note": "Enkay sells one tempered glass for the Xiaomi 13 Pro and Xiaomi 13 Ultra (Mobile Universe).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi Note 13",
+   "Redmi Note 13 4G",
+   "Redmi Note 13 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobile Universe: Dux Ducis - Xiaomi Redmi Note 13 4G / 13 5G / 13 Pro 5G Schutzglas Displayschutz - 9D Full Screen Panzer Glas - transparent",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/xiaomi/xiaomi-redmi-note-13-pro-huellen-zubehoer/xiaomi-redmi-note-13-pro-huellen-displayschutz/xiaomi-redmi-note-13-pro-displayschutz/dux-ducis-xiaomi-redmi-note-13-4g-13-5g-13-pro-5g-schutzglas-displayschutz-9d-full-screen-panzer-glas-tr_221413_127030"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro (Mobile Universe).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo Reno16 F",
+   "Oppo Reno16 FS",
+   "Oppo Reno16c"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobile Universe: Dux Ducis - Oppo Reno16 F / 16 FS / 16c Schutzglas Displayschutz - HD-2.5D-R Series - schwarz",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/oppo/oppo-reno16-f-huellen-zubehoer/oppo-reno16-f-huellen-displayschutz/oppo-reno16-f-displayschutz/dux-ducis-oppo-reno16-f-16-fs-16c-schutzglas-displayschutz-hd-2-5d-r-series-schwarz_230461_136078"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Oppo Reno16 F, Reno16 FS and Reno16c (Mobile Universe)."
+ },
+ {
+  "models": [
+   "Honor MagicPad 3",
+   "Honor MagicPad3 Pro 13.3"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobile Universe: Dux Ducis - Honor MagicPad 3 / 3 Pro Schutzglas (2 Stück) - aus gehärtetem Glas - 2.5D - transparent",
+    "url": "https://www.mobile-universe.ch/weitere-modelle/honor-huellen-zubehoer/honor-magicpad-3-pro-huellen-zubehoer/honor-magicpad-3-pro-huellen-displayschutz/honor-magicpad-3-pro-displayschutz/dux-ducis-honor-magicpad-3-3-pro-schutzglas-2-stueck-aus-gehaertetem-glas-2-5d-transparent_227893_133510"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Honor MagicPad 3 and MagicPad 3 Pro (13.3-inch) (Mobile Universe)."
  }
 ]
