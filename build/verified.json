@@ -38772,5 +38772,67 @@
    }
   ],
   "note": "Imak sells one tempered glass for the Honor Magic V3 and Honor Magic Vs3 (mobile24)."
+ },
+ {
+  "models": [
+   "Galaxy A04s",
+   "Galaxy A12",
+   "Galaxy A13 5G",
+   "Galaxy A32",
+   "Galaxy A32 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Power.fi: Dacota Platinum Samsung Galaxy A32 5G/A32/A13 5G/A12/A04S Tiger Glass näytön suojalasi, musta - Power.fi",
+    "url": "https://www.power.fi/puhelimet-ja-kamerat/puhelintarvikkeet/naytonsuojat/dacota-platinum-samsung-galaxy-a32-5ga32a13-5ga12a04s-tiger-glass-nayton-suojalasi-musta/p-1141990/"
+   }
+  ],
+  "note": "Dacota sells one tempered glass for the Galaxy A04s, Galaxy A12, Galaxy A13 5G, Galaxy A32 and Galaxy A32 5G (Power.fi).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto G 5G Plus",
+   "Moto G100"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Power.fi: Wave Motorola Moto G 5G Plus/G100 Full Cover näytön suojalasi, musta - Power.fi",
+    "url": "https://www.power.fi/puhelimet-ja-kamerat/puhelintarvikkeet/naytonsuojat/wave-motorola-moto-g-5g-plusg100-full-cover-nayton-suojalasi-musta/p-1178777/"
+   }
+  ],
+  "note": "Wave sells one tempered glass for the Moto G 5G Plus and Moto G100 (Power.fi).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto G34",
+   "Moto G54"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Power.fi: Dacota Platinum Motorola Moto G34/G54 Tiger Glass näytön suojalasi, musta - Power.fi",
+    "url": "https://www.power.fi/puhelimet-ja-kamerat/puhelintarvikkeet/naytonsuojat/dacota-platinum-motorola-moto-g34g54-tiger-glass-nayton-suojalasi-musta/p-3470211/"
+   }
+  ],
+  "note": "Dacota sells one tempered glass for the Moto G34 and Moto G54 (Power.fi).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Honor 200 Smart",
+   "Honor 400 Smart"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Power.fi: SCREENOR HONOR 400 Smart/200 Smart Full Cover 11H -näytön suojalasi - Power.fi",
+    "url": "https://www.power.fi/puhelimet-ja-kamerat/puhelintarvikkeet/naytonsuojat/screenor-honor-400-smart200-smart-full-cover-11h-nayton-suojalasi/p-3655438/"
+   }
+  ],
+  "note": "Screenor sells one tempered glass for the Honor 200 Smart and Honor 400 Smart (Power.fi)."
  }
 ]
