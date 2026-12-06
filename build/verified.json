@@ -36896,6 +36896,18 @@
    {
     "name": "Handyhuellen.de: Accezz Glass Screenprotector + Applicator für das Samsung Galaxy A72 / M53",
     "url": "https://www.handyhuellen.de/glass-screenprotector-plus-applicator-fuer-das-samsung-galaxy-a72-m53.html"
+   },
+   {
+    "name": "smartphonehoesjes.nl: Selencia Gehard Glas Premium Screenprotector voor de Samsung Galaxy A72 / M53 - Zwart",
+    "url": "https://www.smartphonehoesjes.nl/gehard-glas-premium-screenprotector-samsung-galaxy-116223320.html"
+   },
+   {
+    "name": "smartphonehoesjes.nl: Selencia Gehard Glas Screenprotector voor de Samsung Galaxy A72 / M53",
+    "url": "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-samsung-galaxy-a72.html"
+   },
+   {
+    "name": "smartphonehoesjes.nl: Accezz Glass Screenprotector + Applicator Samsung Galaxy A72 / M53",
+    "url": "https://www.smartphonehoesjes.nl/glass-screenprotector-plus-applicator-samsung-galaxy-a72-m53.html"
    }
   ],
   "note": "Selencia sells one tempered glass for the Galaxy A72 and Galaxy M53 (MediaMarkt).",
@@ -38658,6 +38670,18 @@
    {
     "name": "Handyhuellen.de: Accezz Gehärtetes Glas Displayschutz 2-pack für das Samsung Galaxy A04(s) / A12 / A32 (5G) / A13 (5G/4G)",
     "url": "https://www.handyhuellen.de/gehaertetes-glas-displayschutz-2-pack-fuer-das-samsung-galaxy-a04-s-a12-a32-5g-a13-5g-4g.html"
+   },
+   {
+    "name": "smartphonehoesjes.nl: Accezz Gehard Glas Screenprotector 2-pack voor de Samsung Galaxy A04(s) / A12 / A32 (5G) / A13 (5G/4G)",
+    "url": "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-2-pack-samsung-galaxy-a04-s-a12-a32-5g-a13-5g-4g.html"
+   },
+   {
+    "name": "smartphonehoesjes.nl: Accezz Gehard Glas Screenprotector voor de Samsung Galaxy A04(s) / A12 / A32 (5G) / A13 (5G/4G)",
+    "url": "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-samsung-galaxy-a04-s-a12-a32-5g-a13-5g-4g.html"
+   },
+   {
+    "name": "smartphonehoesjes.nl: Selencia Gehard Glas Screenprotector voor de Samsung Galaxy A04(s) / A12 / A32 (5G) / A13 (5G/4G)",
+    "url": "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-samsung-galaxy-a12-a32.html"
    }
   ],
   "note": "Accezz and Selencia each sell one tempered glass for the Galaxy A04s, Galaxy A12 and Galaxy A32 (Handyhuellen.de).",
@@ -38673,6 +38697,10 @@
    {
     "name": "Handyhuellen.de: Accezz Screen Protector aus gehärtetem Glas für das Oppo Reno 16 F / 15 F",
     "url": "https://www.handyhuellen.de/screen-protector-aus-gehaertetem-glas-oppo-reno-16-f-15-f.html"
+   },
+   {
+    "name": "smartphonehoesjes.nl: Accezz Gehard Glas Screenprotector voor de Oppo Reno 16 F / 15 F",
+    "url": "https://www.smartphonehoesjes.nl/gehard-glas-screenprotector-oppo-reno-16-f-15-f.html"
    }
   ],
   "note": "Accezz sells one tempered glass for the Oppo Reno15 F and Oppo Reno16 F (Handyhuellen.de).",
@@ -38834,5 +38862,21 @@
    }
   ],
   "note": "Screenor sells one tempered glass for the Honor 200 Smart and Honor 400 Smart (Power.fi)."
+ },
+ {
+  "models": [
+   "Oppo A52",
+   "Oppo A72",
+   "Oppo A73"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "smartphonehoesjes.nl: Selencia Duo Pack Ultra Clear Screenprotector voor de Oppo A52 / A72 / A73 (5G) / A92",
+    "url": "https://www.smartphonehoesjes.nl/duo-pack-ultra-clear-screenprotector-oppo-a52-a72.html"
+   }
+  ],
+  "note": "Selencia sells one tempered glass for the Oppo A52, Oppo A72 and Oppo A73 (smartphonehoesjes.nl).",
+  "weak": true
  }
 ]
