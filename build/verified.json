@@ -36541,6 +36541,10 @@
    {
     "name": "Prom.ua, SmartLario: Захисне скло Curved glass для Xiaomi Redmi Note 15 Pro 4G/5G протиударне з олеофобним покриттям чорне LS-14825",
     "url": "https://prom.ua/ua/p3155139340-zaschitnoe-steklo-curved.html"
+   },
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Redmi Note 15 Pro 4G/5G",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-redmi-note-15-pro-4g-5g"
    }
   ],
   "note": "A Prom.ua shop sells one unbranded tempered glass for the Redmi Note 15 Pro 4G and Redmi Note 15 Pro 5G.",
@@ -38527,6 +38531,10 @@
    {
     "name": "Mobile Universe: Dux Ducis - Xiaomi Redmi Note 13 4G / 13 5G / 13 Pro 5G Schutzglas Displayschutz - 9D Full Screen Panzer Glas - transparent",
     "url": "https://www.mobile-universe.ch/weitere-modelle/xiaomi/xiaomi-redmi-note-13-pro-huellen-zubehoer/xiaomi-redmi-note-13-pro-huellen-displayschutz/xiaomi-redmi-note-13-pro-displayschutz/dux-ducis-xiaomi-redmi-note-13-4g-13-5g-13-pro-5g-schutzglas-displayschutz-9d-full-screen-panzer-glas-tr_221413_127030"
+   },
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Redmi Note 13 5G/4G/Redmi Note 13 Pro 5G",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-redmi-note-13-13-pro"
    }
   ],
   "note": "Dux Ducis sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro (Mobile Universe).",
@@ -38620,6 +38628,10 @@
    {
     "name": "Mobigo: Skaidrus apsauginis ekrano stikliukas Xiaomi Redmi 17C 4G/5G",
     "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-ekrano-stikliukas-xiaomi-redmi-17c-4g-5g-obalme-2-5d-glass-screen-protector/"
+   },
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Redmi 17C 4G / 5G",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-redmi-17c-4g-5g"
    }
   ],
   "note": "An unbranded tempered glass is sold for the Redmi 17C 4G and Redmi 17C 5G (Mobigo).",
@@ -38980,6 +38992,374 @@
    }
   ],
   "note": "Mobilize sells one tempered glass for the Galaxy A27, Galaxy A37, Galaxy A57 and Galaxy S26 FE (Belsimpel).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Honor Play 80 Plus",
+   "Honor X7e"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Honor X7e / Play 80 Plus",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-honor-x7e-play-80-plus"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Honor Play 80 Plus and Honor X7e (duxducis.com)."
+ },
+ {
+  "models": [
+   "Huawei nova 16 Pro",
+   "Huawei nova 16 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Huawei nova 16 Pro / 16 Ultra",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-huawei-nova-16-pro-16-ultra"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Huawei nova 16 Pro and Huawei nova 16 Ultra (duxducis.com)."
+ },
+ {
+  "models": [
+   "Redmi R70",
+   "Redmi R70m"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Redmi R70 / R70m",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-redmi-r70-r70m"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Redmi R70 and Redmi R70m (duxducis.com)."
+ },
+ {
+  "models": [
+   "Oppo A6 Pro",
+   "Oppo A6 Pro 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for OPPO A6 Pro 4G / 5G",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-oppo-a6-pro-4g-5g"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Oppo A6 Pro and Oppo A6 Pro 4G (duxducis.com)."
+ },
+ {
+  "models": [
+   "Huawei Nova Y63",
+   "Huawei Nova Y72S"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Huawei Nova Y63 / Y72S",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-huawei-nova-y63-y72s"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Huawei Nova Y63 and Huawei Nova Y72S (duxducis.com)."
+ },
+ {
+  "models": [
+   "Huawei Enjoy 70",
+   "Huawei nova Y72"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Huawei nova Y72 / Enjoy 70",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-huawei-nova-y72-enjoy-70"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Huawei Enjoy 70 and Huawei nova Y72 (duxducis.com)."
+ },
+ {
+  "models": [
+   "vivo S18",
+   "vivo S18 Pro",
+   "vivo V30",
+   "vivo V30 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for vivo S18 / S18 Pro / V30 / V30 Pro",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-vivo-s18-s18-pro-v30-v30-pro"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the vivo S18, vivo S18 Pro, vivo V30 and vivo V30 Pro (duxducis.com)."
+ },
+ {
+  "models": [
+   "Huawei nova 11",
+   "Huawei nova 12 Lite"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Huawei nova 12s/nova 12 Lite/nova 11",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-huawei-nova-12-lite-11"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Huawei nova 11 and Huawei nova 12 Lite (duxducis.com)."
+ },
+ {
+  "models": [
+   "Oppo A1",
+   "Oppo A98"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for OPPO A1 / A98 5G",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-oppo-a1-a98-5g"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Oppo A1 and Oppo A98 (duxducis.com)."
+ },
+ {
+  "models": [
+   "Realme 10 5G",
+   "Realme 10T",
+   "Realme 9i 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Realme 10 5G / 10T / 9i 5G",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-realme-10-5g-9i-5g"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Realme 10 5G, Realme 10T and Realme 9i 5G (duxducis.com)."
+ },
+ {
+  "models": [
+   "Poco C50",
+   "Poco C51",
+   "Redmi A1+",
+   "Redmi A2+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Redmi A2 Plus/A1 Plus/Poco C50/C51",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-redmi-a1-plus"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Poco C50, Poco C51, Redmi A1+ and Redmi A2+ (duxducis.com)."
+ },
+ {
+  "models": [
+   "vivo S50",
+   "vivo V70"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for vivo S50 / V70",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-vivo-s50-v70"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the vivo S50 and vivo V70 (duxducis.com)."
+ },
+ {
+  "models": [
+   "vivo Y400",
+   "vivo Y400 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for vivo Y400 4G / 5G",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-vivo-y400-4g-5g"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the vivo Y400 and vivo Y400 4G (duxducis.com)."
+ },
+ {
+  "models": [
+   "Realme C71",
+   "Realme C73"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Realme C71 / C73",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-realme-c71-c73"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Realme C71 and Realme C73 (duxducis.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "OnePlus Ace 5 Racing",
+   "OnePlus Ace 5 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for OnePlus Ace 5 Racing / 5 Ultra",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-oneplus-ace-5-racing-5-ultra"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the OnePlus Ace 5 Racing and OnePlus Ace 5 Ultra (duxducis.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Huawei nova 14 Pro",
+   "Huawei nova 14 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Huawei nova 14 Pro / 14 Ultra",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-huawei-nova-14-pro-14-ultra"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Huawei nova 14 Pro and Huawei nova 14 Ultra (duxducis.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A5 Energy",
+   "Oppo A5 Pro",
+   "Oppo A5 Pro 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for OPPO A5 Pro 5G/4G / OPPO A5 Energy",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-oppo-a5-pro-5g-4g-oppo-a5-energy"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Oppo A5 Energy, Oppo A5 Pro and Oppo A5 Pro 4G (duxducis.com)."
+ },
+ {
+  "models": [
+   "Moto G Stylus 5G",
+   "Motorola Edge 60 Stylus"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Motorola Edge 60 Stylus / Moto G Stylus 5G (2025)",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-motorola-edge-60-stylus-moto-g-stylus-5g-2025"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Moto G Stylus 5G and Motorola Edge 60 Stylus (duxducis.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "OnePlus Nord CE4 Lite",
+   "Oppo K12x"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for OnePlus Nord CE4 Lite / OPPO K12x",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-oneplus-nord-ce4-lite-oppo-k12x"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the OnePlus Nord CE4 Lite and Oppo K12x (duxducis.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "OnePlus Ace 3V",
+   "OnePlus Nord CE4",
+   "Oppo K12"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for OnePlus Nord CE4/Ace 3V/OPPO K12",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-oneplus-nord-ce4-ace-3v"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the OnePlus Ace 3V, OnePlus Nord CE4 and Oppo K12 (duxducis.com)."
+ },
+ {
+  "models": [
+   "OnePlus 12",
+   "OnePlus 12R"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for OnePlus 12/ 12R",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-oneplus-12"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the OnePlus 12 and OnePlus 12R (duxducis.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "OnePlus Nord CE3",
+   "Oppo K11"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for OnePlus Nord CE3 / OPPO K11",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-oneplus-nord-ce3-oppo-k11"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the OnePlus Nord CE3 and Oppo K11 (duxducis.com)."
+ },
+ {
+  "models": [
+   "Moto G54",
+   "Moto G84"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Moto G54 / G84",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-moto-g54-g84"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Moto G54 and Moto G84 (duxducis.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A1x",
+   "Oppo A58 4G",
+   "Oppo A58x",
+   "Oppo A78"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for OPPO A78 / A58 / A1x / A58x 5G",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-oppo-a78-5g"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Oppo A1x, Oppo A58 4G, Oppo A58x and Oppo A78 (duxducis.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto G42",
+   "Moto G62 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "duxducis.com: Tempered Glass Screen Protector for Moto G42/G62",
+    "url": "https://www.duxducis.com/tempered-glass-screen-protector-for-moto-g42-g62"
+   }
+  ],
+  "note": "Dux Ducis sells one tempered glass for the Moto G42 and Moto G62 5G (duxducis.com).",
   "weak": true
  }
 ]
