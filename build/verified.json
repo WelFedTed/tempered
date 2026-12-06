@@ -37760,6 +37760,10 @@
    {
     "name": "TheMobileStore: Forcell Galaxy A24/A25 Härdat Glas Skärmskydd Ultra Clear - Svart",
     "url": "https://www.themobilestore.se/forcell-galaxy-a24/a25-hardat-glas-skarmskydd-ultra-clear-svart"
+   },
+   {
+    "name": "mobilonline.sk: Ochranné sklo OG Premium Samsung Galaxy A25 5G/A24 4G, celot",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-og-premium-samsung-galaxy-a25-5g-a24-4g-celotvarove-cierne"
    }
   ],
   "note": "Gear sells one tempered glass for the Galaxy A24 4G and Galaxy A25 (Kärkkäinen).",
@@ -39360,6 +39364,303 @@
    }
   ],
   "note": "Dux Ducis sells one tempered glass for the Moto G42 and Moto G62 5G (duxducis.com).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Infinix Hot 50",
+   "Infinix Hot 50i",
+   "Infinix Smart 9"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo OBAL:ME 2.5D Infinix Smart 9/Hot 50i/Hot 50 5G",
+    "url": "https://www.mobilonline.sk/produkt/obal-me-2-5d-tvrzene-sklo-pro-infinix-smart-9-hot-50i-hot-50-5g-clear"
+   },
+   {
+    "name": "mobilonline.sk: Ochranné sklo OBAL:ME 5D Infinix Smart 9/Hot 50i/Hot 50 5G,",
+    "url": "https://www.mobilonline.sk/produkt/obal-me-5d-tvrzene-sklo-pro-infinix-smart-9-hot-50i-hot-50-5g-black"
+   }
+  ],
+  "note": "OBAL:ME sells one tempered glass for the Infinix Hot 50, Infinix Hot 50i and Infinix Smart 9 (mobilonline.sk)."
+ },
+ {
+  "models": [
+   "Moto E32",
+   "Moto E32s",
+   "Moto G22",
+   "Moto G32",
+   "Moto G62 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo Blue Star 9H Motorola G32/G62 5G/E32/E32s/G22",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-blue-star-9h-motorola-g32-g62-5g-e32-e32s-g22"
+   }
+  ],
+  "note": "Blue Star sells one tempered glass for the Moto E32, Moto E32s, Moto G22, Moto G32 and Moto G62 5G (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi 10",
+   "TCL 30 SE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo Blue Star 9H Xiaomi Redmi 10/TCL 30 SE",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-blue-star-9h-xiaomi-redmi-10-tcl-30-se"
+   }
+  ],
+  "note": "Blue Star sells one tempered glass for the Redmi 10 and TCL 30 SE (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A51",
+   "Galaxy A52",
+   "Galaxy A53 5G",
+   "Galaxy S20 FE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo OG Premium Samsung Galaxy A51/S20 FE/A52/A53,",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-og-premium-samsung-galaxy-a51-s20-fe-a52-a53-celotvarove-cierne"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A51, Galaxy A52, Galaxy A53 5G and Galaxy S20 FE (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto G52",
+   "Moto G71s",
+   "Moto G72",
+   "Moto G82"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo 5D Glass Motorola G72/G82/G52/G71s, celotvárov",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-5d-glass-motorola-g72-g82-g52-g71s-celotvarove-cierne"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Moto G52, Moto G71s, Moto G72 and Moto G82 (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Poco C40",
+   "Redmi 10C",
+   "Redmi 12C",
+   "Redmi A3"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo 6D Glass Xiaomi Redmi 12C/10C/A3/Poco C40, cel",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-6d-glass-xiaomi-redmi-12c-10c-poco-c40-celotvarove-cierne"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Poco C40, Redmi 10C, Redmi 12C and Redmi A3 (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto G32",
+   "Moto G42"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo 6D Glass Motorola G32/G42, celotvárové - čiern",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-6d-glass-motorola-g32-g42-celotvarove-cierne"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Moto G32 and Moto G42 (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A17",
+   "Oppo A57",
+   "Oppo A57 4G",
+   "Realme C30"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo 6D Glass Realme C30/Oppo A17/A57 4G/A57 5G/A57",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-6d-glass-realme-c30-oppo-a17-a57-4g-a57-5g-a57s-a58-5g-a77-4g-a77-5g-vivo-y52s-samsung-galaxy-a02s-a03s"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Oppo A17, Oppo A57, Oppo A57 4G and Realme C30 (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi K30",
+   "Redmi Note 12",
+   "Redmi Note 12 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo 6D Glass Xiaomi Redmi Note 12 4G/5G/Redmi K30/",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-6d-glass-xiaomi-redmi-note-12-4g-5g-redmi-k30-samsung-galaxy-note-10-lite-celotvarove-cierne"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Redmi K30, Redmi Note 12 and Redmi Note 12 4G (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto G13",
+   "Moto G23",
+   "Moto G53",
+   "Moto G73"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo Sturdo Rex Motorola Moto G13/G23/G53/G73, celo",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-sturdo-rex-motorola-moto-g13-g23-g53-celotvarove-cierne"
+   }
+  ],
+  "note": "Sturdo sells one tempered glass for the Moto G13, Moto G23, Moto G53 and Moto G73 (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi 9",
+   "Redmi 9A",
+   "Redmi 9AT",
+   "Redmi 9C",
+   "Redmi A1"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo Veason 6D Xiaomi Redmi 9/9A/9C/9AT/Redmi A1/A1",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-veason-6d-xiaomi-redmi-10a-9a-9c-celotvarove-cierne"
+   }
+  ],
+  "note": "Veason sells one tempered glass for the Redmi 9, Redmi 9A, Redmi 9AT, Redmi 9C and Redmi A1 (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A51",
+   "Galaxy A52",
+   "Galaxy A52s 5G",
+   "Galaxy A53 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo OG Premium Samsung Galaxy A52/A53 5G/A52s/A51,",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-tempered-og-samsung-galaxy-a53-5g-a52-4g-a52-5g-a52s-a51-celotvarove-cierne"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A51, Galaxy A52, Galaxy A52s 5G and Galaxy A53 5G (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A04s",
+   "Galaxy A13",
+   "Galaxy A13 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo Glass Pro 9H Samsung Galaxy A13 4G/A13 5G/A04s",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-glass-pro-9h-samsung-galaxy-a13-4g-a13-5g-a04s"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A04s, Galaxy A13 and Galaxy A13 5G (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi Note 10 Pro",
+   "Redmi Note 9 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo 6D Glass Xiaomi Redmi Note 10 Pro/9 Pro/11X Pr",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-6d-glass-xiaomi-redmi-note-10-pro-11x-pro-poco-f3-samsung-a72-a72-5g-m62-f62-celotvarove-cierne"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Redmi Note 10 Pro and Redmi Note 9 Pro (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi Note 9 Pro",
+   "Redmi Note 9 Pro 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo 6D Glass Xiaomi Redmi Note 9 Pro/9 Pro 5G/9 Pr",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-6d-glass-xiaomi-redmi-note-9-pro-9-pro-5g-9-pro-max-9s-celotvarove-cierne"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Redmi Note 9 Pro and Redmi Note 9 Pro 5G (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A22",
+   "Galaxy A31",
+   "Galaxy A33 5G",
+   "Galaxy M21"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo 6D Glass Samsung Galaxy A33 5G/A22 4G/A31/M21",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-6d-glass-samsung-galaxy-a22-4g-a31-a33-5g-m21-2021-m22-4g-m32-4g-celotvarove-cierne"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A22, Galaxy A31, Galaxy A33 5G and Galaxy M21 (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A12",
+   "Galaxy A32",
+   "Galaxy M12"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Nillkin Tvrzené Sklo 0.33mm H pro Samsung Galaxy M12/A12/A32",
+    "url": "https://www.mobilonline.sk/produkt/nillkin-tvrzene-sklo-0-33mm-h-pro-samsung-galaxy-a12-a32"
+   }
+  ],
+  "note": "Nillkin sells one tempered glass for the Galaxy A12, Galaxy A32 and Galaxy M12 (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Nothing Phone (3)",
+   "Nothing Phone (3a)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobilonline.sk: Ochranné sklo Tech-Protect Glass Fit+ Nothing Phone 3/3A/3A",
+    "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-tech-protect-glass-fit-nothing-phone-3-3a-3a-pro-cmf-phone-2-pro-2-ks-cierne"
+   }
+  ],
+  "note": "Tech-Protect sells one tempered glass for the Nothing Phone (3) and Nothing Phone (3a) (mobilonline.sk).",
   "weak": true
  }
 ]
