@@ -36884,6 +36884,18 @@
    {
     "name": "MediaMarkt (product name in its sitemap): Selencia glass for Samsung Galaxy M53 / Galaxy A72",
     "url": "https://www.mediamarkt.de/de/product/_selencia-premium-displayschutz-gehartetes-glas-displayschutz-fur-samsung-galaxy-m53-galaxy-a72-150813485.html"
+   },
+   {
+    "name": "Handyhuellen.de: imoshion Bildschirmschutzfolie Gerhard Glas 2er-Pack Samsung Galaxy A72 / M53",
+    "url": "https://www.handyhuellen.de/bildschirmschutzfolie-glas-2er-pack-samsung-galaxy-116060260.html"
+   },
+   {
+    "name": "Handyhuellen.de: Selencia Displayschutz aus gehärtetem Glas für das Samsung Galaxy A72 / M53",
+    "url": "https://www.handyhuellen.de/displayschutz-aus-gehaertetem-glas-samsung-galaxy-116223157.html"
+   },
+   {
+    "name": "Handyhuellen.de: Accezz Glass Screenprotector + Applicator für das Samsung Galaxy A72 / M53",
+    "url": "https://www.handyhuellen.de/glass-screenprotector-plus-applicator-fuer-das-samsung-galaxy-a72-m53.html"
    }
   ],
   "note": "Selencia sells one tempered glass for the Galaxy A72 and Galaxy M53 (MediaMarkt).",
@@ -38532,5 +38544,233 @@
    }
   ],
   "note": "Dux Ducis sells one tempered glass for the Honor MagicPad 3 and MagicPad 3 Pro (13.3-inch) (Mobile Universe)."
+ },
+ {
+  "models": [
+   "Realme 16",
+   "Realme 16 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Hurtel: 3mk HardGlass Tempered Glass for Realme 16 5G / 16 Pro 5G",
+    "url": "https://hurtel.com/en/products/3mk-hardglass-tempered-glass-for-realme-16-5g-16-pro-5g-208631"
+   }
+  ],
+  "note": "3mk sells one tempered glass for the Realme 16 and Realme 16 Pro (Hurtel).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy S8+",
+   "Galaxy S9+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Hurtel: 9H 3mk HardGlass Max™ glass for Samsung Galaxy S8+ / S9+",
+    "url": "https://hurtel.com/en/products/9h-3mk-hardglass-max-tm-glass-for-samsung-galaxy-s8-s9-169884"
+   }
+  ],
+  "note": "3mk sells one tempered glass for the Galaxy S8+ and Galaxy S9+ (Hurtel).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Pixel 10a",
+   "Pixel 9a"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobigo: Juodas apsauginis ekrano stikliukas Google Pixel 9A / 10A",
+    "url": "https://www.mobigo.lt/product/juodas-apsauginis-ekrano-stikliukas-google-pixel-9a-10a-tech-protect-glass-fit-2-pack/"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Pixel 10a and Pixel 9a (Mobigo).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi 17C 4G",
+   "Redmi 17C 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobigo: Juodas apsauginis ekrano stikliukas Xiaomi Redmi 17C 4G / 5G",
+    "url": "https://www.mobigo.lt/product/juodas-apsauginis-ekrano-stikliukas-xiaomi-redmi-17c-4g-5g-obalme-5d-glass-screen-protector/"
+   },
+   {
+    "name": "Mobigo: Skaidrus apsauginis ekrano stikliukas Xiaomi Redmi 17C 4G/5G",
+    "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-ekrano-stikliukas-xiaomi-redmi-17c-4g-5g-obalme-2-5d-glass-screen-protector/"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Redmi 17C 4G and Redmi 17C 5G (Mobigo).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A04s",
+   "Galaxy A13"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobigo: Juodas apsauginis stikliukas Tellos Samsung A13 / A04s",
+    "url": "https://www.mobigo.lt/product/juodas-apsauginis-stikliukas-2-5d-tellos-samsung-a135-a13-4g-a136-a13-5g-a047-a04s/"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A04s and Galaxy A13 (Mobigo).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi Note 13",
+   "Redmi Note 13 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mobigo: Apsauginis ekrano stikliukas Xiaomi Redmi Note 13 4G/5G",
+    "url": "https://www.mobigo.lt/product/skaidrus-apsauginis-ekrano-stikliukas-xiaomi-redmi-note-13-4g-5g-obalme-2-5d-glass-screen-protector/"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Redmi Note 13 and Redmi Note 13 4G (Mobigo).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A04s",
+   "Galaxy A12",
+   "Galaxy A32"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Handyhuellen.de: Accezz Displayschutz aus gehärtetem Glas für das Samsung Galaxy A04(s) / A12 / A32 (5G) / A13 (5G/4G)",
+    "url": "https://www.handyhuellen.de/displayschutz-aus-gehaertetem-glas-fuer-das-samsung-galaxy-a04-s-a12-a32-5g-a13-5g-4g.html"
+   },
+   {
+    "name": "Handyhuellen.de: Selencia Displayschutz aus gehärtetem Glas für das Samsung Galaxy A04(s) / A12 / A32 (5G) / A13 (5G/4G)",
+    "url": "https://www.handyhuellen.de/displayschutz-aus-gehaertetem-glas-samsung-galaxy-116030019.html"
+   },
+   {
+    "name": "Handyhuellen.de: Accezz Gehärtetes Glas Displayschutz 2-pack für das Samsung Galaxy A04(s) / A12 / A32 (5G) / A13 (5G/4G)",
+    "url": "https://www.handyhuellen.de/gehaertetes-glas-displayschutz-2-pack-fuer-das-samsung-galaxy-a04-s-a12-a32-5g-a13-5g-4g.html"
+   }
+  ],
+  "note": "Accezz and Selencia each sell one tempered glass for the Galaxy A04s, Galaxy A12 and Galaxy A32 (Handyhuellen.de).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo Reno15 F",
+   "Oppo Reno16 F"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Handyhuellen.de: Accezz Screen Protector aus gehärtetem Glas für das Oppo Reno 16 F / 15 F",
+    "url": "https://www.handyhuellen.de/screen-protector-aus-gehaertetem-glas-oppo-reno-16-f-15-f.html"
+   }
+  ],
+  "note": "Accezz sells one tempered glass for the Oppo Reno15 F and Oppo Reno16 F (Handyhuellen.de).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi Note 15",
+   "Redmi Note 17 Pro",
+   "Redmi Note 17 Pro Max"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Handyhuellen.de: Accezz Screen Protector aus gehärtetem Glas für das Xiaomi Redmi Note 17 Pro / 17 Pro Max / 15 (5G)",
+    "url": "https://www.handyhuellen.de/screen-protector-aus-gehaertetem-glas-xiaomi-redmi-note-17-pro-17-pro-max-15-5g.html"
+   }
+  ],
+  "note": "Accezz sells one tempered glass for the Redmi Note 15, Redmi Note 17 Pro and Redmi Note 17 Pro Max (Handyhuellen.de).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Motorola Edge 50 Fusion",
+   "Motorola Edge 50 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MobilGO: hofi uv glass ochranne sklo na motorola edge 50 fusion / edge 50 pro 5g",
+    "url": "https://www.mobilego.hu/hofi-uv-glass-ochranne-sklo-na-motorola-edge-50-fusion---edge-50-pro-5g-dHOF309405.htm"
+   }
+  ],
+  "note": "Hofi sells one tempered glass for the Motorola Edge 50 Fusion and Motorola Edge 50 Pro (MobilGO).",
+  "weak": true
+ },
+ {
+  "models": [
+   "OnePlus Nord",
+   "OnePlus Nord 2 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobile24: Protecteur d'Écran OnePlus Nord/Nord 2 5G en Verre Trempé Imak Pro+ - Bord Noir",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oneplus-nord-2-5g-verre-trempe-imak-pro-plus-314291p.html"
+   },
+   {
+    "name": "mobile24: Protecteur d'Écran - 9H -OnePlus Nord/Nord 2 5G en Verre Trempé Rurihai Full Cover - Bord Noir",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-oneplus-nord-2-5g-verre-trempe-rurihai-full-cover-314290p.html"
+   }
+  ],
+  "note": "Imak and Rurihai each sell one tempered glass for the OnePlus Nord and OnePlus Nord 2 5G (mobile24).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Motorola Edge 50 Fusion",
+   "Motorola Edge 50 Pro",
+   "Motorola Edge 50 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobile24: Protecteur d’Écran Motorola Edge 50 Pro/50 Ultra/50 Fusion en Verre Trempé Full Cover - Bord Noir",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-motorola-edge-50-pro-ultra-verre-trempe-full-cover-332183p.html"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Motorola Edge 50 Fusion, Motorola Edge 50 Pro and Motorola Edge 50 Ultra (mobile24).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Honor Magic V2",
+   "Honor Magic Vs2"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobile24: Protecteur d’Écran Honor Magic V2/Vs2 en Verre Trempé Full Cover - Bord Noir",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-magic-v2-vs2-verre-trempe-full-cover-336693p.html"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Honor Magic V2 and Honor Magic Vs2 (mobile24).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Honor Magic V3",
+   "Honor Magic Vs3"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobile24: Protecteur d'Écran Honor Magic V3/Vs3 en Verre Trempé Imak 3D Curved",
+    "url": "https://www.mobile24.fr/shop/protecteur-ecran-honor-magic-v3-vs3-verre-trempe-imak-3d-curved-340216p.html"
+   }
+  ],
+  "note": "Imak sells one tempered glass for the Honor Magic V3 and Honor Magic Vs3 (mobile24)."
  }
 ]
