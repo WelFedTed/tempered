@@ -38629,6 +38629,10 @@
    {
     "name": "tvrzenaskla.eu: Tech-Protect Tvrzené sklo Fit+ Google Pixel 9A / 10A, černé, 2 kusy",
     "url": "https://tvrzenaskla.eu/tech-protect-tvrzene-sklo-fit-google-pixel-9a-10a-cerne-2-kusy"
+   },
+   {
+    "name": "homescreen.pl: Tech-Protect Glass Fit+ Google Pixel 9a / 10a Black [2 PACK]",
+    "url": "https://homescreen.pl/en/pixel-9a/128432-tech-protect-glass-fit-google-pixel-9a-10a-black-2-pack-5906302392827.html"
    }
   ],
   "note": "An unbranded tempered glass is sold for the Pixel 10a and Pixel 9a (Mobigo).",
@@ -39834,6 +39838,144 @@
    }
   ],
   "note": "An unbranded tempered glass is sold for the Redmi 15C 4G, Redmi 15C 5G and Redmi 17C (tvrzenaskla.eu).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Realme C67",
+   "Realme C67 4G",
+   "Realme V50s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "homescreen.pl: MyScreen Diamond Glass Edge Lite Full Glue Realme C67 4G / 5G / V50s black",
+    "url": "https://homescreen.pl/en/realme-c60-series/72364-myscreen-diamond-glass-edge-lite-full-glue-realme-c67-4g-5g-v50s-black-5904433231367.html"
+   }
+  ],
+  "note": "MyScreen sells one tempered glass for the Realme C67, Realme C67 4G and Realme V50s (homescreen.pl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "vivo Y16",
+   "vivo Y22s",
+   "vivo Y35",
+   "vivo Y76 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "homescreen.pl: Bizon Glass Clear 2 Vivo Y76 5G / Y35 / Y22s / Y16",
+    "url": "https://homescreen.pl/en/vivo-y70/93945-bizon-glass-clear-2-vivo-y76-5g-y35-y22s-y16-5904665376317.html"
+   },
+   {
+    "name": "homescreen.pl: Bizon Glass Edge 2 Vivo Y76 5G / Y35 / Y22s / Y16 black",
+    "url": "https://homescreen.pl/en/vivo-y70/93947-bizon-glass-edge-2-vivo-y76-5g-y35-y22s-y16-black-5904665376331.html"
+   }
+  ],
+  "note": "Bizon sells one tempered glass for the vivo Y16, vivo Y22s, vivo Y35 and vivo Y76 5G (homescreen.pl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Honor Magic6 Lite",
+   "OnePlus 12R"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "homescreen.pl: BIZON Glass Edge 3D OnePlus 12R / Honor Magic6 Lite",
+    "url": "https://homescreen.pl/en/honor-magic6-lite/97736-bizon-glass-edge-3d-oneplus-12r-honor-magic6-lite-5904665336717.html"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Honor Magic6 Lite and OnePlus 12R (homescreen.pl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Nothing CMF Phone 2 Pro",
+   "Nothing Phone (3)",
+   "Nothing Phone (3a)",
+   "Nothing Phone (3a) Pro",
+   "Nothing Phone (4a)",
+   "Nothing Phone (4a) Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "homescreen.pl: Tech-Protect Glass Fit+ Nothing Phone 3 / 3a / 3a Pro / 4a / 4a Pro / CMF Phone 2 Pro Black [2 PACK]",
+    "url": "https://homescreen.pl/en/nothing-phone-3a-pro/106037-tech-protect-glass-fit-nothing-phone-3a-3a-pro-black-2-pack-5906302362943.html"
+   }
+  ],
+  "note": "Tech-Protect sells one tempered glass for the Nothing CMF Phone 2 Pro, Nothing Phone (3), Nothing Phone (3a), Nothing Phone (3a) Pro, Nothing Phone (4a) and Nothing Phone (4a) Pro (homescreen.pl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A33 5G",
+   "Galaxy M35"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "homescreen.pl: Bizon Glass Clear Duo Samsung Galaxy A33 5G / M35 5G [2 PACK]",
+    "url": "https://homescreen.pl/en/galaxy-a33-5g/119927-bizon-glass-clear-duo-samsung-galaxy-a33-5g-m35-5g-2-pack-5900415718765.html"
+   }
+  ],
+  "note": "Bizon sells one tempered glass for the Galaxy A33 5G and Galaxy M35 (homescreen.pl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy S25 Edge",
+   "Galaxy S26+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "homescreen.pl: Bizon Smart Glass 2.5D Samsung Galaxy S26+ Plus / S25 Edge",
+    "url": "https://homescreen.pl/en/galaxy-s26-plus/130243-bizon-smart-glass-25d-samsung-galaxy-s26-plus-s25-edge-5900415734079.html"
+   },
+   {
+    "name": "homescreen.pl: Bizon Glass Clear Duo Samsung Galaxy S26+ Plus / S25 Edge [2 PACK]",
+    "url": "https://homescreen.pl/en/galaxy-s26-plus/130466-bizon-glass-clear-duo-samsung-galaxy-s26-plus-s25-edge-2-pack-5900415734918.html"
+   },
+   {
+    "name": "homescreen.pl: Bizon Glass Clear Shadow Duo Samsung Galaxy S26+ Plus / S25 Edge, tinted [2 PACK]",
+    "url": "https://homescreen.pl/en/galaxy-s26-plus/130516-bizon-glass-clear-shadow-duo-samsung-galaxy-s26-plus-s25-edge-tinted-2-pack-5900415735687.html"
+   }
+  ],
+  "note": "Bizon sells one tempered glass for the Galaxy S25 Edge and Galaxy S26+ (homescreen.pl)."
+ },
+ {
+  "models": [
+   "Redmi K70",
+   "Redmi K70 Ultra"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "homescreen.pl: MyScreen Diamond Glass Edge Full Glue Xiaomi Redmi K70 / K70 Ultra black",
+    "url": "https://homescreen.pl/en/redmi-k70/139710-myscreen-diamond-glass-edge-full-glue-xiaomi-redmi-k70-k70-ultra-black-5904433240819.html"
+   }
+  ],
+  "note": "MyScreen sells one tempered glass for the Redmi K70 and Redmi K70 Ultra (homescreen.pl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto G67",
+   "Moto G67 Power"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "homescreen.pl: MyScreen Diamond Glass Edge Lite Full Glue Motorola Moto G67 / G67 Power black",
+    "url": "https://homescreen.pl/en/moto-g67/139781-myscreen-diamond-glass-edge-lite-full-glue-motorola-moto-g67-g67-power-black-5904433273879.html"
+   }
+  ],
+  "note": "MyScreen sells one tempered glass for the Moto G67 and Moto G67 Power (homescreen.pl).",
   "weak": true
  }
 ]

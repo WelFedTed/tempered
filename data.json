@@ -15721,7 +15721,7 @@
 "2022-03"
 ],
 "check": "Confirmed",
-"note": "Samsung and PanzerGlass sell glass made for the Galaxy A33 5G. COOL sells one tempered glass for the Galaxy A30s, Galaxy A33 5G, Galaxy A50, Galaxy M21 and Galaxy M31. Lion glass sold on Prom.ua is listed as one tempered glass for the Galaxy A22, Galaxy A31, Galaxy A32, Galaxy A33 5G, Galaxy M22 and Galaxy M32. An unbranded tempered glass is sold for the Galaxy A22, Galaxy A31, Galaxy A33 5G and Galaxy M21 (mobilonline.sk). An unbranded tempered glass is sold for the Galaxy A32 and Galaxy A33 5G (tvrzenaskla.eu)",
+"note": "Samsung and PanzerGlass sell glass made for the Galaxy A33 5G. COOL sells one tempered glass for the Galaxy A30s, Galaxy A33 5G, Galaxy A50, Galaxy M21 and Galaxy M31. Lion glass sold on Prom.ua is listed as one tempered glass for the Galaxy A22, Galaxy A31, Galaxy A32, Galaxy A33 5G, Galaxy M22 and Galaxy M32. An unbranded tempered glass is sold for the Galaxy A22, Galaxy A31, Galaxy A33 5G and Galaxy M21 (mobilonline.sk). An unbranded tempered glass is sold for the Galaxy A32 and Galaxy A33 5G (tvrzenaskla.eu). Bizon sells one tempered glass for the Galaxy A33 5G and Galaxy M35 (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -15747,6 +15747,10 @@
 [
 "tvrzenaskla.eu: Samsung Galaxy A32 4G / A32 LTE / A33 5G Tvrzen\u00e9 sklo",
 "https://tvrzenaskla.eu/samsung-galaxy-a32-4g-a32-lte-a33-5g-tvrzene-sklo"
+],
+[
+"homescreen.pl: Bizon Glass Clear Duo Samsung Galaxy A33 5G / M35 5G [2 PACK]",
+"https://homescreen.pl/en/galaxy-a33-5g/119927-bizon-glass-clear-duo-samsung-galaxy-a33-5g-m35-5g-2-pack-5900415718765.html"
 ]
 ],
 "codes": [
@@ -16774,7 +16778,7 @@
 "2024-05"
 ],
 "check": "Confirmed",
-"note": "Bizon sells several tempered glasses (Edge Duo, Clear Shadow, Edge Shadow) for M35 5G, A35 5G and A55 5G as one fit. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A35, Galaxy A36, Galaxy A55 and Galaxy M35. Hama sells one tempered glass for the Galaxy A27, Galaxy A35, Galaxy A36, Galaxy A37, Galaxy A55, Galaxy A56, Galaxy A57, Galaxy S24 FE and Galaxy S25 FE (MediaMarkt). Mobilize sells one tempered glass for the Galaxy A35, Galaxy A36, Galaxy A55, Galaxy A56, Galaxy S24 FE and Galaxy S25 FE (Belsimpel). An unbranded tempered glass is sold for the Galaxy A35, Galaxy A55 and Galaxy S25 FE (tvrzenaskla.eu). Belkin sells A35 and A55 separately; AXS lists A35/A55/A36/A56 as one. See Galaxy A35 note",
+"note": "Bizon sells several tempered glasses (Edge Duo, Clear Shadow, Edge Shadow) for M35 5G, A35 5G and A55 5G as one fit. A Prom.ua shop sells one unbranded tempered glass for the Galaxy A35, Galaxy A36, Galaxy A55 and Galaxy M35. Hama sells one tempered glass for the Galaxy A27, Galaxy A35, Galaxy A36, Galaxy A37, Galaxy A55, Galaxy A56, Galaxy A57, Galaxy S24 FE and Galaxy S25 FE (MediaMarkt). Mobilize sells one tempered glass for the Galaxy A35, Galaxy A36, Galaxy A55, Galaxy A56, Galaxy S24 FE and Galaxy S25 FE (Belsimpel). An unbranded tempered glass is sold for the Galaxy A35, Galaxy A55 and Galaxy S25 FE (tvrzenaskla.eu). Bizon sells one tempered glass for the Galaxy A33 5G and Galaxy M35 (homescreen.pl). Belkin sells A35 and A55 separately; AXS lists A35/A55/A36/A56 as one. See Galaxy A35 note",
 "device": "Phone",
 "sources": [
 [
@@ -16800,6 +16804,10 @@
 [
 "tvrzenaskla.eu: 5D Tvrzen\u00e9 sklo pro Samsung Galaxy A35 / A55 / S25 FE, \u010dern\u00e9",
 "https://tvrzenaskla.eu/5d-tvrzene-sklo-pro-samsung-galaxy-a35-a55-s25-fe-cerne"
+],
+[
+"homescreen.pl: Bizon Glass Clear Duo Samsung Galaxy A33 5G / M35 5G [2 PACK]",
+"https://homescreen.pl/en/galaxy-a33-5g/119927-bizon-glass-clear-duo-samsung-galaxy-a33-5g-m35-5g-2-pack-5900415718765.html"
 ]
 ],
 "codes": [
@@ -17918,13 +17926,15 @@
 "SAM"
 ],
 "models": [
-"Galaxy S25 Edge"
+"Galaxy S25 Edge",
+"Galaxy S26+"
 ],
 "released": [
-"2025-05"
+"2025-05",
+"2026-02"
 ],
 "check": "Confirmed",
-"note": "Belkin and Spigen sell S25 Edge-only glass (Belkin sells S25/S24 glass as a different SKU); PanzerGlass also lists S25 Edge at Best Buy Canada. COOL sells one tempered glass for the Galaxy S24+, Galaxy S25 Edge and Galaxy S25+",
+"note": "Belkin and Spigen sell S25 Edge-only glass (Belkin sells S25/S24 glass as a different SKU); PanzerGlass also lists S25 Edge at Best Buy Canada. COOL sells one tempered glass for the Galaxy S24+, Galaxy S25 Edge and Galaxy S25+. Bizon sells one tempered glass for the Galaxy S25 Edge and Galaxy S26+ (homescreen.pl). Spigen's S24+/S25+ glass is for those two only, and its S26+ glass is made for the S26+ alone, even though the bodies measure the same. Buy S26+ glass for the S26+",
 "device": "Phone",
 "sources": [
 [
@@ -17938,19 +17948,43 @@
 [
 "COOL (coolaccesorios.com): Samsung Galaxy S24 Plus / S25 Plus / S25 Edge",
 "https://www.coolaccesorios.com/es/protectores-pantalla/18585-protector-pantalla-cristal-templado-cool-para-samsung-s926-galaxy-s24-plus-s25-plus-s25-edge-full-3d.html"
+],
+[
+"homescreen.pl: Bizon Smart Glass 2.5D Samsung Galaxy S26+ Plus / S25 Edge",
+"https://homescreen.pl/en/galaxy-s26-plus/130243-bizon-smart-glass-25d-samsung-galaxy-s26-plus-s25-edge-5900415734079.html"
+],
+[
+"homescreen.pl: Bizon Glass Clear Duo Samsung Galaxy S26+ Plus / S25 Edge [2 PACK]",
+"https://homescreen.pl/en/galaxy-s26-plus/130466-bizon-glass-clear-duo-samsung-galaxy-s26-plus-s25-edge-2-pack-5900415734918.html"
+],
+[
+"homescreen.pl: Bizon Glass Clear Shadow Duo Samsung Galaxy S26+ Plus / S25 Edge, tinted [2 PACK]",
+"https://homescreen.pl/en/galaxy-s26-plus/130516-bizon-glass-clear-shadow-duo-samsung-galaxy-s26-plus-s25-edge-tinted-2-pack-5900415735687.html"
+],
+[
+"Spigen EZ Fit for Galaxy S25 Plus / S24 Plus (\"Designed for Galaxy S25 Plus / S24 Plus only\")",
+"https://www.jbhifi.com.au/products/spigen-ez-fit-2pcs-glass-screen-protector-for-galaxy-s25-plus-s24-plus-clear"
+],
+[
+"Spigen GLAS.tR EZ Fit Pro for Galaxy S26+ (\"designed exclusively for Galaxy S26+\")",
+"https://www.spigen.com/products/galaxy-s26-series-glas-tr-ez-fit-pro-screen-protector?variant=44850209587247"
 ]
 ],
 "codes": [
-"SM-S937U, SM-S937U1, SM-S937B, SM-S937B/DS, SM-S9370"
+"SM-S937U, SM-S937U1, SM-S937B, SM-S937B/DS, SM-S9370",
+"SM-S947B, SM-S947B/DS, SM-S947U, SM-S947U1, SM-S947W, SM-S947N, SM-S9470, SM-S947E, SM-S947E/DS"
 ],
 "screens": [
+"6.7in",
 "6.7in"
 ],
 "dims": [
-"158.2 x 75.6 x 5.8 mm"
+"158.2 x 75.6 x 5.8 mm",
+"158.4 x 75.8 x 7.3 mm"
 ],
 "tags": [
-"fingerprint"
+"fingerprint",
+"measure"
 ]
 },
 {
@@ -18132,45 +18166,6 @@
 "SAM"
 ],
 "models": [
-"Galaxy S26+"
-],
-"released": [
-"2026-02"
-],
-"check": "Confirmed",
-"note": "Spigen's S24+/S25+ glass is for those two only, and its S26+ glass is made for the S26+ alone, even though the bodies measure the same. Buy S26+ glass for the S26+",
-"device": "Phone",
-"sources": [
-[
-"Spigen EZ Fit for Galaxy S25 Plus / S24 Plus (\"Designed for Galaxy S25 Plus / S24 Plus only\")",
-"https://www.jbhifi.com.au/products/spigen-ez-fit-2pcs-glass-screen-protector-for-galaxy-s25-plus-s24-plus-clear"
-],
-[
-"Spigen GLAS.tR EZ Fit Pro for Galaxy S26+ (\"designed exclusively for Galaxy S26+\")",
-"https://www.spigen.com/products/galaxy-s26-series-glas-tr-ez-fit-pro-screen-protector?variant=44850209587247"
-]
-],
-"codes": [
-"SM-S947B, SM-S947B/DS, SM-S947U, SM-S947U1, SM-S947W, SM-S947N, SM-S9470, SM-S947E, SM-S947E/DS"
-],
-"screens": [
-"6.7in"
-],
-"dims": [
-"158.4 x 75.8 x 7.3 mm"
-],
-"tags": [
-"fingerprint",
-"measure"
-]
-},
-{
-"id": "SAM-1448",
-"brand": "Samsung",
-"brands": [
-"SAM"
-],
-"models": [
 "Galaxy S26 Ultra"
 ],
 "released": [
@@ -18199,7 +18194,7 @@
 ]
 },
 {
-"id": "SAM-1449",
+"id": "SAM-1448",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18250,7 +18245,7 @@
 ]
 },
 {
-"id": "SAM-1450",
+"id": "SAM-1449",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18275,7 +18270,7 @@
 ]
 },
 {
-"id": "SAM-1451",
+"id": "SAM-1450",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18314,7 +18309,7 @@
 ]
 },
 {
-"id": "SAM-1452",
+"id": "SAM-1451",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18336,7 +18331,7 @@
 ]
 },
 {
-"id": "SAM-1453",
+"id": "SAM-1452",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18372,7 +18367,7 @@
 ]
 },
 {
-"id": "SAM-1454",
+"id": "SAM-1453",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18394,7 +18389,7 @@
 ]
 },
 {
-"id": "SAM-1455",
+"id": "SAM-1454",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -18410,7 +18405,7 @@
 "device": "Phone"
 },
 {
-"id": "SAM-1456",
+"id": "SAM-1455",
 "brand": "Samsung",
 "brands": [
 "SAM"
@@ -23015,6 +23010,10 @@
 [
 "tvrzenaskla.eu: Tech-Protect Tvrzen\u00e9 sklo Fit+ Google Pixel 9A / 10A, \u010dern\u00e9, 2 kusy",
 "https://tvrzenaskla.eu/tech-protect-tvrzene-sklo-fit-google-pixel-9a-10a-cerne-2-kusy"
+],
+[
+"homescreen.pl: Tech-Protect Glass Fit+ Google Pixel 9a / 10a Black [2 PACK]",
+"https://homescreen.pl/en/pixel-9a/128432-tech-protect-glass-fit-google-pixel-9a-10a-black-2-pack-5906302392827.html"
 ]
 ],
 "codes": [
@@ -23096,6 +23095,10 @@
 [
 "tvrzenaskla.eu: Tech-Protect Tvrzen\u00e9 sklo Fit+ Google Pixel 9A / 10A, \u010dern\u00e9, 2 kusy",
 "https://tvrzenaskla.eu/tech-protect-tvrzene-sklo-fit-google-pixel-9a-10a-cerne-2-kusy"
+],
+[
+"homescreen.pl: Tech-Protect Glass Fit+ Google Pixel 9a / 10a Black [2 PACK]",
+"https://homescreen.pl/en/pixel-9a/128432-tech-protect-glass-fit-google-pixel-9a-10a-black-2-pack-5906302392827.html"
 ]
 ],
 "codes": [
@@ -32935,7 +32938,7 @@
 "2024-06"
 ],
 "check": "Confirmed",
-"note": "PanzerGlass sells one glass for the OnePlus 12R and Ace 3. PowerPlant sells one tempered glass for the OnePlus 12R and OnePlus Ace 3 Pro. Dux Ducis sells one tempered glass for the OnePlus 12 and OnePlus 12R (duxducis.com)",
+"note": "PanzerGlass sells one glass for the OnePlus 12R and Ace 3. PowerPlant sells one tempered glass for the OnePlus 12R and OnePlus Ace 3 Pro. Dux Ducis sells one tempered glass for the OnePlus 12 and OnePlus 12R (duxducis.com). An unbranded tempered glass is sold for the Honor Magic6 Lite and OnePlus 12R (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -32949,6 +32952,10 @@
 [
 "duxducis.com: Tempered Glass Screen Protector for OnePlus 12/ 12R",
 "https://www.duxducis.com/tempered-glass-screen-protector-for-oneplus-12"
+],
+[
+"homescreen.pl: BIZON Glass Edge 3D OnePlus 12R / Honor Magic6 Lite",
+"https://homescreen.pl/en/honor-magic6-lite/97736-bizon-glass-edge-3d-oneplus-12r-honor-magic6-lite-5904665336717.html"
 ]
 ],
 "codes": [
@@ -58347,7 +58354,7 @@
 "2025-11"
 ],
 "check": "Check",
-"note": "Sellers confirm Moto G67 Power, Moto G57, Moto G57 Power. The rest match on specs: test before swapping. Wave sells one tempered glass for the Moto G 5G Plus and Moto G100 (Power.fi). Bizon sells several glass SKUs each listed for G57 Power and G67 Power. PanzerGlass sells one glass for the Moto G57, Moto G57 Power and Moto G67 Power (MP.cz). MyScreen sells one glass for the Moto G57 and Moto G57 Power (Homescreen.pl)",
+"note": "Sellers confirm Moto G67 Power, Moto G57, Moto G57 Power. The rest match on specs: test before swapping. Wave sells one tempered glass for the Moto G 5G Plus and Moto G100 (Power.fi). Bizon sells several glass SKUs each listed for G57 Power and G67 Power. PanzerGlass sells one glass for the Moto G57, Moto G57 Power and Moto G67 Power (MP.cz). MyScreen sells one tempered glass for the Moto G67 and Moto G67 Power (homescreen.pl). MyScreen sells one glass for the Moto G57 and Moto G57 Power (Homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -58397,6 +58404,10 @@
 [
 "Tech-Protect (mobile24.fr): Motorola Moto G67 Power/G57 Power/G57",
 "https://www.mobile24.fr/shop/protecteur-ecran-motorola-moto-g67-power-tech-protect-glass-fit-plus-374332p.html"
+],
+[
+"homescreen.pl: MyScreen Diamond Glass Edge Lite Full Glue Motorola Moto G67 / G67 Power black",
+"https://homescreen.pl/en/moto-g67/139781-myscreen-diamond-glass-edge-lite-full-glue-motorola-moto-g67-g67-power-black-5904433273879.html"
 ],
 [
 "MyScreen Diamond Glass (Home Screen)",
@@ -61534,7 +61545,7 @@
 "2026-03"
 ],
 "check": "Confirmed",
-"note": "Just in Case, Tech-Protect and Bizon each sell one glass for G67, G77 and G87. A Prom.ua shop sells one unbranded tempered glass for the Moto G67, Moto G77, Moto G87 and Poco X8 Pro Max. Dux Ducis sells one tempered glass for the Moto G87 and Moto G Max, which have the same body",
+"note": "Just in Case, Tech-Protect and Bizon each sell one glass for G67, G77 and G87. A Prom.ua shop sells one unbranded tempered glass for the Moto G67, Moto G77, Moto G87 and Poco X8 Pro Max. MyScreen sells one tempered glass for the Moto G67 and Moto G67 Power (homescreen.pl). Dux Ducis sells one tempered glass for the Moto G87 and Moto G Max, which have the same body",
 "device": "Phone",
 "sources": [
 [
@@ -61548,6 +61559,10 @@
 [
 "Prom.ua, GoMarket: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e RTS Full Cover Ultra-Thin 0.25 mm \u0434\u043b\u044f Motorola G67/G77/G87/Poco X8 Pro Max 5G \u0447\u043e\u0440\u043d\u0435 \u043f\u0440\u043e\u0442\u0438\u0443\u0434\u0430\u0440\u043d\u0435 \u0437 \u043e\u043b\u0435\u043e\u0444\u043e\u0431\u043d\u0438\u043c \u0437\u0430",
 "https://prom.ua/ua/p3262846341-zaschitnoe-steklo-rts.html"
+],
+[
+"homescreen.pl: MyScreen Diamond Glass Edge Lite Full Glue Motorola Moto G67 / G67 Power black",
+"https://homescreen.pl/en/moto-g67/139781-myscreen-diamond-glass-edge-lite-full-glue-motorola-moto-g67-g67-power-black-5904433273879.html"
 ],
 [
 "Dux Ducis (mobile-universe.ch): Motorola Moto G87/G Max",
@@ -69528,7 +69543,7 @@
 "2024-05"
 ],
 "check": "Confirmed",
-"note": "Amorus, Mocolo sell one tempered glass for the Redmi K70, Redmi K70 Pro (Lux-case). MyTrendyPhone sells one tempered glass for the Poco F6 Pro, Redmi K70 and Redmi K70 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6 Pro, Poco M6 Pro 4G, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 14S",
+"note": "Amorus, Mocolo sell one tempered glass for the Redmi K70, Redmi K70 Pro (Lux-case). MyTrendyPhone sells one tempered glass for the Poco F6 Pro, Redmi K70 and Redmi K70 Pro. MyScreen sells one tempered glass for the Redmi K70 and Redmi K70 Ultra (homescreen.pl). A Prom.ua shop sells one unbranded tempered glass for the Poco F6 Pro, Poco M6 Pro 4G, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 14S",
 "device": "Phone",
 "sources": [
 [
@@ -69546,6 +69561,10 @@
 [
 "MTP (mobile24.fr): Xiaomi Redmi K70/K70 Pro/Poco F6 Pro",
 "https://www.mobile24.fr/shop/protecteur-ecran-xiaomi-redmi-k70-pro-verre-trempe-full-cover-323256p.html"
+],
+[
+"homescreen.pl: MyScreen Diamond Glass Edge Full Glue Xiaomi Redmi K70 / K70 Ultra black",
+"https://homescreen.pl/en/redmi-k70/139710-myscreen-diamond-glass-edge-full-glue-xiaomi-redmi-k70-k70-ultra-black-5904433240819.html"
 ],
 [
 "Prom.ua, JoiceMobile: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e \u043d\u0430 Xiaomi Redmi Note 13 5G / Note 13 Pro / Note 14s / Poco M6 Pro 4G / Poco F6 Pro",
@@ -69812,7 +69831,7 @@
 "2024-09"
 ],
 "check": "Confirmed",
-"note": "Nillkin and Epico each sell one tempered glass for the Xiaomi 14T, 14T Pro and Redmi K70 Ultra. Bizon Smart 2.5D, 3MK HardGlass and MyScreen each sell one glass for Xiaomi 14T / 14T Pro; Redmi K70 Ultra not confirmed. COOL sells one tempered glass for the Poco X7 Pro, Xiaomi 14T and Xiaomi 14T Pro",
+"note": "Nillkin and Epico each sell one tempered glass for the Xiaomi 14T, 14T Pro and Redmi K70 Ultra. MyScreen sells one tempered glass for the Redmi K70 and Redmi K70 Ultra (homescreen.pl). Bizon Smart 2.5D, 3MK HardGlass and MyScreen each sell one glass for Xiaomi 14T / 14T Pro; Redmi K70 Ultra not confirmed. COOL sells one tempered glass for the Poco X7 Pro, Xiaomi 14T and Xiaomi 14T Pro",
 "device": "Phone",
 "sources": [
 [
@@ -69822,6 +69841,10 @@
 [
 "Epico Monkey King (technolife.com): 14T Pro, 14T, Redmi K70 Ultra",
 "https://www.technolife.com/product-67597/"
+],
+[
+"homescreen.pl: MyScreen Diamond Glass Edge Full Glue Xiaomi Redmi K70 / K70 Ultra black",
+"https://homescreen.pl/en/redmi-k70/139710-myscreen-diamond-glass-edge-full-glue-xiaomi-redmi-k70-k70-ultra-black-5904433240819.html"
 ],
 [
 "Bizon via Homescreen.pl",
@@ -84668,7 +84691,7 @@
 "2021-11"
 ],
 "check": "Confirmed",
-"note": "Wozinsky sells one tempered glass for the vivo Y76 5G, Y76s and Y74s (Proshop). Pinwuyo sells one tempered glass for the vivo Y76 5G and vivo Y76s. Mobilize sells one tempered glass for the vivo Y33s and vivo Y76 5G (Belsimpel)",
+"note": "Wozinsky sells one tempered glass for the vivo Y76 5G, Y76s and Y74s (Proshop). Pinwuyo sells one tempered glass for the vivo Y76 5G and vivo Y76s. Mobilize sells one tempered glass for the vivo Y33s and vivo Y76 5G (Belsimpel). Bizon sells one tempered glass for the vivo Y16, vivo Y22s, vivo Y35 and vivo Y76 5G (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -84686,6 +84709,14 @@
 [
 "Belsimpel: Mobilize Gehard Glas Edge To Edge Screenprotector vivo Y33S/Y76 5G Zwart",
 "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-edge-to-edge-screenprotector-vivo-y33s-y76-5g-zwart"
+],
+[
+"homescreen.pl: Bizon Glass Clear 2 Vivo Y76 5G / Y35 / Y22s / Y16",
+"https://homescreen.pl/en/vivo-y70/93945-bizon-glass-clear-2-vivo-y76-5g-y35-y22s-y16-5904665376317.html"
+],
+[
+"homescreen.pl: Bizon Glass Edge 2 Vivo Y76 5G / Y35 / Y22s / Y16 black",
+"https://homescreen.pl/en/vivo-y70/93947-bizon-glass-edge-2-vivo-y76-5g-y35-y22s-y16-black-5904665376331.html"
 ]
 ],
 "codes": [
@@ -85486,7 +85517,7 @@
 "2023-07"
 ],
 "check": "Check",
-"note": "Sellers confirm vivo Y02s, vivo Y22s, vivo Y35, vivo Y16, vivo Y22, vivo Y02, vivo Y02A, vivo Y02t. The rest match on specs: test before swapping. Dux Ducis (homescreen.pl), Wozinsky and cofi each sell one glass for the vivo Y16 and Y02s; plain Y02 is named only by one Thai listing. Flipkart sellers GDBUY, Olonga and FINCH pair Y02 with Y02t; EITANSHA CREATION and SmartLike add Y02A and Y02s. Merges Y02s into this group. 3MK sells one hybrid glass for the vivo Y16 and vivo Y22s (3mk.pl). A shop sells one tempered glass for the vivo Y22s and vivo Y35. Bizon sells one tempered glass for the vivo Y16, vivo Y22s and vivo Y35. Dux Ducis sells one tempered glass for the vivo Y22, vivo Y22s and vivo Y35. Flipkart sellers vedu, YOGKREETI and MEIBO list Y35 (2022) and Y22 on one glass; YOGKREETI and MEIBO add Y16. Budget sellers lump loosely, so test fit. Dux Ducis sells one tempered glass for the vivo Y22 and vivo Y35. Flipkart sellers Olonga and Ten To 11 list Y56 5G, T2x 5G and Y16 on one glass. Y16 is listed as a smaller HD screen, so test fit. BeCover sells one tempered glass for the vivo Y02 and vivo Y02A",
+"note": "Sellers confirm vivo Y02s, vivo Y22s, vivo Y35, vivo Y16, vivo Y22, vivo Y02, vivo Y02A, vivo Y02t. The rest match on specs: test before swapping. Dux Ducis (homescreen.pl), Wozinsky and cofi each sell one glass for the vivo Y16 and Y02s; plain Y02 is named only by one Thai listing. Flipkart sellers GDBUY, Olonga and FINCH pair Y02 with Y02t; EITANSHA CREATION and SmartLike add Y02A and Y02s. Merges Y02s into this group. 3MK sells one hybrid glass for the vivo Y16 and vivo Y22s (3mk.pl). A shop sells one tempered glass for the vivo Y22s and vivo Y35. Bizon sells one tempered glass for the vivo Y16, vivo Y22s and vivo Y35. Dux Ducis sells one tempered glass for the vivo Y22, vivo Y22s and vivo Y35. Bizon sells one tempered glass for the vivo Y16, vivo Y22s, vivo Y35 and vivo Y76 5G (homescreen.pl). Flipkart sellers vedu, YOGKREETI and MEIBO list Y35 (2022) and Y22 on one glass; YOGKREETI and MEIBO add Y16. Budget sellers lump loosely, so test fit. Dux Ducis sells one tempered glass for the vivo Y22 and vivo Y35. Flipkart sellers Olonga and Ten To 11 list Y56 5G, T2x 5G and Y16 on one glass. Y16 is listed as a smaller HD screen, so test fit. BeCover sells one tempered glass for the vivo Y02 and vivo Y02A",
 "device": "Phone",
 "sources": [
 [
@@ -85552,6 +85583,14 @@
 [
 "Dux Ducis (hurtel.com): Dux Ducis 9D Tempered Glass Vivo Y35 / Vivo Y22 / Vivo Y22s 9H Tempered Glass with Black Frame",
 "https://hurtel.com/en/products/dux-ducis-9d-tempered-glass-vivo-y35-vivo-y22-vivo-y22s-9h-tempered-glass-with-black-frame-136067"
+],
+[
+"homescreen.pl: Bizon Glass Clear 2 Vivo Y76 5G / Y35 / Y22s / Y16",
+"https://homescreen.pl/en/vivo-y70/93945-bizon-glass-clear-2-vivo-y76-5g-y35-y22s-y16-5904665376317.html"
+],
+[
+"homescreen.pl: Bizon Glass Edge 2 Vivo Y76 5G / Y35 / Y22s / Y16 black",
+"https://homescreen.pl/en/vivo-y70/93947-bizon-glass-edge-2-vivo-y76-5g-y35-y22s-y16-black-5904665376331.html"
 ],
 [
 "Flipkart (vedu)",
@@ -92881,12 +92920,16 @@
 "2023-12"
 ],
 "check": "Check",
-"note": "Sellers confirm Realme 11, Realme 11x, Realme Narzo 60x. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Realme 11, Realme 11x and Realme Narzo 60x (popio.in)",
+"note": "Sellers confirm Realme 11, Realme 11x, Realme Narzo 60x. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Realme 11, Realme 11x and Realme Narzo 60x (popio.in). MyScreen sells one tempered glass for the Realme C67, Realme C67 4G and Realme V50s (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
 "POPIO: Tempered Glass for Realme 11 5G / Realme 11x / Narzo 60x / vivo iQOO Z9x , Pack of 1 , Edge to Edge",
 "https://www.popio.in/products/tempered-glass-for-realme-11-5g-realme-11x-narzo-60x-vivo-iqoo-z9x-pack-of-1-edge-to-edge"
+],
+[
+"homescreen.pl: MyScreen Diamond Glass Edge Lite Full Glue Realme C67 4G / 5G / V50s black",
+"https://homescreen.pl/en/realme-c60-series/72364-myscreen-diamond-glass-edge-lite-full-glue-realme-c67-4g-5g-v50s-black-5904433231367.html"
 ]
 ],
 "codes": [
@@ -92987,12 +93030,16 @@
 "2024-04"
 ],
 "check": "Confirmed",
-"note": "FIXED sells one glass for the Realme 12 Lite and Realme C67 4G (FIXED)",
+"note": "FIXED sells one glass for the Realme 12 Lite and Realme C67 4G (FIXED). MyScreen sells one tempered glass for the Realme C67, Realme C67 4G and Realme V50s (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
 "FIXED: Ochrann\u00e9 tvrzen\u00e9 sklo FIXED Full-Cover pro Realme C67 4G/12 Lite 4G, \u010dern\u00e9",
 "https://fixed.zone/products/ochranne-tvrzene-sklo-fixed-full-cover-pro-realme-c67-4g-12-lite-4g-cerne"
+],
+[
+"homescreen.pl: MyScreen Diamond Glass Edge Lite Full Glue Realme C67 4G / 5G / V50s black",
+"https://homescreen.pl/en/realme-c60-series/72364-myscreen-diamond-glass-edge-lite-full-glue-realme-c67-4g-5g-v50s-black-5904433231367.html"
 ]
 ],
 "codes": [
@@ -108924,7 +108971,7 @@
 "2024-01"
 ],
 "check": "Check",
-"note": "Sellers confirm Honor X9b, Honor Magic6 Lite. The rest match on specs: test before swapping. SAFE by PanzerGlass sells one Magic6 Lite / X9b protector",
+"note": "Sellers confirm Honor X9b, Honor Magic6 Lite. The rest match on specs: test before swapping. SAFE by PanzerGlass sells one Magic6 Lite / X9b protector. An unbranded tempered glass is sold for the Honor Magic6 Lite and OnePlus 12R (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -108938,6 +108985,10 @@
 [
 "MTP (mobile24.fr): Honor Magic6 Lite/X9b",
 "https://www.mobile24.fr/shop/protecteur-ecran-honor-magic6-lite-x9b-verre-trempe-full-cover-336670p.html"
+],
+[
+"homescreen.pl: BIZON Glass Edge 3D OnePlus 12R / Honor Magic6 Lite",
+"https://homescreen.pl/en/honor-magic6-lite/97736-bizon-glass-edge-3d-oneplus-12r-honor-magic6-lite-5904665336717.html"
 ]
 ],
 "codes": [
@@ -119114,7 +119165,7 @@
 "2025-03"
 ],
 "check": "Confirmed",
-"note": "SAFE by PanzerGlass and Spigen sell one glass for both 3a and 3a Pro. Tech-Protect sells one tempered glass for the Nothing Phone (3) and Nothing Phone (3a) (mobilonline.sk)",
+"note": "SAFE by PanzerGlass and Spigen sell one glass for both 3a and 3a Pro. Tech-Protect sells one tempered glass for the Nothing Phone (3) and Nothing Phone (3a) (mobilonline.sk). Tech-Protect sells one tempered glass for the Nothing CMF Phone 2 Pro, Nothing Phone (3), Nothing Phone (3a), Nothing Phone (3a) Pro, Nothing Phone (4a) and Nothing Phone (4a) Pro (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -119132,6 +119183,10 @@
 [
 "mobilonline.sk: Ochrann\u00e9 sklo Tech-Protect Glass Fit+ Nothing Phone 3/3A/3A",
 "https://www.mobilonline.sk/produkt/ochranne-sklo-tech-protect-glass-fit-nothing-phone-3-3a-3a-pro-cmf-phone-2-pro-2-ks-cierne"
+],
+[
+"homescreen.pl: Tech-Protect Glass Fit+ Nothing Phone 3 / 3a / 3a Pro / 4a / 4a Pro / CMF Phone 2 Pro Black [2 PACK]",
+"https://homescreen.pl/en/nothing-phone-3a-pro/106037-tech-protect-glass-fit-nothing-phone-3a-3a-pro-black-2-pack-5906302362943.html"
 ]
 ],
 "codes": [
@@ -119160,12 +119215,16 @@
 "2025-04"
 ],
 "check": "Confirmed",
-"note": "3MK sells FlexibleGlass Pro hybrid glass for the Nothing CMF Phone 2 Pro alone; hybrid glass, not tempered",
+"note": "3MK sells FlexibleGlass Pro hybrid glass for the Nothing CMF Phone 2 Pro alone; hybrid glass, not tempered. Tech-Protect sells one tempered glass for the Nothing CMF Phone 2 Pro, Nothing Phone (3), Nothing Phone (3a), Nothing Phone (3a) Pro, Nothing Phone (4a) and Nothing Phone (4a) Pro (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
 "3MK",
 "https://3mk.pl/p/nietlukace-sie-szklo-na-cmf-phone-2-pro-by-nothing-3mk-flexibleglass-pro"
+],
+[
+"homescreen.pl: Tech-Protect Glass Fit+ Nothing Phone 3 / 3a / 3a Pro / 4a / 4a Pro / CMF Phone 2 Pro Black [2 PACK]",
+"https://homescreen.pl/en/nothing-phone-3a-pro/106037-tech-protect-glass-fit-nothing-phone-3a-3a-pro-black-2-pack-5906302362943.html"
 ]
 ],
 "codes": [
@@ -119191,7 +119250,7 @@
 "2025-07"
 ],
 "check": "Confirmed",
-"note": "SAFE by PanzerGlass and Spigen sell Phone (3)-only glass, not the 3a glass. Tech-Protect sells one tempered glass for the Nothing Phone (3) and Nothing Phone (3a) (mobilonline.sk)",
+"note": "SAFE by PanzerGlass and Spigen sell Phone (3)-only glass, not the 3a glass. Tech-Protect sells one tempered glass for the Nothing Phone (3) and Nothing Phone (3a) (mobilonline.sk). Tech-Protect sells one tempered glass for the Nothing CMF Phone 2 Pro, Nothing Phone (3), Nothing Phone (3a), Nothing Phone (3a) Pro, Nothing Phone (4a) and Nothing Phone (4a) Pro (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -119205,6 +119264,10 @@
 [
 "mobilonline.sk: Ochrann\u00e9 sklo Tech-Protect Glass Fit+ Nothing Phone 3/3A/3A",
 "https://www.mobilonline.sk/produkt/ochranne-sklo-tech-protect-glass-fit-nothing-phone-3-3a-3a-pro-cmf-phone-2-pro-2-ks-cierne"
+],
+[
+"homescreen.pl: Tech-Protect Glass Fit+ Nothing Phone 3 / 3a / 3a Pro / 4a / 4a Pro / CMF Phone 2 Pro Black [2 PACK]",
+"https://homescreen.pl/en/nothing-phone-3a-pro/106037-tech-protect-glass-fit-nothing-phone-3a-3a-pro-black-2-pack-5906302362943.html"
 ]
 ],
 "codes": [
@@ -119261,7 +119324,7 @@
 "2026-03"
 ],
 "check": "Confirmed",
-"note": "Spigen and SAFE by PanzerGlass sell 4a glass separate from 4a Pro",
+"note": "Spigen and SAFE by PanzerGlass sell 4a glass separate from 4a Pro. Tech-Protect sells one tempered glass for the Nothing CMF Phone 2 Pro, Nothing Phone (3), Nothing Phone (3a), Nothing Phone (3a) Pro, Nothing Phone (4a) and Nothing Phone (4a) Pro (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -119271,6 +119334,10 @@
 [
 "JB Hi-Fi (SAFE by PanzerGlass)",
 "https://www.jbhifi.com.au/products/safe-by-panzerglass-ultra-wide-fit-screen-protector-for-nothing-phone-4a"
+],
+[
+"homescreen.pl: Tech-Protect Glass Fit+ Nothing Phone 3 / 3a / 3a Pro / 4a / 4a Pro / CMF Phone 2 Pro Black [2 PACK]",
+"https://homescreen.pl/en/nothing-phone-3a-pro/106037-tech-protect-glass-fit-nothing-phone-3a-3a-pro-black-2-pack-5906302362943.html"
 ]
 ],
 "codes": [
@@ -119296,7 +119363,7 @@
 "2026-03"
 ],
 "check": "Confirmed",
-"note": "Spigen and SAFE by PanzerGlass sell separate 4a Pro glass",
+"note": "Spigen and SAFE by PanzerGlass sell separate 4a Pro glass. Tech-Protect sells one tempered glass for the Nothing CMF Phone 2 Pro, Nothing Phone (3), Nothing Phone (3a), Nothing Phone (3a) Pro, Nothing Phone (4a) and Nothing Phone (4a) Pro (homescreen.pl)",
 "device": "Phone",
 "sources": [
 [
@@ -119306,6 +119373,10 @@
 [
 "Proshop (SAFE by PanzerGlass)",
 "https://www.proshop.dk/Mobil-Beskyttelsesglas/SAFE-by-PanzerGlass-Screen-Protector-Nothing-Phone-4a-Pro-Ultra-Wide-Fit/3477488"
+],
+[
+"homescreen.pl: Tech-Protect Glass Fit+ Nothing Phone 3 / 3a / 3a Pro / 4a / 4a Pro / CMF Phone 2 Pro Black [2 PACK]",
+"https://homescreen.pl/en/nothing-phone-3a-pro/106037-tech-protect-glass-fit-nothing-phone-3a-3a-pro-black-2-pack-5906302362943.html"
 ]
 ],
 "codes": [
