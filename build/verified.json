@@ -36579,6 +36579,10 @@
    {
     "name": "TheMobileStore: Forcell Galaxy A13 4G/5G Härdat Glas Skärmskydd Ultra Clear - Svart",
     "url": "https://www.themobilestore.se/forcell-galaxy-a13-4g/5g-hardat-glas-skarmskydd-ultra-clear-svart"
+   },
+   {
+    "name": "tvrzenaskla.eu: BlueStar Ochranné tvrzené sklo, Samsung Galaxy A13 4G/5G",
+    "url": "https://tvrzenaskla.eu/bluestar-ochranne-tvrzene-sklo-samsung-galaxy-a13-4g-5g"
    }
   ],
   "note": "A Prom.ua shop sells one unbranded tempered glass for the Galaxy A13 and Galaxy A13 5G.",
@@ -37764,6 +37768,10 @@
    {
     "name": "mobilonline.sk: Ochranné sklo OG Premium Samsung Galaxy A25 5G/A24 4G, celot",
     "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-og-premium-samsung-galaxy-a25-5g-a24-4g-celotvarove-cierne"
+   },
+   {
+    "name": "tvrzenaskla.eu: 6D Tvrzené sklo, Samsung Galaxy A24 4G / A25 5G",
+    "url": "https://tvrzenaskla.eu/6d-tvrzene-sklo-samsung-galaxy-a24-4g-a25-5g"
    }
   ],
   "note": "Gear sells one tempered glass for the Galaxy A24 4G and Galaxy A25 (Kärkkäinen).",
@@ -38504,6 +38512,10 @@
    {
     "name": "Mobile Universe: vivo Y21 / Y21s / Y33s Schutzglas Displayschutz - Panzer Glas - 0.3mm dick - transparent",
     "url": "https://www.mobile-universe.ch/weitere-modelle/vivo-huellen-zubehoer/vivo-y33s-huellen-zubehoer/vivo-y33s-schutzglas-displayschutz-panzer-glas-0-3mm-dick-transparent_208963_114575"
+   },
+   {
+    "name": "MP.cz: Tvrzené sklo Caliber 2.5D, vivo Y33s/Y21/Y21s",
+    "url": "https://www.mp.cz/tvrzene-sklo-caliber-2-5d-cerne-vivo-y33s-y21-y21s-p-135623"
    }
   ],
   "note": "An unbranded tempered glass is sold for the vivo Y21, vivo Y21s and vivo Y33s (Mobile Universe).",
@@ -38613,6 +38625,10 @@
    {
     "name": "Mobigo: Juodas apsauginis ekrano stikliukas Google Pixel 9A / 10A",
     "url": "https://www.mobigo.lt/product/juodas-apsauginis-ekrano-stikliukas-google-pixel-9a-10a-tech-protect-glass-fit-2-pack/"
+   },
+   {
+    "name": "tvrzenaskla.eu: Tech-Protect Tvrzené sklo Fit+ Google Pixel 9A / 10A, černé, 2 kusy",
+    "url": "https://tvrzenaskla.eu/tech-protect-tvrzene-sklo-fit-google-pixel-9a-10a-cerne-2-kusy"
    }
   ],
   "note": "An unbranded tempered glass is sold for the Pixel 10a and Pixel 9a (Mobigo).",
@@ -39661,6 +39677,163 @@
    }
   ],
   "note": "Tech-Protect sells one tempered glass for the Nothing Phone (3) and Nothing Phone (3a) (mobilonline.sk).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi 15",
+   "Redmi 15 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "MP.cz: Tvrzené sklo PanzerGlass SAFE Xiaomi Redmi 15/15 5G",
+    "url": "https://www.mp.cz/tvrzene-sklo-panzerglass-safe-xiaomi-redmi-15-15-5g-p-289194"
+   }
+  ],
+  "note": "PanzerGlass sells one tempered glass for the Redmi 15 and Redmi 15 5G (MP.cz).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi Note 13",
+   "Redmi Note 13 4G",
+   "Redmi Note 13 Pro 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "tvrzenaskla.eu: Wency 5D Tvrzené sklo, Xiaomi Redmi Note 13 4G / Note 13 5G / Redmi Note 13 Pro 4G, černé",
+    "url": "https://tvrzenaskla.eu/wency-5d-tvrzene-sklo-xiaomi-redmi-note-13-4g-note-13-5g-redmi-note-13-pro-4g-cerne"
+   }
+  ],
+  "note": "Wency sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro 4G (tvrzenaskla.eu).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Huawei Y7 (2018)",
+   "Huawei Y7 Prime"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "tvrzenaskla.eu: Huawei Y7 2018 / Y7 Prime  Tvrzené sklo",
+    "url": "https://tvrzenaskla.eu/284-huawei-y7-2018-y7-prime-tvrzene-sklo.html"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Huawei Y7 (2018) and Huawei Y7 Prime (tvrzenaskla.eu).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi 10",
+   "Redmi Note 11 4G",
+   "Redmi Note 11S"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "tvrzenaskla.eu: Xiaomi Redmi 10 / Note 11 4G / Note 11s 4G Tvrzené sklo",
+    "url": "https://tvrzenaskla.eu/xiaomi-redmi-10-note-11-4g-note-11s-4g-tvrzene-sklo"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Redmi 10, Redmi Note 11 4G and Redmi Note 11S (tvrzenaskla.eu).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A32",
+   "Galaxy A33 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "tvrzenaskla.eu: Samsung Galaxy A32 4G / A32 LTE / A33 5G Tvrzené sklo",
+    "url": "https://tvrzenaskla.eu/samsung-galaxy-a32-4g-a32-lte-a33-5g-tvrzene-sklo"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A32 and Galaxy A33 5G (tvrzenaskla.eu).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Realme 10 5G",
+   "Realme 10s",
+   "Realme 9i 5G",
+   "Realme V20"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "tvrzenaskla.eu: Realme 9i 5G / 10 5G / 10s / V20 Tvrzené sklo",
+    "url": "https://tvrzenaskla.eu/realme-9i-5g-10-5g-10s-v20-tvrzene-sklo"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Realme 10 5G, Realme 10s, Realme 9i 5G and Realme V20 (tvrzenaskla.eu).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto G14",
+   "Moto G54",
+   "Moto G73"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "tvrzenaskla.eu: Motorola Moto G14 / G54 / G73 Tvrzené sklo",
+    "url": "https://tvrzenaskla.eu/motorola-moto-g14-g54-g73-tvrzene-sklo"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Moto G14, Moto G54 and Moto G73 (tvrzenaskla.eu).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A35",
+   "Galaxy A55",
+   "Galaxy S25 FE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "tvrzenaskla.eu: 5D Tvrzené sklo pro Samsung Galaxy A35 / A55 / S25 FE, černé",
+    "url": "https://tvrzenaskla.eu/5d-tvrzene-sklo-pro-samsung-galaxy-a35-a55-s25-fe-cerne"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A35, Galaxy A55 and Galaxy S25 FE (tvrzenaskla.eu).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Poco F6",
+   "Redmi Note 14S"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "tvrzenaskla.eu: Xiaomi Poco F6 / Xiaomi K70 / Redmi Note 14S Tvrzené sklo",
+    "url": "https://tvrzenaskla.eu/xiaomi-poco-f6-xiaomi-k70-redmi-note-14s-tvrzene-sklo"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Poco F6 and Redmi Note 14S (tvrzenaskla.eu).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Redmi 15C 4G",
+   "Redmi 15C 5G",
+   "Redmi 17C"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "tvrzenaskla.eu: Xiaomi Redmi 15C 4G / 5G / 17C Tvrzené sklo",
+    "url": "https://tvrzenaskla.eu/xiaomi-redmi-15c-4g-5g-17c-tvrzene-sklo"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Redmi 15C 4G, Redmi 15C 5G and Redmi 17C (tvrzenaskla.eu).",
   "weak": true
  }
 ]
