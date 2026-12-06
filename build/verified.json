@@ -326,6 +326,10 @@
    {
     "name": "MyBat full-coverage glass Edge 20 / 20 Lite / 20 Pro",
     "url": "https://www.mybat.com/products/motorola-moto-edge-20-20-lite-20-pro-full-coverage-tempered-glass-screen-protector-mybat-pro"
+   },
+   {
+    "name": "gsmpunt: Motorola Edge 20 / 20 Pro Screen Protector Full Cover Tempered Glass",
+    "url": "https://www.gsmpunt.nl/screen-protectors/motorola-edge-20-20-pro-screen-protector-full-cover-tempered-glass"
    }
   ],
   "note": "MyBat sells one glass for the Edge 20, 20 Pro and 20 Lite, but Dux Ducis and 3MK sell each separately, so test fit.",
@@ -38877,6 +38881,105 @@
    }
   ],
   "note": "Selencia sells one tempered glass for the Oppo A52, Oppo A72 and Oppo A73 (smartphonehoesjes.nl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Xiaomi 14",
+   "Xiaomi 15"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "mobiel.nl: Amorus Xiaomi 15 / 14 Screenprotector Gehard Glas",
+    "url": "https://www.mobiel.nl/accessoires/amorus/xiaomi-15-14-screenprotector-gehard-glas"
+   }
+  ],
+  "note": "Amorus sells one tempered glass for the Xiaomi 14 and Xiaomi 15 (mobiel.nl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Realme 7i",
+   "Realme C11",
+   "Realme C12",
+   "Realme C15"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Belsimpel: Mobilize Gehard Glas Clear Screenprotector Realme 7i/C11/C12/C15",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-realme-7i-c11-c12-c15"
+   }
+  ],
+  "note": "Mobilize sells one tempered glass for the Realme 7i, Realme C11, Realme C12 and Realme C15 (Belsimpel).",
+  "weak": true
+ },
+ {
+  "models": [
+   "vivo Y33s",
+   "vivo Y76 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Belsimpel: Mobilize Gehard Glas Edge To Edge Screenprotector vivo Y33S/Y76 5G Zwart",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-edge-to-edge-screenprotector-vivo-y33s-y76-5g-zwart"
+   }
+  ],
+  "note": "Mobilize sells one tempered glass for the vivo Y33s and vivo Y76 5G (Belsimpel).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A35",
+   "Galaxy A36",
+   "Galaxy A55",
+   "Galaxy A56",
+   "Galaxy S24 FE",
+   "Galaxy S25 FE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Belsimpel: Mobilize Gehard Glas Clear Screenprotector Samsung Galaxy A35/A36/A55/A56/S24 FE/S25 FE",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-samsung-galaxy-a35-a55"
+   }
+  ],
+  "note": "Mobilize sells one tempered glass for the Galaxy A35, Galaxy A36, Galaxy A55, Galaxy A56, Galaxy S24 FE and Galaxy S25 FE (Belsimpel).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A27",
+   "Galaxy A37",
+   "Galaxy A57"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Belsimpel: Mobilize Gehard Glas Black Frame Screenprotector Samsung Galaxy A27 5G/A37 5G/A57 5G",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-black-frame-screenprotector-samsung-galaxy-a37-5g-a57-5g"
+   }
+  ],
+  "note": "Mobilize sells one tempered glass for the Galaxy A27, Galaxy A37 and Galaxy A57 (Belsimpel).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A27",
+   "Galaxy A37",
+   "Galaxy A57",
+   "Galaxy S26 FE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Belsimpel: Mobilize Gehard Glas Clear Screenprotector Samsung Galaxy A27 5G/A37 5G/A57 5G/S26 FE",
+    "url": "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-samsung-galaxy-a37-5g-a57-5g"
+   }
+  ],
+  "note": "Mobilize sells one tempered glass for the Galaxy A27, Galaxy A37, Galaxy A57 and Galaxy S26 FE (Belsimpel).",
   "weak": true
  }
 ]
