@@ -11729,8 +11729,14 @@
 "2018-05"
 ],
 "check": "Check",
-"note": "",
+"note": "Nillkin sells one tempered glass for the Galaxy A6+ (2018) and Galaxy J8 (GSMServer)",
 "device": "Phone",
+"sources": [
+[
+"GSMServer: Tempered Glass Screen Protector Nillkin Amazing H compatible with Samsung A605 Dual Galaxy A6+ (2018), J800 Galaxy J8, (0.3 mm 9H) #6902048158351 - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-nillkin-amazing-h-samsung-a605-dual-galaxy-a6plus-2018-j800-galaxy-j8-0-3-mm-9h-6902048158351/"
+]
+],
 "codes": [
 "SM-A605FN, SM-A605G, SM-A605F, SM-A605GN, SM-A6050, SM-A605K, SM-A605X, SM-A6058"
 ],
@@ -11815,12 +11821,16 @@
 "2018-05"
 ],
 "check": "Confirmed",
-"note": "PowerPlant sells a tempered glass for the Galaxy J8 alone, separate from its other models",
+"note": "PowerPlant sells a tempered glass for the Galaxy J8 alone, separate from its other models. Nillkin sells one tempered glass for the Galaxy A6+ (2018) and Galaxy J8 (GSMServer)",
 "device": "Phone",
 "sources": [
 [
 "PowerPlant: PowerPlant full screen tempered glass for Samsung Galaxy J8",
 "https://powerplant.ua/protective-glass-full-screen-powerplant-for-samsung-galaxy-j8-black-/"
+],
+[
+"GSMServer: Tempered Glass Screen Protector Nillkin Amazing H compatible with Samsung A605 Dual Galaxy A6+ (2018), J800 Galaxy J8, (0.3 mm 9H) #6902048158351 - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-nillkin-amazing-h-samsung-a605-dual-galaxy-a6plus-2018-j800-galaxy-j8-0-3-mm-9h-6902048158351/"
 ]
 ],
 "codes": [
@@ -16173,7 +16183,7 @@
 "2023-08"
 ],
 "check": "Confirmed",
-"note": "POPIO sells one edge-to-edge glass for the Galaxy A24 4G, Galaxy F34 and Galaxy M34 5G (popio.in). A Prom.ua shop sells one unbranded tempered glass for the Galaxy A15, Galaxy A15 5G, Galaxy A24 4G, Galaxy A25, Galaxy F34, Galaxy M34 5G, Redmi Note 8 Pro and Redmi Note 9 4G. Gear sells one tempered glass for the Galaxy A24 4G and Galaxy A25 (K\u00e4rkk\u00e4inen). Multiple Flipkart sellers (GORILLA PRO, CEDO XPRO, GALEX, EITANSHA) sell one glass for M34 5G and F34 5G. ArmourPro, FIRST MART and Gadget Glow on Flipkart list A34 5G with M34/F34, but these sellers list loosely and the A34 screen is 6.6in vs 6.5in: test fit",
+"note": "POPIO sells one edge-to-edge glass for the Galaxy A24 4G, Galaxy F34 and Galaxy M34 5G (popio.in). A Prom.ua shop sells one unbranded tempered glass for the Galaxy A15, Galaxy A15 5G, Galaxy A24 4G, Galaxy A25, Galaxy F34, Galaxy M34 5G, Redmi Note 8 Pro and Redmi Note 9 4G. Gear sells one tempered glass for the Galaxy A24 4G and Galaxy A25 (K\u00e4rkk\u00e4inen). Multiple Flipkart sellers (GORILLA PRO, CEDO XPRO, GALEX, EITANSHA) sell one glass for M34 5G and F34 5G. ArmourPro, FIRST MART and Gadget Glow on Flipkart list A34 5G with M34/F34, but these sellers list loosely and the A34 screen is 6.6in vs 6.5in: test fit. INobi sells one tempered glass for the Galaxy A15 and Galaxy M34 5G (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -16227,6 +16237,10 @@
 [
 "Flipkart FIRST MART",
 "https://www.flipkart.com/first-mart-edge-tempered-glass-samsung-galaxy-f34-5g-m34-a34-privacy-anti-spy-protection/p/itme800069fdb42f"
+],
+[
+"GSMServer: Tempered Glass Screen Protector iNobi Amulet compatible with Samsung A155 Galaxy A15, M346 Galaxy M34, (Full Glue, Anti-Static, black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-inobi-amulet-compatible-with-samsung-a155-galaxy-a15-m346-galaxy-m34-full-glue-anti-static-black-the-layer-of-glue-is-applied-to-the-entire-surface-of-the-glass/"
 ]
 ],
 "codes": [
@@ -16605,7 +16619,7 @@
 "2024-03"
 ],
 "check": "Confirmed",
-"note": "Bizon Glass Edge Duo is sold as one tempered glass for A15 4G/5G, A25 5G and M15 5G. POPIO sells one edge-to-edge glass for the Galaxy A15, Galaxy A15 5G and Galaxy F15 (popio.in). A Prom.ua shop sells one unbranded tempered glass for the Galaxy A15, Galaxy A15 5G, Galaxy A24 4G, Galaxy A25, Galaxy F34, Galaxy M34 5G, Redmi Note 8 Pro and Redmi Note 9 4G. Gear sells one tempered glass for the Galaxy A24 4G and Galaxy A25 (K\u00e4rkk\u00e4inen)",
+"note": "Bizon Glass Edge Duo is sold as one tempered glass for A15 4G/5G, A25 5G and M15 5G. POPIO sells one edge-to-edge glass for the Galaxy A15, Galaxy A15 5G and Galaxy F15 (popio.in). A Prom.ua shop sells one unbranded tempered glass for the Galaxy A15, Galaxy A15 5G, Galaxy A24 4G, Galaxy A25, Galaxy F34, Galaxy M34 5G, Redmi Note 8 Pro and Redmi Note 9 4G. INobi sells one tempered glass for the Galaxy A15 and Galaxy M34 5G (GSMServer). Gear sells one tempered glass for the Galaxy A24 4G and Galaxy A25 (K\u00e4rkk\u00e4inen)",
 "device": "Phone",
 "sources": [
 [
@@ -16619,6 +16633,10 @@
 [
 "Prom.ua, Cases for mobile: 6D \u0437\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e SUPER MTB \u0434\u043b\u044f Samsung Galaxy A24 /M34 5G /F34 5G /A15 4G /5G /A25 5G /REDMI NOTE 8 PRO /9 4G",
 "https://prom.ua/ua/p1968046625-zaschitnoe-steklo-super.html"
+],
+[
+"GSMServer: Tempered Glass Screen Protector iNobi Amulet compatible with Samsung A155 Galaxy A15, M346 Galaxy M34, (Full Glue, Anti-Static, black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-inobi-amulet-compatible-with-samsung-a155-galaxy-a15-m346-galaxy-m34-full-glue-anti-static-black-the-layer-of-glue-is-applied-to-the-entire-surface-of-the-glass/"
 ],
 [
 "K\u00e4rkk\u00e4inen: Gear Friendly 2.5D Gold Samsung Galaxy A24 4G/A25 5G panssarilasi",
@@ -32472,8 +32490,14 @@
 "2021-03"
 ],
 "check": "Check",
-"note": "",
+"note": "An unbranded tempered glass is sold for the OnePlus 9 and OnePlus 9R (GSMServer)",
 "device": "Phone",
+"sources": [
+[
+"GSMServer: Tempered Glass Screen Protector compatible with OnePlus 9, 9R, (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-oneplus-9-9r-full-glue-compatible-with-case-without-package-without-wipes-black/"
+]
+],
 "codes": [
 "LE2101, LE2100"
 ],
@@ -32497,8 +32521,14 @@
 "2021-03"
 ],
 "check": "Check",
-"note": "",
+"note": "An unbranded tempered glass is sold for the OnePlus 9 and OnePlus 9R (GSMServer)",
 "device": "Phone",
+"sources": [
+[
+"GSMServer: Tempered Glass Screen Protector compatible with OnePlus 9, 9R, (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-oneplus-9-9r-full-glue-compatible-with-case-without-package-without-wipes-black/"
+]
+],
 "codes": [
 "LE2113, LE2111, LE2110, LE2117, LE2115"
 ],
@@ -59605,7 +59635,7 @@
 "2022-05"
 ],
 "check": "Confirmed",
-"note": "Bizon sells one glass for the Moto G52 and Moto G82 (Homescreen.pl). An unbranded tempered glass is sold for the Moto G52, Moto G71s, Moto G72 and Moto G82 (mobilonline.sk). Veason sells one tempered glass for the Moto G32, Moto G52, Moto G73 and Moto G82 (e-shop.gr). TelForceOne (aio.lv) sells one glass for the Moto G71s and G82, and the AL5hafii chart groups both at 160.9 x 74.5 mm",
+"note": "Bizon sells one glass for the Moto G52 and Moto G82 (Homescreen.pl). An unbranded tempered glass is sold for the Moto G52, Moto G71s, Moto G72 and Moto G82 (mobilonline.sk). Veason sells one tempered glass for the Moto G32, Moto G52, Moto G73 and Moto G82 (e-shop.gr). INobi sells one tempered glass for the Moto G52, Moto G72 and Moto G82 (GSMServer). TelForceOne (aio.lv) sells one glass for the Moto G71s and G82, and the AL5hafii chart groups both at 160.9 x 74.5 mm",
 "device": "Phone",
 "sources": [
 [
@@ -59627,6 +59657,10 @@
 [
 "e-shop.gr: 6D Pro Veason Glass For Motorola G32 / G52 / G73 / G82 Black",
 "https://www.e-shop.gr/6d-pro-veason-glass-for-motorola-g32-g52-g73-g82-black-p-TEL.217071"
+],
+[
+"GSMServer: Tempered Glass Screen Protector iNobi Amulet compatible with Motorola Moto G52, Moto G72 XT2255, Moto G82 XT2225, (Full Glue, Anti-Static, black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-inobi-amulet-compatible-with-motorola-moto-g52-moto-g72-xt2255-xt2225-moto-g82-full-glue-anti-static-black-the-layer-of-glue-is-applied-to-the-entire-surface-of-the-glass/"
 ],
 [
 "TelForceOne 9D glass G52 / G71s / G72 / G82 (aio.lv)",
@@ -59979,7 +60013,7 @@
 "2023-08"
 ],
 "check": "Confirmed",
-"note": "PanzerGlass sells one Ultra-Wide Fit glass for the Moto G84 and G72. An unbranded tempered glass is sold for the Moto G52, Moto G71s, Moto G72 and Moto G82 (mobilonline.sk). A Prom.ua shop sells one unbranded tempered glass for the Moto G14, Moto G32, Moto G34, Moto G54, Moto G64, Moto G73 and Moto G84. Dux Ducis sells one tempered glass for the Moto G54 and Moto G84 (duxducis.com)",
+"note": "PanzerGlass sells one Ultra-Wide Fit glass for the Moto G84 and G72. An unbranded tempered glass is sold for the Moto G52, Moto G71s, Moto G72 and Moto G82 (mobilonline.sk). INobi sells one tempered glass for the Moto G52, Moto G72 and Moto G82 (GSMServer). A Prom.ua shop sells one unbranded tempered glass for the Moto G14, Moto G32, Moto G34, Moto G54, Moto G64, Moto G73 and Moto G84. Dux Ducis sells one tempered glass for the Moto G54 and Moto G84 (duxducis.com)",
 "device": "Phone",
 "sources": [
 [
@@ -59997,6 +60031,10 @@
 [
 "e-shop.gr: Tempered Glass For Motorola G52 / G71S / G72 / G82",
 "https://www.e-shop.gr/tempered-glass-for-motorola-g52-g71s-g72-g82-p-TEL.209369"
+],
+[
+"GSMServer: Tempered Glass Screen Protector iNobi Amulet compatible with Motorola Moto G52, Moto G72 XT2255, Moto G82 XT2225, (Full Glue, Anti-Static, black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-inobi-amulet-compatible-with-motorola-moto-g52-moto-g72-xt2255-xt2225-moto-g82-full-glue-anti-static-black-the-layer-of-glue-is-applied-to-the-entire-surface-of-the-glass/"
 ],
 [
 "Prom.ua, KefCase: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e \u043d\u0430 Motorola Moto G14 / G32 / G54 / G73 / G64 / G34 / G84 \u043e\u043b\u0435\u043e\u0444\u043e\u0431\u043d\u0435 \u0434\u043b\u044f \u041c\u043e\u0442\u043e\u0440\u043e\u043b\u0430 \u041314 / \u041332 / \u041354 / \u041373",
@@ -63981,7 +64019,7 @@
 "2018-09"
 ],
 "check": "Confirmed",
-"note": "Glass is sold for the Xiaomi Mi 8 Lite alone (Nillkin (Giztop))",
+"note": "Glass is sold for the Xiaomi Mi 8 Lite alone (Nillkin (Giztop)). An unbranded tempered glass is sold for the Redmi Note 6 Pro and Xiaomi Mi 8 Lite (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -63991,6 +64029,10 @@
 [
 "Giztop (Nillkin): NILLKIN Glass Screen Protector for Xiaomi Mi 8 Lite",
 "https://www.giztop.com/nillkin-cp-anti-explosion-glass-screen-protector-for-xiaomi-mi-8-lite.html"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Xiaomi Mi 8 Lite 6.26\", Redmi Note 6 Pro, (Full Glue, compatible with case, (without package, without wipes), white, M1808D2TG) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-xiaomi-mi-8-lite-6-26-redmi-note-6-pro-full-glue-compatible-with-case-without-package-without-wipes-white-m1808d2tg/"
 ]
 ],
 "codes": [
@@ -64016,7 +64058,7 @@
 "2018-09"
 ],
 "check": "Confirmed",
-"note": "Glass is sold for the Redmi Note 6 Pro alone (Alogy, FIXED)",
+"note": "Glass is sold for the Redmi Note 6 Pro alone (Alogy, FIXED). An unbranded tempered glass is sold for the Redmi Note 6 Pro and Xiaomi Mi 8 Lite (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -64026,6 +64068,10 @@
 [
 "FIXED: Ochrann\u00e9 tvrzen\u00e9 sklo FIXED pro Xiaomi Redmi Note 6 Pro, \u010dir\u00e9",
 "https://fixed.zone/products/ochranne-tvrzene-sklo-fixed-pro-xiaomi-redmi-note-6-pro-cire"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Xiaomi Mi 8 Lite 6.26\", Redmi Note 6 Pro, (Full Glue, compatible with case, (without package, without wipes), white, M1808D2TG) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-xiaomi-mi-8-lite-6-26-redmi-note-6-pro-full-glue-compatible-with-case-without-package-without-wipes-white-m1808d2tg/"
 ]
 ],
 "codes": [
@@ -64555,6 +64601,10 @@
 [
 "Prom.ua, UPgrade-\u0437\u0430\u043f\u0447\u0430\u0441\u0442\u0438\u043d\u0438 \u0434\u043b\u044f \u043c\u043e\u0431\u0456\u043b\u044c\u043d\u0438\u0445 \u0442\u0435\u043b\u0435\u0444\u043e\u043d\u0456\u0432 \u0442\u0430 \u043f\u043b\u0430\u043d\u0448\u0435\u0442\u0456\u0432: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e Xiaomi Redmi Note 8 /Redmi Note 8 2021 \u0437 \u0447\u043e\u0440\u043d\u043e\u044e \u0440\u0430\u043c\u043a\u043e\u044e 9H Golden Armor OG Full-Screen Full Glue \u0431\u0435\u0437 \u043f\u0430\u043a\u043e\u0432\u0430\u043d\u043d\u044f \u0431\u0435\u0437",
 "https://prom.ua/ua/p1714311658-zaschitnoe-steklo-xiaomi.html"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Xiaomi Redmi Note 8, Redmi Note 8 (2021), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-xiaomi-redmi-note-8-redmi-note-8-2021-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "codes": [
@@ -67652,7 +67702,7 @@
 "2022-06"
 ],
 "check": "Confirmed",
-"note": "Amorus sells one tempered glass for the Poco F4 and Redmi K40S. A Prom.ua shop sells one unbranded tempered glass for the Poco F4 and Poco M4 Pro 5G",
+"note": "Amorus sells one tempered glass for the Poco F4 and Redmi K40S. A Prom.ua shop sells one unbranded tempered glass for the Poco F4 and Poco M4 Pro 5G. INobi sells one tempered glass for the Poco F4, Poco F5, Poco F5 Pro, Redmi Note 13, Xiaomi 12T and Xiaomi 12T Pro (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -67666,6 +67716,10 @@
 [
 "Prom.ua, JoiceMobile: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e \u043d\u0430 Poco M4 Pro 5G / Poco F4",
 "https://prom.ua/ua/p1940272198-zaschitnoe-steklo-poco.html"
+],
+[
+"GSMServer: Tempered Glass Screen Protector iNobi Amulet compatible with Xiaomi 12T, 12T Pro, Poco F4, Poco F5, Poco F5 Pro, Redmi Note 13 5G, (Full Glue, Anti-Static, black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-inobi-amulet-compatible-with-xiaomi-12t-12t-pro-poco-f4-poco-f5-poco-f5-pro-full-glue-anti-static-black/"
 ]
 ],
 "codes": [
@@ -67962,7 +68016,7 @@
 "2022-10"
 ],
 "check": "Confirmed",
-"note": "Nillkin sells one tempered glass for the Redmi K50 Ultra, Xiaomi 12T and 12T Pro. Bizon Glass Edge and 3MK FlexibleGlass are sold for Xiaomi 12T / 12T Pro; Redmi K50 Ultra not confirmed",
+"note": "Nillkin sells one tempered glass for the Redmi K50 Ultra, Xiaomi 12T and 12T Pro. Bizon Glass Edge and 3MK FlexibleGlass are sold for Xiaomi 12T / 12T Pro; Redmi K50 Ultra not confirmed. INobi sells one tempered glass for the Poco F4, Poco F5, Poco F5 Pro, Redmi Note 13, Xiaomi 12T and Xiaomi 12T Pro (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -68000,6 +68054,10 @@
 [
 "PanzerGlass: SAFE. by PanzerGlass\u00ae Screen Protector Xiaomi 12T | 12T Pro | Ultra-Wide Fit",
 "https://panzerglass.com/products/safe-by-panzerglass%E2%84%A2-xiaomi-12t-12t-pro-screen-protector-glass"
+],
+[
+"GSMServer: Tempered Glass Screen Protector iNobi Amulet compatible with Xiaomi 12T, 12T Pro, Poco F4, Poco F5, Poco F5 Pro, Redmi Note 13 5G, (Full Glue, Anti-Static, black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-inobi-amulet-compatible-with-xiaomi-12t-12t-pro-poco-f4-poco-f5-poco-f5-pro-full-glue-anti-static-black/"
 ]
 ],
 "codes": [
@@ -68485,7 +68543,7 @@
 "2023-05"
 ],
 "check": "Confirmed",
-"note": "3MK sells one hybrid glass for the Redmi K60 and Redmi K60 Pro (Homescreen.pl). Amorus, Imak and Rurihai each sell one tempered glass for the Poco F5 Pro, Redmi K60 and Redmi K60 Pro. Amorus, Hat Prince, Imak, POPIO and Rurihai each sell one tempered glass for the Poco F5 and Redmi Note 12 Turbo. Two shops each sell one tempered glass for the Poco F5 and Redmi Note 12 Turbo, which have the same body. Bizon Glass Clear 2 is sold for Poco F5 / F5 Pro; Bizon edge glass is model-specific and the bodies differ, so only the clear (non-edge) glass is shared",
+"note": "3MK sells one hybrid glass for the Redmi K60 and Redmi K60 Pro (Homescreen.pl). Amorus, Imak and Rurihai each sell one tempered glass for the Poco F5 Pro, Redmi K60 and Redmi K60 Pro. Amorus, Hat Prince, Imak, POPIO and Rurihai each sell one tempered glass for the Poco F5 and Redmi Note 12 Turbo. Two shops each sell one tempered glass for the Poco F5 and Redmi Note 12 Turbo, which have the same body. Bizon Glass Clear 2 is sold for Poco F5 / F5 Pro; Bizon edge glass is model-specific and the bodies differ, so only the clear (non-edge) glass is shared. INobi sells one tempered glass for the Poco F4, Poco F5, Poco F5 Pro, Redmi Note 13, Xiaomi 12T and Xiaomi 12T Pro (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -68575,6 +68633,10 @@
 [
 "Homescreen.pl: Bizon Glass Clear 2 POCO F5 / F5 Pro",
 "https://homescreen.pl/en/poco-f5-pro/94558-bizon-glass-clear-2-poco-f5-f5-pro-5904665357286.html"
+],
+[
+"GSMServer: Tempered Glass Screen Protector iNobi Amulet compatible with Xiaomi 12T, 12T Pro, Poco F4, Poco F5, Poco F5 Pro, Redmi Note 13 5G, (Full Glue, Anti-Static, black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-inobi-amulet-compatible-with-xiaomi-12t-12t-pro-poco-f4-poco-f5-poco-f5-pro-full-glue-anti-static-black/"
 ]
 ],
 "codes": [
@@ -69090,7 +69152,7 @@
 "2025-03"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi Note 13 Pro, Redmi K70E, Poco X6, Poco X6 Pro, Redmi Note 13, Redmi Note 13 Pro 4G, Poco M6 Pro 4G, Poco X7 Pro, Redmi Turbo 4, Redmi Note 14S. The rest match on specs: test before swapping. Bizon Clear 2 and Edge 2 glass list Poco X6, Poco M6 Pro 4G, Redmi Note 13 5G, Note 13 Pro 4G/5G and Note 14S as one product; Displex pairs M6 Pro and Note 13 Pro 4G. PanzerGlass sells one glass for the Redmi Note 13 Pro 5G, Poco X6 and Poco X6 Pro. Bizon sells one glass for the Poco M6 Pro 4G, Poco X6, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 13 Pro 4G (Homescreen.pl). FIXED sells one glass for the Poco X6 and Redmi Note 13 Pro (FIXED). Displex sells one glass for the Redmi Note 13 and Redmi Note 13 Pro (displex.com). Hofi sells one glass for the Redmi Note 13, Redmi Note 13 Pro, Redmi Note 13 Pro 4G (Home Screen). Tactical sells one tempered glass for the Poco X6, Redmi Note 13 Pro and Redmi Note 13 Pro 4G. Obal:Me sells one tempered glass for the Redmi Note 13 Pro and Redmi Note 13 Pro 4G. COOL sells one tempered glass for the Poco M6 Pro and Redmi Note 13 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6 Pro, Poco M6 Pro 4G, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 14S. Mietubl glass sold on Prom.ua is listed as one tempered glass for the Poco F6, Poco X6, Poco X6 Pro, Poco X7 Pro, Redmi Note 13 4G and Redmi Note 13 Pro. Dux Ducis sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro (Mobile Universe). Homescreen.pl sells one Nillkin CP+Pro glass for the Redmi K70E and Poco X6 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6, Poco X6 and Poco X6 Pro. Bizon Smart 2.5D, Clear Duo and Edge Duo glass are each sold for Poco X6 Pro / X7 Pro (cases differ). PanzerGlass sells one glass for the Redmi Note 13 and Redmi Note 13 Pro 4G (panzerglass.com). ArmorStandart sells one tempered glass for the Poco M6 Pro 4G, Redmi Note 13 and Redmi Note 13 Pro 4G. An unbranded tempered glass is sold for the Redmi Note 13 and Redmi Note 13 4G (Mobigo). Wency sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro 4G (tvrzenaskla.eu). Gelius sells one Pro 3D/4D tempered glass for the Poco M6 Pro 4G, Redmi Note 13 Pro 4G and Redmi Note 14S. ArmorStandart sells one tempered glass for the Poco M6 Pro 4G and Redmi Note 13 Pro 4G. Imak and MyTrendyPhone each sell one tempered glass for the Poco X7 Pro and Redmi Turbo 4, whose bodies match within 0.2 mm. COOL sells one tempered glass for the Poco X7 Pro, Xiaomi 14T and Xiaomi 14T Pro. An unbranded tempered glass is sold for the Poco F6 and Redmi Note 14S (tvrzenaskla.eu)",
+"note": "Sellers confirm Redmi Note 13 Pro, Redmi K70E, Poco X6, Poco X6 Pro, Redmi Note 13, Redmi Note 13 Pro 4G, Poco M6 Pro 4G, Poco X7 Pro, Redmi Turbo 4, Redmi Note 14S. The rest match on specs: test before swapping. Bizon Clear 2 and Edge 2 glass list Poco X6, Poco M6 Pro 4G, Redmi Note 13 5G, Note 13 Pro 4G/5G and Note 14S as one product; Displex pairs M6 Pro and Note 13 Pro 4G. PanzerGlass sells one glass for the Redmi Note 13 Pro 5G, Poco X6 and Poco X6 Pro. Bizon sells one glass for the Poco M6 Pro 4G, Poco X6, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 13 Pro 4G (Homescreen.pl). FIXED sells one glass for the Poco X6 and Redmi Note 13 Pro (FIXED). Displex sells one glass for the Redmi Note 13 and Redmi Note 13 Pro (displex.com). Hofi sells one glass for the Redmi Note 13, Redmi Note 13 Pro, Redmi Note 13 Pro 4G (Home Screen). Tactical sells one tempered glass for the Poco X6, Redmi Note 13 Pro and Redmi Note 13 Pro 4G. Obal:Me sells one tempered glass for the Redmi Note 13 Pro and Redmi Note 13 Pro 4G. COOL sells one tempered glass for the Poco M6 Pro and Redmi Note 13 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6 Pro, Poco M6 Pro 4G, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 14S. Mietubl glass sold on Prom.ua is listed as one tempered glass for the Poco F6, Poco X6, Poco X6 Pro, Poco X7 Pro, Redmi Note 13 4G and Redmi Note 13 Pro. Dux Ducis sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro (Mobile Universe). Homescreen.pl sells one Nillkin CP+Pro glass for the Redmi K70E and Poco X6 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6, Poco X6 and Poco X6 Pro. Bizon Smart 2.5D, Clear Duo and Edge Duo glass are each sold for Poco X6 Pro / X7 Pro (cases differ). PanzerGlass sells one glass for the Redmi Note 13 and Redmi Note 13 Pro 4G (panzerglass.com). ArmorStandart sells one tempered glass for the Poco M6 Pro 4G, Redmi Note 13 and Redmi Note 13 Pro 4G. An unbranded tempered glass is sold for the Redmi Note 13 and Redmi Note 13 4G (Mobigo). Wency sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro 4G (tvrzenaskla.eu). INobi sells one tempered glass for the Poco F4, Poco F5, Poco F5 Pro, Redmi Note 13, Xiaomi 12T and Xiaomi 12T Pro (GSMServer). Gelius sells one Pro 3D/4D tempered glass for the Poco M6 Pro 4G, Redmi Note 13 Pro 4G and Redmi Note 14S. ArmorStandart sells one tempered glass for the Poco M6 Pro 4G and Redmi Note 13 Pro 4G. Imak and MyTrendyPhone each sell one tempered glass for the Poco X7 Pro and Redmi Turbo 4, whose bodies match within 0.2 mm. COOL sells one tempered glass for the Poco X7 Pro, Xiaomi 14T and Xiaomi 14T Pro. An unbranded tempered glass is sold for the Poco F6 and Redmi Note 14S (tvrzenaskla.eu)",
 "device": "Phone",
 "sources": [
 [
@@ -69276,6 +69338,10 @@
 [
 "tvrzenaskla.eu: Wency 5D Tvrzen\u00e9 sklo, Xiaomi Redmi Note 13 4G / Note 13 5G / Redmi Note 13 Pro 4G, \u010dern\u00e9",
 "https://tvrzenaskla.eu/wency-5d-tvrzene-sklo-xiaomi-redmi-note-13-4g-note-13-5g-redmi-note-13-pro-4g-cerne"
+],
+[
+"GSMServer: Tempered Glass Screen Protector iNobi Amulet compatible with Xiaomi 12T, 12T Pro, Poco F4, Poco F5, Poco F5 Pro, Redmi Note 13 5G, (Full Glue, Anti-Static, black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-inobi-amulet-compatible-with-xiaomi-12t-12t-pro-poco-f4-poco-f5-poco-f5-pro-full-glue-anti-static-black/"
 ],
 [
 "Gelius: Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Xiaomi Redmi Note 13 Pro 4G / Note 14S / Poco M6 Pro 4G",
@@ -93134,7 +93200,7 @@
 "2023-12"
 ],
 "check": "Check",
-"note": "Sellers confirm Realme 11, Realme 11x, Realme Narzo 60x. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Realme 11, Realme 11x and Realme Narzo 60x (popio.in). MyScreen sells one tempered glass for the Realme C67, Realme C67 4G and Realme V50s (homescreen.pl)",
+"note": "Sellers confirm Realme 11, Realme 11x, Realme Narzo 60x. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Realme 11, Realme 11x and Realme Narzo 60x (popio.in). MyScreen sells one tempered glass for the Realme C67, Realme C67 4G and Realme V50s (homescreen.pl). An unbranded tempered glass is sold for the Realme C67 and Realme C67 4G (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -93144,6 +93210,10 @@
 [
 "homescreen.pl: MyScreen Diamond Glass Edge Lite Full Glue Realme C67 4G / 5G / V50s black",
 "https://homescreen.pl/en/realme-c60-series/72364-myscreen-diamond-glass-edge-lite-full-glue-realme-c67-4g-5g-v50s-black-5904433231367.html"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Realme C67 4G, C67 5G, (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-realme-c67-4g-c67-5g-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "codes": [
@@ -93244,7 +93314,7 @@
 "2024-04"
 ],
 "check": "Confirmed",
-"note": "FIXED sells one glass for the Realme 12 Lite and Realme C67 4G (FIXED). MyScreen sells one tempered glass for the Realme C67, Realme C67 4G and Realme V50s (homescreen.pl)",
+"note": "FIXED sells one glass for the Realme 12 Lite and Realme C67 4G (FIXED). MyScreen sells one tempered glass for the Realme C67, Realme C67 4G and Realme V50s (homescreen.pl). An unbranded tempered glass is sold for the Realme C67 and Realme C67 4G (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -93254,6 +93324,10 @@
 [
 "homescreen.pl: MyScreen Diamond Glass Edge Lite Full Glue Realme C67 4G / 5G / V50s black",
 "https://homescreen.pl/en/realme-c60-series/72364-myscreen-diamond-glass-edge-lite-full-glue-realme-c67-4g-5g-v50s-black-5904433231367.html"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Realme C67 4G, C67 5G, (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-realme-c67-4g-c67-5g-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "codes": [
@@ -98710,8 +98784,14 @@
 "2017-12"
 ],
 "check": "Check",
-"note": "",
+"note": "Nillkin sells one tempered glass for the Honor 10 and Huawei P smart (GSMServer)",
 "device": "Phone",
+"sources": [
+[
+"GSMServer: Tempered Glass Screen Protector Nillkin Amazing CP+ compatible with Huawei Honor 10, P Smart, (0.3 mm 9H, Full Glue, Anti-Fingertip, black) #6902048169296 - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-nillkin-amazing-cpplus-huawei-honor-10-p-smart-0-3-mm-9h-full-glue-anti-fingertip-black-the-layer-of-glue-is-applied-to-the-entire-surface-of-the-glass-6902048169296/"
+]
+],
 "codes": [
 "FIG-LX1, FIG-LA1, FIG-LX2, FIG-LX3, FIG-TL10, FIG-AL10, FIG-AL00"
 ],
@@ -98875,8 +98955,8 @@
 "2018-03",
 "2018-05"
 ],
-"check": "Check",
-"note": "Sellers confirm Huawei Y7 (2018), Huawei Y7 Prime (2018), Honor 7C. The rest match on specs: test before swapping. Cadorabo sells one tempered glass for the Honor 7C and Huawei Y7 (2018) (K\u00e4rkk\u00e4inen). An unbranded tempered glass is sold for the Huawei Y7 (2018) and Huawei Y7 Prime (tvrzenaskla.eu). Swiss Post shop sells one tempered glass for Y7 Prime 2018 and Honor 7C",
+"check": "Confirmed",
+"note": "Cadorabo sells one tempered glass for the Honor 7C and Huawei Y7 (2018) (K\u00e4rkk\u00e4inen). An unbranded tempered glass is sold for the Huawei Y7 (2018) and Huawei Y7 Prime (tvrzenaskla.eu). Swiss Post shop sells one tempered glass for Y7 Prime 2018 and Honor 7C. All Spares sells one tempered glass for the Huawei Y7 Prime (2018) and Huawei Y7 Pro (2018) (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -98898,6 +98978,14 @@
 [
 "Swiss Post shop",
 "https://shopint.post.ch/en/electronics/smartphones-tablets/protective-films-glass/tempered-glass-film-for-huawei-y7-prime-2018-and-honor-7c/p/936463"
+],
+[
+"GSMServer: Tempered Glass Screen Protector All Spares compatible with Huawei Honor 7C Pro 5,99\", Nova 2 Lite, Y7 Prime (2018), Y7 Pro (2018), (5D Full Glue, black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-all-spares-for-huawei-nova-2-lite-y7-prime-2018-y7-pro-2018-cell-phones-5d-full-glue-black-the-layer-of-glue-is-applied-to-the-entire-surface-of-the-glass-/"
+],
+[
+"GSMServer: Tempered Glass Screen Protector All Spares compatible with Huawei Honor 7C Pro 5,99\", Nova 2 Lite, Y7 Prime (2018), Y7 Pro (2018), (5D Full Glue, white) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-all-spares-for-huawei-nova-2-lite-y7-prime-2018-y7-pro-2018-cell-phones-5d-full-glue-white-the-layer-of-glue-is-applied-to-the-entire-surface-of-the-glass-/"
 ]
 ],
 "codes": [
@@ -98957,8 +99045,14 @@
 "2018-07"
 ],
 "check": "Check",
-"note": "",
+"note": "Nillkin sells one tempered glass for the Huawei nova 3 and Huawei nova 3i (GSMServer)",
 "device": "Phone",
+"sources": [
+[
+"GSMServer: Tempered Glass Screen Protector Nillkin Amazing H+ Pro compatible with Huawei Nova 3, Nova 3i, P Smart Plus, (0.2 mm 9H) #6902048161474 - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-nillkin-amazing-hplus-pro-huawei-nova-3-nova-3i-p-smart-plus-0-2-mm-9h-6902048161474/"
+]
+],
 "codes": [
 "PAR-AL00, PAR-LX1M, PAR-LX1, PAR-LX9, PAR-TL20, PAR-TL00"
 ],
@@ -98982,8 +99076,14 @@
 "2018-07"
 ],
 "check": "Check",
-"note": "",
+"note": "Nillkin sells one tempered glass for the Huawei nova 3 and Huawei nova 3i (GSMServer)",
 "device": "Phone",
+"sources": [
+[
+"GSMServer: Tempered Glass Screen Protector Nillkin Amazing H+ Pro compatible with Huawei Nova 3, Nova 3i, P Smart Plus, (0.2 mm 9H) #6902048161474 - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-nillkin-amazing-hplus-pro-huawei-nova-3-nova-3i-p-smart-plus-0-2-mm-9h-6902048161474/"
+]
+],
 "codes": [
 "INE-LX1, INE-LX1r, Sydney 6353, INE-LX2r, INE-AL00, INE-TL00"
 ],
@@ -99257,8 +99357,14 @@
 "2020-05"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Nillkin sells one tempered glass for the Honor 8X and Huawei Y9 (2019) (GSMServer). Same body size and screen specs: test before swapping",
 "device": "Phone",
+"sources": [
+[
+"GSMServer: Tempered Glass Screen Protector Nillkin Amazing H+ Pro compatible with Huawei Honor 8X, Y9 (2019), (0.2 mm 9H) #6902048164260 - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-nillkin-amazing-hplus-pro-huawei-honor-8x-y9-2019-0-2-mm-9h-6902048164260/"
+]
+],
 "codes": [
 "JKM-LX1, JKM-LX2, JKM-LX3, JKM-AL00, JKM-TL00, JKM-AL00a, JKM-AL00b",
 "JKM-LX1, JKM-LX2, JKM-LX3"
@@ -107087,7 +107193,7 @@
 "2018-05"
 ],
 "check": "Confirmed",
-"note": "Glass is sold for the Honor 10 alone (Supershieldz)",
+"note": "Glass is sold for the Honor 10 alone (Supershieldz). Nillkin sells one tempered glass for the Honor 10 and Huawei P smart (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -107097,6 +107203,10 @@
 [
 "Supershieldz: [2-Pack] Supershieldz for Huawei Honor 10 Tempered Glass Screen Protector, Anti-Scratch, Anti-Fingerprint, Bubble Free",
 "https://www.supershieldz.com/tg-2p-hw-honor-10"
+],
+[
+"GSMServer: Tempered Glass Screen Protector Nillkin Amazing CP+ compatible with Huawei Honor 10, P Smart, (0.3 mm 9H, Full Glue, Anti-Fingertip, black) #6902048169296 - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-nillkin-amazing-cpplus-huawei-honor-10-p-smart-0-3-mm-9h-full-glue-anti-fingertip-black-the-layer-of-glue-is-applied-to-the-entire-surface-of-the-glass-6902048169296/"
 ]
 ],
 "codes": [
@@ -107257,7 +107367,7 @@
 "2020-04"
 ],
 "check": "Confirmed",
-"note": "Wave and an Alza glass are each sold for Honor 8X / 9X Lite",
+"note": "Wave and an Alza glass are each sold for Honor 8X / 9X Lite. Nillkin sells one tempered glass for the Honor 8X and Huawei Y9 (2019) (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -107267,6 +107377,10 @@
 [
 "Alza glass with frame",
 "https://m.alza.at/EN/reviews/tempered-glass-protector-frame-for-honor-8x-9x-lite-black-5482489.htm"
+],
+[
+"GSMServer: Tempered Glass Screen Protector Nillkin Amazing H+ Pro compatible with Huawei Honor 8X, Y9 (2019), (0.2 mm 9H) #6902048164260 - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-nillkin-amazing-hplus-pro-huawei-honor-8x-y9-2019-0-2-mm-9h-6902048164260/"
 ]
 ],
 "codes": [
@@ -108754,7 +108868,7 @@
 "2023-07"
 ],
 "check": "Check",
-"note": "Sellers confirm Honor X40i, Honor Play7T Pro, Honor 90 Lite, Honor X50i. The rest match on specs: test before swapping. Hat Prince sells one tempered glass for the Honor Play7T Pro and Honor X40i. Hat Prince sells one tempered glass for the Honor X50i, Play7T Pro and X40i, which have the same body. COOL sells one tempered glass for the Honor 70 Lite, Honor 90 Lite, Honor X8, Honor X8 5G and Honor X8a. MyTrendyPhone sells one tempered glass for the Honor 90 Lite and Honor X50i",
+"note": "Sellers confirm Honor X40i, Honor Play7T Pro, Honor 90 Lite, Honor X50i. The rest match on specs: test before swapping. Hat Prince sells one tempered glass for the Honor Play7T Pro and Honor X40i. Hat Prince sells one tempered glass for the Honor X50i, Play7T Pro and X40i, which have the same body. COOL sells one tempered glass for the Honor 70 Lite, Honor 90 Lite, Honor X8, Honor X8 5G and Honor X8a. An unbranded tempered glass is sold for the Honor 90 Lite and Honor X8a (GSMServer). MyTrendyPhone sells one tempered glass for the Honor 90 Lite and Honor X50i",
 "device": "Phone",
 "sources": [
 [
@@ -108764,6 +108878,10 @@
 [
 "COOL (coolaccesorios.com): Honor X8 / X8 5G / X8A / 70 Lite / 90 Lite",
 "https://www.coolaccesorios.com/es/protectores-pantalla/17638-protector-pantalla-cristal-templado-cool-para-huawei-honor-x8-x8-5g-x8a-70-lite-90-lite-full-3d.html"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Huawei Honor 90 Lite, Honor X8a, (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-huawei-honor-90-lite-honor-x8a-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ],
 [
 "MTP (mobile24.fr): Honor 90 Lite/X50i",
@@ -165721,8 +165839,14 @@
 "2025-06"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "An unbranded tempered glass is sold for the Infinix Hot 40i, Infinix Smart 8, Tecno Pop 8, Tecno Spark 20, Tecno Spark 20C and Tecno Spark Go 2024 (GSMServer). Same body size and screen specs: test before swapping",
 "device": "Phone",
+"sources": [
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Pop 8, Spark 20 (KJ5), Spark 20C (BG7), Spark Go (2024) (BG6); Infinix Hot 40i (X6528B), Smart 8 (X6525), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-pop-8-spark-20-kj5-spark-20c-bg7-spark-go-2024-bg6-infinix-hot-40i-x6528b-smart-8-x6525-full-glue-compatible-with-case-without-package-without-wipes-black/"
+]
+],
 "codes": [
 "X6525, X6525D",
 "X6525",
@@ -165798,8 +165922,14 @@
 "2023-12"
 ],
 "check": "Check",
-"note": "",
+"note": "An unbranded tempered glass is sold for the Infinix Hot 40i, Infinix Smart 8, Tecno Pop 8, Tecno Spark 20, Tecno Spark 20C and Tecno Spark Go 2024 (GSMServer)",
 "device": "Phone",
+"sources": [
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Pop 8, Spark 20 (KJ5), Spark 20C (BG7), Spark Go (2024) (BG6); Infinix Hot 40i (X6528B), Smart 8 (X6525), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-pop-8-spark-20-kj5-spark-20c-bg7-spark-go-2024-bg6-infinix-hot-40i-x6528b-smart-8-x6525-full-glue-compatible-with-case-without-package-without-wipes-black/"
+]
+],
 "codes": [
 "X6528B"
 ],
@@ -166149,12 +166279,16 @@
 "2024-09"
 ],
 "check": "Confirmed",
-"note": "3MK sells FlexibleGlass Pro hybrid glass for the Infinix Hot 50 4G alone; hybrid glass, not tempered",
+"note": "3MK sells FlexibleGlass Pro hybrid glass for the Infinix Hot 50 4G alone; hybrid glass, not tempered. An unbranded tempered glass is sold for the Infinix Hot 50 4G and Tecno Spark 30 (GSMServer)",
 "device": "Phone",
 "sources": [
 [
 "3MK",
 "https://3mk.pl/p/nietlukace-sie-szklo-na-infinix-hot-50-4g-3mk-flexibleglass-pro"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Spark 30 (KL6); Infinix Hot 50 4G (X6882), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-spark-30-kl6-infinix-hot-50-4g-x6882-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "codes": [
@@ -199853,9 +199987,13 @@
 "2024-06"
 ],
 "check": "Check",
-"note": "Sellers confirm Tecno Spark 20C, Tecno Spark Go 2024, Tecno Spark 20. The rest match on specs: test before swapping. ArmorStandart and Gelius each sell one tempered glass for the Tecno Spark 20C and Tecno Spark Go 2024. ArmorStandart and Gelius each sell one tempered glass for the Tecno Spark 20, Spark 20C and Spark Go 2024, which have the same body. BeCover sells one tempered glass for the Tecno Spark 20 and Tecno Spark 20C",
+"note": "Sellers confirm Tecno Spark 20C, Tecno Spark Go 2024, Tecno Spark 20. The rest match on specs: test before swapping. An unbranded tempered glass is sold for the Infinix Hot 40i, Infinix Smart 8, Tecno Pop 8, Tecno Spark 20, Tecno Spark 20C and Tecno Spark Go 2024 (GSMServer). ArmorStandart and Gelius each sell one tempered glass for the Tecno Spark 20C and Tecno Spark Go 2024. ArmorStandart and Gelius each sell one tempered glass for the Tecno Spark 20, Spark 20C and Spark Go 2024, which have the same body. BeCover sells one tempered glass for the Tecno Spark 20 and Tecno Spark 20C",
 "device": "Phone",
 "sources": [
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Pop 8, Spark 20 (KJ5), Spark 20C (BG7), Spark Go (2024) (BG6); Infinix Hot 40i (X6528B), Smart 8 (X6525), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-pop-8-spark-20-kj5-spark-20c-bg7-spark-go-2024-bg6-infinix-hot-40i-x6528b-smart-8-x6525-full-glue-compatible-with-case-without-package-without-wipes-black/"
+],
 [
 "Gelius (gelius.ua): Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Tecno Spark 20/Spark 20C/Spark Go 2024/Infinix Hot 40",
 "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-tecno-spark-20-spark-20c-spark-go-2024-infinix-hot-40i-black/"
@@ -199954,12 +200092,16 @@
 "2024-02"
 ],
 "check": "Confirmed",
-"note": "3MK sells FlexibleGlass Pro hybrid glass for the Tecno Camon 30 alone; hybrid glass, not tempered",
+"note": "3MK sells FlexibleGlass Pro hybrid glass for the Tecno Camon 30 alone; hybrid glass, not tempered. An unbranded tempered glass is sold for the Tecno Camon 30, Tecno Camon 30 5G, Tecno Pova 6 and Tecno Pova 6 Pro (GSMServer)",
 "device": "Phone",
 "sources": [
 [
 "3MK",
 "https://3mk.pl/p/nietlukace-sie-szklo-na-tecno-camon-30-3mk-flexibleglass-pro"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Camon 30 (CL6, CL6k), Camon 30 5G (CL7), Pova 6 (LI7), Pova 6 Pro (LI9), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-camon-30-cl6-cl6k-camon-30-5g-cl7-pova-6-li7-pova-6-pro-li9-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "codes": [
@@ -199985,12 +200127,16 @@
 "2024-02"
 ],
 "check": "Confirmed",
-"note": "3MK sells FlexibleGlass Pro hybrid glass for the Tecno Camon 30 5G alone; hybrid glass, not tempered",
+"note": "3MK sells FlexibleGlass Pro hybrid glass for the Tecno Camon 30 5G alone; hybrid glass, not tempered. An unbranded tempered glass is sold for the Tecno Camon 30, Tecno Camon 30 5G, Tecno Pova 6 and Tecno Pova 6 Pro (GSMServer)",
 "device": "Phone",
 "sources": [
 [
 "3MK",
 "https://3mk.pl/p/nietlukace-sie-szklo-na-tecno-camon-30-5g-3mk-flexibleglass-pro"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Camon 30 (CL6, CL6k), Camon 30 5G (CL7), Pova 6 (LI7), Pova 6 Pro (LI9), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-camon-30-cl6-cl6k-camon-30-5g-cl7-pova-6-li7-pova-6-pro-li9-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "codes": [
@@ -200072,12 +200218,16 @@
 "2024-02"
 ],
 "check": "Confirmed",
-"note": "3MK sells FlexibleGlass Pro hybrid glass for the Tecno Pova 6 Pro alone; hybrid glass, not tempered",
+"note": "3MK sells FlexibleGlass Pro hybrid glass for the Tecno Pova 6 Pro alone; hybrid glass, not tempered. An unbranded tempered glass is sold for the Tecno Camon 30, Tecno Camon 30 5G, Tecno Pova 6 and Tecno Pova 6 Pro (GSMServer)",
 "device": "Phone",
 "sources": [
 [
 "3MK",
 "https://3mk.pl/p/nietlukace-sie-szklo-na-tecno-pova-6-pro-3mk-flexibleglass-pro"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Camon 30 (CL6, CL6k), Camon 30 5G (CL7), Pova 6 (LI7), Pova 6 Pro (LI9), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-camon-30-cl6-cl6k-camon-30-5g-cl7-pova-6-li7-pova-6-pro-li9-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "codes": [
@@ -200103,12 +200253,16 @@
 "2024-04"
 ],
 "check": "Confirmed",
-"note": "3MK sells FlexibleGlass Pro hybrid glass for the Tecno Pova 6 alone; hybrid glass, not tempered",
+"note": "3MK sells FlexibleGlass Pro hybrid glass for the Tecno Pova 6 alone; hybrid glass, not tempered. An unbranded tempered glass is sold for the Tecno Camon 30, Tecno Camon 30 5G, Tecno Pova 6 and Tecno Pova 6 Pro (GSMServer)",
 "device": "Phone",
 "sources": [
 [
 "3MK",
 "https://3mk.pl/p/nietlukace-sie-szklo-na-tecno-pova-6-3mk-flexibleglass-pro"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Camon 30 (CL6, CL6k), Camon 30 5G (CL7), Pova 6 (LI7), Pova 6 Pro (LI9), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-camon-30-cl6-cl6k-camon-30-5g-cl7-pova-6-li7-pova-6-pro-li9-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "screens": [
@@ -200131,12 +200285,16 @@
 "2024-04"
 ],
 "check": "Check",
-"note": "A Prom.ua shop sells one unbranded tempered glass for the Infinix Hot 40, Infinix Hot 50, Poco M6 Pro 5G, Redmi 12, Redmi 13 and Tecno Pova 6 Neo",
+"note": "A Prom.ua shop sells one unbranded tempered glass for the Infinix Hot 40, Infinix Hot 50, Poco M6 Pro 5G, Redmi 12, Redmi 13 and Tecno Pova 6 Neo. An unbranded tempered glass is sold for the Tecno Pop 9 4G, Tecno Pova 6 Neo, Tecno Spark 30, Tecno Spark 30C and Tecno Spark Go 1 (GSMServer)",
 "device": "Phone",
 "sources": [
 [
 "Prom.ua, \u041c\u0430\u0441\u0442\u0435\u0440\u0428\u043e\u043f: \u0417\u0430\u0445\u0438\u0441\u043d\u0435 \u0441\u043a\u043b\u043e Xiaomi Redmi 12 /Redmi 13 /Poco M6 Pro 5G /Infinix Hot 40 / Hot 50 / Tecno Pova 6 Neo \u0437 \u0447\u043e\u0440\u043d\u043e\u044e \u0440\u0430\u043c\u043a\u043e\u044e 9H Golden",
 "https://prom.ua/ua/p2243554863-zaschitnoe-steklo-xiaomi.html"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Pop 9 4G, Pova 6 Neo (LI6), Spark 30 (KL6), Spark 30C, Spark Go 1 (KL4), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-pop-9-4g-pova-6-neo-li6-spark-30-kl6-spark-30c-spark-go-1-kl4-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "screens": [
@@ -200213,12 +200371,16 @@
 "2025-07"
 ],
 "check": "Check",
-"note": "3MK sells one 3MK Hardy Fusion hybrid glass (2-pack) for Tecno Spark Go 1 / Go 1S / Pop 9. This merges TEC-1123 into TEC-1120; Spark 40C not named; which Pop 9 variant is unclear: test fit. Same body size and screen specs: test before swapping",
+"note": "3MK sells one 3MK Hardy Fusion hybrid glass (2-pack) for Tecno Spark Go 1 / Go 1S / Pop 9. This merges TEC-1123 into TEC-1120; Spark 40C not named; which Pop 9 variant is unclear: test fit. An unbranded tempered glass is sold for the Tecno Pop 9 4G, Tecno Pova 6 Neo, Tecno Spark 30, Tecno Spark 30C and Tecno Spark Go 1 (GSMServer). Same body size and screen specs: test before swapping",
 "device": "Phone",
 "sources": [
 [
 "3MK",
 "https://3mk.pl/p/2x-szklo-hybrydowe-na-tecno-spark-go-1-go-1s-pop-9-3mk-hardy-fusion"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Pop 9 4G, Pova 6 Neo (LI6), Spark 30 (KL6), Spark 30C, Spark Go 1 (KL4), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-pop-9-4g-pova-6-neo-li6-spark-30-kl6-spark-30c-spark-go-1-kl4-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "codes": [
@@ -200364,12 +200526,20 @@
 "2024-09"
 ],
 "check": "Confirmed",
-"note": "3MK sells FlexibleGlass Pro hybrid glass for the Tecno Spark 30 alone; hybrid glass, not tempered",
+"note": "3MK sells FlexibleGlass Pro hybrid glass for the Tecno Spark 30 alone; hybrid glass, not tempered. An unbranded tempered glass is sold for the Tecno Pop 9 4G, Tecno Pova 6 Neo, Tecno Spark 30, Tecno Spark 30C and Tecno Spark Go 1 (GSMServer). An unbranded tempered glass is sold for the Infinix Hot 50 4G and Tecno Spark 30 (GSMServer)",
 "device": "Phone",
 "sources": [
 [
 "3MK",
 "https://3mk.pl/p/nietlukace-sie-szklo-na-tecno-spark-30-3mk-flexibleglass-pro"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Pop 9 4G, Pova 6 Neo (LI6), Spark 30 (KL6), Spark 30C, Spark Go 1 (KL4), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-pop-9-4g-pova-6-neo-li6-spark-30-kl6-spark-30c-spark-go-1-kl4-full-glue-compatible-with-case-without-package-without-wipes-black/"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Spark 30 (KL6); Infinix Hot 50 4G (X6882), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-spark-30-kl6-infinix-hot-50-4g-x6882-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "codes": [
@@ -200426,7 +200596,7 @@
 "2024-09"
 ],
 "check": "Check",
-"note": "BeCover sells one tempered glass for the Tecno Spark 30C and Tecno Spark 30C 5G",
+"note": "BeCover sells one tempered glass for the Tecno Spark 30C and Tecno Spark 30C 5G. An unbranded tempered glass is sold for the Tecno Pop 9 4G, Tecno Pova 6 Neo, Tecno Spark 30, Tecno Spark 30C and Tecno Spark Go 1 (GSMServer)",
 "device": "Phone",
 "sources": [
 [
@@ -200436,6 +200606,10 @@
 [
 "BeCover (becover.com.ua): Tecno Spark 30C 4G/5G",
 "https://becover.com.ua/catalog/aksessuary_dlya_smartfonov/plenki_smartphone/tecno/tecno_spark_30c_4g_5g/17233/"
+],
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Pop 9 4G, Pova 6 Neo (LI6), Spark 30 (KL6), Spark 30C, Spark Go 1 (KL4), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-pop-9-4g-pova-6-neo-li6-spark-30-kl6-spark-30c-spark-go-1-kl4-full-glue-compatible-with-case-without-package-without-wipes-black/"
 ]
 ],
 "codes": [
@@ -200518,8 +200692,14 @@
 "2024-11"
 ],
 "check": "Check",
-"note": "",
+"note": "An unbranded tempered glass is sold for the Tecno Pop 9 4G, Tecno Pova 6 Neo, Tecno Spark 30, Tecno Spark 30C and Tecno Spark Go 1 (GSMServer)",
 "device": "Phone",
+"sources": [
+[
+"GSMServer: Tempered Glass Screen Protector compatible with Tecno Pop 9 4G, Pova 6 Neo (LI6), Spark 30 (KL6), Spark 30C, Spark Go 1 (KL4), (Full Glue, compatible with case, (without package, without wipes), black) - GsmServer",
+"https://gsmserver.com/en/tempered-glass-screen-protector-compatible-with-tecno-pop-9-4g-pova-6-neo-li6-spark-30-kl6-spark-30c-spark-go-1-kl4-full-glue-compatible-with-case-without-package-without-wipes-black/"
+]
+],
 "codes": [
 "KL4h"
 ],
