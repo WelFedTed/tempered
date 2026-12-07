@@ -36583,6 +36583,14 @@
    {
     "name": "tvrzenaskla.eu: BlueStar Ochranné tvrzené sklo, Samsung Galaxy A13 4G/5G",
     "url": "https://tvrzenaskla.eu/bluestar-ochranne-tvrzene-sklo-samsung-galaxy-a13-4g-5g"
+   },
+   {
+    "name": "e-shop.gr: 6D Pro Veason Glass For Samsung Galaxy A13 4G / A13 5G Black",
+    "url": "https://www.e-shop.gr/6d-pro-veason-glass-for-samsung-galaxy-a13-4g-a13-5g-black-p-TEL.217077"
+   },
+   {
+    "name": "e-shop.gr: Forcell Ultra Clear Glass For Samsung Galaxy A13 4G / A13 5G Black",
+    "url": "https://www.e-shop.gr/forcell-ultra-clear-glass-for-samsung-galaxy-a13-4g-a13-5g-black-p-TEL.232930"
    }
   ],
   "note": "A Prom.ua shop sells one unbranded tempered glass for the Galaxy A13 and Galaxy A13 5G.",
@@ -37017,6 +37025,10 @@
    {
     "name": "eMAG: Folie de protectie, Sticla Securizata, pentru Nokia G400 / G60, 9H Cushion Glass",
     "url": "https://www.emag.ro/folie-de-protectie-sticla-securizata-pentru-nokia-g400-g60-9h-cushion-glass-complete-bonding-case-friendly-transparenta-geo-12718/pd/D0RPY52BM/"
+   },
+   {
+    "name": "e-shop.gr: Tempered Glass For Nokia G400 / G60",
+    "url": "https://www.e-shop.gr/tempered-glass-for-nokia-g400-g60-p-TEL.209373"
    }
   ],
   "note": "Two unbranded tempered glasses on eMAG are each sold for the Nokia G60 and G400.",
@@ -37772,6 +37784,10 @@
    {
     "name": "tvrzenaskla.eu: 6D Tvrzené sklo, Samsung Galaxy A24 4G / A25 5G",
     "url": "https://tvrzenaskla.eu/6d-tvrzene-sklo-samsung-galaxy-a24-4g-a25-5g"
+   },
+   {
+    "name": "e-shop.gr: 6D Pro Veason Glass For Samsung Galaxy A24 4G / A25 Black",
+    "url": "https://www.e-shop.gr/6d-pro-veason-glass-for-samsung-galaxy-a24-4g-a25-black-p-TEL.217083"
    }
   ],
   "note": "Gear sells one tempered glass for the Galaxy A24 4G and Galaxy A25 (Kärkkäinen).",
@@ -39467,6 +39483,14 @@
    {
     "name": "mobilonline.sk: Ochranné sklo 5D Glass Motorola G72/G82/G52/G71s, celotvárov",
     "url": "https://www.mobilonline.sk/produkt/ochranne-sklo-5d-glass-motorola-g72-g82-g52-g71s-celotvarove-cierne"
+   },
+   {
+    "name": "e-shop.gr: 5D Full Glue Tempered Glass For Motorola G52 / G71S / G72 / G82 Black",
+    "url": "https://www.e-shop.gr/5d-full-glue-tempered-glass-for-motorola-g52-g71s-g72-g82-black-p-TEL.217031"
+   },
+   {
+    "name": "e-shop.gr: Tempered Glass For Motorola G52 / G71S / G72 / G82",
+    "url": "https://www.e-shop.gr/tempered-glass-for-motorola-g52-g71s-g72-g82-p-TEL.209369"
    }
   ],
   "note": "An unbranded tempered glass is sold for the Moto G52, Moto G71s, Moto G72 and Moto G82 (mobilonline.sk).",
@@ -39772,6 +39796,10 @@
    {
     "name": "tvrzenaskla.eu: Realme 9i 5G / 10 5G / 10s / V20 Tvrzené sklo",
     "url": "https://tvrzenaskla.eu/realme-9i-5g-10-5g-10s-v20-tvrzene-sklo"
+   },
+   {
+    "name": "e-shop.gr: Tempered Glass For Realme 9I 5G / 10 5G / 10S / V20",
+    "url": "https://www.e-shop.gr/tempered-glass-for-realme-9i-5g-10-5g-10s-v20-p-TEL.209397"
    }
   ],
   "note": "An unbranded tempered glass is sold for the Realme 10 5G, Realme 10s, Realme 9i 5G and Realme V20 (tvrzenaskla.eu).",
@@ -39976,6 +40004,325 @@
    }
   ],
   "note": "MyScreen sells one tempered glass for the Moto G67 and Moto G67 Power (homescreen.pl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Huawei MediaPad T5",
+   "Honor Pad 5 10.1"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "PartsDirect: Защитное стекло для Huawei MediaPad T5 10.0 (Honor Pad 5)",
+    "url": "https://www.partsdirect.ru/goods/zashchitnoe-steklo-dlya-huawei-mediapad-t5-10-0-honor-pad-5/"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Huawei MediaPad T5 10 and Honor Pad 5 10.1 (PartsDirect).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy Tab S7",
+   "Galaxy Tab S8"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "PartsDirect: Защитное стекло для Samsung Galaxy Tab S7 / S8",
+    "url": "https://www.partsdirect.ru/goods/zashchitnoe-steklo-dlya-samsung-galaxy-tab-s7-s8/"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy Tab S7 and Tab S8 (PartsDirect).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A15",
+   "Oppo A15s",
+   "Oppo A35"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass For Oppo A15 / A15S / A35",
+    "url": "https://www.e-shop.gr/tempered-glass-for-oppo-a15-a15s-a35-p-TEL.086604"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Oppo A15, Oppo A15s and Oppo A35 (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A94 5G",
+   "Oppo A95 5G",
+   "Oppo F19 Pro+ 5G",
+   "Oppo Reno5 Z"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass For Oppo A94 5G / A95 5G / Reno 5 Z 5G / F19 Pro Plus 5G",
+    "url": "https://www.e-shop.gr/tempered-glass-for-oppo-a94-5g-a95-5g-reno-5-z-5g-f19-pro-plus-5g-p-TEL.086619"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Oppo A94 5G, Oppo A95 5G, Oppo F19 Pro+ 5G and Oppo Reno5 Z (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A94",
+   "Oppo F19 Pro",
+   "Oppo Reno5 F",
+   "Oppo Reno5 Lite"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass For Oppo Reno 5 Lite / A94 4G / F19 Pro / Reno 5 F",
+    "url": "https://www.e-shop.gr/tempered-glass-for-oppo-reno-5-lite-a94-4g-f19-pro-reno-5-f-p-TEL.086630"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Oppo A94, Oppo F19 Pro, Oppo Reno5 F and Oppo Reno5 Lite (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A95",
+   "Oppo F19s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass For Oppo A95 4G / F19S",
+    "url": "https://www.e-shop.gr/tempered-glass-for-oppo-a95-4g-f19s-p-TEL.089045"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Oppo A95 and Oppo F19s (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A20",
+   "Galaxy A30",
+   "Galaxy A30s",
+   "Galaxy A50",
+   "Galaxy A50s",
+   "Galaxy M21",
+   "Galaxy M31s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass For Samsung A50 / A30S / A50S / A30 / A20 / M21 / M31S",
+    "url": "https://www.e-shop.gr/tempered-glass-for-samsung-a50-a30s-a50s-a30-a20-m21-m31s-p-TEL.080911"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A20, Galaxy A30, Galaxy A30s, Galaxy A50, Galaxy A50s, Galaxy M21 and Galaxy M31s (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A73 5G",
+   "Moto G22"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass 2.5D For Samsung Galaxy A73 5G / Motorola Moto G22 4G",
+    "url": "https://www.e-shop.gr/tempered-glass-25d-for-samsung-galaxy-a73-5g-motorola-moto-g22-4g-p-TEL.209029"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A73 5G and Moto G22 (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "LG K71",
+   "Poco C40",
+   "Redmi 10C",
+   "Redmi 12C"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass 2.5D For Xiaomi Redmi 10C / 12C / Poco C40 / LG K71",
+    "url": "https://www.e-shop.gr/tempered-glass-25d-for-xiaomi-redmi-10c-12c-poco-c40-lg-k71-p-TEL.209037"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the LG K71, Poco C40, Redmi 10C and Redmi 12C (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A12",
+   "Galaxy A32 5G",
+   "Moto E22i"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass 9D Samsung Galaxy A12 / A32 5G / Motorola Moto E22I Black Frame",
+    "url": "https://www.e-shop.gr/tempered-glass-9d-samsung-galaxy-a12-a32-5g-motorola-moto-e22i-black-frame-p-TEL.209146"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A12, Galaxy A32 5G and Moto E22i (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A51",
+   "Galaxy A52",
+   "Galaxy S20 FE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass OG Premium For Samsung A51 / S20 FE / A52 Black Frame",
+    "url": "https://www.e-shop.gr/tempered-glass-og-premium-for-samsung-a51-s20-fe-a52-black-frame-p-TEL.209175"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A51, Galaxy A52 and Galaxy S20 FE (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A51",
+   "Galaxy A52",
+   "Galaxy A52 5G",
+   "Galaxy A52s 5G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass OG Premium For Samsung Galaxy A52 4G / A52 5G / A52S 5G / A51 Black Frame",
+    "url": "https://www.e-shop.gr/tempered-glass-og-premium-for-samsung-galaxy-a52-4g-a52-5g-a52s-5g-a51-black-frame-p-TEL.209184"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Galaxy A51, Galaxy A52, Galaxy A52 5G and Galaxy A52s 5G (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A17",
+   "Oppo A17k",
+   "Oppo K10x"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass For Oppo A17 / A17K / K10X",
+    "url": "https://www.e-shop.gr/tempered-glass-for-oppo-a17-a17k-k10x-p-TEL.209383"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Oppo A17, Oppo A17k and Oppo K10x (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A56s",
+   "Oppo A57 4G",
+   "Oppo A57e",
+   "Oppo A57s",
+   "Oppo A58 4G",
+   "Oppo A58x",
+   "Oppo A77",
+   "Oppo A78"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass For Oppo A56S / A57 4G / A57S / A57E / A58 / A58X / A77 / A78",
+    "url": "https://www.e-shop.gr/tempered-glass-for-oppo-a56s-a57-4g-a57s-a57e-a58-a58x-a77-a78-p-TEL.209384"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Oppo A56s, Oppo A57 4G, Oppo A57e, Oppo A57s, Oppo A58 4G, Oppo A58x, Oppo A77 and Oppo A78 (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo Reno7",
+   "Oppo Reno8 4G",
+   "Oppo Reno8 Lite",
+   "Oppo Reno8 T",
+   "Oppo Reno8 Z"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass For Oppo Reno 7 4G / Reno 8 4G / Reno 8Z / Reno 8 Lite / Reno 8T",
+    "url": "https://www.e-shop.gr/tempered-glass-for-oppo-reno-7-4g-reno-8-4g-reno-8z-reno-8-lite-reno-8t-p-TEL.209385"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Oppo Reno7, Oppo Reno8 4G, Oppo Reno8 Lite, Oppo Reno8 T and Oppo Reno8 Z (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Realme C30",
+   "Realme C30s",
+   "Realme C33",
+   "Realme C35"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass For Realme C35 / C30 / C30S / C33",
+    "url": "https://www.e-shop.gr/tempered-glass-for-realme-c35-c30-c30s-c33-p-TEL.209399"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Realme C30, Realme C30s, Realme C33 and Realme C35 (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Moto G32",
+   "Moto G52",
+   "Moto G73",
+   "Moto G82"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: 6D Pro Veason Glass For Motorola G32 / G52 / G73 / G82 Black",
+    "url": "https://www.e-shop.gr/6d-pro-veason-glass-for-motorola-g32-g52-g73-g82-black-p-TEL.217071"
+   }
+  ],
+  "note": "Veason sells one tempered glass for the Moto G32, Moto G52, Moto G73 and Moto G82 (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Honor 30S",
+   "Moto G13",
+   "Moto G23",
+   "Moto G53",
+   "Moto G73"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass 2,5D For Motorola Moto G13 / G23 / G53 / G73 / Honor 30S",
+    "url": "https://www.e-shop.gr/tempered-glass-25d-for-motorola-moto-g13-g23-g53-g73-honor-30s-p-TEL.230169"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Honor 30S, Moto G13, Moto G23, Moto G53 and Moto G73 (e-shop.gr).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo A60",
+   "Oppo A79",
+   "Oppo A80"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "e-shop.gr: Tempered Glass For Oppo A40 / A60 / A79 / A80",
+    "url": "https://www.e-shop.gr/tempered-glass-for-oppo-a40-a60-a79-a80-p-TEL.233035"
+   }
+  ],
+  "note": "An unbranded tempered glass is sold for the Oppo A60, Oppo A79 and Oppo A80 (e-shop.gr).",
   "weak": true
  }
 ]
