@@ -40324,5 +40324,28 @@
   ],
   "note": "An unbranded tempered glass is sold for the Oppo A60, Oppo A79 and Oppo A80 (e-shop.gr).",
   "weak": true
+ },
+ {
+  "models": [
+   "Galaxy A27",
+   "Galaxy A36",
+   "Galaxy A37",
+   "Galaxy A56",
+   "Galaxy A57",
+   "Galaxy F56",
+   "Galaxy M36",
+   "Galaxy M47",
+   "Galaxy M56",
+   "Galaxy S24 FE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "21vek.by: Защитное стекло для телефона Bingo FS для Samsung A27/A36/A37/A56/A57/M36/M47/M56/F56/S24 FE (черный)",
+    "url": "https://www.21vek.by/mobile_apps/fssamsunga27a36a37a56a57m36m47m56f56s24fe_bingo_10712125.html"
+   }
+  ],
+  "note": "Bingo sells one tempered glass for the Galaxy A27, Galaxy A36, Galaxy A37, Galaxy A56, Galaxy A57, Galaxy F56, Galaxy M36, Galaxy M47, Galaxy M56 and Galaxy S24 FE (21vek.by).",
+  "weak": true
  }
 ]
