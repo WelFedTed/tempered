@@ -12023,7 +12023,7 @@
 "2018-09"
 ],
 "check": "Confirmed",
-"note": "STP FEEL, NIMMIKA, Techforce and WOW Imagine on Flipkart sell one glass for J4 Plus and J6 Plus",
+"note": "STP FEEL, NIMMIKA, Techforce and WOW Imagine on Flipkart sell one glass for J4 Plus and J6 Plus. Mietubl sells one tempered glass for the Galaxy J4 Core and Galaxy J6+ (Mietubl)",
 "device": "Phone",
 "sources": [
 [
@@ -12037,6 +12037,10 @@
 [
 "Flipkart Techforce",
 "https://www.flipkart.com/techforce-edge-tempered-glass-samsung-galaxy-j4-plus-j6-plus/p/itm0242a50f41a46"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Samsung Galaxy J6 PLUS, Samsung Galaxy J4 CORE",
+"https://www.mietubl.com/Compatible/#glass-141"
 ]
 ],
 "codes": [
@@ -12156,7 +12160,7 @@
 "2018-11"
 ],
 "check": "Confirmed",
-"note": "Glass is sold for the Galaxy J4 Core alone (Supershieldz)",
+"note": "Glass is sold for the Galaxy J4 Core alone (Supershieldz). Mietubl sells one tempered glass for the Galaxy J4 Core and Galaxy J6+ (Mietubl)",
 "device": "Phone",
 "sources": [
 [
@@ -12166,6 +12170,10 @@
 [
 "Supershieldz: [2-Pack] Supershieldz for Samsung Galaxy J4 Core Tempered Glass Screen Protector, Anti-Scratch, Anti-Fingerprint, Bubble",
 "https://www.supershieldz.com/tg-2p-s-j4-core"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Samsung Galaxy J6 PLUS, Samsung Galaxy J4 CORE",
+"https://www.mietubl.com/Compatible/#glass-141"
 ]
 ],
 "codes": [
@@ -26295,13 +26303,17 @@
 "2019-11",
 "2020-01"
 ],
-"check": "Check",
-"note": "Sellers confirm Oppo A1k, Realme C2, Realme C2 2020. The rest match on specs: test before swapping. POPIO sells one edge-to-edge glass for the Oppo A1k, Realme C2 and Realme C2 2020 (popio.in)",
+"check": "Confirmed",
+"note": "POPIO sells one edge-to-edge glass for the Oppo A1k, Realme C2 and Realme C2 2020 (popio.in). Mietubl sells one tempered glass for the Oppo A1k and Realme C2s (Mietubl)",
 "device": "Phone",
 "sources": [
 [
 "POPIO: Tempered Glass for Realme C2 / Realme C2 2020 / OPPO A1K (Black) Edge to Edge , Pack of 1",
 "https://www.popio.in/products/tempered-glass-for-realme-c2-realme-c2-2020-oppo-a1k-black-edge-to-edge-pack-of-1"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Realme C2S, Oppo A1K",
+"https://www.mietubl.com/Compatible/#glass-178"
 ]
 ],
 "codes": [
@@ -30657,37 +30669,47 @@
 },
 {
 "id": "OPP-1186",
-"brand": "Oppo",
+"brand": "Oppo + Honor",
 "brands": [
-"OPP"
+"OPP",
+"HON"
 ],
 "models": [
 "Oppo Find X9",
+"Honor Magic8",
 "Oppo Find X9s"
 ],
 "released": [
 "2025-10",
+"2025-10",
 "2026-04"
 ],
 "check": "Confirmed",
-"note": "Dux Ducis sells one tempered glass for the Oppo Find X9 and Oppo Find X9s",
+"note": "Dux Ducis sells one tempered glass for the Oppo Find X9 and Oppo Find X9s. Mietubl sells one tempered glass for the Honor Magic8 and Oppo Find X9s (Mietubl)",
 "device": "Phone",
 "sources": [
 [
 "Dux Ducis (mobile-universe.ch): Oppo Find X9/X9s",
 "https://www.mobile-universe.ch/weitere-modelle/oppo/oppo-find-x9-huellen-zubehoer/oppo-find-x9-huellen-displayschutz/oppo-find-x9-displayschutz/dux-ducis-oppo-find-x9-schutzglas-displayschutz-hd-2-5d-u-series-schwarz_228342_133959"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Oppo FIND X9S, Honor MAGIC 8",
+"https://www.mietubl.com/Compatible/#glass-170"
 ]
 ],
 "codes": [
 "CPH2797, PLJ110",
+"BKQ-AN80, BKQ-AN00",
 "CPH2873"
 ],
 "screens": [
 "6.59in",
+"6.58in",
 "6.59in"
 ],
 "dims": [
 "157 x 73.9 x 8 mm",
+"157.1 x 74 x 8 mm",
 "157 x 73.9 x 8 mm"
 ],
 "tags": [
@@ -30731,22 +30753,76 @@
 "models": [
 "Oppo Reno15 Pro",
 "Oppo Reno15 (China)",
-"Oppo Reno15 Pro Mini"
+"Oppo Reno15 Pro Mini",
+"Oppo Reno16 (China)",
+"Oppo Reno16",
+"Oppo Reno16 Pro"
 ],
 "released": [
 "2025-11",
 "2025-11",
-"2026-01"
+"2026-01",
+"2026-05",
+"2026-06",
+"2026-06"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm Oppo Reno15 Pro, Oppo Reno15 Pro Mini, Oppo Reno16, Oppo Reno16 Pro. The rest match on specs: test before swapping. Mietubl sells one tempered glass for the Oppo Reno15 Pro, Oppo Reno15 Pro Mini, Oppo Reno16 and Oppo Reno16 Pro (Mietubl). Coolblue (Just in Case, BlueBuilt), Bizon and 3MK all sell one glass for Reno16 and Reno16 Pro",
 "device": "Phone",
+"sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: Oppo RENO 15 PRO MINI, Oppo RENO 15 PRO, Oppo RENO 16, Oppo RENO 16 PRO, Oppo RENO 15 5G(CHINA)",
+"https://www.mietubl.com/Compatible/#glass-169"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Oppo RENO 15 PRO MINI, Oppo RENO 15 PRO, Oppo RENO 16, Oppo RENO 16 PRO, Oppo RENO 15 5G(CHINA)",
+"https://www.mietubl.com/Compatible/#glass-192"
+],
+[
+"Coolblue (Just in Case)",
+"https://www.coolblue.nl/en/support/product/984836/just-in-case-oppo-reno16-reno16-pro-glass-screen-protector.html"
+],
+[
+"Coolblue (BlueBuilt)",
+"https://www.coolblue.de/en/product/983612/bluebuilt-oppo-reno16-reno16-pro-glass-screen-protector.html"
+],
+[
+"homescreen.pl (Bizon, 3MK)",
+"https://homescreen.pl/en/2612-oppo-reno16-series"
+],
+[
+"Homescreen.pl: Bizon Glass Clear Duo Oppo Reno16 / Reno16 Pro 5G [2 PACK]",
+"https://homescreen.pl/en/oppo-reno16/148478-bizon-glass-clear-duo-oppo-reno16-reno16-pro-5g-2-pack-5900415764014.html"
+],
+[
+"Home Screen (Bizon): Bizon Glass Aplikator Edge Oppo Reno16 / Reno16 Pro 5G [2 PACK]",
+"https://homescreen.pl/en/oppo-reno16/142028-bizon-glass-aplikator-edge-oppo-reno16-reno16-pro-5g-2-pack-5900415756866.html"
+],
+[
+"Home Screen (Bizon): Bizon Glass Aplikator Edge Oppo Reno16 / Reno16 Pro 5G",
+"https://homescreen.pl/en/oppo-reno16/143155-bizon-glass-aplikator-edge-oppo-reno16-reno16-pro-5g-5900415757856.html"
+],
+[
+"Home Screen (Bizon): Bizon Glass Edge Oppo Reno16 / Reno16 Pro 5G, black frame",
+"https://homescreen.pl/en/oppo-reno16/143210-bizon-glass-edge-oppo-reno16-reno16-pro-5g-black-frame-5900415759034.html"
+],
+[
+"COOL (coolaccesorios.com): Oppo Reno 16 5G / 16 Pro 5G",
+"https://www.coolaccesorios.com/es/protectores-pantalla/20172-protector-pantalla-cristal-templado-cool-para-oppo-reno-16-5g-16-pro-5g-full-3d.html"
+]
+],
 "codes": [
 "CPH2813",
 "PLW110",
-"CPH2813"
+"CPH2813",
+"PMM110",
+"CPH2865",
+"CPH2863"
 ],
 "screens": [
+"6.32in",
+"6.32in",
+"6.32in",
 "6.32in",
 "6.32in",
 "6.32in"
@@ -30754,7 +30830,10 @@
 "dims": [
 "151.2 x 72.4 x 8 mm",
 "151.2 x 72.4 x 8 mm",
-"151.2 x 72.4 x 8 mm"
+"151.2 x 72.4 x 8 mm",
+"151.2 x 72.4 x 8.2 mm",
+"151.2 x 72.4 x 8.2 mm",
+"151.2 x 72.4 x 8.2 mm"
 ]
 },
 {
@@ -31177,75 +31256,6 @@
 "OPP"
 ],
 "models": [
-"Oppo Reno16 (China)",
-"Oppo Reno16",
-"Oppo Reno16 Pro"
-],
-"released": [
-"2026-05",
-"2026-06",
-"2026-06"
-],
-"check": "Check",
-"note": "Sellers confirm Oppo Reno16, Oppo Reno16 Pro. The rest match on specs: test before swapping. Coolblue (Just in Case, BlueBuilt), Bizon and 3MK all sell one glass for Reno16 and Reno16 Pro",
-"device": "Phone",
-"sources": [
-[
-"Coolblue (Just in Case)",
-"https://www.coolblue.nl/en/support/product/984836/just-in-case-oppo-reno16-reno16-pro-glass-screen-protector.html"
-],
-[
-"Coolblue (BlueBuilt)",
-"https://www.coolblue.de/en/product/983612/bluebuilt-oppo-reno16-reno16-pro-glass-screen-protector.html"
-],
-[
-"homescreen.pl (Bizon, 3MK)",
-"https://homescreen.pl/en/2612-oppo-reno16-series"
-],
-[
-"Homescreen.pl: Bizon Glass Clear Duo Oppo Reno16 / Reno16 Pro 5G [2 PACK]",
-"https://homescreen.pl/en/oppo-reno16/148478-bizon-glass-clear-duo-oppo-reno16-reno16-pro-5g-2-pack-5900415764014.html"
-],
-[
-"Home Screen (Bizon): Bizon Glass Aplikator Edge Oppo Reno16 / Reno16 Pro 5G [2 PACK]",
-"https://homescreen.pl/en/oppo-reno16/142028-bizon-glass-aplikator-edge-oppo-reno16-reno16-pro-5g-2-pack-5900415756866.html"
-],
-[
-"Home Screen (Bizon): Bizon Glass Aplikator Edge Oppo Reno16 / Reno16 Pro 5G",
-"https://homescreen.pl/en/oppo-reno16/143155-bizon-glass-aplikator-edge-oppo-reno16-reno16-pro-5g-5900415757856.html"
-],
-[
-"Home Screen (Bizon): Bizon Glass Edge Oppo Reno16 / Reno16 Pro 5G, black frame",
-"https://homescreen.pl/en/oppo-reno16/143210-bizon-glass-edge-oppo-reno16-reno16-pro-5g-black-frame-5900415759034.html"
-],
-[
-"COOL (coolaccesorios.com): Oppo Reno 16 5G / 16 Pro 5G",
-"https://www.coolaccesorios.com/es/protectores-pantalla/20172-protector-pantalla-cristal-templado-cool-para-oppo-reno-16-5g-16-pro-5g-full-3d.html"
-]
-],
-"codes": [
-"PMM110",
-"CPH2865",
-"CPH2863"
-],
-"screens": [
-"6.32in",
-"6.32in",
-"6.32in"
-],
-"dims": [
-"151.2 x 72.4 x 8.2 mm",
-"151.2 x 72.4 x 8.2 mm",
-"151.2 x 72.4 x 8.2 mm"
-]
-},
-{
-"id": "OPP-1200",
-"brand": "Oppo",
-"brands": [
-"OPP"
-],
-"models": [
 "Oppo Reno16 Pro (China)"
 ],
 "released": [
@@ -31265,7 +31275,7 @@
 ]
 },
 {
-"id": "OPP-1201",
+"id": "OPP-1200",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31346,7 +31356,7 @@
 ]
 },
 {
-"id": "OPP-1202",
+"id": "OPP-1201",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31362,7 +31372,7 @@
 "device": "Phone"
 },
 {
-"id": "OPP-1203",
+"id": "OPP-1202",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31394,7 +31404,7 @@
 ]
 },
 {
-"id": "OPP-1204",
+"id": "OPP-1203",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31426,7 +31436,7 @@
 ]
 },
 {
-"id": "OPP-1205",
+"id": "OPP-1204",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31442,7 +31452,7 @@
 "device": "Phone"
 },
 {
-"id": "OPP-1206",
+"id": "OPP-1205",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31470,7 +31480,7 @@
 ]
 },
 {
-"id": "OPP-1207",
+"id": "OPP-1206",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31486,7 +31496,7 @@
 "device": "Phone"
 },
 {
-"id": "OPP-1208",
+"id": "OPP-1207",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31508,7 +31518,7 @@
 ]
 },
 {
-"id": "OPP-1209",
+"id": "OPP-1208",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31527,7 +31537,7 @@
 ]
 },
 {
-"id": "OPP-1210",
+"id": "OPP-1209",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31549,7 +31559,7 @@
 ]
 },
 {
-"id": "OPP-1211",
+"id": "OPP-1210",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31571,7 +31581,7 @@
 ]
 },
 {
-"id": "OPP-1212",
+"id": "OPP-1211",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -66729,8 +66739,8 @@
 "2022-05",
 "2022-05"
 ],
-"check": "Check",
-"note": "Sellers confirm Redmi Note 10 5G, Poco M3 Pro, Poco M3 Pro 5G, Redmi Note 10T 5G, Redmi 10, Redmi 10 Prime, Redmi Note 11 4G, Redmi 10 2022, Redmi 10 Prime 2022. The rest match on specs: test before swapping. Hofi Glass Pro+ is sold for Poco M3 Pro 5G / Redmi Note 10 5G as one product. Displex sells one glass for the Redmi 10 2022 and Redmi Note 10 5G (displex.com). Cellularline sells one glass for the Redmi 10, Redmi Note 10 5G and Redmi Note 10T 5G (cellularline.com). Tvrzenaskla.eu sells one tempered glass for the Poco M3 Pro and Redmi Note 10 5G. Wozinsky sells one tempered glass for the Poco M3 Pro, Poco M3 Pro 5G and Redmi Note 10 5G. BeCover sells one tempered glass for the Redmi Note 10 5G and Redmi Note 11 4G. COOL sells one tempered glass for the Poco M3 Pro 5G, Redmi 10 and Redmi Note 10 5G. POPIO sells one edge-to-edge glass for the Poco M3 Pro, Poco M3 Pro 5G and Redmi Note 10T 5G (popio.in). Nillkin CP+ Pro (Giztop) lists the Redmi 10 and Redmi Note 11 4G together, and the AL5hafii chart groups both at 162.0 x 75.5 mm; this is the China Note 11 4G, not the global Note 11. PanzerGlass sells one glass for the Redmi 10 and Redmi 10 2022 (MP.cz). Haffner and MyScreen sell one tempered glass for the Redmi 10 and Redmi 10 Prime. Blue Star sells one tempered glass for the Redmi 10 and TCL 30 SE (mobilonline.sk). An unbranded tempered glass is sold for the Redmi 10, Redmi Note 11 4G and Redmi Note 11S (tvrzenaskla.eu). BeCover sells one tempered glass for the Redmi 10 2022 and Redmi 10 Prime 2022",
+"check": "Confirmed",
+"note": "Hofi Glass Pro+ is sold for Poco M3 Pro 5G / Redmi Note 10 5G as one product. Displex sells one glass for the Redmi 10 2022 and Redmi Note 10 5G (displex.com). Cellularline sells one glass for the Redmi 10, Redmi Note 10 5G and Redmi Note 10T 5G (cellularline.com). Tvrzenaskla.eu sells one tempered glass for the Poco M3 Pro and Redmi Note 10 5G. Wozinsky sells one tempered glass for the Poco M3 Pro, Poco M3 Pro 5G and Redmi Note 10 5G. BeCover sells one tempered glass for the Redmi Note 10 5G and Redmi Note 11 4G. COOL sells one tempered glass for the Poco M3 Pro 5G, Redmi 10 and Redmi Note 10 5G. Mietubl sells one tempered glass for the Redmi 10, Redmi Note 10 5G, Redmi Note 10T 5G and Redmi Note 11SE (Mietubl). POPIO sells one edge-to-edge glass for the Poco M3 Pro, Poco M3 Pro 5G and Redmi Note 10T 5G (popio.in). Nillkin CP+ Pro (Giztop) lists the Redmi 10 and Redmi Note 11 4G together, and the AL5hafii chart groups both at 162.0 x 75.5 mm; this is the China Note 11 4G, not the global Note 11. PanzerGlass sells one glass for the Redmi 10 and Redmi 10 2022 (MP.cz). Haffner and MyScreen sell one tempered glass for the Redmi 10 and Redmi 10 Prime. Blue Star sells one tempered glass for the Redmi 10 and TCL 30 SE (mobilonline.sk). An unbranded tempered glass is sold for the Redmi 10, Redmi Note 11 4G and Redmi Note 11S (tvrzenaskla.eu). BeCover sells one tempered glass for the Redmi 10 2022 and Redmi 10 Prime 2022",
 "device": "Phone",
 "sources": [
 [
@@ -66792,6 +66802,10 @@
 [
 "COOL (coolaccesorios.com): Xiaomi Redmi Note 10 5G / Redmi 10 / Poco M3 Pro 5G",
 "https://www.coolaccesorios.com/es/protectores-pantalla/16575-protector-pantalla-cristal-templado-cool-para-xiaomi-redmi-note-10-5g-redmi-10-pocophone-m3-pro-5g-full-3d.html"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi 10, Xiaomi Redmi NOTE 10 5G, Xiaomi Redmi NOTE 10T 5G, Xiaomi Redmi NOTE 11 4G\uff082021), Xiaomi Redmi NOTE 11SE 5G",
+"https://www.mietubl.com/Compatible/#glass-84"
 ],
 [
 "POPIO: Tempered Glass for Xiaomi Poco M3 Pro/Xiaomi Poco M3 Pro 5G / Xiaomi Redmi Note 10T 5G (Black) , Edge to Edge , Pack of 1",
@@ -68258,8 +68272,8 @@
 "2022-07",
 "2023-05"
 ],
-"check": "Check",
-"note": "Sellers confirm Redmi Note 11T Pro, Redmi Note 11T Pro+, Poco X4 GT. The rest match on specs: test before swapping. Gelius sells one tempered glass for the Redmi Note 11T Pro and Redmi Note 11T Pro+. Rurihai sells one tempered glass for the Poco X4 GT, Redmi Note 11T Pro and Redmi Note 11T Pro+",
+"check": "Confirmed",
+"note": "Gelius sells one tempered glass for the Redmi Note 11T Pro and Redmi Note 11T Pro+. Rurihai sells one tempered glass for the Poco X4 GT, Redmi Note 11T Pro and Redmi Note 11T Pro+. Mietubl sells one tempered glass for the Redmi K50i, Redmi Note 11T Pro+ and Redmi Note 12T Pro (Mietubl)",
 "device": "Phone",
 "sources": [
 [
@@ -68269,6 +68283,10 @@
 [
 "Rurihai (lux-case.co.uk): RURIHAI H9 tempered glass screen protector for Xiaomi Poco X4 GT / Redmi Note 11T Pro / 11T Pro Plus",
 "https://lux-case.co.uk/products/rurihai-h9-tempered-glass-screen-protector-for-xiaomi-poco-x4-gt-redmi-note-11t-pro-11t-pro-plus-lcs24-203-380"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi NOTE 11T PRO+, Xiaomi Redmi NOTE 12T PRO, Xiaomi Redmi K50i, Xiaomi XIAOMI POC X4 GT",
+"https://www.mietubl.com/Compatible/#glass-93"
 ]
 ],
 "codes": [
@@ -68647,7 +68665,7 @@
 "2023-06"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi Note 12, Poco X5, Redmi Note 12 4G. The rest match on specs: test before swapping. Bizon Clear 2 and Edge 2 glass are sold for Poco X5 / Redmi Note 12 4G/5G; 3MK HardGlass also lists Note 12 5G / Poco X5. 3MK sells one glass for the Poco X5 and Redmi Note 12 (Homescreen.pl). Aligator sells one tempered glass for the Redmi Note 12 and Redmi Note 12 4G. An unbranded tempered glass is sold for the Redmi K30, Redmi Note 12 and Redmi Note 12 4G (mobilonline.sk). MyScreen Diamond Glass Edge Lite is sold for Poco X5 Pro 5G / X5 5G as one product; only one brand seen and cases differ, so test first",
+"note": "Sellers confirm Redmi Note 12, Poco X5, Redmi Note 12 4G, Redmi Note 12R Pro. The rest match on specs: test before swapping. Bizon Clear 2 and Edge 2 glass are sold for Poco X5 / Redmi Note 12 4G/5G; 3MK HardGlass also lists Note 12 5G / Poco X5. 3MK sells one glass for the Poco X5 and Redmi Note 12 (Homescreen.pl). Aligator sells one tempered glass for the Redmi Note 12 and Redmi Note 12 4G. An unbranded tempered glass is sold for the Redmi K30, Redmi Note 12 and Redmi Note 12 4G (mobilonline.sk). Mietubl sells one tempered glass for the Redmi Note 12 and Redmi Note 12R Pro (Mietubl). MyScreen Diamond Glass Edge Lite is sold for Poco X5 Pro 5G / X5 5G as one product; only one brand seen and cases differ, so test first",
 "device": "Phone",
 "sources": [
 [
@@ -68717,6 +68735,10 @@
 [
 "mobilonline.sk: Ochrann\u00e9 sklo 6D Glass Xiaomi Redmi Note 12 4G/5G/Redmi K30/",
 "https://www.mobilonline.sk/produkt/ochranne-sklo-6d-glass-xiaomi-redmi-note-12-4g-5g-redmi-k30-samsung-galaxy-note-10-lite-celotvarove-cierne"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi NOTE 12 5G, Xiaomi Redmi NOTE 12R PRO, Xiaomi POC X5",
+"https://www.mietubl.com/Compatible/#glass-94"
 ],
 [
 "MyScreen via Homescreen.pl",
@@ -69546,7 +69568,7 @@
 "2025-03"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi Note 13 Pro, Redmi K70E, Poco X6, Poco X6 Pro, Redmi Note 13, Redmi Note 13 Pro 4G, Poco M6 Pro 4G, Poco X7 Pro, Redmi Turbo 4, Redmi Note 14S. The rest match on specs: test before swapping. Bizon Clear 2 and Edge 2 glass list Poco X6, Poco M6 Pro 4G, Redmi Note 13 5G, Note 13 Pro 4G/5G and Note 14S as one product; Displex pairs M6 Pro and Note 13 Pro 4G. PanzerGlass sells one glass for the Redmi Note 13 Pro 5G, Poco X6 and Poco X6 Pro. Bizon sells one glass for the Poco M6 Pro 4G, Poco X6, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 13 Pro 4G (Homescreen.pl). FIXED sells one glass for the Poco X6 and Redmi Note 13 Pro (FIXED). Displex sells one glass for the Redmi Note 13 and Redmi Note 13 Pro (displex.com). Hofi sells one glass for the Redmi Note 13, Redmi Note 13 Pro, Redmi Note 13 Pro 4G (Home Screen). Tactical sells one tempered glass for the Poco X6, Redmi Note 13 Pro and Redmi Note 13 Pro 4G. Obal:Me sells one tempered glass for the Redmi Note 13 Pro and Redmi Note 13 Pro 4G. COOL sells one tempered glass for the Poco M6 Pro and Redmi Note 13 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6 Pro, Poco M6 Pro 4G, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 14S. Mietubl glass sold on Prom.ua is listed as one tempered glass for the Poco F6, Poco X6, Poco X6 Pro, Poco X7 Pro, Redmi Note 13 4G and Redmi Note 13 Pro. Dux Ducis sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro (Mobile Universe). Homescreen.pl sells one Nillkin CP+Pro glass for the Redmi K70E and Poco X6 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6, Poco X6 and Poco X6 Pro. Bizon Smart 2.5D, Clear Duo and Edge Duo glass are each sold for Poco X6 Pro / X7 Pro (cases differ). PanzerGlass sells one glass for the Redmi Note 13 and Redmi Note 13 Pro 4G (panzerglass.com). ArmorStandart sells one tempered glass for the Poco M6 Pro 4G, Redmi Note 13 and Redmi Note 13 Pro 4G. An unbranded tempered glass is sold for the Redmi Note 13 and Redmi Note 13 4G (Mobigo). Wency sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro 4G (tvrzenaskla.eu). INobi sells one tempered glass for the Poco F4, Poco F5, Poco F5 Pro, Redmi Note 13, Xiaomi 12T and Xiaomi 12T Pro (GSMServer). Gelius sells one Pro 3D/4D tempered glass for the Poco M6 Pro 4G, Redmi Note 13 Pro 4G and Redmi Note 14S. ArmorStandart sells one tempered glass for the Poco M6 Pro 4G and Redmi Note 13 Pro 4G. An unbranded tempered glass is sold for the Poco M6 Pro 4G and Poco X6 Neo (Moba). Imak and MyTrendyPhone each sell one tempered glass for the Poco X7 Pro and Redmi Turbo 4, whose bodies match within 0.2 mm. COOL sells one tempered glass for the Poco X7 Pro, Xiaomi 14T and Xiaomi 14T Pro. An unbranded tempered glass is sold for the Poco F7 Pro, Poco F7 Ultra and Poco X7 Pro (Moba). An unbranded tempered glass is sold for the Poco F6 and Redmi Note 14S (tvrzenaskla.eu)",
+"note": "Sellers confirm Redmi Note 13 Pro, Redmi K70E, Poco X6, Poco X6 Pro, Redmi Note 13, Redmi Note 13 Pro 4G, Poco M6 Pro 4G, Poco X7 Pro, Redmi Turbo 4, Redmi Note 14S. The rest match on specs: test before swapping. Bizon Clear 2 and Edge 2 glass list Poco X6, Poco M6 Pro 4G, Redmi Note 13 5G, Note 13 Pro 4G/5G and Note 14S as one product; Displex pairs M6 Pro and Note 13 Pro 4G. PanzerGlass sells one glass for the Redmi Note 13 Pro 5G, Poco X6 and Poco X6 Pro. Bizon sells one glass for the Poco M6 Pro 4G, Poco X6, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 13 Pro 4G (Homescreen.pl). FIXED sells one glass for the Poco X6 and Redmi Note 13 Pro (FIXED). Displex sells one glass for the Redmi Note 13 and Redmi Note 13 Pro (displex.com). Hofi sells one glass for the Redmi Note 13, Redmi Note 13 Pro, Redmi Note 13 Pro 4G (Home Screen). Tactical sells one tempered glass for the Poco X6, Redmi Note 13 Pro and Redmi Note 13 Pro 4G. Obal:Me sells one tempered glass for the Redmi Note 13 Pro and Redmi Note 13 Pro 4G. COOL sells one tempered glass for the Poco M6 Pro and Redmi Note 13 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6 Pro, Poco M6 Pro 4G, Redmi Note 13, Redmi Note 13 Pro and Redmi Note 14S. Mietubl glass sold on Prom.ua is listed as one tempered glass for the Poco F6, Poco X6, Poco X6 Pro, Poco X7 Pro, Redmi Note 13 4G and Redmi Note 13 Pro. Dux Ducis sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro (Mobile Universe). Homescreen.pl sells one Nillkin CP+Pro glass for the Redmi K70E and Poco X6 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6, Poco X6 and Poco X6 Pro. Bizon Smart 2.5D, Clear Duo and Edge Duo glass are each sold for Poco X6 Pro / X7 Pro (cases differ). PanzerGlass sells one glass for the Redmi Note 13 and Redmi Note 13 Pro 4G (panzerglass.com). ArmorStandart sells one tempered glass for the Poco M6 Pro 4G, Redmi Note 13 and Redmi Note 13 Pro 4G. An unbranded tempered glass is sold for the Redmi Note 13 and Redmi Note 13 4G (Mobigo). Wency sells one tempered glass for the Redmi Note 13, Redmi Note 13 4G and Redmi Note 13 Pro 4G (tvrzenaskla.eu). INobi sells one tempered glass for the Poco F4, Poco F5, Poco F5 Pro, Redmi Note 13, Xiaomi 12T and Xiaomi 12T Pro (GSMServer). Gelius sells one Pro 3D/4D tempered glass for the Poco M6 Pro 4G, Redmi Note 13 Pro 4G and Redmi Note 14S. ArmorStandart sells one tempered glass for the Poco M6 Pro 4G and Redmi Note 13 Pro 4G. An unbranded tempered glass is sold for the Poco M6 Pro 4G and Poco X6 Neo (Moba). Imak and MyTrendyPhone each sell one tempered glass for the Poco X7 Pro and Redmi Turbo 4, whose bodies match within 0.2 mm. COOL sells one tempered glass for the Poco X7 Pro, Xiaomi 14T and Xiaomi 14T Pro. An unbranded tempered glass is sold for the Poco F7 Pro, Poco F7 Ultra and Poco X7 Pro (Moba). Mietubl sells one tempered glass for the Redmi Turbo 3 and Redmi Turbo 4 (Mietubl). An unbranded tempered glass is sold for the Poco F6 and Redmi Note 14S (tvrzenaskla.eu)",
 "device": "Phone",
 "sources": [
 [
@@ -69784,6 +69806,10 @@
 [
 "Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u0440\u0435\u043c\u0438\u0443\u043c\" \u0434\u043b\u044f Xiaomi Poco X7 Pro/F7 Pro/F7 Ultra \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
 "https://moba.ru/catalog/zashchitnye-stekla-premium-kartonnaya-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-premium-dlya-xiaomi-poco-x7-pro-f7-pro-f7-ultra-chernyy/"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi TURBO 3, Xiaomi Redmi TURBO 4, Xiaomi POC X6 5G, Xiaomi POC X6 PRO 5G, Xiaomi POC F6 5G",
+"https://www.mietubl.com/Compatible/#glass-95"
 ],
 [
 "tvrzenaskla.eu: Xiaomi Poco F6 / Xiaomi K70 / Redmi Note 14S Tvrzen\u00e9 sklo",
@@ -70432,7 +70458,7 @@
 "2024-05"
 ],
 "check": "Confirmed",
-"note": "Nillkin (Giztop) sells one glass for the Redmi Turbo 3 and Poco F6, and an Ibywind listing does too; the Poco F6 Pro is a different fit. Bizon Clear 2 and Edge 2 glass are sold for Poco F6 alone; retailer says F6 and F6 Pro differ. Mietubl glass sold on Prom.ua is listed as one tempered glass for the Poco F6, Poco X6, Poco X6 Pro, Poco X7 Pro, Redmi Note 13 4G and Redmi Note 13 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6, Poco X6 and Poco X6 Pro. An unbranded tempered glass is sold for the Poco F6 and Redmi Note 14S (tvrzenaskla.eu). An unbranded tempered glass is sold for the Poco F6, Poco F6 Pro, Xiaomi 14T and Xiaomi 14T Pro (Moba)",
+"note": "Nillkin (Giztop) sells one glass for the Redmi Turbo 3 and Poco F6, and an Ibywind listing does too; the Poco F6 Pro is a different fit. Mietubl sells one tempered glass for the Redmi Turbo 3 and Redmi Turbo 4 (Mietubl). Bizon Clear 2 and Edge 2 glass are sold for Poco F6 alone; retailer says F6 and F6 Pro differ. Mietubl glass sold on Prom.ua is listed as one tempered glass for the Poco F6, Poco X6, Poco X6 Pro, Poco X7 Pro, Redmi Note 13 4G and Redmi Note 13 Pro. A Prom.ua shop sells one unbranded tempered glass for the Poco F6, Poco X6 and Poco X6 Pro. An unbranded tempered glass is sold for the Poco F6 and Redmi Note 14S (tvrzenaskla.eu). An unbranded tempered glass is sold for the Poco F6, Poco F6 Pro, Xiaomi 14T and Xiaomi 14T Pro (Moba)",
 "device": "Phone",
 "sources": [
 [
@@ -70442,6 +70468,10 @@
 [
 "Ibywind 2-pack at Desertcart (Poco F6 5G / Redmi Turbo 3)",
 "https://www.desertcart.vn/products/636582678-screen-protector-for-xiaomi-poco-f6-5g-redmi-turbo-3.md"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi TURBO 3, Xiaomi Redmi TURBO 4, Xiaomi POC X6 5G, Xiaomi POC X6 PRO 5G, Xiaomi POC F6 5G",
+"https://www.mietubl.com/Compatible/#glass-95"
 ],
 [
 "Bizon/3MK via Homescreen.pl",
@@ -72747,22 +72777,42 @@
 "XIA"
 ],
 "models": [
-"Redmi Note 17 (China)"
+"Redmi Note 17 (China)",
+"Poco M8 Power",
+"Redmi Note 17"
 ],
 "released": [
-"2026-07"
+"2026-07",
+"2026-08",
+"2026-08"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Mietubl sells one tempered glass for the Poco M8 Power, Redmi Note 17 and Redmi Note 17 (China) (Mietubl). COOL sells one tempered glass for the Redmi 17 5G and Redmi Note 17",
 "device": "Phone",
+"sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi NOTE 17, Xiaomi Redmi NOTE 17 4G, Xiaomi Redmi NOTE 17(china), Xiaomi POCO M8 POWER",
+"https://www.mietubl.com/Compatible/#glass-198"
+],
+[
+"COOL (coolaccesorios.com): Xiaomi Redmi 17 / 17 5G / Note 17 / Note 17 5G",
+"https://www.coolaccesorios.com/es/protectores-pantalla/20214-protector-pantalla-cristal-templado-cool-para-xiaomi-redmi-17-17-5g-note-17-note-17-5g-full-3d.html"
+]
+],
 "codes": [
-"26021RN18C"
+"26021RN18C",
+"",
+""
 ],
 "screens": [
-"7.0in"
+"7.0in",
+"7in",
+"6.99in"
 ],
 "dims": [
-"169.7 x 79.1 x 8.3 mm"
+"169.7 x 79.1 x 8.3 mm",
+"169.7 x 79.1 x 8.5 mm",
+"169.7 x 79.14 x 8.45 mm"
 ]
 },
 {
@@ -72872,28 +72922,6 @@
 "XIA"
 ],
 "models": [
-"Poco M8 Power"
-],
-"released": [
-"2026-08"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"screens": [
-"7in"
-],
-"dims": [
-"169.7 x 79.1 x 8.5 mm"
-]
-},
-{
-"id": "XIA-1188",
-"brand": "Xiaomi / Redmi / Poco",
-"brands": [
-"XIA"
-],
-"models": [
 "Poco M8x"
 ],
 "released": [
@@ -72910,35 +72938,7 @@
 ]
 },
 {
-"id": "XIA-1189",
-"brand": "Xiaomi / Redmi / Poco",
-"brands": [
-"XIA"
-],
-"models": [
-"Redmi Note 17"
-],
-"released": [
-"2026-08"
-],
-"check": "Check",
-"note": "COOL sells one tempered glass for the Redmi 17 5G and Redmi Note 17",
-"device": "Phone",
-"sources": [
-[
-"COOL (coolaccesorios.com): Xiaomi Redmi 17 / 17 5G / Note 17 / Note 17 5G",
-"https://www.coolaccesorios.com/es/protectores-pantalla/20214-protector-pantalla-cristal-templado-cool-para-xiaomi-redmi-17-17-5g-note-17-note-17-5g-full-3d.html"
-]
-],
-"screens": [
-"6.99in"
-],
-"dims": [
-"169.7 x 79.14 x 8.45 mm"
-]
-},
-{
-"id": "XIA-1190",
+"id": "XIA-1188",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -72966,7 +72966,7 @@
 ]
 },
 {
-"id": "XIA-1191",
+"id": "XIA-1189",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -72994,7 +72994,7 @@
 ]
 },
 {
-"id": "XIA-1192",
+"id": "XIA-1190",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73019,7 +73019,7 @@
 ]
 },
 {
-"id": "XIA-1193",
+"id": "XIA-1191",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73047,7 +73047,7 @@
 ]
 },
 {
-"id": "XIA-1194",
+"id": "XIA-1192",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73063,7 +73063,7 @@
 "device": "Phone"
 },
 {
-"id": "XIA-1195",
+"id": "XIA-1193",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73091,7 +73091,7 @@
 ]
 },
 {
-"id": "XIA-1196",
+"id": "XIA-1194",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73113,7 +73113,7 @@
 ]
 },
 {
-"id": "XIA-1197",
+"id": "XIA-1195",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73149,7 +73149,7 @@
 ]
 },
 {
-"id": "XIA-1198",
+"id": "XIA-1196",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -83272,7 +83272,7 @@
 "2020-09"
 ],
 "check": "Check",
-"note": "Sellers confirm vivo Y17, vivo Y15, vivo Y12, vivo U10. The rest match on specs: test before swapping. Flipkart's own SmartBuy brand, Gorilla Armour and Frazil list Y15, Y17, Y12 and U10 on one glass (YOGKREETI also adds Y11)",
+"note": "Sellers confirm vivo Y17, vivo Y15, vivo Y12, vivo U10, vivo Y11 (2019). The rest match on specs: test before swapping. Flipkart's own SmartBuy brand, Gorilla Armour and Frazil list Y15, Y17, Y12 and U10 on one glass (YOGKREETI also adds Y11). Mietubl sells one tempered glass for the vivo U10, vivo Y11 (2019), vivo Y12 and vivo Y17 (Mietubl)",
 "device": "Phone",
 "sources": [
 [
@@ -83290,6 +83290,10 @@
 [
 "Flipkart (YOGKREETI)",
 "https://www.flipkart.com/yogkreeti-edge-tempered-glass-vivo-y11-y12-y15-y17-u10/p/itm6ba0ed169a63c?pid=ACCGSM58AEAGEQSH"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: vivo Y11 2019, vivo Y12, vivo Y15 2019, vivo Y17, vivo U10",
+"https://www.mietubl.com/Compatible/#glass-117"
 ]
 ],
 "codes": [
@@ -84170,9 +84174,13 @@
 "2022-01"
 ],
 "check": "Check",
-"note": "Sellers confirm vivo V20 Pro, vivo V23 5G. The rest match on specs: test before swapping. Dozens of Flipkart sellers (Viveks, AGRSHI, Bodoma, FAD-E, KXEDOX) sell one glass for V20 Pro and V23 5G. Merges V23 5G in; S7/S7t (China) not seen",
+"note": "Sellers confirm vivo V20 Pro, vivo V23 5G. The rest match on specs: test before swapping. Mietubl sells one tempered glass for the vivo S7 and vivo S9 (Mietubl). Dozens of Flipkart sellers (Viveks, AGRSHI, Bodoma, FAD-E, KXEDOX) sell one glass for V20 Pro and V23 5G. Merges V23 5G in; S7/S7t (China) not seen",
 "device": "Phone",
 "sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: vivo S7 5G, vivo S9",
+"https://www.mietubl.com/Compatible/#glass-115"
+],
 [
 "Flipkart (Viveks)",
 "https://www.flipkart.com/viveks-edge-tempered-glass-vivo-v20-pro-v23-5g/p/itmeb19cbff541d9?pid=ACCGFFHZVKXGHN39"
@@ -84975,8 +84983,14 @@
 "2021-03"
 ],
 "check": "Check",
-"note": "",
+"note": "Mietubl sells one tempered glass for the vivo S7 and vivo S9 (Mietubl)",
 "device": "Phone",
+"sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: vivo S7 5G, vivo S9",
+"https://www.mietubl.com/Compatible/#glass-115"
+]
+],
 "codes": [
 "V2072A"
 ],
@@ -89408,25 +89422,49 @@
 ],
 "models": [
 "vivo X200s",
+"vivo S30",
+"vivo Y500 Pro",
 "vivo X200T"
 ],
 "released": [
 "2025-04",
+"2025-05",
+"2025-11",
 "2026-01"
 ],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"check": "Confirmed",
+"note": "Mietubl sells one tempered glass for the vivo S30, vivo X200T, vivo X200s and vivo Y500 Pro (Mietubl). Flipkart sellers Marley Hudson and PARAFLIK sell Y500 Pro-only glass; none pair it with another model",
 "device": "Phone",
+"sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: vivo S30, vivo X200S, vivo X200T, vivo Y500 PRO",
+"https://www.mietubl.com/Compatible/#glass-109"
+],
+[
+"Flipkart (Marley Hudson)",
+"https://www.flipkart.com/marley-hudson-tempered-glass-guard-vivo-y500-pro/p/itmfdb538b62b396?pid=ACCHS2JYYZYYPWCS"
+],
+[
+"Flipkart (PARAFLIK)",
+"https://www.flipkart.com/paraflik-screen-guard-borderless-glass-vivo-y500-pro/p/itm16bd16133c17f?pid=ACCHQDUV9RZKQNYX"
+]
+],
 "codes": [
 "V2458A",
+"V2464A",
+"V2516A",
 "V2561"
 ],
 "screens": [
+"6.67in",
+"6.67in",
 "6.67in",
 "6.67in"
 ],
 "dims": [
 "160 x 74.3 x 8 mm",
+"160.2 x 74.4 x 7.5 mm",
+"160.2 x 74.5 x 7.8 mm",
 "160 x 74.3 x 8 mm"
 ],
 "tags": [
@@ -89465,31 +89503,6 @@
 "VIV"
 ],
 "models": [
-"vivo S30"
-],
-"released": [
-"2025-05"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"V2464A"
-],
-"screens": [
-"6.67in"
-],
-"dims": [
-"160.2 x 74.4 x 7.5 mm"
-]
-},
-{
-"id": "VIV-1202",
-"brand": "vivo / iQOO",
-"brands": [
-"VIV"
-],
-"models": [
 "vivo X Fold5"
 ],
 "released": [
@@ -89512,7 +89525,7 @@
 ]
 },
 {
-"id": "VIV-1203",
+"id": "VIV-1202",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89548,7 +89561,7 @@
 ]
 },
 {
-"id": "VIV-1204",
+"id": "VIV-1203",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89592,7 +89605,7 @@
 ]
 },
 {
-"id": "VIV-1205",
+"id": "VIV-1204",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89617,7 +89630,7 @@
 ]
 },
 {
-"id": "VIV-1206",
+"id": "VIV-1205",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89682,7 +89695,7 @@
 ]
 },
 {
-"id": "VIV-1207",
+"id": "VIV-1206",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89722,7 +89735,7 @@
 ]
 },
 {
-"id": "VIV-1208",
+"id": "VIV-1207",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89747,7 +89760,7 @@
 ]
 },
 {
-"id": "VIV-1209",
+"id": "VIV-1208",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89775,7 +89788,7 @@
 ]
 },
 {
-"id": "VIV-1210",
+"id": "VIV-1209",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89803,7 +89816,7 @@
 ]
 },
 {
-"id": "VIV-1211",
+"id": "VIV-1210",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89841,42 +89854,7 @@
 ]
 },
 {
-"id": "VIV-1212",
-"brand": "vivo / iQOO",
-"brands": [
-"VIV"
-],
-"models": [
-"vivo Y500 Pro"
-],
-"released": [
-"2025-11"
-],
-"check": "Confirmed",
-"note": "Flipkart sellers Marley Hudson and PARAFLIK sell Y500 Pro-only glass; none pair it with another model",
-"device": "Phone",
-"sources": [
-[
-"Flipkart (Marley Hudson)",
-"https://www.flipkart.com/marley-hudson-tempered-glass-guard-vivo-y500-pro/p/itmfdb538b62b396?pid=ACCHS2JYYZYYPWCS"
-],
-[
-"Flipkart (PARAFLIK)",
-"https://www.flipkart.com/paraflik-screen-guard-borderless-glass-vivo-y500-pro/p/itm16bd16133c17f?pid=ACCHQDUV9RZKQNYX"
-]
-],
-"codes": [
-"V2516A"
-],
-"screens": [
-"6.67in"
-],
-"dims": [
-"160.2 x 74.5 x 7.8 mm"
-]
-},
-{
-"id": "VIV-1213",
+"id": "VIV-1211",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89940,7 +89918,7 @@
 ]
 },
 {
-"id": "VIV-1214",
+"id": "VIV-1212",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -89973,7 +89951,7 @@
 ]
 },
 {
-"id": "VIV-1215",
+"id": "VIV-1213",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90060,7 +90038,7 @@
 ]
 },
 {
-"id": "VIV-1216",
+"id": "VIV-1214",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90088,7 +90066,7 @@
 ]
 },
 {
-"id": "VIV-1217",
+"id": "VIV-1215",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90113,7 +90091,7 @@
 ]
 },
 {
-"id": "VIV-1218",
+"id": "VIV-1216",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90148,7 +90126,7 @@
 ]
 },
 {
-"id": "VIV-1219",
+"id": "VIV-1217",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90186,7 +90164,7 @@
 ]
 },
 {
-"id": "VIV-1220",
+"id": "VIV-1218",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90224,7 +90202,7 @@
 ]
 },
 {
-"id": "VIV-1221",
+"id": "VIV-1219",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90242,9 +90220,13 @@
 "2026-08"
 ],
 "check": "Check",
-"note": "Sellers confirm vivo S2, vivo iQOO Z11. The rest match on specs: test before swapping. Flipkart sellers WonReza, ArmourPro and Gadget Glow sell one glass for the iQOO Z11 and S2; ArmourPro's is UV glass. WonReza and ArmourPro also name the vivo T5, but GSMArena gives the T5 a 6.75in screen and 166.6 mm body (Z11: 6.83in, 163.7 mm), so test that one first. No listing pairs iQOO Z11 with T5 Pro",
+"note": "Sellers confirm vivo S2, vivo iQOO Z11. The rest match on specs: test before swapping. Mietubl sells one tempered glass for the vivo T5 Pro, vivo Y600 Pro, vivo Y600 Turbo and vivo iQOO Z11 (Mietubl). Flipkart sellers WonReza, ArmourPro and Gadget Glow sell one glass for the iQOO Z11 and S2; ArmourPro's is UV glass. WonReza and ArmourPro also name the vivo T5, but GSMArena gives the T5 a 6.75in screen and 166.6 mm body (Z11: 6.83in, 163.7 mm), so test that one first. No listing pairs iQOO Z11 with T5 Pro",
 "device": "Phone",
 "sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: vivo T5 Pro, vivo Y600 Pro, vivo iQOO Z11, vivo iQOO Z11 5G, vivo Y600 Turbo",
+"https://www.mietubl.com/Compatible/#glass-111"
+],
 [
 "Flipkart (WonReza)",
 "https://www.flipkart.com/wonreza-edge-screen-guard-iqoo-z11-5g-vivo-t5-s2-5g/p/itm22bf9f9a9c745?pid=ACCHQRYAEDNGRCPA"
@@ -90281,7 +90263,7 @@
 ]
 },
 {
-"id": "VIV-1222",
+"id": "VIV-1220",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90293,7 +90275,7 @@
 "2026-04"
 ],
 "check": "Confirmed",
-"note": "Flipkart sellers Marley Hudson, Mobling and Fasheen sell Y600 Pro-only glass; Y600 Turbo is listed separately",
+"note": "Flipkart sellers Marley Hudson, Mobling and Fasheen sell Y600 Pro-only glass; Y600 Turbo is listed separately. Mietubl sells one tempered glass for the vivo T5 Pro, vivo Y600 Pro, vivo Y600 Turbo and vivo iQOO Z11 (Mietubl)",
 "device": "Phone",
 "sources": [
 [
@@ -90303,6 +90285,10 @@
 [
 "Flipkart (Mobling)",
 "https://www.flipkart.com/mobling-tempered-glass-guard-vivo-y600-pro/p/itm3cfbd23298437?pid=ACCHZDQZYKRKFN5M"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: vivo T5 Pro, vivo Y600 Pro, vivo iQOO Z11, vivo iQOO Z11 5G, vivo Y600 Turbo",
+"https://www.mietubl.com/Compatible/#glass-111"
 ]
 ],
 "codes": [
@@ -90316,7 +90302,7 @@
 ]
 },
 {
-"id": "VIV-1223",
+"id": "VIV-1221",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90354,7 +90340,7 @@
 ]
 },
 {
-"id": "VIV-1224",
+"id": "VIV-1222",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90382,7 +90368,7 @@
 ]
 },
 {
-"id": "VIV-1225",
+"id": "VIV-1223",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90415,7 +90401,7 @@
 ]
 },
 {
-"id": "VIV-1226",
+"id": "VIV-1224",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90447,7 +90433,7 @@
 ]
 },
 {
-"id": "VIV-1227",
+"id": "VIV-1225",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90475,7 +90461,7 @@
 ]
 },
 {
-"id": "VIV-1228",
+"id": "VIV-1226",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90497,7 +90483,7 @@
 ]
 },
 {
-"id": "VIV-1229",
+"id": "VIV-1227",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90529,7 +90515,7 @@
 ]
 },
 {
-"id": "VIV-1230",
+"id": "VIV-1228",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90555,7 +90541,7 @@
 ]
 },
 {
-"id": "VIV-1231",
+"id": "VIV-1229",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90577,7 +90563,7 @@
 ]
 },
 {
-"id": "VIV-1232",
+"id": "VIV-1230",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90599,7 +90585,7 @@
 ]
 },
 {
-"id": "VIV-1233",
+"id": "VIV-1231",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90631,7 +90617,7 @@
 ]
 },
 {
-"id": "VIV-1234",
+"id": "VIV-1232",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90663,7 +90649,7 @@
 ]
 },
 {
-"id": "VIV-1235",
+"id": "VIV-1233",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90695,7 +90681,7 @@
 ]
 },
 {
-"id": "VIV-1236",
+"id": "VIV-1234",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90727,7 +90713,7 @@
 ]
 },
 {
-"id": "VIV-1237",
+"id": "VIV-1235",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90743,7 +90729,7 @@
 "device": "Phone"
 },
 {
-"id": "VIV-1238",
+"id": "VIV-1236",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90779,7 +90765,7 @@
 ]
 },
 {
-"id": "VIV-1239",
+"id": "VIV-1237",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90795,7 +90781,7 @@
 "device": "Phone"
 },
 {
-"id": "VIV-1240",
+"id": "VIV-1238",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -94914,8 +94900,14 @@
 "2024-12"
 ],
 "check": "Check",
-"note": "",
+"note": "Mietubl sells one tempered glass for the Realme GT 7T, Realme Neo7 and Realme Neo7 SE (Mietubl)",
 "device": "Phone",
+"sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: Realme GT 7T 5G, Realme NEO 7 5G, Realme NEO 7 SE",
+"https://www.mietubl.com/Compatible/#glass-171"
+]
+],
 "codes": [
 "RMX5060"
 ],
@@ -95048,8 +95040,14 @@
 "2025-02"
 ],
 "check": "Check",
-"note": "",
+"note": "Mietubl sells one tempered glass for the Realme GT 7T, Realme Neo7 and Realme Neo7 SE (Mietubl)",
 "device": "Phone",
+"sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: Realme GT 7T 5G, Realme NEO 7 5G, Realme NEO 7 SE",
+"https://www.mietubl.com/Compatible/#glass-171"
+]
+],
 "screens": [
 "6.78in"
 ],
@@ -95221,7 +95219,7 @@
 "2025-05"
 ],
 "check": "Check",
-"note": "Sellers confirm Realme GT 7, Realme GT 7T. The rest match on specs: test before swapping. Bizon sells one glass for the Realme GT 7 and Realme GT 7T (Homescreen.pl)",
+"note": "Sellers confirm Realme GT 7, Realme GT 7T. The rest match on specs: test before swapping. Bizon sells one glass for the Realme GT 7 and Realme GT 7T (Homescreen.pl). Mietubl sells one tempered glass for the Realme GT 7T, Realme Neo7 and Realme Neo7 SE (Mietubl)",
 "device": "Phone",
 "sources": [
 [
@@ -95251,6 +95249,10 @@
 [
 "Mobilize (belsimpel.nl): Realme GT 7/GT 7T",
 "https://www.belsimpel.nl/accessoire-detail/mobilize-gehard-glas-clear-screenprotector-realme-gt-7-gt-7t"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Realme GT 7T 5G, Realme NEO 7 5G, Realme NEO 7 SE",
+"https://www.mietubl.com/Compatible/#glass-171"
 ]
 ],
 "codes": [
@@ -110707,7 +110709,7 @@
 "2024-06"
 ],
 "check": "Check",
-"note": "Sellers confirm Honor X7b, Honor 90 Smart. The rest match on specs: test before swapping. PanzerGlass and Screenor each sell one glass for Honor X7b / 90 Smart. COOL sells one tempered glass for the Honor 200 Smart, Honor 90 Smart and Honor X7b. An unbranded tempered glass is sold for the Honor 400 Smart, Honor 90 Smart, Honor X7b, Honor X7c and Honor X7d 4G (Moba)",
+"note": "Sellers confirm Honor X7b, Honor 90 Smart. The rest match on specs: test before swapping. PanzerGlass and Screenor each sell one glass for Honor X7b / 90 Smart. COOL sells one tempered glass for the Honor 200 Smart, Honor 90 Smart and Honor X7b. An unbranded tempered glass is sold for the Honor 400 Smart, Honor 90 Smart, Honor X7b, Honor X7c and Honor X7d 4G (Moba). Mietubl sells one tempered glass for the Honor Play 80 Pro, Honor X7b and Honor X7d 4G (Mietubl)",
 "device": "Phone",
 "sources": [
 [
@@ -110741,6 +110743,10 @@
 [
 "Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u0440\u0435\u043c\u0438\u0443\u043c\" \u0434\u043b\u044f Huawei Honor X7b 4G/X7c/X7d 4G/90 Smart/400 Smart 5G \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
 "https://moba.ru/catalog/zashchitnye-stekla-premium-kartonnaya-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-premium-dlya-huawei-honor-x7b-4g-x7c-x7d-4g-90-smart-400-smart-5g-chernyy/"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Honor X7D 4G, Honor X7B, Honor PLAY 10T, Honor PLAY 80 PRO",
+"https://www.mietubl.com/Compatible/#glass-124"
 ]
 ],
 "codes": [
@@ -110802,17 +110808,29 @@
 "models": [
 "Honor X50i+",
 "Honor X8b",
-"Honor 200 Lite"
+"Honor 200 Lite",
+"Honor X60i",
+"Honor X8c",
+"Honor 400 Lite",
+"Honor X70i"
 ],
 "released": [
 "2023-11",
 "2023-12",
-"2024-04"
+"2024-04",
+"2024-07",
+"2025-01",
+"2025-04",
+"2025-04"
 ],
-"check": "Check",
-"note": "Sellers confirm Honor X8b, Honor 200 Lite. The rest match on specs: test before swapping. PanzerGlass sells one protector for Honor 200 Lite and X8b. An unbranded tempered glass is sold for the Honor 200 Lite, Honor 400 Lite, Honor X8b and Honor X8c (Moba). COOL sells one tempered glass for the Honor 200 Lite, Honor 400 Lite and Honor X8c",
+"check": "Confirmed",
+"note": "Mietubl sells one tempered glass for the Honor 200 Lite, Honor 400 Lite, Honor X50i+, Honor X60i, Honor X70i and Honor X8c (Mietubl). PanzerGlass sells one protector for Honor 200 Lite and X8b. An unbranded tempered glass is sold for the Honor 200 Lite, Honor 400 Lite, Honor X8b and Honor X8c (Moba). COOL sells one tempered glass for the Honor 200 Lite, Honor 400 Lite and Honor X8c. Glass is sold for the Honor X8c alone (MyScreen via Home Screen)",
 "device": "Phone",
 "sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: Honor X8C, Honor X50i+, Honor X60i, Honor X70i, Honor 200 LITE, Honor 400 LITE",
+"https://www.mietubl.com/Compatible/#glass-121"
+],
 [
 "PanzerGlass Ultra-Wide Fit (Galaxus)",
 "https://www.galaxus.ch/en/s1/product/panzerglass-ultra-wide-fit-1-piece-honor-x8b-honor-200-lite-mobile-phone-screen-protectors-47218882"
@@ -110832,14 +110850,26 @@
 [
 "COOL (coolaccesorios.com): Honor 200 Lite / X8C / 400 Lite",
 "https://www.coolaccesorios.com/es/protectores-pantalla/18894-protector-pantalla-cristal-templado-cool-para-honor-200-lite-x8c-400-lite-full-3d.html"
+],
+[
+"Home Screen (MyScreen): MyScreen Diamond Glass Edge Lite Full Glue Honor X8c black",
+"https://homescreen.pl/en/honor-x8/139771-myscreen-diamond-glass-edge-lite-full-glue-honor-x8c-black-5904433250801.html"
 ]
 ],
 "codes": [
 "LLY-AN00",
 "LLY-LX1, LLY-LX2, LLY-LX3",
-"LLY-NX1"
+"LLY-NX1",
+"LYN-AN00",
+"ABR-LX1, ABR-LX2, ABR-LX3",
+"ABR-NX1, ABR-N31C1",
+"ABR-AN00"
 ],
 "screens": [
+"6.7in",
+"6.7in",
+"6.7in",
+"6.7in",
 "6.7in",
 "6.7in",
 "6.7in"
@@ -110847,7 +110877,14 @@
 "dims": [
 "161.1 x 74.6 x 6.8 mm",
 "161.1 x 74.6 x 6.8 mm",
-"161.1 x 74.6 x 6.8 mm"
+"161.1 x 74.6 x 6.8 mm",
+"161.1 x 74.6 x 7.2 mm",
+"161.1 x 74.6 x 7.1 mm",
+"161 x 74.6 x 7.3 mm",
+"161 x 74.6 x 7.3 mm"
+],
+"tags": [
+"fingerprint"
 ]
 },
 {
@@ -111067,7 +111104,7 @@
 "2026-05"
 ],
 "check": "Check",
-"note": "Sellers confirm Honor Play 60 Plus, Honor 200 Smart, Honor X7c 4G, Honor 400 Smart, Honor X7c, Honor X7d 4G, Honor 400 Smart 4G, Honor X7d. The rest match on specs: test before swapping. SAFE by PanzerGlass sells one tempered glass for the Honor 200 Smart, X7c 4G and Play 60 Plus, whose bodies match within 0.1 mm. MyTrendyPhone and ThikiShop each sell one tempered glass for the Honor 200 Smart and X7c, which have the same body. COOL sells one tempered glass for the Honor 200 Smart, Honor 90 Smart and Honor X7b. Screenor sells one tempered glass for the Honor 200 Smart and Honor 400 Smart (Power.fi). Swissten and Wave each sell one tempered glass for the Honor X6a and Honor X6b (K\u00e4rkk\u00e4inen). Bizon sells one glass for 'Honor X7d / Honor 400 Smart'; listing does not say 4G or 5G, so check the variant. 3MK sells one glass for the Honor 400 Smart and Honor 400 Smart 4G (Homescreen.pl). Imak sells one tempered glass for the Honor 400 Smart, Honor 400 Smart 4G, Honor X7d 4G (Lux-case). An unbranded tempered glass is sold for the Honor 400 Smart, Honor 90 Smart, Honor X7b, Honor X7c and Honor X7d 4G (Moba)",
+"note": "Sellers confirm Honor Play 60 Plus, Honor 200 Smart, Honor X7c 4G, Honor 400 Smart, Honor X7c, Honor X7d 4G, Honor 400 Smart 4G, Honor X7d. The rest match on specs: test before swapping. SAFE by PanzerGlass sells one tempered glass for the Honor 200 Smart, X7c 4G and Play 60 Plus, whose bodies match within 0.1 mm. MyTrendyPhone and ThikiShop each sell one tempered glass for the Honor 200 Smart and X7c, which have the same body. COOL sells one tempered glass for the Honor 200 Smart, Honor 90 Smart and Honor X7b. Screenor sells one tempered glass for the Honor 200 Smart and Honor 400 Smart (Power.fi). Swissten and Wave each sell one tempered glass for the Honor X6a and Honor X6b (K\u00e4rkk\u00e4inen). Bizon sells one glass for 'Honor X7d / Honor 400 Smart'; listing does not say 4G or 5G, so check the variant. 3MK sells one glass for the Honor 400 Smart and Honor 400 Smart 4G (Homescreen.pl). Imak sells one tempered glass for the Honor 400 Smart, Honor 400 Smart 4G, Honor X7d 4G (Lux-case). An unbranded tempered glass is sold for the Honor 400 Smart, Honor 90 Smart, Honor X7b, Honor X7c and Honor X7d 4G (Moba). Mietubl sells one tempered glass for the Honor Play 80 Pro, Honor X7b and Honor X7d 4G (Mietubl)",
 "device": "Phone",
 "sources": [
 [
@@ -111145,6 +111182,10 @@
 [
 "Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u0440\u0435\u043c\u0438\u0443\u043c\" \u0434\u043b\u044f Huawei Honor X7b 4G/X7c/X7d 4G/90 Smart/400 Smart 5G \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
 "https://moba.ru/catalog/zashchitnye-stekla-premium-kartonnaya-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-premium-dlya-huawei-honor-x7b-4g-x7c-x7d-4g-90-smart-400-smart-5g-chernyy/"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Honor X7D 4G, Honor X7B, Honor PLAY 10T, Honor PLAY 80 PRO",
+"https://www.mietubl.com/Compatible/#glass-124"
 ]
 ],
 "codes": [
@@ -111236,34 +111277,6 @@
 "HON"
 ],
 "models": [
-"Honor X60i"
-],
-"released": [
-"2024-07"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"LYN-AN00"
-],
-"screens": [
-"6.7in"
-],
-"dims": [
-"161.1 x 74.6 x 7.2 mm"
-],
-"tags": [
-"fingerprint"
-]
-},
-{
-"id": "HON-1107",
-"brand": "Honor",
-"brands": [
-"HON"
-],
-"models": [
 "Honor Magic7"
 ],
 "released": [
@@ -111296,7 +111309,7 @@
 ]
 },
 {
-"id": "HON-1108",
+"id": "HON-1107",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111329,7 +111342,7 @@
 ]
 },
 {
-"id": "HON-1109",
+"id": "HON-1108",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111370,7 +111383,7 @@
 ]
 },
 {
-"id": "HON-1110",
+"id": "HON-1109",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111400,7 +111413,7 @@
 ]
 },
 {
-"id": "HON-1111",
+"id": "HON-1110",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111452,7 +111465,7 @@
 ]
 },
 {
-"id": "HON-1112",
+"id": "HON-1111",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111477,7 +111490,7 @@
 ]
 },
 {
-"id": "HON-1113",
+"id": "HON-1112",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111516,7 +111529,7 @@
 ]
 },
 {
-"id": "HON-1114",
+"id": "HON-1113",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111549,100 +111562,7 @@
 ]
 },
 {
-"id": "HON-1115",
-"brand": "Honor",
-"brands": [
-"HON"
-],
-"models": [
-"Honor X8c"
-],
-"released": [
-"2025-01"
-],
-"check": "Confirmed",
-"note": "Glass is sold for the Honor X8c alone (MyScreen via Home Screen). COOL sells one tempered glass for the Honor 200 Lite, Honor 400 Lite and Honor X8c. An unbranded tempered glass is sold for the Honor 200 Lite, Honor 400 Lite, Honor X8b and Honor X8c (Moba)",
-"device": "Phone",
-"sources": [
-[
-"Home Screen (MyScreen): MyScreen Diamond Glass Edge Lite Full Glue Honor X8c black",
-"https://homescreen.pl/en/honor-x8/139771-myscreen-diamond-glass-edge-lite-full-glue-honor-x8c-black-5904433250801.html"
-],
-[
-"COOL (coolaccesorios.com): Honor 200 Lite / X8C / 400 Lite",
-"https://www.coolaccesorios.com/es/protectores-pantalla/18894-protector-pantalla-cristal-templado-cool-para-honor-200-lite-x8c-400-lite-full-3d.html"
-],
-[
-"Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u043e\u043b\u043d\u043e\u0435 \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0435\" \u0434\u043b\u044f Huawei Honor X8b/X8c/200 Lite/400 Lite \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
-"https://moba.ru/catalog/zashchitnye-stekla-polnoe-pokrytie-tekh-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-polnoe-pokrytie-dlya-huawei-honor-x8b-x8c-200-lite-400-lite-chernyy/"
-],
-[
-"Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u0440\u0435\u043c\u0438\u0443\u043c\" \u0434\u043b\u044f Huawei Honor X8b/X8c/200 Lite/400 Lite \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
-"https://moba.ru/catalog/zashchitnye-stekla-premium-kartonnaya-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-premium-dlya-huawei-honor-x8b-x8c-200-lite-400-lite-chernyy/"
-]
-],
-"codes": [
-"ABR-LX1, ABR-LX2, ABR-LX3"
-],
-"screens": [
-"6.7in"
-],
-"dims": [
-"161.1 x 74.6 x 7.1 mm"
-],
-"tags": [
-"fingerprint"
-]
-},
-{
-"id": "HON-1116",
-"brand": "Honor",
-"brands": [
-"HON"
-],
-"models": [
-"Honor 400 Lite",
-"Honor X70i"
-],
-"released": [
-"2025-04",
-"2025-04"
-],
-"check": "Check",
-"note": "COOL sells one tempered glass for the Honor 200 Lite, Honor 400 Lite and Honor X8c. An unbranded tempered glass is sold for the Honor 200 Lite, Honor 400 Lite, Honor X8b and Honor X8c (Moba). Same body size and screen specs: test before swapping",
-"device": "Phone",
-"sources": [
-[
-"COOL (coolaccesorios.com): Honor 200 Lite / X8C / 400 Lite",
-"https://www.coolaccesorios.com/es/protectores-pantalla/18894-protector-pantalla-cristal-templado-cool-para-honor-200-lite-x8c-400-lite-full-3d.html"
-],
-[
-"Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u043e\u043b\u043d\u043e\u0435 \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0435\" \u0434\u043b\u044f Huawei Honor X8b/X8c/200 Lite/400 Lite \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
-"https://moba.ru/catalog/zashchitnye-stekla-polnoe-pokrytie-tekh-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-polnoe-pokrytie-dlya-huawei-honor-x8b-x8c-200-lite-400-lite-chernyy/"
-],
-[
-"Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u0440\u0435\u043c\u0438\u0443\u043c\" \u0434\u043b\u044f Huawei Honor X8b/X8c/200 Lite/400 Lite \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
-"https://moba.ru/catalog/zashchitnye-stekla-premium-kartonnaya-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-premium-dlya-huawei-honor-x8b-x8c-200-lite-400-lite-chernyy/"
-]
-],
-"codes": [
-"ABR-NX1, ABR-N31C1",
-"ABR-AN00"
-],
-"screens": [
-"6.7in",
-"6.7in"
-],
-"dims": [
-"161 x 74.6 x 7.3 mm",
-"161 x 74.6 x 7.3 mm"
-],
-"tags": [
-"fingerprint"
-]
-},
-{
-"id": "HON-1117",
+"id": "HON-1114",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111670,7 +111590,7 @@
 ]
 },
 {
-"id": "HON-1118",
+"id": "HON-1115",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111686,9 +111606,13 @@
 "2025-08"
 ],
 "check": "Check",
-"note": "An unbranded tempered glass is sold for the Honor X6c and Honor X7e (Moba). Same body size and screen specs: test before swapping",
+"note": "Mietubl sells one tempered glass for the Honor Play 60, Honor Play 80 Plus, Honor Play10C and Honor X7e (Mietubl). An unbranded tempered glass is sold for the Honor X6c and Honor X7e (Moba). Same body size and screen specs: test before swapping",
 "device": "Phone",
 "sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: Honor X7E, Honor PLAY 10C, Honor PLAY 60, Honor PLAY 6OM, Honor PLAY 80 PLUS",
+"https://www.mietubl.com/Compatible/#glass-123"
+],
 [
 "Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u043e\u043b\u043d\u043e\u0435 \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0435\" \u0434\u043b\u044f Huawei Honor X6c/X6e 4G/X7e \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
 "https://moba.ru/catalog/zashchitnye-stekla-polnoe-pokrytie-tekh-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-polnoe-pokrytie-dlya-huawei-honor-x6c-x7e-chernyy/"
@@ -111715,7 +111639,7 @@
 ]
 },
 {
-"id": "HON-1119",
+"id": "HON-1116",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111749,7 +111673,7 @@
 ]
 },
 {
-"id": "HON-1120",
+"id": "HON-1117",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111777,7 +111701,7 @@
 ]
 },
 {
-"id": "HON-1121",
+"id": "HON-1118",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111805,7 +111729,7 @@
 ]
 },
 {
-"id": "HON-1122",
+"id": "HON-1119",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111835,7 +111759,7 @@
 ]
 },
 {
-"id": "HON-1123",
+"id": "HON-1120",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111863,7 +111787,7 @@
 ]
 },
 {
-"id": "HON-1124",
+"id": "HON-1121",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111872,16 +111796,22 @@
 "Honor X70",
 "Honor X9d",
 "Honor Magic8 Lite",
+"Honor Power2",
+"Honor X70 Refresh",
+"Honor Win Turbo",
 "Honor X70 Pro Max"
 ],
 "released": [
 "2025-07",
 "2025-09",
 "2025-12",
+"2026-01",
+"2026-04",
+"2026-05",
 "2026-06"
 ],
 "check": "Check",
-"note": "Sellers confirm Honor X70, Honor X9d, Honor Magic8 Lite. The rest match on specs: test before swapping. MyTrendyPhone sells one tempered glass for the Honor X70, X9d and Magic8 Lite, which have the same body. Hello Case (aio.lv) and a Galaxus OEM glass both list X9d and Magic8 Lite together",
+"note": "Sellers confirm Honor X70, Honor X9d, Honor Magic8 Lite, Honor Power2, Honor X70 Refresh. The rest match on specs: test before swapping. MyTrendyPhone sells one tempered glass for the Honor X70, X9d and Magic8 Lite, which have the same body. Hello Case (aio.lv) and a Galaxus OEM glass both list X9d and Magic8 Lite together. Mietubl sells one tempered glass for the Honor Magic8 Lite, Honor Power2, Honor X70 Refresh and Honor X9d (Mietubl). An unbranded tempered glass is sold for the Honor Magic7 and Honor Power2 (Moba)",
 "device": "Phone",
 "sources": [
 [
@@ -111903,15 +111833,33 @@
 [
 "COOL (coolaccesorios.com): Honor Magic 8 Lite / Honor X9D",
 "https://www.coolaccesorios.com/es/protectores-pantalla/19999-protector-pantalla-cristal-templado-cool-para-honor-magic-8-lite-honor-x9d-curvo.html"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Honor X9D 5G, Honor POWER 2, Honor MAGIC 8 LITE, Honor X70 REFRESH 5G",
+"https://www.mietubl.com/Compatible/#glass-125"
+],
+[
+"Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u043e\u043b\u043d\u043e\u0435 \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0435\" \u0434\u043b\u044f Huawei Honor Magic 7/Honor Power2 \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
+"https://moba.ru/catalog/zashchitnye-stekla-polnoe-pokrytie-tekh-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-polnoe-pokrytie-dlya-huawei-honor-magic-7-honor-power2-chernyy/"
+],
+[
+"Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u0440\u0435\u043c\u0438\u0443\u043c\" \u0434\u043b\u044f Huawei Honor Magic 7/Honor Power2 \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
+"https://moba.ru/catalog/zashchitnye-stekla-premium-kartonnaya-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-premium-dlya-huawei-honor-magic-7-honor-power2-chernyy/"
 ]
 ],
 "codes": [
 "MTN-AN00",
 "MTN-NX1",
 "MTN-NX1M",
+"SER-AN00",
+"",
+"SER-AN00",
 "MTN-AN00"
 ],
 "screens": [
+"6.79in",
+"6.79in",
+"6.79in",
 "6.79in",
 "6.79in",
 "6.79in",
@@ -111921,11 +111869,17 @@
 "161.9 x 76.1 x 7.8 mm",
 "161.9 x 76.1 x 7.8 mm",
 "161.9 x 76.1 x 7.8 mm",
+"162.1 x 76.3 x 8 mm",
+"161.9 x 76.1 x 7.8 mm",
+"162.1 x 76.3 x 8 mm",
 "161.9 x 76.1 x 7.8 mm"
+],
+"tags": [
+"fingerprint"
 ]
 },
 {
-"id": "HON-1125",
+"id": "HON-1122",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111954,7 +111908,7 @@
 ]
 },
 {
-"id": "HON-1126",
+"id": "HON-1123",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -111979,7 +111933,7 @@
 ]
 },
 {
-"id": "HON-1127",
+"id": "HON-1124",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112050,35 +112004,7 @@
 ]
 },
 {
-"id": "HON-1128",
-"brand": "Honor",
-"brands": [
-"HON"
-],
-"models": [
-"Honor Magic8"
-],
-"released": [
-"2025-10"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"codes": [
-"BKQ-AN80, BKQ-AN00"
-],
-"screens": [
-"6.58in"
-],
-"dims": [
-"157.1 x 74 x 8 mm"
-],
-"tags": [
-"fingerprint"
-]
-},
-{
-"id": "HON-1129",
+"id": "HON-1125",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112106,7 +112032,7 @@
 ]
 },
 {
-"id": "HON-1130",
+"id": "HON-1126",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112142,7 +112068,7 @@
 ]
 },
 {
-"id": "HON-1131",
+"id": "HON-1127",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112193,7 +112119,7 @@
 ]
 },
 {
-"id": "HON-1132",
+"id": "HON-1128",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112232,7 +112158,7 @@
 ]
 },
 {
-"id": "HON-1133",
+"id": "HON-1129",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112266,7 +112192,7 @@
 ]
 },
 {
-"id": "HON-1134",
+"id": "HON-1130",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112308,7 +112234,7 @@
 ]
 },
 {
-"id": "HON-1135",
+"id": "HON-1131",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112336,50 +112262,7 @@
 ]
 },
 {
-"id": "HON-1136",
-"brand": "Honor",
-"brands": [
-"HON"
-],
-"models": [
-"Honor Power2",
-"Honor Win Turbo"
-],
-"released": [
-"2026-01",
-"2026-05"
-],
-"check": "Check",
-"note": "An unbranded tempered glass is sold for the Honor Magic7 and Honor Power2 (Moba). Same body size and screen specs: test before swapping",
-"device": "Phone",
-"sources": [
-[
-"Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u043e\u043b\u043d\u043e\u0435 \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0435\" \u0434\u043b\u044f Huawei Honor Magic 7/Honor Power2 \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
-"https://moba.ru/catalog/zashchitnye-stekla-polnoe-pokrytie-tekh-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-polnoe-pokrytie-dlya-huawei-honor-magic-7-honor-power2-chernyy/"
-],
-[
-"Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u0440\u0435\u043c\u0438\u0443\u043c\" \u0434\u043b\u044f Huawei Honor Magic 7/Honor Power2 \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
-"https://moba.ru/catalog/zashchitnye-stekla-premium-kartonnaya-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-premium-dlya-huawei-honor-magic-7-honor-power2-chernyy/"
-]
-],
-"codes": [
-"SER-AN00",
-"SER-AN00"
-],
-"screens": [
-"6.79in",
-"6.79in"
-],
-"dims": [
-"162.1 x 76.3 x 8 mm",
-"162.1 x 76.3 x 8 mm"
-],
-"tags": [
-"fingerprint"
-]
-},
-{
-"id": "HON-1137",
+"id": "HON-1132",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112436,7 +112319,7 @@
 ]
 },
 {
-"id": "HON-1138",
+"id": "HON-1133",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112464,7 +112347,7 @@
 ]
 },
 {
-"id": "HON-1139",
+"id": "HON-1134",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112500,7 +112383,7 @@
 ]
 },
 {
-"id": "HON-1140",
+"id": "HON-1135",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112512,8 +112395,14 @@
 "2026-04"
 ],
 "check": "Check",
-"note": "",
+"note": "Mietubl sells one tempered glass for the Honor Play 80 Pro, Honor X7b and Honor X7d 4G (Mietubl)",
 "device": "Phone",
+"sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: Honor X7D 4G, Honor X7B, Honor PLAY 10T, Honor PLAY 80 PRO",
+"https://www.mietubl.com/Compatible/#glass-124"
+]
+],
 "screens": [
 "6.8in"
 ],
@@ -112522,29 +112411,7 @@
 ]
 },
 {
-"id": "HON-1141",
-"brand": "Honor",
-"brands": [
-"HON"
-],
-"models": [
-"Honor X70 Refresh"
-],
-"released": [
-"2026-04"
-],
-"check": "Check",
-"note": "",
-"device": "Phone",
-"screens": [
-"6.79in"
-],
-"dims": [
-"161.9 x 76.1 x 7.8 mm"
-]
-},
-{
-"id": "HON-1142",
+"id": "HON-1136",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112569,7 +112436,7 @@
 ]
 },
 {
-"id": "HON-1143",
+"id": "HON-1137",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112597,7 +112464,7 @@
 ]
 },
 {
-"id": "HON-1144",
+"id": "HON-1138",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112611,12 +112478,16 @@
 "2026-05"
 ],
 "check": "Confirmed",
-"note": "Dux Ducis sells one tempered glass for the Honor Play 80 Plus and Honor X7e (duxducis.com). An unbranded tempered glass is sold for the Honor X6c and Honor X7e (Moba)",
+"note": "Dux Ducis sells one tempered glass for the Honor Play 80 Plus and Honor X7e (duxducis.com). Mietubl sells one tempered glass for the Honor Play 60, Honor Play 80 Plus, Honor Play10C and Honor X7e (Mietubl). An unbranded tempered glass is sold for the Honor X6c and Honor X7e (Moba)",
 "device": "Phone",
 "sources": [
 [
 "duxducis.com: Tempered Glass Screen Protector for Honor X7e / Play 80 Plus",
 "https://www.duxducis.com/tempered-glass-screen-protector-for-honor-x7e-play-80-plus"
+],
+[
+"Mietubl: Mietubl screen protector compatible models: Honor X7E, Honor PLAY 10C, Honor PLAY 60, Honor PLAY 6OM, Honor PLAY 80 PLUS",
+"https://www.mietubl.com/Compatible/#glass-123"
 ],
 [
 "Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u043e\u043b\u043d\u043e\u0435 \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0435\" \u0434\u043b\u044f Huawei Honor X6c/X6e 4G/X7e \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
@@ -112641,7 +112512,7 @@
 ]
 },
 {
-"id": "HON-1145",
+"id": "HON-1139",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112672,7 +112543,7 @@
 ]
 },
 {
-"id": "HON-1146",
+"id": "HON-1140",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112697,7 +112568,7 @@
 ]
 },
 {
-"id": "HON-1147",
+"id": "HON-1141",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112713,7 +112584,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1148",
+"id": "HON-1142",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112729,7 +112600,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1149",
+"id": "HON-1143",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112751,7 +112622,7 @@
 ]
 },
 {
-"id": "HON-1150",
+"id": "HON-1144",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112767,7 +112638,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1151",
+"id": "HON-1145",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112789,7 +112660,7 @@
 ]
 },
 {
-"id": "HON-1152",
+"id": "HON-1146",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112811,7 +112682,7 @@
 ]
 },
 {
-"id": "HON-1153",
+"id": "HON-1147",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112827,7 +112698,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1154",
+"id": "HON-1148",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112843,7 +112714,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1155",
+"id": "HON-1149",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112859,7 +112730,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1156",
+"id": "HON-1150",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -168562,8 +168433,14 @@
 "2026-03"
 ],
 "check": "Check",
-"note": "",
+"note": "Mietubl sells one tempered glass for the Infinix Hot 70 and Infinix Smart 20 (Mietubl)",
 "device": "Phone",
+"sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: Infinix HOT 70, Infinix Smart 20",
+"https://www.mietubl.com/Compatible/#glass-126"
+]
+],
 "codes": [
 "X6840, X6840B"
 ],
@@ -168612,8 +168489,14 @@
 "2026-05"
 ],
 "check": "Check",
-"note": "",
+"note": "Mietubl sells one tempered glass for the Infinix Hot 70 and Infinix Smart 20 (Mietubl)",
 "device": "Phone",
+"sources": [
+[
+"Mietubl: Mietubl screen protector compatible models: Infinix HOT 70, Infinix Smart 20",
+"https://www.mietubl.com/Compatible/#glass-126"
+]
+],
 "codes": [
 "X6895B"
 ],

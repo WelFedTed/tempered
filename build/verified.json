@@ -42922,5 +42922,305 @@
   ],
   "note": "An unbranded tempered glass is sold for the Poco X8, Redmi Note 17 Pro and Redmi Note 17 Pro Max (Moba).",
   "weak": true
+ },
+ {
+  "models": [
+   "Redmi 10",
+   "Redmi Note 10 5G",
+   "Redmi Note 10T 5G",
+   "Redmi Note 11SE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi 10, Xiaomi Redmi NOTE 10 5G, Xiaomi Redmi NOTE 10T 5G, Xiaomi Redmi NOTE 11 4G（2021), Xiaomi Redmi NOTE 11SE 5G",
+    "url": "https://www.mietubl.com/Compatible/#glass-84"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Redmi 10, Redmi Note 10 5G, Redmi Note 10T 5G and Redmi Note 11SE (Mietubl)."
+ },
+ {
+  "models": [
+   "Redmi K50i",
+   "Redmi Note 11T Pro+",
+   "Redmi Note 12T Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi NOTE 11T PRO+, Xiaomi Redmi NOTE 12T PRO, Xiaomi Redmi K50i, Xiaomi XIAOMI POC X4 GT",
+    "url": "https://www.mietubl.com/Compatible/#glass-93"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Redmi K50i, Redmi Note 11T Pro+ and Redmi Note 12T Pro (Mietubl)."
+ },
+ {
+  "models": [
+   "Redmi Note 12",
+   "Redmi Note 12R Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi NOTE 12 5G, Xiaomi Redmi NOTE 12R PRO, Xiaomi POC X5",
+    "url": "https://www.mietubl.com/Compatible/#glass-94"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Redmi Note 12 and Redmi Note 12R Pro (Mietubl)."
+ },
+ {
+  "models": [
+   "vivo U10",
+   "vivo Y11 (2019)",
+   "vivo Y12",
+   "vivo Y17"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: vivo Y11 2019, vivo Y12, vivo Y15 2019, vivo Y17, vivo U10",
+    "url": "https://www.mietubl.com/Compatible/#glass-117"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the vivo U10, vivo Y11 (2019), vivo Y12 and vivo Y17 (Mietubl)."
+ },
+ {
+  "models": [
+   "Oppo A1k",
+   "Realme C2s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Realme C2S, Oppo A1K",
+    "url": "https://www.mietubl.com/Compatible/#glass-178"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Oppo A1k and Realme C2s (Mietubl)."
+ },
+ {
+  "models": [
+   "Redmi Turbo 3",
+   "Redmi Turbo 4"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi TURBO 3, Xiaomi Redmi TURBO 4, Xiaomi POC X6 5G, Xiaomi POC X6 PRO 5G, Xiaomi POC F6 5G",
+    "url": "https://www.mietubl.com/Compatible/#glass-95"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Redmi Turbo 3 and Redmi Turbo 4 (Mietubl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "vivo S30",
+   "vivo X200T",
+   "vivo X200s",
+   "vivo Y500 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: vivo S30, vivo X200S, vivo X200T, vivo Y500 PRO",
+    "url": "https://www.mietubl.com/Compatible/#glass-109"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the vivo S30, vivo X200T, vivo X200s and vivo Y500 Pro (Mietubl)."
+ },
+ {
+  "models": [
+   "vivo T5 Pro",
+   "vivo Y600 Pro",
+   "vivo Y600 Turbo",
+   "vivo iQOO Z11"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: vivo T5 Pro, vivo Y600 Pro, vivo iQOO Z11, vivo iQOO Z11 5G, vivo Y600 Turbo",
+    "url": "https://www.mietubl.com/Compatible/#glass-111"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the vivo T5 Pro, vivo Y600 Pro, vivo Y600 Turbo and vivo iQOO Z11 (Mietubl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "vivo S7",
+   "vivo S9"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: vivo S7 5G, vivo S9",
+    "url": "https://www.mietubl.com/Compatible/#glass-115"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the vivo S7 and vivo S9 (Mietubl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Honor 200 Lite",
+   "Honor 400 Lite",
+   "Honor X50i+",
+   "Honor X60i",
+   "Honor X70i",
+   "Honor X8c"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Honor X8C, Honor X50i+, Honor X60i, Honor X70i, Honor 200 LITE, Honor 400 LITE",
+    "url": "https://www.mietubl.com/Compatible/#glass-121"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Honor 200 Lite, Honor 400 Lite, Honor X50i+, Honor X60i, Honor X70i and Honor X8c (Mietubl)."
+ },
+ {
+  "models": [
+   "Honor Play 60",
+   "Honor Play 80 Plus",
+   "Honor Play10C",
+   "Honor X7e"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Honor X7E, Honor PLAY 10C, Honor PLAY 60, Honor PLAY 6OM, Honor PLAY 80 PLUS",
+    "url": "https://www.mietubl.com/Compatible/#glass-123"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Honor Play 60, Honor Play 80 Plus, Honor Play10C and Honor X7e (Mietubl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Honor Play 80 Pro",
+   "Honor X7b",
+   "Honor X7d 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Honor X7D 4G, Honor X7B, Honor PLAY 10T, Honor PLAY 80 PRO",
+    "url": "https://www.mietubl.com/Compatible/#glass-124"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Honor Play 80 Pro, Honor X7b and Honor X7d 4G (Mietubl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Honor Magic8 Lite",
+   "Honor Power2",
+   "Honor X70 Refresh",
+   "Honor X9d"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Honor X9D 5G, Honor POWER 2, Honor MAGIC 8 LITE, Honor X70 REFRESH 5G",
+    "url": "https://www.mietubl.com/Compatible/#glass-125"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Honor Magic8 Lite, Honor Power2, Honor X70 Refresh and Honor X9d (Mietubl)."
+ },
+ {
+  "models": [
+   "Infinix Hot 70",
+   "Infinix Smart 20"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Infinix HOT 70, Infinix Smart 20",
+    "url": "https://www.mietubl.com/Compatible/#glass-126"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Infinix Hot 70 and Infinix Smart 20 (Mietubl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Galaxy J4 Core",
+   "Galaxy J6+"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Samsung Galaxy J6 PLUS, Samsung Galaxy J4 CORE",
+    "url": "https://www.mietubl.com/Compatible/#glass-141"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Galaxy J4 Core and Galaxy J6+ (Mietubl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oppo Reno15 Pro",
+   "Oppo Reno15 Pro Mini",
+   "Oppo Reno16",
+   "Oppo Reno16 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Oppo RENO 15 PRO MINI, Oppo RENO 15 PRO, Oppo RENO 16, Oppo RENO 16 PRO, Oppo RENO 15 5G(CHINA)",
+    "url": "https://www.mietubl.com/Compatible/#glass-169"
+   },
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Oppo RENO 15 PRO MINI, Oppo RENO 15 PRO, Oppo RENO 16, Oppo RENO 16 PRO, Oppo RENO 15 5G(CHINA)",
+    "url": "https://www.mietubl.com/Compatible/#glass-192"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Oppo Reno15 Pro, Oppo Reno15 Pro Mini, Oppo Reno16 and Oppo Reno16 Pro (Mietubl)."
+ },
+ {
+  "models": [
+   "Honor Magic8",
+   "Oppo Find X9s"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Oppo FIND X9S, Honor MAGIC 8",
+    "url": "https://www.mietubl.com/Compatible/#glass-170"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Honor Magic8 and Oppo Find X9s (Mietubl)."
+ },
+ {
+  "models": [
+   "Realme GT 7T",
+   "Realme Neo7",
+   "Realme Neo7 SE"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Realme GT 7T 5G, Realme NEO 7 5G, Realme NEO 7 SE",
+    "url": "https://www.mietubl.com/Compatible/#glass-171"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Realme GT 7T, Realme Neo7 and Realme Neo7 SE (Mietubl).",
+  "weak": true
+ },
+ {
+  "models": [
+   "Poco M8 Power",
+   "Redmi Note 17",
+   "Redmi Note 17 (China)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Mietubl: Mietubl screen protector compatible models: Xiaomi Redmi NOTE 17, Xiaomi Redmi NOTE 17 4G, Xiaomi Redmi NOTE 17(china), Xiaomi POCO M8 POWER",
+    "url": "https://www.mietubl.com/Compatible/#glass-198"
+   }
+  ],
+  "note": "Mietubl sells one tempered glass for the Poco M8 Power, Redmi Note 17 and Redmi Note 17 (China) (Mietubl)."
  }
 ]
