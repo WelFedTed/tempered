@@ -1658,6 +1658,57 @@ EXTRA4 = """
 2021-10|P|MIC|Surface Duo 2
 2021-10|P|TCL|TCL A3 (2021)
 2015-07|P|BLU|BLU Vivo Selfie
+2026-03|T|BOX|Boox Go 10.3 Gen II Lumi
+2026-04|T|XTE|Xteink X3
+2026-07|T|XTE|Xteink X4 Pro
+2026-08|P|VIV|vivo V80 Lite 5G (Pakistan)
+2026-08|P|XIA|Redmi M100
+2026-09|P|VIV|vivo V80 Lite 5G
+2026-09|P|VIV|vivo Y600i
+2026-10|P|HON|Honor Win 2
+2026-10|P|HON|Honor Win RT 2
+2026-10|P|HON|Honor Win Turbo 2
+2026-10|P|HON|Honor X8e
+2026-10|P|HUA|Huawei Enjoy 100
+2026-10|P|HUA|Huawei Enjoy 100 Pro
+2026-10|P|HUA|Huawei Enjoy 100 Pro Max
+2026-10|P|MOT|Moto G47 Power
+2026-10|P|VIV|vivo Y600
+2026-10|T|AMZ|Amazon Alexa Tablet 11
+2026-10|T|AMZ|Amazon Alexa Tablet 12 Pro
+2026-10|T|AMZ|Amazon Alexa Tablet 8
+2026-10|T|AMZ|Amazon Kids Tablet 11
+2026-10|T|AMZ|Amazon Kids Tablet 8.7
+2026-10|T|HON|Honor Win Tablet
+2026-10|W|SUU|Suunto Race 3S
+2026-11|P|CPD|Coolpad Cool X Wide
+2026-11|P|HON|Honor Choice T20
+2026-11|P|HUA|Huawei Mate 90 Air
+2026-11|P|HUA|Huawei Pura 90 Plus
+2026-11|P|KAR|Karbonn Rebel
+2026-11|P|KAR|Karbonn Rebel Pro
+2026-11|P|OUK|Oukitel C18
+2026-11|P|SAM|Samsung W27
+2026-11|P|SHA|Sharp Aquos sense11
+2026-11|P|VIV|vivo Y32 5G
+2026-11|P|VIV|vivo Y6k
+2026-11|P|XIA|Redmi M100 Pro
+2026-11|P|XIA|Redmi R80
+2026-11|T|PKB|PocketBook Verta Color
+2026-11|W|COR|Coros Vertix 4
+2026-11|W|MOT|Moto Watch 2 Fit
+2026-12|P|HUA|Huawei Mate X8
+2026-12|P|ITE|itel A300+
+2026-12|P|LAV|Lava Bold N4 5G
+2026-12|P|MEI|Meizu 30
+2026-12|P|NOK|HMD Rise
+2026-12|P|SHA|Sharp Simple Smartphone 8
+2026-12|P|ULE|Ulefone Armor 35 Pro
+2026-12|P|VIV|vivo V80 FE
+2026-12|P|VIV|vivo iQOO 16s
+2026-12|P|XIA|Xiaomi 18
+2026-12|T|ONE|OnePlus Pad Go 2r
+2026-12|W|HUA|Huawei Watch Air
 2025-04|T|BOX|Boox Tab X C
 2025-04|T|PKB|PocketBook Verse Lite
 2025-04|W|GAR|Garmin Instinct 3 Tactical Edition AMOLED 50mm

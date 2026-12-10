@@ -784,6 +784,11 @@
 "PKB",
 "PocketBook",
 "Main e-readers (Tablet range). Release months approximate"
+],
+[
+"XTE",
+"Xteink",
+"Pocket e-readers (Tablet range). Release months approximate"
 ]
 ],
 "groups": [
@@ -18253,14 +18258,16 @@
 ],
 "models": [
 "Galaxy Z Fold7",
-"Galaxy Z Fold8 Ultra"
+"Galaxy Z Fold8 Ultra",
+"Samsung W27"
 ],
 "released": [
 "2025-07",
-"2026-07"
+"2026-07",
+"2026-11"
 ],
 "check": "Confirmed",
-"note": "ZAGG, PanzerGlass, BodyGuardz and Spigen sell Z Fold7 cover-screen glass; cover screen only. Spigen's Z Fold8 Ultra cover glass is listed as compatible with the Z Fold7 and Z Fold8 Ultra. Spigen says its Z Fold8 cover glass fits only the standard Z Fold8; the Z Fold8 Ultra takes the Z Fold7's glass. Foldable: glass is for the outer (cover) screen",
+"note": "ZAGG, PanzerGlass, BodyGuardz and Spigen sell Z Fold7 cover-screen glass; cover screen only. Spigen's Z Fold8 Ultra cover glass is listed as compatible with the Z Fold7 and Z Fold8 Ultra. Spigen says its Z Fold8 cover glass fits only the standard Z Fold8; the Z Fold8 Ultra takes the Z Fold7's glass. Rebrand of the same phone. Foldable: glass is for the outer (cover) screen",
 "device": "Phone",
 "sources": [
 [
@@ -18286,19 +18293,26 @@
 [
 "Spigen GLAS.tR EZ Fit Pro (Z Fold 8 series)",
 "https://www.spigen.com/products/galaxy-z-fold-8-series-glas-tr-ez-fit-pro"
+],
+[
+"Beebom / SlashGear: Samsung W27 is a rebrand of Galaxy Z Fold8 Ultra",
+"https://www.slashgear.com/2324002/samsung-gadgets-products-coming-out-november/"
 ]
 ],
 "codes": [
 "SM-F966B, SM-F966B/DS, SM-F966U, SM-F966U1",
-"SM-F976B, SM-F976B/DS, SM-F976U, SM-F976U1"
+"SM-F976B, SM-F976B/DS, SM-F976U, SM-F976U1",
+""
 ],
 "screens": [
 "6.5in",
-"6.5in"
+"6.5in",
+""
 ],
 "dims": [
 "158.4 x 72.8 x 8.9 mm",
-"158.4 x 72.8 x 8.9 mm"
+"158.4 x 72.8 x 8.9 mm",
+""
 ],
 "tags": [
 "cover"
@@ -34266,6 +34280,25 @@
 "dims": [
 "289.7 x 209.8 x 5.9 mm",
 "289.7 x 209.8 x 5.9 mm"
+]
+},
+{
+"id": "ONE-2006",
+"brand": "OnePlus",
+"brands": [
+"ONE"
+],
+"models": [
+"OnePlus Pad Go 2r"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"12.61in"
 ]
 },
 {
@@ -62357,6 +62390,25 @@
 ]
 },
 {
+"id": "MOT-1274",
+"brand": "Motorola",
+"brands": [
+"MOT"
+],
+"models": [
+"Moto G47 Power"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.67in"
+]
+},
+{
 "id": "MOT-2001",
 "brand": "Motorola",
 "brands": [
@@ -62845,6 +62897,25 @@
 ],
 "dims": [
 "46.3 x 46.3 x 12.1 mm"
+]
+},
+{
+"id": "MOT-3014",
+"brand": "Motorola",
+"brands": [
+"MOT"
+],
+"models": [
+"Moto Watch 2 Fit"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Wearable",
+"screens": [
+"1.85in"
 ]
 },
 {
@@ -69869,7 +69940,8 @@
 "Redmi Note 14 Pro+ 5G (India)",
 "Redmi Note 14 Pro",
 "Poco X7",
-"Redmi Note 14 Pro 4G"
+"Redmi Note 14 Pro 4G",
+"Redmi M100 Pro"
 ],
 "released": [
 "2023-09",
@@ -69878,10 +69950,11 @@
 "2024-09",
 "2025-01",
 "2025-01",
-"2025-01"
+"2025-01",
+"2026-11"
 ],
 "check": "Check",
-"note": "Sellers confirm Redmi Note 13 Pro+, Redmi Note 14 Pro 5G, Redmi Note 14 Pro+ 5G, Redmi Note 14 Pro, Poco X7, Redmi Note 14 Pro 4G. The rest match on specs: test before swapping. PanzerGlass (LMT) lists Redmi Note 14 Pro/Pro+ and 13 Pro+; Displex sells one full-cover glass for Note 13 Pro+ / Note 14 Pro+. Curved screens. PanzerGlass sells one glass for the Redmi Note 14 Pro 5G, 14 Pro+ and 13 Pro+. PanzerGlass sells one glass for the Redmi Note 13 Pro+, Redmi Note 14 Pro and Redmi Note 14 Pro+ 5G (MP.cz). COOL sells one tempered glass for the Poco X7, Redmi Note 13 Pro+, Redmi Note 14 Pro 5G and Redmi Note 14 Pro+ 5G. 3MK HardGlass Max is sold for Redmi Note 14 Pro 4G / 5G / Pro+; MyScreen 3D lists 14 Pro / 14 Pro+. Curved screens: full-cover glass. PanzerGlass sells one glass for the Redmi Note 14 Pro, Redmi Note 14 Pro 5G and Redmi Note 14 Pro+ 5G (MP.cz). Tech-Protect sells one glass for the Poco X7, Redmi Note 14 Pro 4G, Redmi Note 14 Pro 5G and Redmi Note 14 Pro+ 5G (tech-protect.eu). Rosso sells one glass for the Poco X7 and Redmi Note 14 Pro 5G (GSMpunt). Tactical sells one tempered glass for the Poco X7, Redmi Note 14 Pro 4G and Redmi Note 14 Pro 5G. Tech-Protect sells one tempered glass for the Redmi Note 14 Pro 5G and Redmi Note 14 Pro+ 5G. A shop sells one tempered glass for the Poco X7, Redmi Note 14 Pro and Redmi Note 14 Pro 5G. 3MK sells one glass for the Redmi Note 14 Pro, Redmi Note 14 Pro+ 5G (Home Screen)",
+"note": "Sellers confirm Redmi Note 13 Pro+, Redmi Note 14 Pro 5G, Redmi Note 14 Pro+ 5G, Redmi Note 14 Pro, Poco X7, Redmi Note 14 Pro 4G, Redmi M100 Pro. The rest match on specs: test before swapping. PanzerGlass (LMT) lists Redmi Note 14 Pro/Pro+ and 13 Pro+; Displex sells one full-cover glass for Note 13 Pro+ / Note 14 Pro+. Curved screens. PanzerGlass sells one glass for the Redmi Note 14 Pro 5G, 14 Pro+ and 13 Pro+. PanzerGlass sells one glass for the Redmi Note 13 Pro+, Redmi Note 14 Pro and Redmi Note 14 Pro+ 5G (MP.cz). COOL sells one tempered glass for the Poco X7, Redmi Note 13 Pro+, Redmi Note 14 Pro 5G and Redmi Note 14 Pro+ 5G. 3MK HardGlass Max is sold for Redmi Note 14 Pro 4G / 5G / Pro+; MyScreen 3D lists 14 Pro / 14 Pro+. Curved screens: full-cover glass. PanzerGlass sells one glass for the Redmi Note 14 Pro, Redmi Note 14 Pro 5G and Redmi Note 14 Pro+ 5G (MP.cz). Tech-Protect sells one glass for the Poco X7, Redmi Note 14 Pro 4G, Redmi Note 14 Pro 5G and Redmi Note 14 Pro+ 5G (tech-protect.eu). Rosso sells one glass for the Poco X7 and Redmi Note 14 Pro 5G (GSMpunt). Tactical sells one tempered glass for the Poco X7, Redmi Note 14 Pro 4G and Redmi Note 14 Pro 5G. Tech-Protect sells one tempered glass for the Redmi Note 14 Pro 5G and Redmi Note 14 Pro+ 5G. A shop sells one tempered glass for the Poco X7, Redmi Note 14 Pro and Redmi Note 14 Pro 5G. 3MK sells one glass for the Redmi Note 14 Pro, Redmi Note 14 Pro+ 5G (Home Screen). Rebrand of the same phone",
 "device": "Phone",
 "sources": [
 [
@@ -69987,6 +70060,10 @@
 [
 "Home Screen (3MK): Tempered glass 3MK HardGlass Max Lite for Redmi Note 14 Pro / 14 Pro+ Plus 5G",
 "https://homescreen.pl/en/redmi-note-14-pro-plus/109016-tempered-glass-3mk-hardglass-max-lite-for-redmi-note-14-pro-14-pro-plus-5g-5903108637091.html"
+],
+[
+"Beebom / SlashGear: Redmi M100 Pro is a rebrand of Redmi Note 14 Pro",
+"https://gadgets.beebom.com/news/redmi-m100-pro-launched-in-china-key-specs-pricing-availability"
 ]
 ],
 "codes": [
@@ -69996,7 +70073,8 @@
 "24115RA8EC, 24115RA8EI",
 "",
 "24095PCADG",
-"24116RACCG"
+"24116RACCG",
+""
 ],
 "screens": [
 "6.67in",
@@ -70005,7 +70083,8 @@
 "6.67in",
 "6.67in",
 "6.67in",
-"6.67in"
+"6.67in",
+""
 ],
 "dims": [
 "161.4 x 74.2 x 8.9 mm",
@@ -70014,7 +70093,8 @@
 "162.5 x 74.7 x 8.8 mm",
 "162.16 x 74.92 x 8.24 mm",
 "162.3 x 74.4 x 8.4 mm",
-"162.2 x 74.9 x 8.2 mm"
+"162.2 x 74.9 x 8.2 mm",
+""
 ],
 "tags": [
 "fingerprint",
@@ -72922,6 +73002,28 @@
 "XIA"
 ],
 "models": [
+"Redmi M100"
+],
+"released": [
+"2026-08"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.9in"
+],
+"dims": [
+"170.12 x 78.42 x 8.8 mm"
+]
+},
+{
+"id": "XIA-1188",
+"brand": "Xiaomi / Redmi / Poco",
+"brands": [
+"XIA"
+],
+"models": [
 "Poco M8x"
 ],
 "released": [
@@ -72938,7 +73040,7 @@
 ]
 },
 {
-"id": "XIA-1188",
+"id": "XIA-1189",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -72966,7 +73068,7 @@
 ]
 },
 {
-"id": "XIA-1189",
+"id": "XIA-1190",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -72994,7 +73096,7 @@
 ]
 },
 {
-"id": "XIA-1190",
+"id": "XIA-1191",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73019,7 +73121,7 @@
 ]
 },
 {
-"id": "XIA-1191",
+"id": "XIA-1192",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73047,7 +73149,7 @@
 ]
 },
 {
-"id": "XIA-1192",
+"id": "XIA-1193",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73063,7 +73165,7 @@
 "device": "Phone"
 },
 {
-"id": "XIA-1193",
+"id": "XIA-1194",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73091,7 +73193,7 @@
 ]
 },
 {
-"id": "XIA-1194",
+"id": "XIA-1195",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73113,7 +73215,7 @@
 ]
 },
 {
-"id": "XIA-1195",
+"id": "XIA-1196",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73149,7 +73251,7 @@
 ]
 },
 {
-"id": "XIA-1196",
+"id": "XIA-1197",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
 "XIA"
@@ -73168,6 +73270,47 @@
 ],
 "dims": [
 "162.91 x 77.93 x 8.65 mm"
+]
+},
+{
+"id": "XIA-1198",
+"brand": "Xiaomi / Redmi / Poco",
+"brands": [
+"XIA"
+],
+"models": [
+"Redmi R80"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.9in"
+],
+"dims": [
+"171.56 x 79.47 x 7.99 mm"
+]
+},
+{
+"id": "XIA-1199",
+"brand": "Xiaomi / Redmi / Poco",
+"brands": [
+"XIA"
+],
+"models": [
+"Xiaomi 18"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.4in"
 ]
 },
 {
@@ -81239,6 +81382,25 @@
 "check": "Check",
 "note": "",
 "device": "Phone"
+},
+{
+"id": "NOK-1222",
+"brand": "Nokia / HMD",
+"brands": [
+"NOK"
+],
+"models": [
+"HMD Rise"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.52in"
+]
 },
 {
 "id": "NOK-2001",
@@ -90211,16 +90373,18 @@
 "vivo T5 Pro",
 "vivo Y600 Turbo",
 "vivo S2",
-"vivo iQOO Z11"
+"vivo iQOO Z11",
+"vivo V80 Lite 5G (Pakistan)"
 ],
 "released": [
 "2026-04",
 "2026-05",
 "2026-08",
+"2026-08",
 "2026-08"
 ],
 "check": "Check",
-"note": "Sellers confirm vivo S2, vivo iQOO Z11. The rest match on specs: test before swapping. Mietubl sells one tempered glass for the vivo T5 Pro, vivo Y600 Pro, vivo Y600 Turbo and vivo iQOO Z11 (Mietubl). Flipkart sellers WonReza, ArmourPro and Gadget Glow sell one glass for the iQOO Z11 and S2; ArmourPro's is UV glass. WonReza and ArmourPro also name the vivo T5, but GSMArena gives the T5 a 6.75in screen and 166.6 mm body (Z11: 6.83in, 163.7 mm), so test that one first. No listing pairs iQOO Z11 with T5 Pro",
+"note": "Sellers confirm vivo S2, vivo iQOO Z11, vivo V80 Lite 5G (Pakistan). The rest match on specs: test before swapping. Mietubl sells one tempered glass for the vivo T5 Pro, vivo Y600 Pro, vivo Y600 Turbo and vivo iQOO Z11 (Mietubl). Flipkart sellers WonReza, ArmourPro and Gadget Glow sell one glass for the iQOO Z11 and S2; ArmourPro's is UV glass. WonReza and ArmourPro also name the vivo T5, but GSMArena gives the T5 a 6.75in screen and 166.6 mm body (Z11: 6.83in, 163.7 mm), so test that one first. No listing pairs iQOO Z11 with T5 Pro. Rebrand of the same phone",
 "device": "Phone",
 "sources": [
 [
@@ -90238,11 +90402,16 @@
 [
 "Flipkart (Gadget Glow)",
 "https://www.flipkart.com/gadget-glow-edge-tempered-glass-iqoo-z11-5g-z11-vivo-s2-5g/p/itm2a78b6c288d50?pid=ACCHRF3QTHFFM5ZH"
+],
+[
+"Beebom / SlashGear: vivo V80 Lite 5G (Pakistan) is a rebrand of vivo S2",
+"https://gadgets.beebom.com/news/vivo-v80-lite-5g-launched-in-pakistan-key-specs-pricing-availability"
 ]
 ],
 "codes": [
 "V2568",
 "V2553A",
+"",
 "",
 ""
 ],
@@ -90250,13 +90419,15 @@
 "6.83in",
 "6.83in",
 "6.83in",
-"6.83in"
+"6.83in",
+""
 ],
 "dims": [
 "163.7 x 76.2 x 8.3 mm",
 "163.7 x 76.2 x 8.3 mm",
 "164.4 x 75.3 x 8 mm",
-"163.7 x 76.2 x 8.3 mm"
+"163.7 x 76.2 x 8.3 mm",
+""
 ],
 "tags": [
 "uv"
@@ -90719,6 +90890,44 @@
 "VIV"
 ],
 "models": [
+"vivo V80 Lite 5G"
+],
+"released": [
+"2026-09"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.83in"
+]
+},
+{
+"id": "VIV-1236",
+"brand": "vivo / iQOO",
+"brands": [
+"VIV"
+],
+"models": [
+"vivo Y600i"
+],
+"released": [
+"2026-09"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.87in"
+]
+},
+{
+"id": "VIV-1237",
+"brand": "vivo / iQOO",
+"brands": [
+"VIV"
+],
+"models": [
 "vivo iQOO Z11xa"
 ],
 "released": [
@@ -90729,7 +90938,7 @@
 "device": "Phone"
 },
 {
-"id": "VIV-1236",
+"id": "VIV-1238",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90765,7 +90974,7 @@
 ]
 },
 {
-"id": "VIV-1237",
+"id": "VIV-1239",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90781,7 +90990,26 @@
 "device": "Phone"
 },
 {
-"id": "VIV-1238",
+"id": "VIV-1240",
+"brand": "vivo / iQOO",
+"brands": [
+"VIV"
+],
+"models": [
+"vivo Y600"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.83in"
+]
+},
+{
+"id": "VIV-1241",
 "brand": "vivo / iQOO",
 "brands": [
 "VIV"
@@ -90791,6 +91019,82 @@
 ],
 "released": [
 "2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Phone"
+},
+{
+"id": "VIV-1242",
+"brand": "vivo / iQOO",
+"brands": [
+"VIV"
+],
+"models": [
+"vivo Y32 5G"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.87in"
+]
+},
+{
+"id": "VIV-1243",
+"brand": "vivo / iQOO",
+"brands": [
+"VIV"
+],
+"models": [
+"vivo Y6k"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.74in"
+],
+"dims": [
+"167.4 x 77.1 x 8.39 mm"
+]
+},
+{
+"id": "VIV-1244",
+"brand": "vivo / iQOO",
+"brands": [
+"VIV"
+],
+"models": [
+"vivo V80 FE"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.59in"
+]
+},
+{
+"id": "VIV-1245",
+"brand": "vivo / iQOO",
+"brands": [
+"VIV"
+],
+"models": [
+"vivo iQOO 16s"
+],
+"released": [
+"2026-12"
 ],
 "check": "Check",
 "note": "",
@@ -104023,6 +104327,95 @@
 "HUA"
 ],
 "models": [
+"Huawei Enjoy 100"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Phone"
+},
+{
+"id": "HUA-1248",
+"brand": "Huawei",
+"brands": [
+"HUA"
+],
+"models": [
+"Huawei Enjoy 100 Pro"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Phone"
+},
+{
+"id": "HUA-1249",
+"brand": "Huawei",
+"brands": [
+"HUA"
+],
+"models": [
+"Huawei Enjoy 100 Pro Max"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.84in"
+]
+},
+{
+"id": "HUA-1250",
+"brand": "Huawei",
+"brands": [
+"HUA"
+],
+"models": [
+"Huawei Mate 90 Air"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"7in"
+]
+},
+{
+"id": "HUA-1251",
+"brand": "Huawei",
+"brands": [
+"HUA"
+],
+"models": [
+"Huawei Pura 90 Plus"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.8in"
+]
+},
+{
+"id": "HUA-1252",
+"brand": "Huawei",
+"brands": [
+"HUA"
+],
+"models": [
 "Huawei OSTA O1 Pro"
 ],
 "released": [
@@ -104031,6 +104424,28 @@
 "check": "Check",
 "note": "",
 "device": "Phone"
+},
+{
+"id": "HUA-1253",
+"brand": "Huawei",
+"brands": [
+"HUA"
+],
+"models": [
+"Huawei Mate X8"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "Foldable: glass is for the outer (cover) screen",
+"device": "Phone",
+"screens": [
+"6.54in"
+],
+"tags": [
+"cover"
+]
 },
 {
 "id": "HUA-2001",
@@ -107472,6 +107887,28 @@
 ],
 "dims": [
 "46.5 x 41 x 11.3 mm"
+]
+},
+{
+"id": "HUA-3072",
+"brand": "Huawei",
+"brands": [
+"HUA"
+],
+"models": [
+"Huawei Watch Air"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Wearable",
+"screens": [
+"1.92in"
+],
+"dims": [
+"43.1 x 39.2 x 6.9 mm"
 ]
 },
 {
@@ -112688,6 +113125,82 @@
 "HON"
 ],
 "models": [
+"Honor Win 2"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.89in"
+]
+},
+{
+"id": "HON-1148",
+"brand": "Honor",
+"brands": [
+"HON"
+],
+"models": [
+"Honor Win RT 2"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.89in"
+]
+},
+{
+"id": "HON-1149",
+"brand": "Honor",
+"brands": [
+"HON"
+],
+"models": [
+"Honor Win Turbo 2"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.89in"
+]
+},
+{
+"id": "HON-1150",
+"brand": "Honor",
+"brands": [
+"HON"
+],
+"models": [
+"Honor X8e"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.87in"
+]
+},
+{
+"id": "HON-1151",
+"brand": "Honor",
+"brands": [
+"HON"
+],
+"models": [
 "Honor X9e s"
 ],
 "released": [
@@ -112698,7 +113211,26 @@
 "device": "Phone"
 },
 {
-"id": "HON-1148",
+"id": "HON-1152",
+"brand": "Honor",
+"brands": [
+"HON"
+],
+"models": [
+"Honor Choice T20"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.78in"
+]
+},
+{
+"id": "HON-1153",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112714,7 +113246,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1149",
+"id": "HON-1154",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -112730,7 +113262,7 @@
 "device": "Phone"
 },
 {
-"id": "HON-1150",
+"id": "HON-1155",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -113488,6 +114020,28 @@
 },
 {
 "id": "HON-2027",
+"brand": "Honor",
+"brands": [
+"HON"
+],
+"models": [
+"Honor Win Tablet"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"8.4in"
+],
+"dims": [
+"189.34 x 121.48 x 6.1 mm"
+]
+},
+{
+"id": "HON-2028",
 "brand": "Honor",
 "brands": [
 "HON"
@@ -139231,6 +139785,101 @@
 ]
 },
 {
+"id": "AMZ-2039",
+"brand": "Amazon",
+"brands": [
+"AMZ"
+],
+"models": [
+"Amazon Alexa Tablet 11"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"11in"
+]
+},
+{
+"id": "AMZ-2040",
+"brand": "Amazon",
+"brands": [
+"AMZ"
+],
+"models": [
+"Amazon Alexa Tablet 12 Pro"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"12in"
+]
+},
+{
+"id": "AMZ-2041",
+"brand": "Amazon",
+"brands": [
+"AMZ"
+],
+"models": [
+"Amazon Alexa Tablet 8"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"8.7in"
+]
+},
+{
+"id": "AMZ-2042",
+"brand": "Amazon",
+"brands": [
+"AMZ"
+],
+"models": [
+"Amazon Kids Tablet 11"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"11in"
+]
+},
+{
+"id": "AMZ-2043",
+"brand": "Amazon",
+"brands": [
+"AMZ"
+],
+"models": [
+"Amazon Kids Tablet 8.7"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"8.7in"
+]
+},
+{
 "id": "AMO-1001",
 "brand": "Amoi",
 "brands": [
@@ -153826,6 +154475,25 @@
 ],
 "dims": [
 "171.5 x 79.9 x 8.8 mm"
+]
+},
+{
+"id": "CPD-1051",
+"brand": "Coolpad",
+"brands": [
+"CPD"
+],
+"models": [
+"Coolpad Cool X Wide"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.38in"
 ]
 },
 {
@@ -170321,6 +170989,25 @@
 "device": "Phone"
 },
 {
+"id": "ITE-1062",
+"brand": "itel",
+"brands": [
+"ITE"
+],
+"models": [
+"itel A300+"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.78in"
+]
+},
+{
 "id": "ITE-2001",
 "brand": "itel",
 "brands": [
@@ -171371,6 +172058,44 @@
 ],
 "dims": [
 "138 x 70.5 x 6.3 mm"
+]
+},
+{
+"id": "KAR-1037",
+"brand": "Karbonn",
+"brands": [
+"KAR"
+],
+"models": [
+"Karbonn Rebel"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.75in"
+]
+},
+{
+"id": "KAR-1038",
+"brand": "Karbonn",
+"brands": [
+"KAR"
+],
+"models": [
+"Karbonn Rebel Pro"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.7in"
 ]
 },
 {
@@ -175636,6 +176361,22 @@
 "device": "Phone"
 },
 {
+"id": "LAV-1164",
+"brand": "Lava",
+"brands": [
+"LAV"
+],
+"models": [
+"Lava Bold N4 5G"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone"
+},
+{
 "id": "LAV-3001",
 "brand": "Lava",
 "brands": [
@@ -178373,6 +179114,25 @@
 ],
 "tags": [
 "fingerprint"
+]
+},
+{
+"id": "MEI-1072",
+"brand": "Meizu",
+"brands": [
+"MEI"
+],
+"models": [
+"Meizu 30"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.56in"
 ]
 },
 {
@@ -185828,6 +186588,28 @@
 ],
 "dims": [
 "174.2 x 82.3 x 18.5 mm"
+]
+},
+{
+"id": "OUK-1064",
+"brand": "Oukitel",
+"brands": [
+"OUK"
+],
+"models": [
+"Oukitel C18"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.517in"
+],
+"dims": [
+"163.6 x 75.9 x 9.3 mm"
 ]
 },
 {
@@ -196275,6 +197057,47 @@
 ]
 },
 {
+"id": "SHA-1041",
+"brand": "Sharp",
+"brands": [
+"SHA"
+],
+"models": [
+"Sharp Aquos sense11"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.2in"
+]
+},
+{
+"id": "SHA-1042",
+"brand": "Sharp",
+"brands": [
+"SHA"
+],
+"models": [
+"Sharp Simple Smartphone 8"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.1in"
+],
+"dims": [
+"165 x 73 x 9.2 mm"
+]
+},
+{
 "id": "SIE-1001",
 "brand": "Siemens",
 "brands": [
@@ -205881,6 +206704,28 @@
 "check": "Check",
 "note": "",
 "device": "Phone"
+},
+{
+"id": "ULE-1075",
+"brand": "Ulefone",
+"brands": [
+"ULE"
+],
+"models": [
+"Ulefone Armor 35 Pro"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.78in"
+],
+"dims": [
+"179.6 x 84.1 x 19.8 mm"
+]
 },
 {
 "id": "ULE-2001",
@@ -240463,6 +241308,25 @@
 ]
 },
 {
+"id": "SUU-3023",
+"brand": "Suunto",
+"brands": [
+"SUU"
+],
+"models": [
+"Suunto Race 3S"
+],
+"released": [
+"2026-10"
+],
+"check": "Check",
+"note": "",
+"device": "Wearable",
+"screens": [
+"1.32in"
+]
+},
+{
 "id": "COR-3001",
 "brand": "Coros",
 "brands": [
@@ -240812,6 +241676,28 @@
 ],
 "tags": [
 "measure"
+]
+},
+{
+"id": "COR-3017",
+"brand": "Coros",
+"brands": [
+"COR"
+],
+"models": [
+"Coros Vertix 4"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Wearable",
+"screens": [
+"1.47in"
+],
+"dims": [
+"49.4 x 49.4 x 13.8 mm"
 ]
 },
 {
@@ -242725,6 +243611,25 @@
 "BOX"
 ],
 "models": [
+"Boox Go 10.3 Gen II Lumi"
+],
+"released": [
+"2026-03"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"10.3in"
+]
+},
+{
+"id": "BOX-2045",
+"brand": "Onyx Boox",
+"brands": [
+"BOX"
+],
+"models": [
 "Boox Go 6 Gen II"
 ],
 "released": [
@@ -242741,7 +243646,7 @@
 ]
 },
 {
-"id": "BOX-2045",
+"id": "BOX-2046",
 "brand": "Onyx Boox",
 "brands": [
 "BOX"
@@ -242763,7 +243668,7 @@
 ]
 },
 {
-"id": "BOX-2046",
+"id": "BOX-2047",
 "brand": "Onyx Boox",
 "brands": [
 "BOX"
@@ -242785,7 +243690,7 @@
 ]
 },
 {
-"id": "BOX-2047",
+"id": "BOX-2048",
 "brand": "Onyx Boox",
 "brands": [
 "BOX"
@@ -242807,7 +243712,7 @@
 ]
 },
 {
-"id": "BOX-2048",
+"id": "BOX-2049",
 "brand": "Onyx Boox",
 "brands": [
 "BOX"
@@ -243524,6 +244429,25 @@
 "PKB"
 ],
 "models": [
+"PocketBook Verta Color"
+],
+"released": [
+"2026-11"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"6in"
+]
+},
+{
+"id": "PKB-2034",
+"brand": "PocketBook",
+"brands": [
+"PKB"
+],
+"models": [
 "PocketBook Verta"
 ],
 "released": [
@@ -243537,6 +244461,47 @@
 ],
 "dims": [
 "154 x 111 x 7 mm"
+]
+},
+{
+"id": "XTE-2001",
+"brand": "Xteink",
+"brands": [
+"XTE"
+],
+"models": [
+"Xteink X3"
+],
+"released": [
+"2026-04"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"3.7in"
+],
+"dims": [
+"97.6 x 63.7 x 5.1 mm"
+]
+},
+{
+"id": "XTE-2002",
+"brand": "Xteink",
+"brands": [
+"XTE"
+],
+"models": [
+"Xteink X4 Pro"
+],
+"released": [
+"2026-07"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"4.3in"
 ]
 }
 ]

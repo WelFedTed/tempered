@@ -43222,5 +43222,47 @@
    }
   ],
   "note": "Mietubl sells one tempered glass for the Poco M8 Power, Redmi Note 17 and Redmi Note 17 (China) (Mietubl)."
+ },
+ {
+  "models": [
+   "Galaxy Z Fold8 Ultra",
+   "Samsung W27"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Beebom / SlashGear: Samsung W27 is a rebrand of Galaxy Z Fold8 Ultra",
+    "url": "https://www.slashgear.com/2324002/samsung-gadgets-products-coming-out-november/"
+   }
+  ],
+  "note": "Rebrand of the same phone"
+ },
+ {
+  "models": [
+   "Redmi Note 14 Pro",
+   "Redmi M100 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Beebom / SlashGear: Redmi M100 Pro is a rebrand of Redmi Note 14 Pro",
+    "url": "https://gadgets.beebom.com/news/redmi-m100-pro-launched-in-china-key-specs-pricing-availability"
+   }
+  ],
+  "note": "Rebrand of the same phone"
+ },
+ {
+  "models": [
+   "vivo S2",
+   "vivo V80 Lite 5G (Pakistan)"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Beebom / SlashGear: vivo V80 Lite 5G (Pakistan) is a rebrand of vivo S2",
+    "url": "https://gadgets.beebom.com/news/vivo-v80-lite-5g-launched-in-pakistan-key-specs-pricing-availability"
+   }
+  ],
+  "note": "Rebrand of the same phone"
  }
 ]

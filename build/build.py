@@ -884,6 +884,7 @@ BRANDS = [
  ['RMK', 'reMarkable', 'E-ink tablets (Tablet range)'],
  ['BOX', 'Onyx Boox', 'Main e-reader and e-ink tablet lines (Tablet range). Boox releases many variants: check the screen size. Release months approximate'],
  ['PKB', 'PocketBook', 'Main e-readers (Tablet range). Release months approximate'],
+ ['XTE', 'Xteink', 'Pocket e-readers (Tablet range). Release months approximate'],
 ]
 for sz, g in UNI_GROUP.items():
     for m in g['members'][1:]:

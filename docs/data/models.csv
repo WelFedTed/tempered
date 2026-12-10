@@ -822,6 +822,7 @@ Galaxy S25 Edge,SAM-1442,Samsung,Phone,2025-05,"SM-S937U, SM-S937U1, SM-S937B, S
 Galaxy S26+,SAM-1442,Samsung,Phone,2026-02,"SM-S947B, SM-S947B/DS, SM-S947U, SM-S947U1, SM-S947W, SM-S947N, SM-S9470, SM-S947E, SM-S947E/DS",6.7in,158.4 x 75.8 x 7.3
 Galaxy Z Fold7,SAM-1443,Samsung,Phone,2025-07,"SM-F966B, SM-F966B/DS, SM-F966U, SM-F966U1",6.5in,158.4 x 72.8 x 8.9
 Galaxy Z Fold8 Ultra,SAM-1443,Samsung,Phone,2026-07,"SM-F976B, SM-F976B/DS, SM-F976U, SM-F976U1",6.5in,158.4 x 72.8 x 8.9
+Samsung W27,SAM-1443,Samsung,Phone,2026-11,,,
 Galaxy Z Flip7,SAM-1444,Samsung,Phone,2025-07,"SM-F766B, SM-F766B/DS, SM-F766U, SM-F766U1",4.1in,85.5 x 75.2 x 13.7
 Galaxy Z Flip8,SAM-1444,Samsung,Phone,2026-07,"SM-F776B, SM-F776B/DS, SM-F776U, SM-F776U1",4.1in,85.7 x 75.4 x 13.1
 Galaxy Z TriFold,SAM-1445,Samsung,Phone,2025-12,"SM-F968B, SM-F968B/DS, SM-D639B, SM-D639B/DS, SM-D639U, SM-D639U1, SM-D639N, SM-D6390",6.5in,159.2 x 75 x 12.9
@@ -1644,6 +1645,7 @@ OnePlus Pad Go 2,ONE-2004,OnePlus + Oppo,Tablet,2025-10,"OPD2504, OPD2505",12.1i
 Oppo Pad 5 Matte Display,ONE-2004,OnePlus + Oppo,Tablet,2025-12,"OPD2501, OPD2502",12.1in,266 x 192.8 x 6.8
 OnePlus Pad 4,ONE-2005,OnePlus,Tablet,2026-04,,13.2in,289.7 x 209.8 x 5.9
 OnePlus Pad 3 Pro,ONE-2005,OnePlus,Tablet,2026-06,OPD2513,13.2in,289.7 x 209.8 x 5.9
+OnePlus Pad Go 2r,ONE-2006,OnePlus,Tablet,2026-12,,12.61in,
 OnePlus Band,ONE-3001,OnePlus,Wearable,2021-01,,1.1in,40.4 x 17.6 x 11.95
 OnePlus Watch,ONE-3002,OnePlus,Wearable,2021-03,,1.39in,46.4 x 46.4 x 10.9
 OnePlus Nord Watch,ONE-3003,OnePlus,Wearable,2022-10,OPBBE221,1.78in,45.2 x 37.2 x 10.4
@@ -3014,6 +3016,7 @@ Motorola Edge 70 Max,MOT-1270,Motorola,Phone,2026-07,,6.82in,164 x 77 x 8.3
 Moto G77 Power,MOT-1271,Motorola,Phone,2026-07,,6.72in,166.2 x 76.5 x 8.9
 Motorola Signature 27,MOT-1272,Motorola,Phone,2026-09,,6.78in,162.01 x 77.04 x 7.99
 Motorola Edge 70 Neo,MOT-1273,Motorola,Phone,2026-10,,6.8in,162.7 x 75.7 x 8.49
+Moto G47 Power,MOT-1274,Motorola,Phone,2026-10,,6.67in,
 Motorola XOOM MZ600,MOT-2001,Motorola,Tablet,2011-02,,10.1in,249.1 x 167.8 x 12.9
 Motorola XOOM MZ601,MOT-2001,Motorola,Tablet,2011-02,,10.1in,249.1 x 167.8 x 12.9
 Motorola XOOM MZ604,MOT-2001,Motorola,Tablet,2011-02,,10.1in,249.1 x 167.8 x 12.9
@@ -3040,6 +3043,7 @@ Moto Watch 120,MOT-3010,Motorola,Wearable,2024-08,,1.43in,50.6 x 44.6 x 11
 Moto Watch Fit,MOT-3011,Motorola,Wearable,2025-04,,1.9in,44.5 x 38 x 9.5
 Moto Watch,MOT-3012,Motorola,Wearable,2026-01,,1.43in,47 x 47 x 12
 Moto Watch Ultra,MOT-3013,Motorola,Wearable,2026-05,,1.5in,46.3 x 46.3 x 12.1
+Moto Watch 2 Fit,MOT-3014,Motorola,Wearable,2026-11,,1.85in,
 Xiaomi Mi 1S,XIA-1001,Xiaomi / Redmi / Poco,Phone,2012-08,,4.0in,125 x 63 x 11.9
 Xiaomi Mi 2,XIA-1002,Xiaomi / Redmi / Poco,Phone,2012-08,,4.3in,126 x 62 x 10.2
 Xiaomi Mi 2S,XIA-1002,Xiaomi / Redmi / Poco,Phone,2013-04,,4.3in,126 x 62 x 10.2
@@ -3375,6 +3379,7 @@ Redmi Note 14 Pro+ 5G (India),XIA-1135,Xiaomi / Redmi / Poco,Phone,2024-09,"2411
 Redmi Note 14 Pro,XIA-1135,Xiaomi / Redmi / Poco,Phone,2025-01,,6.67in,162.16 x 74.92 x 8.24
 Poco X7,XIA-1135,Xiaomi / Redmi / Poco,Phone,2025-01,24095PCADG,6.67in,162.3 x 74.4 x 8.4
 Redmi Note 14 Pro 4G,XIA-1135,Xiaomi / Redmi / Poco,Phone,2025-01,24116RACCG,6.67in,162.2 x 74.9 x 8.2
+Redmi M100 Pro,XIA-1135,Xiaomi / Redmi / Poco,Phone,2026-11,,,
 Xiaomi 14 Pro,XIA-1136,Xiaomi / Redmi / Poco,Phone,2023-10,23116PN5BC,6.73in,161.4 x 75.3 x 8.5
 Xiaomi 14 Ultra,XIA-1136,Xiaomi / Redmi / Poco,Phone,2024-02,"24031PN0DC, 24030PN60G",6.73in,161.4 x 75.3 x 9.2
 Poco C65,XIA-1137,Xiaomi / Redmi / Poco,Phone,2023-11,"2310FPCA4G, 2310FPCA4I",6.74in,168 x 78 x 8.1
@@ -3501,16 +3506,19 @@ Poco F9 Pro,XIA-1185,Xiaomi / Redmi / Poco,Phone,2026-08,,6.59in,157.49 x 75.25 
 Redmi K100 Pro,XIA-1185,Xiaomi / Redmi / Poco,Phone,2026-08,,6.59in,157.49 x 75.25 x 8.55
 Poco F9 Ultra,XIA-1186,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,163.49 x 77.94 x 8.74
 Redmi K100 Pro Max,XIA-1186,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,163.49 x 77.94 x 8.45
-Poco M8x,XIA-1187,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,170.1 x 78.4 x 8.8
-Xiaomi 18 Pro,XIA-1188,Xiaomi / Redmi / Poco,Phone,2026-09,,6.4in,151.8 x 72 x 8.46
-Xiaomi 18 Pro Max,XIA-1189,Xiaomi / Redmi / Poco,Phone,2026-09,,6.9in,163.39 x 77.6 x 8.39
-Xiaomi 18 Fold,XIA-1190,Xiaomi / Redmi / Poco,Phone,2026-09,,,
-Poco X8,XIA-1191,Xiaomi / Redmi / Poco,Phone,2026-09,,6.83in,163.45 x 78.27 x 8.6
-Poco X8 Power,XIA-1192,Xiaomi / Redmi / Poco,Phone,2026-09,,,
-Redmi 17 5G,XIA-1193,Xiaomi / Redmi / Poco,Phone,2026-09,,6.9in,170.12 x 78.42 x 8.8
-Poco X8s,XIA-1194,Xiaomi / Redmi / Poco,Phone,2026-10,,6.35in,151.1 x 71.8 x 8.06
-Redmi 17C 5G,XIA-1195,Xiaomi / Redmi / Poco,Phone,2026-10,,6.9in,171.6 x 79.5 x 8.1
-Redmi K100,XIA-1196,Xiaomi / Redmi / Poco,Phone,2026-10,,6.83in,162.91 x 77.93 x 8.65
+Redmi M100,XIA-1187,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,170.12 x 78.42 x 8.8
+Poco M8x,XIA-1188,Xiaomi / Redmi / Poco,Phone,2026-08,,6.9in,170.1 x 78.4 x 8.8
+Xiaomi 18 Pro,XIA-1189,Xiaomi / Redmi / Poco,Phone,2026-09,,6.4in,151.8 x 72 x 8.46
+Xiaomi 18 Pro Max,XIA-1190,Xiaomi / Redmi / Poco,Phone,2026-09,,6.9in,163.39 x 77.6 x 8.39
+Xiaomi 18 Fold,XIA-1191,Xiaomi / Redmi / Poco,Phone,2026-09,,,
+Poco X8,XIA-1192,Xiaomi / Redmi / Poco,Phone,2026-09,,6.83in,163.45 x 78.27 x 8.6
+Poco X8 Power,XIA-1193,Xiaomi / Redmi / Poco,Phone,2026-09,,,
+Redmi 17 5G,XIA-1194,Xiaomi / Redmi / Poco,Phone,2026-09,,6.9in,170.12 x 78.42 x 8.8
+Poco X8s,XIA-1195,Xiaomi / Redmi / Poco,Phone,2026-10,,6.35in,151.1 x 71.8 x 8.06
+Redmi 17C 5G,XIA-1196,Xiaomi / Redmi / Poco,Phone,2026-10,,6.9in,171.6 x 79.5 x 8.1
+Redmi K100,XIA-1197,Xiaomi / Redmi / Poco,Phone,2026-10,,6.83in,162.91 x 77.93 x 8.65
+Redmi R80,XIA-1198,Xiaomi / Redmi / Poco,Phone,2026-11,,6.9in,171.56 x 79.47 x 7.99
+Xiaomi 18,XIA-1199,Xiaomi / Redmi / Poco,Phone,2026-12,,6.4in,
 Xiaomi Mi Pad 7.9,XIA-2001,Xiaomi / Redmi / Poco,Tablet,2014-03,,7.9in,202 x 135.4 x 8.5
 Xiaomi Mi Pad 2,XIA-2002,Xiaomi / Redmi / Poco,Tablet,2015-11,,7.9in,200.4 x 132.6 x 7
 Xiaomi Mi Pad 3,XIA-2002,Xiaomi / Redmi / Poco,Tablet,2017-04,,7.9in,200.4 x 132.6 x 7
@@ -3891,6 +3899,7 @@ HMD Luma,NOK-1218,Nokia / HMD,Phone,2026-02,,6.67in,165.7 x 76.5 x 8.7
 HMD Vibe2,NOK-1219,Nokia / HMD,Phone,2026-05,TA-1764,6.75in,168 x 77.7 x 8.6
 HMD Arc 2,NOK-1220,Nokia / HMD,Phone,2026-07,,6.52in,
 HMD Vibe 2 Pro 5G,NOK-1221,Nokia / HMD,Phone,2026-09,,,
+HMD Rise,NOK-1222,Nokia / HMD,Phone,2026-12,,6.52in,
 Nokia Lumia 2520,NOK-2001,Nokia / HMD,Tablet,2013-10,,10.1in,267 x 168 x 8.9
 Nokia N1,NOK-2002,Nokia / HMD,Tablet,2014-11,,7.9in,200.7 x 138.6 x 6.9
 Nokia T20,NOK-2003,Nokia / HMD,Tablet,2021-10,"TA-1397, TA-1394, TA-1392",10.4in,247.6 x 157.5 x 7.8
@@ -4461,6 +4470,7 @@ vivo T5 Pro,VIV-1219,vivo / iQOO,Phone,2026-04,V2568,6.83in,163.7 x 76.2 x 8.3
 vivo Y600 Turbo,VIV-1219,vivo / iQOO,Phone,2026-05,V2553A,6.83in,163.7 x 76.2 x 8.3
 vivo S2,VIV-1219,vivo / iQOO,Phone,2026-08,,6.83in,164.4 x 75.3 x 8
 vivo iQOO Z11,VIV-1219,vivo / iQOO,Phone,2026-08,,6.83in,163.7 x 76.2 x 8.3
+vivo V80 Lite 5G (Pakistan),VIV-1219,vivo / iQOO,Phone,2026-08,,,
 vivo Y600 Pro,VIV-1220,vivo / iQOO,Phone,2026-04,V2561A,6.83in,163.9 x 76.5 x 8.2
 vivo iQOO 15T,VIV-1221,vivo / iQOO,Phone,2026-05,V2564A,6.82in,163.4 x 76.7 x 8.3
 vivo S60,VIV-1222,vivo / iQOO,Phone,2026-05,V2571A,6.59in,157.5 x 74.3 x 7.9
@@ -4477,10 +4487,17 @@ vivo iQOO 16,VIV-1231,vivo / iQOO,Phone,2026-09,,6.85in,163.75 x 76.9 x 8.3
 vivo X500,VIV-1232,vivo / iQOO,Phone,2026-09,,6.59in,157.01 x 74.49 x 8.15
 vivo X500 Pro,VIV-1233,vivo / iQOO,Phone,2026-09,,6.36in,151.78 x 71.92 x 7.95
 vivo X500 Pro Max,VIV-1234,vivo / iQOO,Phone,2026-09,,6.85in,163.32 x 76.82 x 7.95
-vivo iQOO Z11xa,VIV-1235,vivo / iQOO,Phone,2026-09,,,
-vivo V80,VIV-1236,vivo / iQOO,Phone,2026-10,,6.59in,157.52 x 74.33 x 7.69
-vivo S2 FE,VIV-1237,vivo / iQOO,Phone,2026-10,,,
-vivo iQOO Neo12,VIV-1238,vivo / iQOO,Phone,2026-10,,,
+vivo V80 Lite 5G,VIV-1235,vivo / iQOO,Phone,2026-09,,6.83in,
+vivo Y600i,VIV-1236,vivo / iQOO,Phone,2026-09,,6.87in,
+vivo iQOO Z11xa,VIV-1237,vivo / iQOO,Phone,2026-09,,,
+vivo V80,VIV-1238,vivo / iQOO,Phone,2026-10,,6.59in,157.52 x 74.33 x 7.69
+vivo S2 FE,VIV-1239,vivo / iQOO,Phone,2026-10,,,
+vivo Y600,VIV-1240,vivo / iQOO,Phone,2026-10,,6.83in,
+vivo iQOO Neo12,VIV-1241,vivo / iQOO,Phone,2026-10,,,
+vivo Y32 5G,VIV-1242,vivo / iQOO,Phone,2026-11,,6.87in,
+vivo Y6k,VIV-1243,vivo / iQOO,Phone,2026-11,,6.74in,167.4 x 77.1 x 8.39
+vivo V80 FE,VIV-1244,vivo / iQOO,Phone,2026-12,,6.59in,
+vivo iQOO 16s,VIV-1245,vivo / iQOO,Phone,2026-12,,,
 vivo Pad,VIV-2001,vivo / iQOO,Tablet,2022-04,,11.0in,253.2 x 164.7 x 6.6
 vivo Pad2,VIV-2002,vivo / iQOO,Tablet,2023-04,,12.1in,266 x 191.6 x 6.6
 vivo iQOO Pad,VIV-2002,vivo / iQOO,Tablet,2023-05,,12.1in,266 x 191.6 x 6.6
@@ -5183,7 +5200,13 @@ Huawei Mate 90,HUA-1243,Huawei,Phone,2026-10,,,
 Huawei Mate 90 Pro,HUA-1244,Huawei,Phone,2026-10,,,
 Huawei Mate 90 Pro Max,HUA-1245,Huawei,Phone,2026-10,,,
 Huawei Mate 90 RS Ultimate Design,HUA-1246,Huawei,Phone,2026-10,,,
-Huawei OSTA O1 Pro,HUA-1247,Huawei,Phone,2026-11,,,
+Huawei Enjoy 100,HUA-1247,Huawei,Phone,2026-10,,,
+Huawei Enjoy 100 Pro,HUA-1248,Huawei,Phone,2026-10,,,
+Huawei Enjoy 100 Pro Max,HUA-1249,Huawei,Phone,2026-10,,6.84in,
+Huawei Mate 90 Air,HUA-1250,Huawei,Phone,2026-11,,7in,
+Huawei Pura 90 Plus,HUA-1251,Huawei,Phone,2026-11,,6.8in,
+Huawei OSTA O1 Pro,HUA-1252,Huawei,Phone,2026-11,,,
+Huawei Mate X8,HUA-1253,Huawei,Phone,2026-12,,6.54in,
 Huawei IDEOS S7,HUA-2001,Huawei,Tablet,2010-01,,7.0in,209 x 108 x 15.5
 Huawei IDEOS S7 Slim,HUA-2002,Huawei,Tablet,2011-02,,7.0in,200 x 109.5 x 12.5
 Huawei IDEOS S7 Slim CDMA,HUA-2002,Huawei,Tablet,2011-02,,7.0in,200 x 109.5 x 12.5
@@ -5342,6 +5365,7 @@ Huawei Watch 6 46mm,HUA-3068,Huawei,Wearable,2026-09,,1.5in,46.4 x 46.4 x 10.9
 Huawei Watch 6 Pro 43mm,HUA-3069,Huawei,Wearable,2026-09,,1.38in,43.5 x 43.5 x 10.2
 Huawei Watch 6 Pro 46mm,HUA-3070,Huawei,Wearable,2026-09,,1.5in,46.4 x 46.4 x 10.9
 Huawei Watch D3,HUA-3071,Huawei,Wearable,2026-09,,1.92in,46.5 x 41 x 11.3
+Huawei Watch Air,HUA-3072,Huawei,Wearable,2026-12,,1.92in,43.1 x 39.2 x 6.9
 Honor U8860,HON-1001,Honor,Phone,2011-09,,4.0in,122 x 61 x 11
 Honor 2,HON-1002,Honor + Huawei,Phone,2012-10,,4.5in,134 x 67.5 x 10.5
 Huawei Ascend G615,HON-1002,Honor + Huawei,Phone,2013-01,G615-U10,4.5in,134 x 67.5 x 10.5
@@ -5613,10 +5637,15 @@ Honor Magic9,HON-1143,Honor,Phone,2026-09,,6.37in,151 x 72.28 x 8.49
 Honor Magic9 Super Edition,HON-1144,Honor,Phone,2026-09,,,
 Honor Magic9 Pro Max,HON-1145,Honor,Phone,2026-09,,6.8in,161.64 x 76.98 x 8.59
 Honor X9e Pro,HON-1146,Honor,Phone,2026-09,,6.8in,162.2 x 77 x 8.08
-Honor X9e s,HON-1147,Honor,Phone,2026-10,,,
-Honor 700,HON-1148,Honor,Phone,2026-11,,,
-Honor 700 Pro,HON-1149,Honor,Phone,2026-11,,,
-Honor 700S,HON-1150,Honor,Phone,2026-11,,,
+Honor Win 2,HON-1147,Honor,Phone,2026-10,,6.89in,
+Honor Win RT 2,HON-1148,Honor,Phone,2026-10,,6.89in,
+Honor Win Turbo 2,HON-1149,Honor,Phone,2026-10,,6.89in,
+Honor X8e,HON-1150,Honor,Phone,2026-10,,6.87in,
+Honor X9e s,HON-1151,Honor,Phone,2026-10,,,
+Honor Choice T20,HON-1152,Honor,Phone,2026-11,,6.78in,
+Honor 700,HON-1153,Honor,Phone,2026-11,,,
+Honor 700 Pro,HON-1154,Honor,Phone,2026-11,,,
+Honor 700S,HON-1155,Honor,Phone,2026-11,,,
 Honor Pad 2,HON-2001,Honor,Tablet,2016-10,,8.0in,209.3 x 123 x 8.1
 Honor Tab 5,HON-2002,Honor + Huawei,Tablet,2019-03,"JDN2-W09HN, JDN2-W09",8.0in,204.2 x 122.2 x 8.2
 Huawei MediaPad M5 Lite 8,HON-2002,Honor + Huawei,Tablet,2019-03,JDN2-L09,8.0in,204.2 x 122.2 x 8.2
@@ -5655,7 +5684,8 @@ Honor Pad X7,HON-2024,Honor,Tablet,2025-07,,8.7in,211.8 x 124.8 x 8
 Honor MagicPad4,HON-2025,Honor,Tablet,2026-02,,12.3in,273.4 x 178.8 x 4.8
 Honor MagicPad 3 Pro 12.3,HON-2025,Honor,Tablet,2026-04,YLE-W09,12.3in,273.4 x 178.8 x 4.8
 Honor Pad 10 Pro,HON-2026,Honor,Tablet,2026-04,ROL-W00,11.5in,259.1 x 179.1 x 6.1
-Honor Tablet X10 Mini,HON-2027,Honor,Tablet,2026-10,,,
+Honor Win Tablet,HON-2027,Honor,Tablet,2026-10,,8.4in,189.34 x 121.48 x 6.1
+Honor Tablet X10 Mini,HON-2028,Honor,Tablet,2026-10,,,
 Honor Band 4,HON-3001,Honor,Wearable,2018-09,,0.95in,43 x 17.2 x 11.5
 Honor Band 5,HON-3002,Honor,Wearable,2019-07,,0.95in,43 x 17.2 x 11.5
 Honor MagicWatch 2 42mm,HON-3003,Honor,Wearable,2019-11,,1.2in,
@@ -6935,6 +6965,11 @@ Kindle Paperwhite Kids (2026),AMZ-2037,Amazon,Tablet,2026-10,,7in,174.7 x 126.8 
 Kindle Colorsoft (2026),AMZ-2038,Amazon,Tablet,2026-10,,7in,
 Kindle Colorsoft Signature Edition (2026),AMZ-2038,Amazon,Tablet,2026-10,,7in,
 Kindle Colorsoft Kids (2026),AMZ-2038,Amazon,Tablet,2026-10,,7in,
+Amazon Alexa Tablet 11,AMZ-2039,Amazon,Tablet,2026-10,,11in,
+Amazon Alexa Tablet 12 Pro,AMZ-2040,Amazon,Tablet,2026-10,,12in,
+Amazon Alexa Tablet 8,AMZ-2041,Amazon,Tablet,2026-10,,8.7in,
+Amazon Kids Tablet 11,AMZ-2042,Amazon,Tablet,2026-10,,11in,
+Amazon Kids Tablet 8.7,AMZ-2043,Amazon,Tablet,2026-10,,8.7in,
 Amoi E850,AMO-1001,Amoi,Phone,2006-05,,2.4in,102 x 54 x 20
 Amoi E72,AMO-1002,Amoi,Phone,2007-06,,2.0in,100 x 44.8 x 14.8
 Amoi E76,AMO-1003,Amoi,Phone,2007-06,,2.2in,100 x 51 x 16.8
@@ -7647,6 +7682,7 @@ Coolpad Cool 40i,CPD-1047,Coolpad,Phone,2024-12,,6.56in,166.2 x 77 x 8.3
 Coolpad X100,CPD-1048,Coolpad,Phone,2025-02,,6.78in,169 x 76.3 x 8.6
 Coolpad C35,CPD-1049,Coolpad,Phone,2025-05,,6.75in,167.4 x 77.6 x 8.5
 Coolpad C35 Plus,CPD-1050,Coolpad,Phone,2026-01,,6.9in,171.5 x 79.9 x 8.8
+Coolpad Cool X Wide,CPD-1051,Coolpad,Phone,2026-11,,6.38in,
 Cubot C20,CUB-1001,Cubot,Phone,2020-06,,6.18in,155 x 74 x 10
 Cubot C30,CUB-1002,Cubot,Phone,2020-06,,6.4in,157.1 x 76.4 x 8.5
 Cubot X30,CUB-1002,Cubot,Phone,2020-06,,6.4in,157.1 x 76.4 x 8.5
@@ -8476,6 +8512,7 @@ itel Zeno F30,ITE-1058,itel,Phone,2026-07,,,
 itel A300C,ITE-1059,itel,Phone,2026-09,,,
 itel Zeno 300,ITE-1060,itel,Phone,2026-09,,,
 itel City 300,ITE-1061,itel,Phone,2026-10,,,
+itel A300+,ITE-1062,itel,Phone,2026-12,,6.78in,
 itel Pad One,ITE-2001,itel,Tablet,2023-06,,10.1in,241.4 x 160.2 x 8.2
 itel VistaTab 30,ITE-2002,itel,Tablet,2024-09,,11.0in,
 itel VistaTab 30 Pro,ITE-2003,itel,Tablet,2025-03,,13.2in,
@@ -8527,6 +8564,8 @@ Karbonn Titanium S19,KAR-1033,Karbonn,Phone,2014-08,,5.0in,
 Karbonn Sparkle V,KAR-1034,Karbonn,Phone,2014-09,,4.5in,132 x 67 x 9.2
 Karbonn Titanium Wind W4,KAR-1035,Karbonn,Phone,2014-09,,4.0in,125.1 x 64.3 x 11
 Karbonn Titanium Mach Two S360,KAR-1036,Karbonn,Phone,2015-03,,5.0in,138 x 70.5 x 6.3
+Karbonn Rebel,KAR-1037,Karbonn,Phone,2026-11,,6.75in,
+Karbonn Rebel Pro,KAR-1038,Karbonn,Phone,2026-11,,6.7in,
 Karbonn Smart Tab2,KAR-2001,Karbonn,Tablet,2012-06,,7.0in,
 Karbonn Smart Tab 10,KAR-2002,Karbonn,Tablet,2012-06,,9.7in,
 Karbonn Smart Tab 7,KAR-2003,Karbonn,Tablet,2012-06,,8.0in,
@@ -8742,6 +8781,7 @@ Lava Shark 2 Pro,LAV-1160,Lava,Phone,2026-09,,,
 Lava Virat Curve,LAV-1161,Lava,Phone,2026-09,,,
 Lava Aura Curve,LAV-1162,Lava,Phone,2026-10,,6.67in,162.26 x 73.51 x 8.55
 Lava Smart 4 Pro,LAV-1163,Lava,Phone,2026-11,,,
+Lava Bold N4 5G,LAV-1164,Lava,Phone,2026-12,,,
 Lava Prowatch VN,LAV-3001,Lava,Wearable,2024-04,,1.96in,
 Lava Prowatch ZN,LAV-3002,Lava,Wearable,2024-04,,1.43in,
 Lava Prowatch V1,LAV-3003,Lava,Wearable,2025-01,,1.85in,
@@ -8870,6 +8910,7 @@ Meizu Note 22,MEI-1069,Meizu,Phone,2025-05,,6.78in,167.6 x 75.8 x 9.2
 Meizu Note 16 Pro,MEI-1070,Meizu,Phone,2025-05,,6.78in,163.8 x 76.2 x 8.4
 Meizu Note 22 Pro,MEI-1070,Meizu,Phone,2025-05,,6.78in,163.8 x 76.2 x 8.4
 Meizu 22,MEI-1071,Meizu,Phone,2025-09,,6.3in,152 x 71 x 8.2
+Meizu 30,MEI-1072,Meizu,Phone,2026-12,,6.56in,
 Meizu Watch,MEI-3001,Meizu,Wearable,2021-05,,1.78in,46 x 38.4 x 13
 Micromax W900,MMX-1001,Micromax,Phone,2010-02,,3.2in,112 x 55 x 14.2
 Micromax A60,MMX-1002,Micromax,Phone,2010-06,,2.8in,106.8 x 59.2 x 14
@@ -9251,6 +9292,7 @@ Oukitel WP500 Ultra,OUK-1060,Oukitel,Phone,2026-03,,6.78in,177.2 x 82.6 x 22.9
 Oukitel WP68 Air,OUK-1061,Oukitel,Phone,2026-03,,6.88in,178.4 x 83.2 x 11.9
 Oukitel C67,OUK-1062,Oukitel,Phone,2026-04,,6.73in,163.8 x 78.6 x 8.7
 Oukitel G7,OUK-1063,Oukitel,Phone,2026-06,,6.52in,174.2 x 82.3 x 18.5
+Oukitel C18,OUK-1064,Oukitel,Phone,2026-11,,6.517in,163.6 x 75.9 x 9.3
 Oukitel RT1,OUK-2001,Oukitel,Tablet,2021-11,,10.1in,
 Oukitel RT2,OUK-2002,Oukitel,Tablet,2022-09,,10.1in,
 Oukitel RT3,OUK-2003,Oukitel,Tablet,2022-12,,8.0in,
@@ -9738,6 +9780,8 @@ Sharp Aquos sense9,SHA-1038,Sharp,Phone,2024-10,"SH-M29SG, SH-53E, SH-M29",6.1in
 Sharp Aquos sense10,SHA-1038,Sharp,Phone,2025-10,,6.1in,149 x 73 x 8.9
 Sharp Aquos wish5,SHA-1039,Sharp,Phone,2025-05,"SH-AC05, SH-M32",6.6in,166 x 76 x 8.8
 Sharp Aquos R11,SHA-1040,Sharp,Phone,2026-06,"SH-51G, SH-M35",6.5in,156 x 74 x 8.9
+Sharp Aquos sense11,SHA-1041,Sharp,Phone,2026-11,,6.2in,
+Sharp Simple Smartphone 8,SHA-1042,Sharp,Phone,2026-12,,6.1in,165 x 73 x 9.2
 Siemens SX45,SIE-1001,Siemens,Phone,2001-06,,,134 x 87 x 26
 Siemens SX1,SIE-1002,Siemens,Phone,2003-08,,2.2in,109 x 56 x 19
 Sonim XP6,SNM-1001,Sonim,Phone,2014-11,,2.63in,137 x 64.5 x 20.5
@@ -10195,6 +10239,7 @@ Ulefone Note 22,ULE-1071,Ulefone,Phone,2026-05,,5.0in,135.6 x 70.2 x 11.1
 Ulefone Note 23,ULE-1072,Ulefone,Phone,2026-07,,6.56in,165 x 76.5 x 8.8
 Ulefone Armor 22 Pro,ULE-1073,Ulefone,Phone,2026-08,,,
 Ulefone Armor 24 Pro,ULE-1074,Ulefone,Phone,2026-08,,,
+Ulefone Armor 35 Pro,ULE-1075,Ulefone,Phone,2026-12,,6.78in,179.6 x 84.1 x 19.8
 Ulefone Tab A7,ULE-2001,Ulefone,Tablet,2021-05,,10.1in,243.6 x 162.4 x 7.9
 Ulefone Tab A8,ULE-2002,Ulefone,Tablet,2023-01,,10.1in,238.7 x 157.5 x 7.4
 Ulefone Armor Pad,ULE-2003,Ulefone,Tablet,2023-03,,8.0in,213 x 128.8 x 14
@@ -12183,6 +12228,7 @@ Suunto Run,SUU-3019,Suunto,Wearable,2025-05,,1.32in,46 x 46 x 11.5
 Suunto Race 2,SUU-3020,Suunto,Wearable,2025-08,,1.5in,49 x 49 x 12.5
 Suunto Vertical 2,SUU-3021,Suunto,Wearable,2025-08,,1.5in,49 x 49 x 13.6
 Suunto Run 2,SUU-3022,Suunto,Wearable,2026-09,,1.32in,46 x 46 x 11.7
+Suunto Race 3S,SUU-3023,Suunto,Wearable,2026-10,,1.32in,
 Coros Pace,COR-3001,Coros,Wearable,2018-10,,1.2in,
 Coros Apex 42mm,COR-3002,Coros,Wearable,2019-01,,,
 Coros Apex 46mm,COR-3003,Coros,Wearable,2019-01,,,
@@ -12199,6 +12245,7 @@ Coros Nomad,COR-3013,Coros,Wearable,2025-08,,1.3in,47.8 x 47.8 x 14.8
 Coros Apex 4,COR-3014,Coros,Wearable,2025-10,,1.3in,46.2 x 46.2 x 13.7
 Coros Pace 4,COR-3015,Coros,Wearable,2025-11,,1.2in,43.4 x 43.4 x 11.8
 Coros Pace 4 Pro,COR-3016,Coros,Wearable,2026-09,,1.47in,47.6 x 47.6 x 11.8
+Coros Vertix 4,COR-3017,Coros,Wearable,2026-11,,1.47in,49.4 x 49.4 x 13.8
 Withings Steel HR,WIT-3001,Withings + Nokia / HMD,Wearable,2016-09,,,
 Nokia Steel HR,WIT-3001,Withings + Nokia / HMD,Wearable,2017-06,,,
 Withings Pulse HR,WIT-3002,Withings,Wearable,2019-01,,0.75in,44.4 x 18.16 x 10.45
@@ -12298,11 +12345,12 @@ Boox Tab X C,BOX-2040,Onyx Boox,Tablet,2025-04,,13.3in,287.5 x 243 x 5.3
 Boox Note Air5 C,BOX-2041,Onyx Boox,Tablet,2025-09,,10.3in,225 x 192 x 5.8
 Boox Palma 2 Pro,BOX-2042,Onyx Boox,Tablet,2025-09,,6.13in,159 x 80 x 8.8
 Boox Go 10.3 Gen II,BOX-2043,Onyx Boox,Tablet,2026-03,,10.3in,235 x 183 x 4.8
-Boox Go 6 Gen II,BOX-2044,Onyx Boox,Tablet,2026-06,,6in,149 x 109 x 6.8
-Boox Note Air6 C,BOX-2045,Onyx Boox,Tablet,2026-09,,10.3in,225 x 192 x 5.8
-Boox Note Mini C,BOX-2046,Onyx Boox,Tablet,2026-09,,8.52in,187.7 x 156 x 6
-Boox Palma 3,BOX-2047,Onyx Boox,Tablet,2026-10,,6.13in,159 x 78 x 7.8
-Boox Picco,BOX-2048,Onyx Boox,Tablet,2026-10,,3.97in,105.5 x 62 x 5.5
+Boox Go 10.3 Gen II Lumi,BOX-2044,Onyx Boox,Tablet,2026-03,,10.3in,
+Boox Go 6 Gen II,BOX-2045,Onyx Boox,Tablet,2026-06,,6in,149 x 109 x 6.8
+Boox Note Air6 C,BOX-2046,Onyx Boox,Tablet,2026-09,,10.3in,225 x 192 x 5.8
+Boox Note Mini C,BOX-2047,Onyx Boox,Tablet,2026-09,,8.52in,187.7 x 156 x 6
+Boox Palma 3,BOX-2048,Onyx Boox,Tablet,2026-10,,6.13in,159 x 78 x 7.8
+Boox Picco,BOX-2049,Onyx Boox,Tablet,2026-10,,3.97in,105.5 x 62 x 5.5
 PocketBook 301,PKB-2001,PocketBook,Tablet,2008-10,,,
 PocketBook 360,PKB-2002,PocketBook,Tablet,2009-11,,,
 PocketBook 611 Basic,PKB-2003,PocketBook,Tablet,2011-06,,6in,176.38 x 122.6 x 9.7
@@ -12341,4 +12389,7 @@ PocketBook Verse Lite,PKB-2029,PocketBook,Tablet,2025-04,,,
 PocketBook InkPad One,PKB-2030,PocketBook,Tablet,2026-02,,,
 PocketBook Era Lite,PKB-2031,PocketBook,Tablet,2026-06,,7in,155 x 134.3 x 7.8
 PocketBook InkPad Eo 2,PKB-2032,PocketBook,Tablet,2026-09,,,
-PocketBook Verta,PKB-2033,PocketBook,Tablet,2026-11,,6in,154 x 111 x 7
+PocketBook Verta Color,PKB-2033,PocketBook,Tablet,2026-11,,6in,
+PocketBook Verta,PKB-2034,PocketBook,Tablet,2026-11,,6in,154 x 111 x 7
+Xteink X3,XTE-2001,Xteink,Tablet,2026-04,,3.7in,97.6 x 63.7 x 5.1
+Xteink X4 Pro,XTE-2002,Xteink,Tablet,2026-07,,4.3in,
