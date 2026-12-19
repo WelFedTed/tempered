@@ -6086,8 +6086,8 @@
   "source": "https://www.notebookcheck.net/Coolpad-s-wide-screen-smartphone-launches-in-China-for-the-equivalent-of-150.1445165.0.html"
  },
  "vivo V80 FE": {
-  "screen": "6.59in",
-  "source": "https://www.notebookcheck.net/Vivo-reveals-mid-range-phone-with-Zeiss-cameras-and-7-000mAh-battery.1441233.0.html"
+  "dims": "157.78 x 74.53 x 7.76 mm",
+  "source": "https://www.gizbot.com/mobile/news/vivo-v80-fe-and-v70-fe-compared-what-changes-what-remains-same-130465.html"
  },
  "vivo Y32 5G": {
   "screen": "6.87in",
@@ -6237,5 +6237,13 @@
  "Xiaomi Watch 6": {
   "screen": "1.54in",
   "source": "https://meydo.ai/blogs/news/xiaomi-18-china-launch-eight-products"
+ },
+ "OnePlus Turbo 7": {
+  "screen": "6.78in",
+  "source": "https://gadgets.beebom.com/news/oneplus-turbo-7-series-launch-china-specifications-pricing-availability"
+ },
+ "itel A300x": {
+  "screen": "6.6in",
+  "source": "https://gadgets.beebom.com/news/itel-a300x-unveiled-specs-features"
  }
 }

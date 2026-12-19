@@ -43810,5 +43810,48 @@
   ],
   "note": "An unbranded tempered glass is sold for the Redmi K40, Redmi K40 Pro and Redmi K40S (Othoba).",
   "weak": true
+ },
+ {
+  "models": [
+   "Oppo Find X9 Pro",
+   "Oppo Find X10 Pro Max"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Coolblue: Just in Case Tempered Glass OPPO Find X9 Pro / X10 Pro Max Screen Protector",
+    "url": "https://www.coolblue.nl/en/product/975796/just-in-case-tempered-glass-oppo-find-x9-pro-x10-pro-max-screen-protector.html"
+   }
+  ],
+  "note": "Just in Case sells one tempered glass for the Oppo Find X9 Pro and Find X10 Pro Max (Coolblue)."
+ },
+ {
+  "models": [
+   "Oppo Find X9 Pro",
+   "OnePlus 15"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Home Screen (Bizon): Bizon Glass Edge 2 Oppo Find X9 Pro / OnePlus 15 black frame",
+    "url": "https://homescreen.pl/en/oppo-find-x9-pro/121290-bizon-glass-edge-2-oppo-find-x9-pro-oneplus-15-black-frame-5900415721642.html"
+   }
+  ],
+  "note": "Bizon sells one tempered glass for the Oppo Find X9 Pro and OnePlus 15 (Home Screen)."
+ },
+ {
+  "models": [
+   "Oppo Find X9",
+   "Oppo Find X10"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Coolblue: Just in Case Tempered Glass OPPO Find X9/X10 Screen Protector",
+    "url": "https://www.coolblue.nl/en/product/975795/just-in-case-tempered-glass-oppo-find-x9-x10-screen-protector.html"
+   }
+  ],
+  "note": "Just in Case sells one tempered glass for the Oppo Find X9 and Find X10 (Coolblue), but the bodies differ by about 0.5 mm: test fit.",
+  "weak": true
  }
 ]

@@ -1837,4 +1837,5 @@ EXTRA4 = """
 2026-12|P|LAV|Lava Bold N4 Pro 4G
 2026-12|T|XIA|Redmi Pad 3
 2026-12|W|XIA|Xiaomi Watch 6
+2026-12|P|ITE|itel A300x
 """

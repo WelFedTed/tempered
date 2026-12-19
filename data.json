@@ -30787,12 +30787,16 @@
 "2026-04"
 ],
 "check": "Confirmed",
-"note": "Dux Ducis sells one tempered glass for the Oppo Find X9 and Oppo Find X9s. Mietubl sells one tempered glass for the Honor Magic8 and Oppo Find X9s (Mietubl)",
+"note": "Dux Ducis sells one tempered glass for the Oppo Find X9 and Oppo Find X9s. Just in Case sells one tempered glass for the Oppo Find X9 and Find X10 (Coolblue), but the bodies differ by about 0.5 mm: test fit. Mietubl sells one tempered glass for the Honor Magic8 and Oppo Find X9s (Mietubl)",
 "device": "Phone",
 "sources": [
 [
 "Dux Ducis (mobile-universe.ch): Oppo Find X9/X9s",
 "https://www.mobile-universe.ch/weitere-modelle/oppo/oppo-find-x9-huellen-zubehoer/oppo-find-x9-huellen-displayschutz/oppo-find-x9-displayschutz/dux-ducis-oppo-find-x9-schutzglas-displayschutz-hd-2-5d-u-series-schwarz_228342_133959"
+],
+[
+"Coolblue: Just in Case Tempered Glass OPPO Find X9/X10 Screen Protector",
+"https://www.coolblue.nl/en/product/975795/just-in-case-tempered-glass-oppo-find-x9-x10-screen-protector.html"
 ],
 [
 "Mietubl: Mietubl screen protector compatible models: Oppo FIND X9S, Honor MAGIC 8",
@@ -30820,27 +30824,68 @@
 },
 {
 "id": "P-OPP-1187",
-"brand": "Oppo",
+"brand": "Oppo + OnePlus",
 "brands": [
-"OPP"
+"OPP",
+"ONE"
 ],
 "models": [
-"Oppo Find X9 Pro"
+"Oppo Find X9 Pro",
+"OnePlus 15",
+"Oppo Find X10 Pro Max"
 ],
 "released": [
-"2025-10"
+"2025-10",
+"2025-10",
+"2026-09"
 ],
-"check": "Check",
-"note": "",
+"check": "Confirmed",
+"note": "Just in Case sells one tempered glass for the Oppo Find X9 Pro and Find X10 Pro Max (Coolblue). Bizon sells one tempered glass for the Oppo Find X9 Pro and OnePlus 15 (Home Screen). Glass is sold for the OnePlus 15 alone (3MK via Home Screen, Crong via Home Screen, Bizon via Home Screen). Glass is sold for the Oppo Find X10 Pro Max alone (3MK via Home Screen, PanzerGlass via MP.cz)",
 "device": "Phone",
+"sources": [
+[
+"Coolblue: Just in Case Tempered Glass OPPO Find X9 Pro / X10 Pro Max Screen Protector",
+"https://www.coolblue.nl/en/product/975796/just-in-case-tempered-glass-oppo-find-x9-pro-x10-pro-max-screen-protector.html"
+],
+[
+"Home Screen (Bizon): Bizon Glass Edge 2 Oppo Find X9 Pro / OnePlus 15 black frame",
+"https://homescreen.pl/en/oppo-find-x9-pro/121290-bizon-glass-edge-2-oppo-find-x9-pro-oneplus-15-black-frame-5900415721642.html"
+],
+[
+"Home Screen (3MK): 3MK HardGlass Max OnePlus 15 5G black",
+"https://homescreen.pl/en/oneplus-15/142757-3mk-hardglass-max-oneplus-15-5g-black-5903108758406.html"
+],
+[
+"Home Screen (3MK): 3MK HardGlass OnePlus 15 5G",
+"https://homescreen.pl/en/oneplus-15/134725-3mk-hardglass-oneplus-15-5g-5903108739894.html"
+],
+[
+"Home Screen (Crong): Crong 3D Armour Glass Lite OnePlus 15",
+"https://homescreen.pl/en/oneplus-15/134484-crong-3d-armour-glass-lite-oneplus-15-5904310708098.html"
+],
+[
+"Home Screen (3MK): 3MK HardGlass Oppo Find X10 Pro Max",
+"https://homescreen.pl/en/oppo-find-x10-pro-max/151809-3mk-hardglass-oppo-find-x10-pro-max-5903108799447.html"
+],
+[
+"MP.cz (PanzerGlass): Tvrzen\u00e9 sklo PanzerGlass OPPO Find X10 Pro Max",
+"https://www.mp.cz/tvrzene-sklo-panzerglass-oppo-find-x10-pro-max-p-304633"
+]
+],
 "codes": [
-"CPH2791, PLG110"
+"CPH2791, PLG110",
+"CPH2747, CPH2745, PLK110, CPH2749",
+""
 ],
 "screens": [
+"6.78in",
+"6.78in",
 "6.78in"
 ],
 "dims": [
-"161.3 x 76.5 x 8.3 mm"
+"161.3 x 76.5 x 8.3 mm",
+"161.4 x 76.7 x 8.1 mm",
+"161.32 x 76.57 x 8.4 mm"
 ],
 "tags": [
 "fingerprint"
@@ -31486,7 +31531,7 @@
 "2026-09"
 ],
 "check": "Confirmed",
-"note": "Glass is sold for the Oppo Find X10 alone (Insmat, PanzerGlass via MP.cz)",
+"note": "Glass is sold for the Oppo Find X10 alone (Insmat, PanzerGlass via MP.cz). Just in Case sells one tempered glass for the Oppo Find X9 and Find X10 (Coolblue), but the bodies differ by about 0.5 mm: test fit",
 "device": "Phone",
 "sources": [
 [
@@ -31496,6 +31541,10 @@
 [
 "MP.cz (PanzerGlass): Tvrzen\u00e9 sklo PanzerGlass OPPO Find X10",
 "https://www.mp.cz/tvrzene-sklo-panzerglass-oppo-find-x10-p-304634"
+],
+[
+"Coolblue: Just in Case Tempered Glass OPPO Find X9/X10 Screen Protector",
+"https://www.coolblue.nl/en/product/975795/just-in-case-tempered-glass-oppo-find-x9-x10-screen-protector.html"
 ]
 ],
 "screens": [
@@ -31512,38 +31561,6 @@
 "OPP"
 ],
 "models": [
-"Oppo Find X10 Pro Max"
-],
-"released": [
-"2026-09"
-],
-"check": "Confirmed",
-"note": "Glass is sold for the Oppo Find X10 Pro Max alone (3MK via Home Screen, PanzerGlass via MP.cz)",
-"device": "Phone",
-"sources": [
-[
-"Home Screen (3MK): 3MK HardGlass Oppo Find X10 Pro Max",
-"https://homescreen.pl/en/oppo-find-x10-pro-max/151809-3mk-hardglass-oppo-find-x10-pro-max-5903108799447.html"
-],
-[
-"MP.cz (PanzerGlass): Tvrzen\u00e9 sklo PanzerGlass OPPO Find X10 Pro Max",
-"https://www.mp.cz/tvrzene-sklo-panzerglass-oppo-find-x10-pro-max-p-304633"
-]
-],
-"screens": [
-"6.78in"
-],
-"dims": [
-"161.32 x 76.57 x 8.4 mm"
-]
-},
-{
-"id": "P-OPP-1204",
-"brand": "Oppo",
-"brands": [
-"OPP"
-],
-"models": [
 "Oppo Find X10E"
 ],
 "released": [
@@ -31554,7 +31571,7 @@
 "device": "Phone"
 },
 {
-"id": "P-OPP-1205",
+"id": "P-OPP-1204",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31582,7 +31599,7 @@
 ]
 },
 {
-"id": "P-OPP-1206",
+"id": "P-OPP-1205",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31598,7 +31615,7 @@
 "device": "Phone"
 },
 {
-"id": "P-OPP-1207",
+"id": "P-OPP-1206",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31620,7 +31637,7 @@
 ]
 },
 {
-"id": "P-OPP-1208",
+"id": "P-OPP-1207",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31639,7 +31656,7 @@
 ]
 },
 {
-"id": "P-OPP-1209",
+"id": "P-OPP-1208",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31661,7 +31678,7 @@
 ]
 },
 {
-"id": "P-OPP-1210",
+"id": "P-OPP-1209",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -31683,7 +31700,7 @@
 ]
 },
 {
-"id": "P-OPP-1211",
+"id": "P-OPP-1210",
 "brand": "Oppo",
 "brands": [
 "OPP"
@@ -33861,48 +33878,6 @@
 "ONE"
 ],
 "models": [
-"OnePlus 15"
-],
-"released": [
-"2025-10"
-],
-"check": "Confirmed",
-"note": "Glass is sold for the OnePlus 15 alone (3MK via Home Screen, Crong via Home Screen, Bizon via Home Screen)",
-"device": "Phone",
-"sources": [
-[
-"Home Screen (3MK): 3MK HardGlass Max OnePlus 15 5G black",
-"https://homescreen.pl/en/oneplus-15/142757-3mk-hardglass-max-oneplus-15-5g-black-5903108758406.html"
-],
-[
-"Home Screen (3MK): 3MK HardGlass OnePlus 15 5G",
-"https://homescreen.pl/en/oneplus-15/134725-3mk-hardglass-oneplus-15-5g-5903108739894.html"
-],
-[
-"Home Screen (Crong): Crong 3D Armour Glass Lite OnePlus 15",
-"https://homescreen.pl/en/oneplus-15/134484-crong-3d-armour-glass-lite-oneplus-15-5904310708098.html"
-]
-],
-"codes": [
-"CPH2747, CPH2745, PLK110, CPH2749"
-],
-"screens": [
-"6.78in"
-],
-"dims": [
-"161.4 x 76.7 x 8.1 mm"
-],
-"tags": [
-"fingerprint"
-]
-},
-{
-"id": "P-ONE-1038",
-"brand": "OnePlus",
-"brands": [
-"ONE"
-],
-"models": [
 "OnePlus Turbo 6",
 "OnePlus Turbo 6V",
 "OnePlus Nord 6",
@@ -33963,7 +33938,7 @@
 ]
 },
 {
-"id": "P-ONE-1039",
+"id": "P-ONE-1038",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -33991,7 +33966,7 @@
 ]
 },
 {
-"id": "P-ONE-1040",
+"id": "P-ONE-1039",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34013,7 +33988,7 @@
 ]
 },
 {
-"id": "P-ONE-1041",
+"id": "P-ONE-1040",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34045,7 +34020,7 @@
 ]
 },
 {
-"id": "P-ONE-1042",
+"id": "P-ONE-1041",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34061,7 +34036,7 @@
 "device": "Phone"
 },
 {
-"id": "P-ONE-1043",
+"id": "P-ONE-1042",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34083,7 +34058,7 @@
 ]
 },
 {
-"id": "P-ONE-1044",
+"id": "P-ONE-1043",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34105,7 +34080,7 @@
 ]
 },
 {
-"id": "P-ONE-1045",
+"id": "P-ONE-1044",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34133,7 +34108,7 @@
 ]
 },
 {
-"id": "P-ONE-1046",
+"id": "P-ONE-1045",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34149,7 +34124,7 @@
 "device": "Phone"
 },
 {
-"id": "P-ONE-1047",
+"id": "P-ONE-1046",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34171,7 +34146,7 @@
 ]
 },
 {
-"id": "P-ONE-1048",
+"id": "P-ONE-1047",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34193,7 +34168,7 @@
 ]
 },
 {
-"id": "P-ONE-1049",
+"id": "P-ONE-1048",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -34206,10 +34181,13 @@
 ],
 "check": "Check",
 "note": "",
-"device": "Phone"
+"device": "Phone",
+"screens": [
+"6.78in"
+]
 },
 {
-"id": "P-ONE-1050",
+"id": "P-ONE-1049",
 "brand": "OnePlus",
 "brands": [
 "ONE"
@@ -91404,8 +91382,8 @@
 "check": "Check",
 "note": "",
 "device": "Phone",
-"screens": [
-"6.59in"
+"dims": [
+"157.78 x 74.53 x 7.76 mm"
 ]
 },
 {
@@ -171467,6 +171445,25 @@
 "device": "Phone",
 "screens": [
 "6.78in"
+]
+},
+{
+"id": "P-ITE-1063",
+"brand": "itel",
+"brands": [
+"ITE"
+],
+"models": [
+"itel A300x"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.6in"
 ]
 },
 {

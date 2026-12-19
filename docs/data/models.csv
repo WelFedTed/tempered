@@ -1459,7 +1459,9 @@ Oppo A6 Max,P-OPP-1185,Oppo,Phone,2025-09,,6.8in,
 Oppo Find X9,P-OPP-1186,Oppo + Honor,Phone,2025-10,"CPH2797, PLJ110",6.59in,157 x 73.9 x 8
 Honor Magic8,P-OPP-1186,Oppo + Honor,Phone,2025-10,"BKQ-AN80, BKQ-AN00",6.58in,157.1 x 74 x 8
 Oppo Find X9s,P-OPP-1186,Oppo + Honor,Phone,2026-04,CPH2873,6.59in,157 x 73.9 x 8
-Oppo Find X9 Pro,P-OPP-1187,Oppo,Phone,2025-10,"CPH2791, PLG110",6.78in,161.3 x 76.5 x 8.3
+Oppo Find X9 Pro,P-OPP-1187,Oppo + OnePlus,Phone,2025-10,"CPH2791, PLG110",6.78in,161.3 x 76.5 x 8.3
+OnePlus 15,P-OPP-1187,Oppo + OnePlus,Phone,2025-10,"CPH2747, CPH2745, PLK110, CPH2749",6.78in,161.4 x 76.7 x 8.1
+Oppo Find X10 Pro Max,P-OPP-1187,Oppo + OnePlus,Phone,2026-09,,6.78in,161.32 x 76.57 x 8.4
 Oppo Reno15 Pro,P-OPP-1188,Oppo,Phone,2025-11,CPH2813,6.32in,151.2 x 72.4 x 8
 Oppo Reno15 (China),P-OPP-1188,Oppo,Phone,2025-11,PLW110,6.32in,151.2 x 72.4 x 8
 Oppo Reno15 Pro Mini,P-OPP-1188,Oppo,Phone,2026-01,CPH2813,6.32in,151.2 x 72.4 x 8
@@ -1501,15 +1503,14 @@ Oppo Reno16 FS,P-OPP-1200,Oppo,Phone,2026-06,CPH2859,6.57in,158.2 x 74.9 x 8.4
 Oppo Reno16c,P-OPP-1200,Oppo,Phone,2026-07,CPH2859,6.57in,158.2 x 74.9 x 8.4
 Oppo A7 Pro Max,P-OPP-1201,Oppo,Phone,2026-08,,,
 Oppo Find X10,P-OPP-1202,Oppo,Phone,2026-09,,6.59in,156.51 x 74.29 x 8.35
-Oppo Find X10 Pro Max,P-OPP-1203,Oppo,Phone,2026-09,,6.78in,161.32 x 76.57 x 8.4
-Oppo Find X10E,P-OPP-1204,Oppo,Phone,2026-09,,,
-Oppo A7 Pro,P-OPP-1205,Oppo,Phone,2026-09,,6.57in,159.08 x 75.81 x 8.8
-Oppo K14 Lite,P-OPP-1206,Oppo,Phone,2026-09,,,
-Oppo K14 Plus,P-OPP-1207,Oppo,Phone,2026-09,,6.78in,162.56 x 77.6 x 8.4
-Oppo F35,P-OPP-1208,Oppo,Phone,2026-10,,6.57in,
-Oppo F35 Pro,P-OPP-1209,Oppo,Phone,2026-10,,6.78in,162.6 x 77.6 x 8.4
-Oppo Reno17,P-OPP-1210,Oppo,Phone,2026-11,,6.56in,157.64 x 75.27 x 8.28
-Oppo Reno17 Pro,P-OPP-1211,Oppo,Phone,2026-11,,6.32in,151.21 x 72.42 x 8.32
+Oppo Find X10E,P-OPP-1203,Oppo,Phone,2026-09,,,
+Oppo A7 Pro,P-OPP-1204,Oppo,Phone,2026-09,,6.57in,159.08 x 75.81 x 8.8
+Oppo K14 Lite,P-OPP-1205,Oppo,Phone,2026-09,,,
+Oppo K14 Plus,P-OPP-1206,Oppo,Phone,2026-09,,6.78in,162.56 x 77.6 x 8.4
+Oppo F35,P-OPP-1207,Oppo,Phone,2026-10,,6.57in,
+Oppo F35 Pro,P-OPP-1208,Oppo,Phone,2026-10,,6.78in,162.6 x 77.6 x 8.4
+Oppo Reno17,P-OPP-1209,Oppo,Phone,2026-11,,6.56in,157.64 x 75.27 x 8.28
+Oppo Reno17 Pro,P-OPP-1210,Oppo,Phone,2026-11,,6.32in,151.21 x 72.42 x 8.32
 Oppo Pad,P-OPP-2001,Oppo,Tablet,2022-02,OPD2101,11.0in,252.2 x 163.8 x 7.1
 Oppo Pad Air,P-OPP-2002,Oppo,Tablet,2022-05,"OPD2102, X21N2",10.36in,245.1 x 154.8 x 6.9
 Oppo Pad 3,P-OPP-2003,Oppo + OnePlus,Tablet,2024-11,OPD2405,11.61in,257.8 x 189.1 x 6.3
@@ -1616,25 +1617,24 @@ OnePlus 15R,P-ONE-1035,OnePlus,Phone,2025-12,"CPH2769, CPH2767",6.83in,163.4 x 7
 OnePlus Ace 6T,P-ONE-1035,OnePlus,Phone,2025-12,PLR110,6.83in,163.4 x 77 x 8.1
 OnePlus Ace 5 Racing,P-ONE-1036,OnePlus,Phone,2025-05,PLF110,6.77in,163.6 x 76 x 8.2
 OnePlus Nord CE5,P-ONE-1036,OnePlus,Phone,2025-07,CPH2719,6.77in,163.6 x 76 x 8.2
-OnePlus 15,P-ONE-1037,OnePlus,Phone,2025-10,"CPH2747, CPH2745, PLK110, CPH2749",6.78in,161.4 x 76.7 x 8.1
-OnePlus Turbo 6,P-ONE-1038,OnePlus,Phone,2026-01,PLU110,6.78in,162.5 x 77.5 x 8.5
-OnePlus Turbo 6V,P-ONE-1038,OnePlus,Phone,2026-01,PLY110,6.78in,162.5 x 77.5 x 8.5
-OnePlus Nord 6,P-ONE-1038,OnePlus,Phone,2026-04,"CPH2795, CPH2793",6.78in,162.5 x 77.5 x 8.5
-OnePlus Ace 6 Ultra,P-ONE-1038,OnePlus,Phone,2026-04,,6.78in,162.5 x 77.5 x 8.5
-OnePlus Nord CE6,P-ONE-1038,OnePlus,Phone,2026-05,,6.78in,162.5 x 77.5 x 8.5
-OnePlus 15T,P-ONE-1039,OnePlus,Phone,2026-03,PLZ110,6.32in,150.6 x 71.8 x 8.4
-OnePlus Nord CE6 Lite,P-ONE-1040,OnePlus,Phone,2026-05,,6.72in,165.9 x 76 x 8.5
-OnePlus N6,P-ONE-1041,OnePlus,Phone,2026-06,,6.8in,166.5 x 78.2 x 8.9
-OnePlus N6x,P-ONE-1041,OnePlus,Phone,2026-07,,6.8in,166.4 x 78.13 x 8.65
-OnePlus N6 Lite,P-ONE-1042,OnePlus,Phone,2026-06,,,
-OnePlus Turbo 6X,P-ONE-1043,OnePlus,Phone,2026-06,,6.72in,165.9 x 76 x 9
-OnePlus Turbo 6X Pro,P-ONE-1044,OnePlus,Phone,2026-06,,6.78in,162.6 x 77.6 x 8.8
-OnePlus 16,P-ONE-1045,OnePlus,Phone,2026-10,,6.78in,161.42 x 76.67 x 8.55
-OnePlus Ace 7 Pro,P-ONE-1046,OnePlus,Phone,2026-10,,,
-OnePlus Ace 7,P-ONE-1047,OnePlus,Phone,2026-10,,6.78in,162.3 x 77.37 x 8.5
-OnePlus Turbo 6Vs,P-ONE-1048,OnePlus,Phone,2026-11,,6.78in,162.46 x 77.45 x 8.5
-OnePlus Turbo 7,P-ONE-1049,OnePlus,Phone,2026-12,,,
-OnePlus Turbo 7 Pro,P-ONE-1050,OnePlus,Phone,2026-12,,6.78in,
+OnePlus Turbo 6,P-ONE-1037,OnePlus,Phone,2026-01,PLU110,6.78in,162.5 x 77.5 x 8.5
+OnePlus Turbo 6V,P-ONE-1037,OnePlus,Phone,2026-01,PLY110,6.78in,162.5 x 77.5 x 8.5
+OnePlus Nord 6,P-ONE-1037,OnePlus,Phone,2026-04,"CPH2795, CPH2793",6.78in,162.5 x 77.5 x 8.5
+OnePlus Ace 6 Ultra,P-ONE-1037,OnePlus,Phone,2026-04,,6.78in,162.5 x 77.5 x 8.5
+OnePlus Nord CE6,P-ONE-1037,OnePlus,Phone,2026-05,,6.78in,162.5 x 77.5 x 8.5
+OnePlus 15T,P-ONE-1038,OnePlus,Phone,2026-03,PLZ110,6.32in,150.6 x 71.8 x 8.4
+OnePlus Nord CE6 Lite,P-ONE-1039,OnePlus,Phone,2026-05,,6.72in,165.9 x 76 x 8.5
+OnePlus N6,P-ONE-1040,OnePlus,Phone,2026-06,,6.8in,166.5 x 78.2 x 8.9
+OnePlus N6x,P-ONE-1040,OnePlus,Phone,2026-07,,6.8in,166.4 x 78.13 x 8.65
+OnePlus N6 Lite,P-ONE-1041,OnePlus,Phone,2026-06,,,
+OnePlus Turbo 6X,P-ONE-1042,OnePlus,Phone,2026-06,,6.72in,165.9 x 76 x 9
+OnePlus Turbo 6X Pro,P-ONE-1043,OnePlus,Phone,2026-06,,6.78in,162.6 x 77.6 x 8.8
+OnePlus 16,P-ONE-1044,OnePlus,Phone,2026-10,,6.78in,161.42 x 76.67 x 8.55
+OnePlus Ace 7 Pro,P-ONE-1045,OnePlus,Phone,2026-10,,,
+OnePlus Ace 7,P-ONE-1046,OnePlus,Phone,2026-10,,6.78in,162.3 x 77.37 x 8.5
+OnePlus Turbo 6Vs,P-ONE-1047,OnePlus,Phone,2026-11,,6.78in,162.46 x 77.45 x 8.5
+OnePlus Turbo 7,P-ONE-1048,OnePlus,Phone,2026-12,,6.78in,
+OnePlus Turbo 7 Pro,P-ONE-1049,OnePlus,Phone,2026-12,,6.78in,
 OnePlus Pad,P-ONE-2001,OnePlus + Oppo,Tablet,2023-02,,11.61in,258 x 189.4 x 6.5
 Oppo Pad 2,P-ONE-2001,OnePlus + Oppo,Tablet,2023-03,"OPD2201, X22N2",11.61in,258 x 189.4 x 6.5
 OnePlus Pad Go,P-ONE-2002,OnePlus + Oppo,Tablet,2023-10,,11.35in,255.1 x 188 x 6.9
@@ -4501,7 +4501,7 @@ vivo Y600,P-VIV-1240,vivo / iQOO,Phone,2026-10,,6.83in,
 vivo iQOO Neo12,P-VIV-1241,vivo / iQOO,Phone,2026-10,,,
 vivo Y32 5G,P-VIV-1242,vivo / iQOO,Phone,2026-11,,6.87in,
 vivo Y6k,P-VIV-1243,vivo / iQOO,Phone,2026-11,,6.74in,167.4 x 77.1 x 8.39
-vivo V80 FE,P-VIV-1244,vivo / iQOO,Phone,2026-12,,6.59in,
+vivo V80 FE,P-VIV-1244,vivo / iQOO,Phone,2026-12,,,157.78 x 74.53 x 7.76
 vivo iQOO 16s,P-VIV-1245,vivo / iQOO,Phone,2026-12,,,
 vivo S70,P-VIV-1246,vivo / iQOO,Phone,2026-12,,6.59in,
 vivo S70 Flagship Edition,P-VIV-1247,vivo / iQOO,Phone,2026-12,,6.59in,
@@ -8520,6 +8520,7 @@ itel A300C,P-ITE-1059,itel,Phone,2026-09,,,
 itel Zeno 300,P-ITE-1060,itel,Phone,2026-09,,,
 itel City 300,P-ITE-1061,itel,Phone,2026-10,,,
 itel A300+,P-ITE-1062,itel,Phone,2026-12,,6.78in,
+itel A300x,P-ITE-1063,itel,Phone,2026-12,,6.6in,
 itel Pad One,P-ITE-2001,itel,Tablet,2023-06,,10.1in,241.4 x 160.2 x 8.2
 itel VistaTab 30,P-ITE-2002,itel,Tablet,2024-09,,11.0in,
 itel VistaTab 30 Pro,P-ITE-2003,itel,Tablet,2025-03,,13.2in,
