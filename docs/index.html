@@ -32,12 +32,12 @@
 .devs span{display:flex;align-items:center;min-height:44px;padding:0 16px;border:2px solid var(--edge);border-radius:6px;font-size:14px;font-weight:700;cursor:pointer}
 .devs input:checked+span{background:var(--edge);color:var(--bg)}
 .devs input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
-.anatomy{flex:1 1 340px;max-width:440px;padding:22px 22px 18px;display:grid;gap:14px}
-.anatomy .parts{display:grid;grid-template-columns:auto auto auto auto;gap:6px 0;justify-content:start;align-items:end}
-.anatomy .parts b{font:800 clamp(34px,4vw,44px)/1 var(--mono)}
+.anatomy{flex:1 1 340px;max-width:440px;padding:22px 22px 18px;display:grid;gap:14px;container-type:inline-size}
+.anatomy .parts{display:grid;grid-template-columns:repeat(4,auto);gap:6px 8px;justify-content:start;align-items:end}
+/* P-APP-1014-C is 12 monospace characters (7.2em): size it to the panel so it never runs out of the box */
+.anatomy .parts b{font:800 clamp(20px,calc((100cqi - 28px) / 7.2),44px)/1 var(--mono);white-space:nowrap}
 .anatomy .parts b:last-of-type{color:var(--accInk)}
-.anatomy .parts span{border-top:3px solid var(--edge);padding-top:6px;font-size:13px;font-weight:600}
-.anatomy .parts span+span{margin-left:14px}
+.anatomy .parts span{border-top:3px solid var(--edge);padding-top:6px;font-size:12px;font-weight:600;white-space:nowrap}
 .anatomy .parts span:last-child{border-color:var(--acc)}
 .anatomy p{margin:0;font-size:14px;color:var(--mute)}
 .anatomy p b{color:var(--ink)}
