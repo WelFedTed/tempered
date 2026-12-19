@@ -11,7 +11,7 @@
 
 - **Fit finder:** type a model or its model number (e.g. `A2221`, `SM-S938B`, `iphone a222`) and get its fit group code plus every other model that takes the same glass. Results show screen size and body dimensions for measuring, fit tags (ultrasonic fingerprint, cover screen only, two screens, measure first…), seller sources, and a **Report a fit** link that opens a pre-filled GitHub issue. Filter by device type, brand and fit tag, and sort the results.
 - **Similar Sized Protectors:** under the results for a specific model, other groups with the same screen size (within 0.05in) and a body within 1.5 mm, closest first, as glass to try when nothing confirmed is in stock. They're not confirmed to fit, and groups sellers have shown need different glass are left out.
-- **Label maker:** print divider tabs and pack stickers as PDFs for thermal label printers or A4 sheets, with a QR code in the top-right corner that opens the group in the fit finder, a Code 128 barcode of the label code (e.g. `APP-1014-C`) along the bottom, the fit tags in short form, and optionally a sell price you type in.
+- **Label maker:** print divider tabs and pack stickers as PDFs for thermal label printers or A4 sheets, with a QR code in the top-right corner that opens the group in the fit finder, a Code 128 barcode of the label code without its dashes (`P-APP-1014-C` scans as `PAPP1014C`) along the bottom, the fit tags in short form, and optionally a sell price you type in.
 - **Changes:** a changelog of every update to the fit groups (merged, split, new, renumbered, confirmed), with a button to print every label an update changed.
 - **Storage system:** a drawer layout and 3D-printable label dividers (STL and OpenSCAD).
 - **Works offline:** once opened, the site and catalogue are cached, so lookups still work without internet.
@@ -21,15 +21,18 @@ The catalogue has 8,855 fit groups covering 12,394 models from 157 brands: phone
 
 ## Codes
 
-`APP-1013-C` breaks down as:
+`P-APP-1013-C` breaks down as:
 
+- **`P`**: a screen protector code. The sister site [encased.info](https://encased.info/) uses the same brand codes for cases and covers, with `C` in front (`C-APP-1013`), so the two never mix on a shelf or in a point-of-sale system.
 - **`APP`**: a 3-letter brand code (see [`brands.csv`](docs/data/brands.csv)).
 - **`1013`**: the fit group number.
 - **`C`**: the glass type, used on printed labels. `C` is Clear, `P` Privacy, `M` Matte.
 
+Codes from before the `P-` prefix (`APP-1013`, on older labels and QR stickers) still work: the fit finder and label maker read them as `P-APP-1013`.
+
 | Range | Category |
 |---|---|
-| 0001+ | Misc: universal round watch glass (`UNI-0001` to `UNI-0024`, 23–46 mm), iPods |
+| 0001+ | Misc: universal round watch glass (`P-UNI-0001` to `P-UNI-0024`, 23–46 mm), iPods |
 | 1001+ | Phones |
 | 2001+ | Tablets and e-readers |
 | 3001+ | Wearables |

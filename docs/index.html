@@ -33,7 +33,7 @@
 .devs input:checked+span{background:var(--edge);color:var(--bg)}
 .devs input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
 .anatomy{flex:1 1 340px;max-width:440px;padding:22px 22px 18px;display:grid;gap:14px}
-.anatomy .parts{display:grid;grid-template-columns:auto auto auto;gap:6px 0;justify-content:start;align-items:end}
+.anatomy .parts{display:grid;grid-template-columns:auto auto auto auto;gap:6px 0;justify-content:start;align-items:end}
 .anatomy .parts b{font:800 clamp(34px,4vw,44px)/1 var(--mono)}
 .anatomy .parts b:last-of-type{color:var(--accInk)}
 .anatomy .parts span{border-top:3px solid var(--edge);padding-top:6px;font-size:13px;font-weight:600}
@@ -132,8 +132,8 @@ table.ranges .code{font-size:15px}
 </div>
 <aside class="panel anatomy" aria-label="How codes work">
 <p class="eyebrow" style="font-size:12px">Reading a label</p>
-<div class="parts"><b>APP</b><b>-1014</b><b>-C</b><span>Brand</span><span>Fit group</span><span>Glass</span></div>
-<p>Every model in a group takes the same glass, so one label covers them all. Glass: <b>C</b> Clear, <b>P</b> Privacy, <b>M</b> Matte.</p>
+<div class="parts"><b>P-</b><b>APP</b><b>-1014</b><b>-C</b><span>Protector</span><span>Brand</span><span>Fit group</span><span>Glass</span></div>
+<p>Every model in a group takes the same glass, so one label covers them all. <b>P-</b> marks screen protector codes; case and cover codes from <a href="https://encased.info/">encased.info</a> start with <b>C-</b>. Glass: <b>C</b> Clear, <b>P</b> Privacy, <b>M</b> Matte.</p>
 </aside>
 </div></header>
 
@@ -309,7 +309,9 @@ function sortResults() {
 function render() {
   const q = $('q').value.trim(), terms = Tempered.terms(q);
   const n = last.length;
-  $('summary').textContent = n ? `${n.toLocaleString()} fit group${n > 1 ? 's' : ''}${q ? ` for “${q}”` : ''}` : 'No match. Try fewer words, or just the model number (e.g. "S24" or "A55").';
+  $('summary').textContent = n ? `${n.toLocaleString()} fit group${n > 1 ? 's' : ''}${q ? ` for “${q}”` : ''}`
+    : Tempered.isCaseCode(q) ? `${q.toUpperCase()} is a case or cover code. Look it up on encased.info. Screen protector codes start with P-.`
+    : 'No match. Try fewer words, or just the model number (e.g. "S24" or "A55").';
   $('results').innerHTML = last.slice(0, shownCount).map(g => cardHtml(g, terms, useCodes() ? q : '')).join('');
   $('more').hidden = n <= shownCount;
   $('more').textContent = `Show more (${(n - shownCount).toLocaleString()} left)`;

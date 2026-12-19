@@ -28,7 +28,17 @@ window.Tempered = (() => {
   // Model numbers compare without spaces or punctuation, except commas (so iPhone1,2 is not iPhone12)
   const codeKey = s => String(s).toLowerCase().replace(/[^a-z0-9,]/g, '');
   const month = r => { const [y, m] = r.split('-'); return m ? `${MON[+m - 1]} ${y}` : y; };
-  const linkCodes = html => html.replace(/\b([A-Z]{3}-\d{4})\b/g, '<a href="./?q=$1" data-code="$1">$1</a>');
+  // Fit group codes start with P- (screen protector), e.g. P-APP-1013; the sister site encased.info uses C- for cases.
+  // canonCode reads a typed or scanned code as its P- form: APP-1013, p-app-1013, a label's P-APP-1013-C and its
+  // barcode PAPP1013C all give P-APP-1013 (codes before the prefix are still on printed labels and QR stickers).
+  // null if it isn't shaped like a code.
+  const canonCode = s => {
+    const m = /^\s*(?:P-?)?([A-Z]{3})-?(\d{4})(?:-?[CPM])?\s*$/i.exec(String(s));
+    return m ? `P-${m[1].toUpperCase()}-${m[2]}` : null;
+  };
+  // A case or cover code from encased.info, e.g. C-APP-1013
+  const isCaseCode = s => /^\s*C-?[A-Z]{3}-?\d{4}(?:-?[A-Z])?\s*$/i.test(String(s));
+  const linkCodes = html => html.replace(/(?<![\w-])(P-[A-Z]{3}-\d{4})\b/g, '<a href="./?q=$1" data-code="$1">$1</a>');
 
   function highlight(text, ts) {
     if (!ts.length) return esc(text);
@@ -179,6 +189,13 @@ window.Tempered = (() => {
   function search(cat, q, {dev = '', brand = '', scores = false} = {}) {
     // A search of only punctuation ("(", ",") matches nothing, rather than every group
     if (String(q).trim() && !terms(q).length) return [];
+    // A case code is for encased.info; a fit group code (in any form) finds just that group
+    if (isCaseCode(q)) return [];
+    const code = canonCode(q), exact = code && cat.byId[code];
+    if (exact) {
+      if ((dev && exact.dev !== dev) || (brand && !exact.brands.includes(brand))) return [];
+      return scores ? [[1000, exact]] : [exact];
+    }
     q = tidy(q);
     const ts = terms(q), qn = ts.join(' '), qk = codeKey(q), ws = words(q);
     const out = [];
@@ -200,5 +217,5 @@ window.Tempered = (() => {
     return best.length <= max ? best : [];
   }
 
-  return {TAGS, SITE, REPO, reportUrl, DEVICE, SIM, esc, norm, terms, month, highlight, linkCodes, load, search, bestMatches, codeMatches, similar};
+  return {TAGS, SITE, REPO, reportUrl, DEVICE, SIM, esc, norm, terms, month, highlight, linkCodes, canonCode, isCaseCode, load, search, bestMatches, codeMatches, similar};
 })();

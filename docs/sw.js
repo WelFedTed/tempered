@@ -1,7 +1,7 @@
 // Tempered offline support.
 // Pages, scripts and the catalogue are served network-first and fall back to the cache,
 // so the site works without internet once it has been opened, and updates show as soon as you're online.
-const CACHE = 'tempered-v9';
+const CACHE = 'tempered-v10';
 const PAGES = ['./', 'labels.html', 'storage.html', 'changes.html'];
 const CORE = [
   'assets/site.css?v=9', 'assets/theme.js?v=9', 'assets/catalogue.js', 'data/catalogue.json', 'data/changelog.json',

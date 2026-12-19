@@ -29,7 +29,11 @@ def short(ref):
     return subprocess.run(['git', 'rev-parse', '--short', ref], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
 
 
+# Codes before the P- prefix (APP-1013) are read as P-APP-1013, so adding the prefix alone
+# doesn't show every group as renumbered
+pcode = lambda i: i if i.startswith('P-') else 'P-' + i
 old = at(a.base)
+for g in old['groups']: g['id'] = pcode(g['id'])
 new = at(a.head) if a.head else json.load(open(os.path.join(ROOT, 'data.json'), encoding='utf-8'))
 real = lambda d: [g for g in d['groups'] if g['brands'] != ['UNI']]
 O = {m: g for g in real(old) for m in g['models']}

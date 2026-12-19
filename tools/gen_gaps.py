@@ -6,7 +6,7 @@ names={b[0]:b[1] for b in d['brands']}
 rows=collections.defaultdict(list); allm=collections.defaultdict(list)
 for g in d['groups']:
     for m,r in zip(g['models'],g['released']):
-        code=g['id'][:3]; allm[code].append(m)
+        code=g['id'].split('-')[-2]; allm[code].append(m)
         if r>='2026-01': rows[(code,g['device'])].append((r,m,g['id']))
 def write(fn,devs,since):
     with open(fn,'w',encoding='utf-8') as f:

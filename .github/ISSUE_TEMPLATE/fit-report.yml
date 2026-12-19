@@ -11,8 +11,8 @@ body:
     id: group
     attributes:
       label: Fit group code
-      description: The code from the fit finder, e.g. APP-1013.
-      placeholder: APP-1013
+      description: The code from the fit finder, e.g. P-APP-1013.
+      placeholder: P-APP-1013
     validations:
       required: true
   - type: textarea

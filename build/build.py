@@ -718,13 +718,15 @@ for sz in range(23, 47):
              note=f'{sz}mm diameter, flat lenses only. Measure the flat part of the lens first' + (f'. Watches listed have a display about {sz-1}-{sz}mm across' if UNI.get(sz) else ''))
     groups.append(g); UNI_GROUP[sz] = g
 
-# Number oldest first per brand + category
+# Number oldest first per brand + category, e.g. P-APP-1013.
+# P- marks a screen protector code; the sister site encased.info uses C- for cases and covers.
+PREFIX = 'P'
 cnt = collections.Counter()
 for g in sorted(groups, key=lambda g: (g['date'], g['seq'])):
     key = (g['code'], g['cat'])
     cnt[key] += 1
     assert cnt[key] <= 999, key
-    g['id'] = f"{g['code']}-{CATBASE[g['cat']] + cnt[key]:04d}"
+    g['id'] = f"{PREFIX}-{g['code']}-{CATBASE[g['cat']] + cnt[key]:04d}"
 
 BRANDS = [
  ['APP', 'Apple', 'iPhone, iPad, Apple Watch'],
@@ -735,7 +737,7 @@ BRANDS = [
  ['ZTE', 'ZTE', 'Includes nubia, Red Magic and ZTE-made Telstra and Optus phones'],
  ['MIC', 'Microsoft', 'Lumia and Surface Duo phones, Surface tablets'],
  ['LEN', 'Lenovo', 'Phones, Tab tablets, Legion Go and cloud handhelds'],
- ['ASU', 'Asus', 'Phones, tablets, Zenwatch, ROG Ally handhelds. ASU-4001 also fits the 7in MSI Claws'],
+ ['ASU', 'Asus', 'Phones, tablets, Zenwatch, ROG Ally handhelds. P-ASU-4001 also fits the 7in MSI Claws'],
  ['MOT', 'Motorola', 'Phones, tablets, Moto 360 and Moto Watch'],
  ['XIA', 'Xiaomi / Redmi / Poco', ''],
  ['OPE', 'Opel Mobile', 'Smartphones only. Release order approximate'],
@@ -836,7 +838,7 @@ BRANDS = [
  ['YUX', 'YU', 'Micromax online brand'],
  ['NIN', 'Nintendo', 'Game Boy to Switch 2 and Pokémon mini'],
  ['VAL', 'Valve', 'Steam Deck'],
- ['MSI', 'MSI', 'Claw handhelds. 7in Claws use ASU-4001'],
+ ['MSI', 'MSI', 'Claw handhelds. 7in Claws use P-ASU-4001'],
  ['LOG', 'Logitech', 'G Cloud handheld'],
  ['GPD', 'GPD', 'Win, Win Max, Win Mini and XD/XP handhelds. Pocket, MicroPC and Duo laptops not included. Release months approximate'],
  ['SON', 'Sony', 'Sony and Sony Ericsson smartphones (2002 on), Xperia tablets, SmartWatch, PSP, PS Vita, PlayStation Portal'],
@@ -953,5 +955,5 @@ for g in groups:
                     **_per_model(g, 'screen', 'screens'), **_per_model(g, 'dims', 'dims'), **({'tags': fit_tags(g)} if fit_tags(g) else {})))
 json.dump(dict(brands=BRANDS, groups=out), open(ROOT + '/data.json', 'w', encoding='utf-8', newline='\n'), indent=0)
 print(len(out), 'groups,', sum(len(g['models']) for g in out), 'models')
-print(collections.Counter((g['id'][:3], g['device']) for g in out))
+print(collections.Counter((g['id'].split('-')[1], g['device']) for g in out))
 print('Confirmed', sum(g['check'] == C for g in out))

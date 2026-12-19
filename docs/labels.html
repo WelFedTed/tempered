@@ -130,7 +130,7 @@ legend{float:left;width:100%;padding:0;margin-bottom:2px;font:700 12px var(--mon
 </dl></div></div>
 <div class="xrow"><label class="chk"><input type="checkbox" id="bc" checked>Barcode</label>
 <button type="button" class="info" aria-label="About the barcode" aria-expanded="false" aria-controls="tip-bc"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.01"/></svg></button>
-<div class="tip" id="tip-bc" role="note">A Code 128 barcode along the bottom carrying the label code with its glass letter, e.g. <span class="code">APP-1014-C</span>. Clear, Privacy and Matte packs scan as different items, so your point-of-sale system can price them separately. Any USB or Bluetooth barcode scanner reads it. It needs a label about 39 mm wide or more.</div></div>
+<div class="tip" id="tip-bc" role="note">A Code 128 barcode along the bottom carrying the label code with its glass letter, without the dashes so it fits a 40 mm sticker: <span class="code">P-APP-1014-C</span> scans as <span class="code">PAPP1014C</span>. Clear, Privacy and Matte packs scan as different items, so your point-of-sale system can price them separately, and the P keeps them apart from encased.info case labels (C). Any USB or Bluetooth barcode scanner reads it, and the fit finder accepts a scanned code. It needs a label about 36 mm wide or more.</div></div>
 <div class="xrow"><label class="chk"><input type="checkbox" id="qr">QR Code</label>
 <button type="button" class="info" aria-label="About the QR code" aria-expanded="false" aria-controls="tip-qr"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M12 11v6M12 7.5v.01"/></svg></button>
 <div class="tip" id="tip-qr" role="note">A small QR code in the top-right corner (below the glass type on pack stickers). Scan it with a phone camera to open the group in the fit finder: every model the glass fits, screen sizes and fit notes. It's 11.6 mm square, the smallest size phones read reliably, so labels too short to fit it leave it off.</div></div>
@@ -170,7 +170,7 @@ legend{float:left;width:100%;padding:0;margin-bottom:2px;font:700 12px var(--mon
 <span><i class="gk m" aria-hidden="true">M</i>Matte: double outline</span>
 <span>Black on white, so they print on any thermal printer.</span>
 </div>
-<p class="hint">Tip: link straight to groups with <span class="code">labels.html#APP-1013,SAM-1464</span>. To reprint the labels an update changed, use the button on the <a href="changes.html">Changes</a> page.</p>
+<p class="hint">Tip: link straight to groups with <span class="code">labels.html#P-APP-1013,P-SAM-1464</span>. To reprint the labels an update changed, use the button on the <a href="changes.html">Changes</a> page.</p>
 </section>
 </div></div>
 
@@ -225,6 +225,8 @@ function drawQr(P, q, x, y, s) {
     c = e;
   }
 }
+// What the barcode carries: the label code without dashes (P-APP-1014-C -> PAPP1014C), 36 mm of bars instead of 44
+const scanCode = L => (L.id + L.type).replace(/-/g, '');
 // Code 128 bars for a label code as a string of 1s (bar) and 0s (space), or null if the library didn't load
 const BC = {};
 function barsFor(text) {
@@ -242,7 +244,7 @@ function drawBars(P, bits, x, y, X, h) {
 }
 function drawLabel(P, L, W, H) {
   const pad = Math.max(1.2, Math.min(2, Math.min(W, H) * 0.06));
-  const bits = L.barcode && barsFor(L.id + '-' + L.type);
+  const bits = L.barcode && barsFor(scanCode(L));
   let floor = H - pad;  // lowest point the QR may reach: the top of the barcode, or the label's bottom margin
   if (bits) {
     // Barcode along the bottom: bars 0.25 mm (2 dots at 203 dpi) or wider, with at least 5 bars' width of
@@ -507,7 +509,7 @@ $('dl').addEventListener('click', () => {
     $('status').textContent = `Saved ${L.length.toLocaleString()} label${L.length === 1 ? '' : 's'}.`;
   } catch (e) { $('status').textContent = "Couldn't make the PDF."; }
 });
-// #APP-1013,SAM-1464 selects those groups; #changes=<id> selects every group that update needs a new label for
+// #P-APP-1013,P-SAM-1464 selects those groups (older APP-1013 links still work); #changes=<id> selects every group that update needs a new label for
 const REPRINT = new Set(['new', 'merged', 'split', 'models changed', 'renumbered', 'new code', 'models added']);
 async function selectFromHash() {
   let h;
@@ -521,7 +523,7 @@ async function selectFromHash() {
         $('status').textContent = `Codes have changed since “${e.title}”, so its labels would print for the wrong groups. Print from the latest update on the Changes page.`;
         return;
       }
-      const ids = e.changes.filter(c => c.kinds.some(k => REPRINT.has(k)) && CAT.byId[c.code]).map(c => c.code);
+      const ids = e.changes.filter(c => c.kinds.some(k => REPRINT.has(k)) && CAT.byId[Tempered.canonCode(c.code)]).map(c => Tempered.canonCode(c.code));
       sel.clear(); ids.forEach(id => sel.add(id));
       $('onlySel').checked = true;
       $('status').textContent = `Selected ${ids.length.toLocaleString()} labels changed in “${e.title}” (${e.date}).`;
@@ -529,7 +531,7 @@ async function selectFromHash() {
     } catch (err) { $('status').textContent = "Couldn't load the changelog."; }
     return;
   }
-  const ids = h.split(',').map(s => s.trim().toUpperCase()).filter(id => CAT.byId[id]);
+  const ids = h.split(',').map(Tempered.canonCode).filter(id => id && CAT.byId[id]);
   if (!ids.length) return;
   sel.clear(); ids.forEach(id => sel.add(id));
   $('onlySel').checked = true;
