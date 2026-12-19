@@ -1633,6 +1633,8 @@ OnePlus 16,P-ONE-1045,OnePlus,Phone,2026-10,,6.78in,161.42 x 76.67 x 8.55
 OnePlus Ace 7 Pro,P-ONE-1046,OnePlus,Phone,2026-10,,,
 OnePlus Ace 7,P-ONE-1047,OnePlus,Phone,2026-10,,6.78in,162.3 x 77.37 x 8.5
 OnePlus Turbo 6Vs,P-ONE-1048,OnePlus,Phone,2026-11,,6.78in,162.46 x 77.45 x 8.5
+OnePlus Turbo 7,P-ONE-1049,OnePlus,Phone,2026-12,,,
+OnePlus Turbo 7 Pro,P-ONE-1050,OnePlus,Phone,2026-12,,6.78in,
 OnePlus Pad,P-ONE-2001,OnePlus + Oppo,Tablet,2023-02,,11.61in,258 x 189.4 x 6.5
 Oppo Pad 2,P-ONE-2001,OnePlus + Oppo,Tablet,2023-03,"OPD2201, X22N2",11.61in,258 x 189.4 x 6.5
 OnePlus Pad Go,P-ONE-2002,OnePlus + Oppo,Tablet,2023-10,,11.35in,255.1 x 188 x 6.9
@@ -3561,6 +3563,7 @@ Poco Pad C1,P-XIA-2025,Xiaomi / Redmi / Poco,Tablet,2026-05,,9.7in,226.5 x 148 x
 Xiaomi Pad 9 Pro Max,P-XIA-2026,Xiaomi / Redmi / Poco,Tablet,2026-09,,,
 Xiaomi Pad 9,P-XIA-2027,Xiaomi / Redmi / Poco,Tablet,2026-09,,11.2in,251.2 x 173.42 x 5.75
 Xiaomi Pad 9 Pro,P-XIA-2028,Xiaomi / Redmi / Poco,Tablet,2026-09,,12.5in,279.14 x 191.96 x 5.8
+Redmi Pad 3,P-XIA-2029,Xiaomi / Redmi / Poco,Tablet,2026-12,,11in,
 Xiaomi Mi Band 2,P-XIA-3001,Xiaomi / Redmi / Poco,Wearable,2016-06,,0.42in,40.3 x 15.7 x 10.5
 Xiaomi Mi Band 3,P-XIA-3002,Xiaomi / Redmi / Poco,Wearable,2018-05,,0.78in,46.9 x 17.9 x 12
 Xiaomi Mi Band 4,P-XIA-3003,Xiaomi / Redmi / Poco,Wearable,2019-06,,0.95in,
@@ -3614,6 +3617,7 @@ Redmi Watch 6 Lite,P-XIA-3045,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.96in,47.
 Xiaomi Smart Band 11 Active,P-XIA-3046,Xiaomi / Redmi / Poco,Wearable,2026-08,,1.47in,43.5 x 25.8 x 10.2
 Xiaomi Smart Band 11,P-XIA-3047,Xiaomi / Redmi / Poco,Wearable,2026-09,,1.72in,47.44 x 23.66 x 9.99
 Xiaomi Watch S5 41mm,P-XIA-3048,Xiaomi / Redmi / Poco,Wearable,2026-09,,1.32in,41.4 x 41.4 x 9.9
+Xiaomi Watch 6,P-XIA-3049,Xiaomi / Redmi / Poco,Wearable,2026-12,,1.54in,
 Opel EasySmart,P-OPE-1001,Opel Mobile,Phone,2019-01,,,
 Opel EasySmart 2,P-OPE-1002,Opel Mobile,Phone,2020-01,,,
 Opel S55,P-OPE-1003,Opel Mobile,Phone,2021-01,,,
@@ -3897,9 +3901,10 @@ HMD Ivalo XE,P-NOK-1216,Nokia / HMD,Phone,2025-09,,6.32in,
 HMD Vibe,P-NOK-1217,Nokia / HMD,Phone,2025-09,,6.67in,165 x 75.8 x 8.7
 HMD Luma,P-NOK-1218,Nokia / HMD,Phone,2026-02,,6.67in,165.7 x 76.5 x 8.7
 HMD Vibe2,P-NOK-1219,Nokia / HMD,Phone,2026-05,TA-1764,6.75in,168 x 77.7 x 8.6
-HMD Arc 2,P-NOK-1220,Nokia / HMD,Phone,2026-07,,6.52in,
-HMD Vibe 2 Pro 5G,P-NOK-1221,Nokia / HMD,Phone,2026-09,,,
-HMD Rise,P-NOK-1222,Nokia / HMD,Phone,2026-12,,6.52in,
+HMD Asha 305,P-NOK-1220,Nokia / HMD,Phone,2026-07,,5in,
+HMD Arc 2,P-NOK-1221,Nokia / HMD,Phone,2026-07,,6.52in,
+HMD Vibe 2 Pro 5G,P-NOK-1222,Nokia / HMD,Phone,2026-09,,,
+HMD Rise,P-NOK-1223,Nokia / HMD,Phone,2026-12,,6.52in,
 Nokia Lumia 2520,P-NOK-2001,Nokia / HMD,Tablet,2013-10,,10.1in,267 x 168 x 8.9
 Nokia N1,P-NOK-2002,Nokia / HMD,Tablet,2014-11,,7.9in,200.7 x 138.6 x 6.9
 Nokia T20,P-NOK-2003,Nokia / HMD,Tablet,2021-10,"TA-1397, TA-1394, TA-1392",10.4in,247.6 x 157.5 x 7.8
@@ -4498,6 +4503,8 @@ vivo Y32 5G,P-VIV-1242,vivo / iQOO,Phone,2026-11,,6.87in,
 vivo Y6k,P-VIV-1243,vivo / iQOO,Phone,2026-11,,6.74in,167.4 x 77.1 x 8.39
 vivo V80 FE,P-VIV-1244,vivo / iQOO,Phone,2026-12,,6.59in,
 vivo iQOO 16s,P-VIV-1245,vivo / iQOO,Phone,2026-12,,,
+vivo S70,P-VIV-1246,vivo / iQOO,Phone,2026-12,,6.59in,
+vivo S70 Flagship Edition,P-VIV-1247,vivo / iQOO,Phone,2026-12,,6.59in,
 vivo Pad,P-VIV-2001,vivo / iQOO,Tablet,2022-04,,11.0in,253.2 x 164.7 x 6.6
 vivo Pad2,P-VIV-2002,vivo / iQOO,Tablet,2023-04,,12.1in,266 x 191.6 x 6.6
 vivo iQOO Pad,P-VIV-2002,vivo / iQOO,Tablet,2023-05,,12.1in,266 x 191.6 x 6.6
@@ -8782,6 +8789,7 @@ Lava Virat Curve,P-LAV-1161,Lava,Phone,2026-09,,,
 Lava Aura Curve,P-LAV-1162,Lava,Phone,2026-10,,6.67in,162.26 x 73.51 x 8.55
 Lava Smart 4 Pro,P-LAV-1163,Lava,Phone,2026-11,,,
 Lava Bold N4 5G,P-LAV-1164,Lava,Phone,2026-12,,,
+Lava Bold N4 Pro 4G,P-LAV-1165,Lava,Phone,2026-12,,6.75in,
 Lava Prowatch VN,P-LAV-3001,Lava,Wearable,2024-04,,1.96in,
 Lava Prowatch ZN,P-LAV-3002,Lava,Wearable,2024-04,,1.43in,
 Lava Prowatch V1,P-LAV-3003,Lava,Wearable,2025-01,,1.85in,

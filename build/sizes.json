@@ -6209,5 +6209,33 @@
  "Boox Go 10.3 Gen II Lumi": {
   "screen": "10.3in",
   "source": "https://blog.the-ebook-reader.com/2026/03/17/new-boox-go-10-3-gen-2-released-with-frontlight-and-android-15/"
+ },
+ "HMD Asha 305": {
+  "screen": "5in",
+  "source": "https://www.gsmarena.com/hmd_asha_305_debuts_as_a_lite_smartphone_with_a_removable_battery-news-73908.php"
+ },
+ "vivo S70": {
+  "screen": "6.59in",
+  "source": "https://www.91mobiles.com/hub/vivo-s70-flagship-edition-launched-china-price-specifications/"
+ },
+ "vivo S70 Flagship Edition": {
+  "screen": "6.59in",
+  "source": "https://www.91mobiles.com/hub/vivo-s70-flagship-edition-launched-china-price-specifications/"
+ },
+ "OnePlus Turbo 7 Pro": {
+  "screen": "6.78in",
+  "source": "https://www.gizchina.com/oneplus-phones/oneplus-turbo-7-pro-launches-at-about-515-with-a-fan-in-the-box-while-the-cheaper-turbo-7-trades-speed-for-a-10000mah-battery"
+ },
+ "Lava Bold N4 Pro 4G": {
+  "screen": "6.75in",
+  "source": "https://www.91mobiles.com/lava-bold-n4-pro-4g-price-in-india"
+ },
+ "Redmi Pad 3": {
+  "screen": "11in",
+  "source": "https://www.gizmochina.com/2026/12/18/redmi-pad-3-launched-10000mah-battery-ai-study-features/"
+ },
+ "Xiaomi Watch 6": {
+  "screen": "1.54in",
+  "source": "https://meydo.ai/blogs/news/xiaomi-18-china-launch-eight-products"
  }
 }

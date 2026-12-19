@@ -34193,6 +34193,41 @@
 ]
 },
 {
+"id": "P-ONE-1049",
+"brand": "OnePlus",
+"brands": [
+"ONE"
+],
+"models": [
+"OnePlus Turbo 7"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone"
+},
+{
+"id": "P-ONE-1050",
+"brand": "OnePlus",
+"brands": [
+"ONE"
+],
+"models": [
+"OnePlus Turbo 7 Pro"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.78in"
+]
+},
+{
 "id": "P-ONE-2001",
 "brand": "OnePlus + Oppo",
 "brands": [
@@ -74361,6 +74396,25 @@
 ]
 },
 {
+"id": "P-XIA-2029",
+"brand": "Xiaomi / Redmi / Poco",
+"brands": [
+"XIA"
+],
+"models": [
+"Redmi Pad 3"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Tablet",
+"screens": [
+"11in"
+]
+},
+{
 "id": "P-XIA-3001",
 "brand": "Xiaomi / Redmi / Poco",
 "brands": [
@@ -75680,6 +75734,25 @@
 ],
 "dims": [
 "41.4 x 41.4 x 9.9 mm"
+]
+},
+{
+"id": "P-XIA-3049",
+"brand": "Xiaomi / Redmi / Poco",
+"brands": [
+"XIA"
+],
+"models": [
+"Xiaomi Watch 6"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Wearable",
+"screens": [
+"1.54in"
 ]
 },
 {
@@ -81523,6 +81596,25 @@
 "NOK"
 ],
 "models": [
+"HMD Asha 305"
+],
+"released": [
+"2026-07"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"5in"
+]
+},
+{
+"id": "P-NOK-1221",
+"brand": "Nokia / HMD",
+"brands": [
+"NOK"
+],
+"models": [
 "HMD Arc 2"
 ],
 "released": [
@@ -81536,7 +81628,7 @@
 ]
 },
 {
-"id": "P-NOK-1221",
+"id": "P-NOK-1222",
 "brand": "Nokia / HMD",
 "brands": [
 "NOK"
@@ -81552,7 +81644,7 @@
 "device": "Phone"
 },
 {
-"id": "P-NOK-1222",
+"id": "P-NOK-1223",
 "brand": "Nokia / HMD",
 "brands": [
 "NOK"
@@ -91331,6 +91423,44 @@
 "check": "Check",
 "note": "",
 "device": "Phone"
+},
+{
+"id": "P-VIV-1246",
+"brand": "vivo / iQOO",
+"brands": [
+"VIV"
+],
+"models": [
+"vivo S70"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.59in"
+]
+},
+{
+"id": "P-VIV-1247",
+"brand": "vivo / iQOO",
+"brands": [
+"VIV"
+],
+"models": [
+"vivo S70 Flagship Edition"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.59in"
+]
 },
 {
 "id": "P-VIV-2001",
@@ -176707,6 +176837,25 @@
 "check": "Check",
 "note": "",
 "device": "Phone"
+},
+{
+"id": "P-LAV-1165",
+"brand": "Lava",
+"brands": [
+"LAV"
+],
+"models": [
+"Lava Bold N4 Pro 4G"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.75in"
+]
 },
 {
 "id": "P-LAV-3001",

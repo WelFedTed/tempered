@@ -1829,4 +1829,12 @@ EXTRA4 = """
 2026-11|T|TCL|TCL Tab A1 Kids Edition
 2026-11|W|GAR|Garmin Descent X10
 2026-11|W|OPP|Oppo Watch 5
+2026-07|P|NOK|HMD Asha 305
+2026-12|P|VIV|vivo S70
+2026-12|P|VIV|vivo S70 Flagship Edition
+2026-12|P|ONE|OnePlus Turbo 7
+2026-12|P|ONE|OnePlus Turbo 7 Pro
+2026-12|P|LAV|Lava Bold N4 Pro 4G
+2026-12|T|XIA|Redmi Pad 3
+2026-12|W|XIA|Xiaomi Watch 6
 """
