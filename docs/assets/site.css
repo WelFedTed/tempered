@@ -36,8 +36,8 @@ a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,te
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* Top bar */
-.top{background:var(--bar);color:var(--barInk)}
-.top .inner{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;padding:12px max(4vw,16px)}
+.top{background:var(--bar);color:var(--barInk);padding:0 max(4vw,16px)}
+.top .inner{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;padding:12px 0}
 .brand{font-weight:900;font-size:22px;letter-spacing:-.035em;text-decoration:none;color:var(--barInk);display:flex;align-items:center;gap:10px;margin-right:auto}
 .brand:hover{color:var(--barInk)}
 .brand svg{flex:none;width:20px;height:26px}
@@ -93,8 +93,8 @@ button:disabled{opacity:.5;cursor:not-allowed}
 .gk.m{border:4px double var(--edge)}
 
 /* Tape band: a black strip for stats and key facts */
-.tape{background:var(--bar);color:var(--barInk)}
-.tape .inner{display:flex;flex-wrap:wrap;gap:12px 40px;padding:18px max(4vw,16px);font-family:var(--mono)}
+.tape{background:var(--bar);color:var(--barInk);padding:0 max(4vw,16px)}
+.tape .inner{display:flex;flex-wrap:wrap;gap:12px 40px;padding:18px 0;font-family:var(--mono)}
 .tape div{display:flex;align-items:baseline;gap:10px}
 .tape b{font-size:26px;font-weight:800}
 .tape span{font-size:13px;color:var(--barMute)}
