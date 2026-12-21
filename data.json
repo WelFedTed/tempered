@@ -30840,7 +30840,7 @@
 "2026-09"
 ],
 "check": "Confirmed",
-"note": "Just in Case sells one tempered glass for the Oppo Find X9 Pro and Find X10 Pro Max (Coolblue). Bizon sells one tempered glass for the Oppo Find X9 Pro and OnePlus 15 (Home Screen). Glass is sold for the OnePlus 15 alone (3MK via Home Screen, Crong via Home Screen, Bizon via Home Screen). Glass is sold for the Oppo Find X10 Pro Max alone (3MK via Home Screen, PanzerGlass via MP.cz)",
+"note": "Just in Case sells one tempered glass for the Oppo Find X9 Pro and Find X10 Pro Max (Coolblue). Bizon sells one tempered glass for the Oppo Find X9 Pro and OnePlus 15 (Home Screen). Glass is sold for the OnePlus 15 alone (3MK via Home Screen, Crong via Home Screen, Bizon via Home Screen). Giztop lists Nillkin, MONSTER MOE and TEPSHINE glass for the OnePlus 15 and OnePlus 16, but each page has a model selector, so these may be separate cuts: test fit. Glass is sold for the Oppo Find X10 Pro Max alone (3MK via Home Screen, PanzerGlass via MP.cz)",
 "device": "Phone",
 "sources": [
 [
@@ -30862,6 +30862,18 @@
 [
 "Home Screen (Crong): Crong 3D Armour Glass Lite OnePlus 15",
 "https://homescreen.pl/en/oneplus-15/134484-crong-3d-armour-glass-lite-oneplus-15-5904310708098.html"
+],
+[
+"Giztop: Nillkin H+ Pro Glass Screen Protector for OnePlus 15 / OnePlus 16",
+"https://www.giztop.com/nillkin-h-pro-glass-screen-protector-for-oneplus-15.html"
+],
+[
+"Giztop: MONSTER MOE Glass Screen Protector for OnePlus 16 / OnePlus 15",
+"https://www.giztop.com/monster-moe-glass-screen-protector-for-oneplus-15.html"
+],
+[
+"Giztop: TEPSHINE 3D Cold-Engraved AR Glass Screen Protector for OnePlus 15 / OnePlus 16",
+"https://www.giztop.com/tiebushan-3d-ar-glass-screen-protector-for-oneplus-15-2pcs.html"
 ],
 [
 "Home Screen (3MK): 3MK HardGlass Oppo Find X10 Pro Max",
@@ -34092,12 +34104,24 @@
 "2026-10"
 ],
 "check": "Confirmed",
-"note": "Glass is sold for the OnePlus 16 alone (FIXED)",
+"note": "Glass is sold for the OnePlus 16 alone (FIXED). Giztop lists Nillkin, MONSTER MOE and TEPSHINE glass for the OnePlus 15 and OnePlus 16, but each page has a model selector, so these may be separate cuts: test fit",
 "device": "Phone",
 "sources": [
 [
 "FIXED: Tvrzen\u00e9 sklo FIXED pro OnePlus 16, 2ks, \u010dir\u00e9",
 "https://fixed.zone/products/tvrzene-sklo-fixed-pro-oneplus-16-2ks-cire"
+],
+[
+"Giztop: Nillkin H+ Pro Glass Screen Protector for OnePlus 15 / OnePlus 16",
+"https://www.giztop.com/nillkin-h-pro-glass-screen-protector-for-oneplus-15.html"
+],
+[
+"Giztop: MONSTER MOE Glass Screen Protector for OnePlus 16 / OnePlus 15",
+"https://www.giztop.com/monster-moe-glass-screen-protector-for-oneplus-15.html"
+],
+[
+"Giztop: TEPSHINE 3D Cold-Engraved AR Glass Screen Protector for OnePlus 15 / OnePlus 16",
+"https://www.giztop.com/tiebushan-3d-ar-glass-screen-protector-for-oneplus-15-2pcs.html"
 ]
 ],
 "screens": [
@@ -41918,14 +41942,16 @@
 ],
 "models": [
 "nubia Red Magic 10 Pro",
-"nubia Red Magic 10 Pro+"
+"nubia Red Magic 10 Pro+",
+"nubia Red Magic 10S Pro"
 ],
 "released": [
 "2024-11",
-"2024-11"
+"2024-11",
+"2025-06"
 ],
 "check": "Confirmed",
-"note": "Giztop sells one official tempered glass for Red Magic 10 Pro and 10 Pro Plus, and an eBay.de listing agrees; merges ZTE-1307 and ZTE-1308. REDMAGIC's 10 Pro Series protector is listed for the 10S Pro and 10 Pro (seen in search snippet only, page rate-limited): test fit. REDMAGIC says its 10 Pro Series protector is not compatible with the 10 Air and sells a separate 10 Air protector (seen in search results)",
+"note": "Giztop sells one official tempered glass for Red Magic 10 Pro and 10 Pro Plus, and an eBay.de listing agrees; merges ZTE-1307 and ZTE-1308. REDMAGIC says its 10 Pro Series screen protector is only compatible with the 10S Pro and 10 Pro (not the 10 Air). REDMAGIC says its 10 Pro Series protector is not compatible with the 10 Air and sells a separate 10 Air protector (seen in search results)",
 "device": "Phone",
 "sources": [
 [
@@ -41945,15 +41971,21 @@
 "https://na.redmagic.com/products/redmagic-10-series-screen-protector"
 ],
 [
+"REDMAGIC: REDMAGIC 10 Pro Series Screen Protector",
+"https://redmagic.tech/products/redmagic-10-series-screen-protector"
+],
+[
 "REDMAGIC official store",
 "https://global.redmagic.gg/products/redmagic-10-air-screen-protector"
 ]
 ],
 "screens": [
 "6.85in",
+"6.85in",
 "6.85in"
 ],
 "dims": [
+"163.4 x 76.1 x 8.9 mm",
 "163.4 x 76.1 x 8.9 mm",
 "163.4 x 76.1 x 8.9 mm"
 ]
@@ -42249,34 +42281,6 @@
 "ZTE"
 ],
 "models": [
-"nubia Red Magic 10S Pro"
-],
-"released": [
-"2025-06"
-],
-"check": "Check",
-"note": "REDMAGIC's 10 Pro Series protector is listed for the 10S Pro and 10 Pro (seen in search snippet only, page rate-limited): test fit",
-"device": "Phone",
-"sources": [
-[
-"REDMAGIC official store",
-"https://na.redmagic.com/products/redmagic-10-series-screen-protector"
-]
-],
-"screens": [
-"6.85in"
-],
-"dims": [
-"163.4 x 76.1 x 8.9 mm"
-]
-},
-{
-"id": "P-ZTE-1314",
-"brand": "ZTE",
-"brands": [
-"ZTE"
-],
-"models": [
 "ZTE Blade V70"
 ],
 "released": [
@@ -42293,7 +42297,7 @@
 ]
 },
 {
-"id": "P-ZTE-1315",
+"id": "P-ZTE-1314",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42324,7 +42328,7 @@
 ]
 },
 {
-"id": "P-ZTE-1316",
+"id": "P-ZTE-1315",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42340,7 +42344,7 @@
 "device": "Phone"
 },
 {
-"id": "P-ZTE-1317",
+"id": "P-ZTE-1316",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42362,7 +42366,7 @@
 ]
 },
 {
-"id": "P-ZTE-1318",
+"id": "P-ZTE-1317",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42392,7 +42396,7 @@
 ]
 },
 {
-"id": "P-ZTE-1319",
+"id": "P-ZTE-1318",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42423,7 +42427,7 @@
 ]
 },
 {
-"id": "P-ZTE-1320",
+"id": "P-ZTE-1319",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42448,7 +42452,7 @@
 ]
 },
 {
-"id": "P-ZTE-1321",
+"id": "P-ZTE-1320",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42523,7 +42527,7 @@
 ]
 },
 {
-"id": "P-ZTE-1322",
+"id": "P-ZTE-1321",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42551,7 +42555,7 @@
 ]
 },
 {
-"id": "P-ZTE-1323",
+"id": "P-ZTE-1322",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42576,7 +42580,7 @@
 ]
 },
 {
-"id": "P-ZTE-1324",
+"id": "P-ZTE-1323",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42606,7 +42610,7 @@
 ]
 },
 {
-"id": "P-ZTE-1325",
+"id": "P-ZTE-1324",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42631,7 +42635,7 @@
 ]
 },
 {
-"id": "P-ZTE-1326",
+"id": "P-ZTE-1325",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42659,7 +42663,7 @@
 ]
 },
 {
-"id": "P-ZTE-1327",
+"id": "P-ZTE-1326",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42687,7 +42691,7 @@
 ]
 },
 {
-"id": "P-ZTE-1328",
+"id": "P-ZTE-1327",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42712,7 +42716,7 @@
 ]
 },
 {
-"id": "P-ZTE-1329",
+"id": "P-ZTE-1328",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42734,7 +42738,7 @@
 ]
 },
 {
-"id": "P-ZTE-1330",
+"id": "P-ZTE-1329",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42753,7 +42757,7 @@
 ]
 },
 {
-"id": "P-ZTE-1331",
+"id": "P-ZTE-1330",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42775,7 +42779,7 @@
 ]
 },
 {
-"id": "P-ZTE-1332",
+"id": "P-ZTE-1331",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42794,7 +42798,7 @@
 ]
 },
 {
-"id": "P-ZTE-1333",
+"id": "P-ZTE-1332",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42816,7 +42820,7 @@
 ]
 },
 {
-"id": "P-ZTE-1334",
+"id": "P-ZTE-1333",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42838,7 +42842,7 @@
 ]
 },
 {
-"id": "P-ZTE-1335",
+"id": "P-ZTE-1334",
 "brand": "ZTE",
 "brands": [
 "ZTE"
@@ -42854,7 +42858,7 @@
 "device": "Phone"
 },
 {
-"id": "P-ZTE-1336",
+"id": "P-ZTE-1335",
 "brand": "ZTE",
 "brands": [
 "ZTE"

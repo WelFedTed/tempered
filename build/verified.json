@@ -3081,10 +3081,13 @@
    {
     "name": "REDMAGIC official store",
     "url": "https://na.redmagic.com/products/redmagic-10-series-screen-protector"
+   },
+   {
+    "name": "REDMAGIC: REDMAGIC 10 Pro Series Screen Protector",
+    "url": "https://redmagic.tech/products/redmagic-10-series-screen-protector"
    }
   ],
-  "note": "REDMAGIC's 10 Pro Series protector is listed for the 10S Pro and 10 Pro (seen in search snippet only, page rate-limited): test fit.",
-  "weak": true
+  "note": "REDMAGIC says its 10 Pro Series screen protector is only compatible with the 10S Pro and 10 Pro (not the 10 Air)."
  },
  {
   "models": [
@@ -43852,6 +43855,29 @@
    }
   ],
   "note": "Just in Case sells one tempered glass for the Oppo Find X9 and Find X10 (Coolblue), but the bodies differ by about 0.5 mm: test fit.",
+  "weak": true
+ },
+ {
+  "models": [
+   "OnePlus 15",
+   "OnePlus 16"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Giztop: Nillkin H+ Pro Glass Screen Protector for OnePlus 15 / OnePlus 16",
+    "url": "https://www.giztop.com/nillkin-h-pro-glass-screen-protector-for-oneplus-15.html"
+   },
+   {
+    "name": "Giztop: MONSTER MOE Glass Screen Protector for OnePlus 16 / OnePlus 15",
+    "url": "https://www.giztop.com/monster-moe-glass-screen-protector-for-oneplus-15.html"
+   },
+   {
+    "name": "Giztop: TEPSHINE 3D Cold-Engraved AR Glass Screen Protector for OnePlus 15 / OnePlus 16",
+    "url": "https://www.giztop.com/tiebushan-3d-ar-glass-screen-protector-for-oneplus-15-2pcs.html"
+   }
+  ],
+  "note": "Giztop lists Nillkin, MONSTER MOE and TEPSHINE glass for the OnePlus 15 and OnePlus 16, but each page has a model selector, so these may be separate cuts: test fit.",
   "weak": true
  }
 ]
