@@ -18271,6 +18271,10 @@
    {
     "name": "mpouzdra.cz (Tactical): Tactical Glass Shield 5D sklo pro Xiaomi Redmi 14C 4G/A4 5G/Poco C75 Black",
     "url": "https://mpouzdra.cz/tactical-glass-shield-5d-sklo-pro-xiaomi-redmi-14c-4g-a4-5g-poco-c75-black"
+   },
+   {
+    "name": "aio.lv (3MK): 3MK Hardy Hardura 9H Screen Protector for Redmi 14C, POCO C75, and Redmi A4 5G",
+    "url": "https://aio.lv/en/product--3mk-5903108750653--12473411.md"
    }
   ],
   "note": "3MK sells one hybrid glass for the Poco C75, Redmi 14C and Redmi A4 5G (Homescreen.pl)."
@@ -26576,6 +26580,10 @@
    {
     "name": "Giztop (Imak): Imak H Glass for HUAWEI Mate 80 / Mate 80 Pro",
     "url": "https://www.giztop.com/imak-h-glass-screen-protector-for-huawei-mate-80.html"
+   },
+   {
+    "name": "Giztop (Imak): Imak Full Glass Screen Protector for HUAWEI Mate 80 / Pro",
+    "url": "https://www.giztop.com/imak-full-glass-screen-protector-for-huawei-mate-80.html"
    }
   ],
   "note": "Imak sells one tempered glass for the Huawei Mate 80 and Huawei Mate 80 Pro (Giztop)."
@@ -26590,6 +26598,10 @@
    {
     "name": "Giztop (Imak): Imak H Glass for HUAWEI Mate 80 Pro Max / Mate 80 RS Ultimate Design",
     "url": "https://www.giztop.com/imak-h-glass-screen-protector-for-huawei-mate-80-pro-max.html"
+   },
+   {
+    "name": "Giztop (Imak): Imak Full Glass Screen Protector for HUAWEI Mate 80 Pro Max / Mate 80 RS",
+    "url": "https://www.giztop.com/imak-full-glass-screen-protector-for-huawei-mate-80-pro-max.html"
    }
   ],
   "note": "Imak sells one tempered glass for the Huawei Mate 80 Pro Max and Huawei Mate 80 RS Ultimate (Giztop)."
@@ -27223,6 +27235,10 @@
    {
     "name": "Lux-case: IMAK Pro+ Honor Win / Honor Win RT tempered glass screen protector",
     "url": "https://lux-case.co.uk/products/imak-pro-honor-win-honor-win-rt-tempered-glass-screen-protector"
+   },
+   {
+    "name": "Giztop (TEPSHINE): TEPSHINE 3D Cold-Engraved Glass Screen Protector for Honor Win / Win RT (2pcs)",
+    "url": "https://www.giztop.com/tepshine-3d-cold-engraved-glass-screen-protector-for-honor-win-2pcs.html"
    }
   ],
   "note": "Imak sells one tempered glass for the Honor Win, Honor Win RT (Lux-case)."
@@ -43878,6 +43894,100 @@
    }
   ],
   "note": "Giztop lists Nillkin, MONSTER MOE and TEPSHINE glass for the OnePlus 15 and OnePlus 16, but each page has a model selector, so these may be separate cuts: test fit.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Realme C85",
+   "Realme C85 4G"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "BNN (Bright): Bright Realme C85/C85 5G Tempered Glass Ultra Clear (F+B)",
+    "url": "https://www.bnn.in.th/en/p/bright-tempered-glass-film-for-realme-c85c85-5g-fb-ultra-clear-uc-8859703410881_z31o71"
+   }
+  ],
+  "note": "Bright sells one tempered glass titled for the Realme C85/C85 5G (BNN); it is unclear which C85 versions it means: test fit.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Nothing Phone (3a)",
+   "Nothing Phone (3a) Pro",
+   "Nothing Phone (3a) Lite",
+   "Nothing CMF Phone 2 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "RTV Euro AGD (Bizon): Szkło hartowane Bizon pełne Edge 2 do Nothing Phone 3a /3a Pro/3a Lite/CMF Phone 2 Pro",
+    "url": "https://www.euro.com.pl/folie-ochronne/pelne-edge-2-do-nothing-phone-3a-3a-pro.bhtml"
+   },
+   {
+    "name": "Desertcart (Suttkue): screen protector for CMF Phone 2 Pro / Nothing Phone 3A Lite",
+    "url": "https://www.desertcart.co.za/products/730760209-for-cmf-phone-2-pro-nothing-phone-3a-lite-screen"
+   }
+  ],
+  "note": "Bizon sells one full-cover Edge 2 tempered glass for the Nothing Phone (3a), (3a) Pro, (3a) Lite and CMF Phone 2 Pro (RTV Euro AGD), and Suttkue sells one glass for the CMF Phone 2 Pro and Phone (3a) Lite."
+ },
+ {
+  "models": [
+   "Ulefone Armor 30",
+   "Ulefone Armor 33"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "AIO.lv (Ulefone): Tempered Glass Screen Protector for UleFone Armor 30 and Armor 33 – UF-UAS57",
+    "url": "https://aio.lv/en/product--ulefone-uf-uas57--11709143"
+   }
+  ],
+  "note": "Ulefone's own tempered glass UF-UAS57, sold at AIO.lv, is listed for both the Armor 30 and the Armor 33."
+ },
+ {
+  "models": [
+   "Doogee V Max",
+   "Doogee V Max Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Desertcart (Mr.Shield): Mr.Shield 3-Pack Tempered Glass Screen Protector For Doogee V Max/V Max Pro",
+    "url": "https://www.desertcart.ae/products/538590361-3-pack-screen-protector-for-doogee-v-max-v-max.md"
+   }
+  ],
+  "note": "Mr.Shield sells one tempered glass pack for the Doogee V Max and V Max Pro through a marketplace reseller: test fit.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Doogee Note 58",
+   "Doogee Note 58 Pro"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "Rue du Commerce (generic): Protection Écran pour Doogee Note 58/58 Pro Verre Trempé, 3 Pièces",
+    "url": "https://www.rueducommerce.fr/p/m26089808719.html"
+   }
+  ],
+  "note": "A generic marketplace seller on Rue du Commerce lists one tempered glass for the Doogee Note 58 and Note 58 Pro: test fit.",
+  "weak": true
+ },
+ {
+  "models": [
+   "Oukitel C60",
+   "Oukitel C61"
+  ],
+  "fit": "same",
+  "sources": [
+   {
+    "name": "eBay (unbranded): 2PCS Oukitel C61 C60 C61 Pro Tempered Glass Film Cover Guard Screen Protector",
+    "url": "https://www.ebay.de/itm/336012991749"
+   }
+  ],
+  "note": "An unbranded eBay listing sells tempered glass for the Oukitel C60 and C61 under one title, with a separate option for each model: test fit.",
   "weak": true
  }
 ]

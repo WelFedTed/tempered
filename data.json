@@ -71167,6 +71167,10 @@
 "https://mpouzdra.cz/tactical-glass-shield-5d-sklo-pro-xiaomi-redmi-14c-4g-a4-5g-poco-c75-black"
 ],
 [
+"aio.lv (3MK): 3MK Hardy Hardura 9H Screen Protector for Redmi 14C, POCO C75, and Redmi A4 5G",
+"https://aio.lv/en/product--3mk-5903108750653--12473411.md"
+],
+[
 "Gelius: Protective glass Gelius Full Cover Ultra-Thin 0.25mm for Xiaomi Redmi 14c 4G/A4/Poco C71/Poco C75/Poco M7 5G",
 "https://gelius.ua/en/p/protective-glass-gelius-full-cover-ultra-thin-0-25mm-for-xiaomi-redmi-14c-4g-black/"
 ],
@@ -96341,8 +96345,14 @@
 "2025-11"
 ],
 "check": "Check",
-"note": "",
+"note": "Bright sells one tempered glass titled for the Realme C85/C85 5G (BNN); it is unclear which C85 versions it means: test fit",
 "device": "Phone",
+"sources": [
+[
+"BNN (Bright): Bright Realme C85/C85 5G Tempered Glass Ultra Clear (F+B)",
+"https://www.bnn.in.th/en/p/bright-tempered-glass-film-for-realme-c85c85-5g-fb-ultra-clear-uc-8859703410881_z31o71"
+]
+],
 "codes": [
 "RMX5253"
 ],
@@ -96509,7 +96519,7 @@
 "2026-01"
 ],
 "check": "Check",
-"note": "An unbranded tempered glass is sold for the Oppo A6 4G, Oppo A6x 4G and Realme C85 4G (Moba)",
+"note": "An unbranded tempered glass is sold for the Oppo A6 4G, Oppo A6x 4G and Realme C85 4G (Moba). Bright sells one tempered glass titled for the Realme C85/C85 5G (BNN); it is unclear which C85 versions it means: test fit",
 "device": "Phone",
 "sources": [
 [
@@ -96519,6 +96529,10 @@
 [
 "Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u0440\u0435\u043c\u0438\u0443\u043c\" \u0434\u043b\u044f Realme C85 4G/OPPO A6 4G/A6x 4G \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
 "https://moba.ru/catalog/zashchitnye-stekla-premium-kartonnaya-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-premium-dlya-realme-c85-4g-chernyy/"
+],
+[
+"BNN (Bright): Bright Realme C85/C85 5G Tempered Glass Ultra Clear (F+B)",
+"https://www.bnn.in.th/en/p/bright-tempered-glass-film-for-realme-c85c85-5g-fb-ultra-clear-uc-8859703410881_z31o71"
 ]
 ],
 "codes": [
@@ -104199,6 +104213,10 @@
 [
 "Giztop (Imak): Imak H Glass for HUAWEI Mate 80 / Mate 80 Pro",
 "https://www.giztop.com/imak-h-glass-screen-protector-for-huawei-mate-80.html"
+],
+[
+"Giztop (Imak): Imak Full Glass Screen Protector for HUAWEI Mate 80 / Pro",
+"https://www.giztop.com/imak-full-glass-screen-protector-for-huawei-mate-80.html"
 ]
 ],
 "codes": [
@@ -104237,6 +104255,10 @@
 [
 "Giztop (Imak): Imak H Glass for HUAWEI Mate 80 Pro Max / Mate 80 RS Ultimate Design",
 "https://www.giztop.com/imak-h-glass-screen-protector-for-huawei-mate-80-pro-max.html"
+],
+[
+"Giztop (Imak): Imak Full Glass Screen Protector for HUAWEI Mate 80 Pro Max / Mate 80 RS",
+"https://www.giztop.com/imak-full-glass-screen-protector-for-huawei-mate-80-pro-max.html"
 ]
 ],
 "codes": [
@@ -113016,6 +113038,10 @@
 [
 "Lux-case: IMAK Pro+ Honor Win / Honor Win RT tempered glass screen protector",
 "https://lux-case.co.uk/products/imak-pro-honor-win-honor-win-rt-tempered-glass-screen-protector"
+],
+[
+"Giztop (TEPSHINE): TEPSHINE 3D Cold-Engraved Glass Screen Protector for Honor Win / Win RT (2pcs)",
+"https://www.giztop.com/tepshine-3d-cold-engraved-glass-screen-protector-for-honor-win-2pcs.html"
 ]
 ],
 "codes": [
@@ -121757,14 +121783,18 @@
 ],
 "models": [
 "Nothing Phone (3a)",
-"Nothing Phone (3a) Pro"
+"Nothing Phone (3a) Pro",
+"Nothing CMF Phone 2 Pro",
+"Nothing Phone (3a) Lite"
 ],
 "released": [
 "2025-03",
-"2025-03"
+"2025-03",
+"2025-04",
+"2025-10"
 ],
 "check": "Confirmed",
-"note": "SAFE by PanzerGlass and Spigen sell one glass for both 3a and 3a Pro. Tech-Protect sells one tempered glass for the Nothing Phone (3) and Nothing Phone (3a) (mobilonline.sk). Tech-Protect sells one tempered glass for the Nothing CMF Phone 2 Pro, Nothing Phone (3), Nothing Phone (3a), Nothing Phone (3a) Pro, Nothing Phone (4a) and Nothing Phone (4a) Pro (homescreen.pl). An unbranded tempered glass is sold for the Nothing Phone (3a), Nothing Phone (3a) Pro and Nothing Phone (4a) (Moba)",
+"note": "SAFE by PanzerGlass and Spigen sell one glass for both 3a and 3a Pro. Tech-Protect sells one tempered glass for the Nothing Phone (3) and Nothing Phone (3a) (mobilonline.sk). Tech-Protect sells one tempered glass for the Nothing CMF Phone 2 Pro, Nothing Phone (3), Nothing Phone (3a), Nothing Phone (3a) Pro, Nothing Phone (4a) and Nothing Phone (4a) Pro (homescreen.pl). An unbranded tempered glass is sold for the Nothing Phone (3a), Nothing Phone (3a) Pro and Nothing Phone (4a) (Moba). Bizon sells one full-cover Edge 2 tempered glass for the Nothing Phone (3a), (3a) Pro, (3a) Lite and CMF Phone 2 Pro (RTV Euro AGD), and Suttkue sells one glass for the CMF Phone 2 Pro and Phone (3a) Lite. 3MK sells FlexibleGlass Pro hybrid glass for the Nothing CMF Phone 2 Pro alone; hybrid glass, not tempered. 3MK sells FlexibleGlass hybrid glass for the Nothing Phone (3a) Lite alone; hybrid glass, not tempered",
 "device": "Phone",
 "sources": [
 [
@@ -121790,58 +121820,45 @@
 [
 "Moba: \u041a\u0443\u043f\u0438\u0442\u044c \u0417\u0430\u0449\u0438\u0442\u043d\u043e\u0435 \u0441\u0442\u0435\u043a\u043b\u043e \"\u041f\u043e\u043b\u043d\u043e\u0435 \u043f\u043e\u043a\u0440\u044b\u0442\u0438\u0435\" \u0434\u043b\u044f Nothing Phone 3a/3a Pro/4a \u0427\u0435\u0440\u043d\u044b\u0439 \u2014 \u0446\u0435\u043d\u044b \u043e\u043f\u0442\u043e\u043c \u0438 \u0432 \u0440\u043e\u0437\u043d\u0438\u0446\u0443 | Moba",
 "https://moba.ru/catalog/zashchitnye-stekla-polnoe-pokrytie-tekh-upakovka-polnoe-pokrytie-kleitsya-po-vsey-ploshchadi/zashchitnoe-steklo-polnoe-pokrytie-dlya-nothing-phone-3a-3a-pro-chernyy/"
-]
 ],
-"codes": [
-"A059",
-"A059P"
+[
+"RTV Euro AGD (Bizon): Szk\u0142o hartowane Bizon pe\u0142ne Edge 2 do Nothing Phone 3a /3a Pro/3a Lite/CMF Phone 2 Pro",
+"https://www.euro.com.pl/folie-ochronne/pelne-edge-2-do-nothing-phone-3a-3a-pro.bhtml"
 ],
-"screens": [
-"6.77in",
-"6.77in"
+[
+"Desertcart (Suttkue): screen protector for CMF Phone 2 Pro / Nothing Phone 3A Lite",
+"https://www.desertcart.co.za/products/730760209-for-cmf-phone-2-pro-nothing-phone-3a-lite-screen"
 ],
-"dims": [
-"163.5 x 77.5 x 8.4 mm",
-"163.5 x 77.5 x 8.4 mm"
-]
-},
-{
-"id": "P-NTH-1006",
-"brand": "Nothing / CMF",
-"brands": [
-"NTH"
-],
-"models": [
-"Nothing CMF Phone 2 Pro"
-],
-"released": [
-"2025-04"
-],
-"check": "Confirmed",
-"note": "3MK sells FlexibleGlass Pro hybrid glass for the Nothing CMF Phone 2 Pro alone; hybrid glass, not tempered. Tech-Protect sells one tempered glass for the Nothing CMF Phone 2 Pro, Nothing Phone (3), Nothing Phone (3a), Nothing Phone (3a) Pro, Nothing Phone (4a) and Nothing Phone (4a) Pro (homescreen.pl)",
-"device": "Phone",
-"sources": [
 [
 "3MK",
 "https://3mk.pl/p/nietlukace-sie-szklo-na-cmf-phone-2-pro-by-nothing-3mk-flexibleglass-pro"
 ],
 [
-"homescreen.pl: Tech-Protect Glass Fit+ Nothing Phone 3 / 3a / 3a Pro / 4a / 4a Pro / CMF Phone 2 Pro Black [2 PACK]",
-"https://homescreen.pl/en/nothing-phone-3a-pro/106037-tech-protect-glass-fit-nothing-phone-3a-3a-pro-black-2-pack-5906302362943.html"
+"3MK",
+"https://3mk.pl/p/2x-szklo-hybrydowe-na-nothing-phone-3a-lite-3mk-hardy-fusion"
 ]
 ],
 "codes": [
-"A001"
+"A059",
+"A059P",
+"A001",
+"A001T"
 ],
 "screens": [
+"6.77in",
+"6.77in",
+"6.77in",
 "6.77in"
 ],
 "dims": [
-"164 x 78 x 7.8 mm"
+"163.5 x 77.5 x 8.4 mm",
+"163.5 x 77.5 x 8.4 mm",
+"164 x 78 x 7.8 mm",
+"164 x 78 x 8.3 mm"
 ]
 },
 {
-"id": "P-NTH-1007",
+"id": "P-NTH-1006",
 "brand": "Nothing / CMF",
 "brands": [
 "NTH"
@@ -121884,38 +121901,7 @@
 ]
 },
 {
-"id": "P-NTH-1008",
-"brand": "Nothing / CMF",
-"brands": [
-"NTH"
-],
-"models": [
-"Nothing Phone (3a) Lite"
-],
-"released": [
-"2025-10"
-],
-"check": "Confirmed",
-"note": "3MK sells FlexibleGlass hybrid glass for the Nothing Phone (3a) Lite alone; hybrid glass, not tempered",
-"device": "Phone",
-"sources": [
-[
-"3MK",
-"https://3mk.pl/p/2x-szklo-hybrydowe-na-nothing-phone-3a-lite-3mk-hardy-fusion"
-]
-],
-"codes": [
-"A001T"
-],
-"screens": [
-"6.77in"
-],
-"dims": [
-"164 x 78 x 8.3 mm"
-]
-},
-{
-"id": "P-NTH-1009",
+"id": "P-NTH-1007",
 "brand": "Nothing / CMF",
 "brands": [
 "NTH"
@@ -121958,7 +121944,7 @@
 ]
 },
 {
-"id": "P-NTH-1010",
+"id": "P-NTH-1008",
 "brand": "Nothing / CMF",
 "brands": [
 "NTH"
@@ -121997,7 +121983,7 @@
 ]
 },
 {
-"id": "P-NTH-1011",
+"id": "P-NTH-1009",
 "brand": "Nothing / CMF",
 "brands": [
 "NTH"
@@ -157578,12 +157564,16 @@
 "2025-01"
 ],
 "check": "Check",
-"note": "Sellers confirm Doogee V30, Doogee S100, Doogee S100 Pro. The rest match on specs: test before swapping. 3MK sells one 3MK Hardy Fusion hybrid glass (2-pack) for Doogee V30 / S100 / S100 Pro. This merges DOO-1023 with S100 (DOO-1024) and S100 Pro (DOO-1025)",
+"note": "Sellers confirm Doogee V30, Doogee S100, Doogee S100 Pro. The rest match on specs: test before swapping. 3MK sells one 3MK Hardy Fusion hybrid glass (2-pack) for Doogee V30 / S100 / S100 Pro. This merges DOO-1023 with S100 (DOO-1024) and S100 Pro (DOO-1025). Mr.Shield sells one tempered glass pack for the Doogee V Max and V Max Pro through a marketplace reseller: test fit",
 "device": "Phone",
 "sources": [
 [
 "3MK",
 "https://3mk.pl/p/2x-szklo-hybrydowe-na-doogee-v30-s100-s100-pro-3mk-hardy-fusion"
+],
+[
+"Desertcart (Mr.Shield): Mr.Shield 3-Pack Tempered Glass Screen Protector For Doogee V Max/V Max Pro",
+"https://www.desertcart.ae/products/538590361-3-pack-screen-protector-for-doogee-v-max-v-max.md"
 ]
 ],
 "screens": [
@@ -157909,8 +157899,14 @@
 "2025-04"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Mr.Shield sells one tempered glass pack for the Doogee V Max and V Max Pro through a marketplace reseller: test fit. Same body size and screen specs: test before swapping",
 "device": "Phone",
+"sources": [
+[
+"Desertcart (Mr.Shield): Mr.Shield 3-Pack Tempered Glass Screen Protector For Doogee V Max/V Max Pro",
+"https://www.desertcart.ae/products/538590361-3-pack-screen-protector-for-doogee-v-max-v-max.md"
+]
+],
 "screens": [
 "6.58in",
 "6.58in",
@@ -158439,8 +158435,14 @@
 "2025-09"
 ],
 "check": "Check",
-"note": "",
+"note": "A generic marketplace seller on Rue du Commerce lists one tempered glass for the Doogee Note 58 and Note 58 Pro: test fit",
 "device": "Phone",
+"sources": [
+[
+"Rue du Commerce (generic): Protection \u00c9cran pour Doogee Note 58/58 Pro Verre Tremp\u00e9, 3 Pi\u00e8ces",
+"https://www.rueducommerce.fr/p/m26089808719.html"
+]
+],
 "screens": [
 "6.75in"
 ],
@@ -158461,8 +158463,14 @@
 "2025-09"
 ],
 "check": "Check",
-"note": "",
+"note": "A generic marketplace seller on Rue du Commerce lists one tempered glass for the Doogee Note 58 and Note 58 Pro: test fit",
 "device": "Phone",
+"sources": [
+[
+"Rue du Commerce (generic): Protection \u00c9cran pour Doogee Note 58/58 Pro Verre Tremp\u00e9, 3 Pi\u00e8ces",
+"https://www.rueducommerce.fr/p/m26089808719.html"
+]
+],
 "screens": [
 "6.75in"
 ],
@@ -176859,6 +176867,25 @@
 ]
 },
 {
+"id": "P-LAV-1166",
+"brand": "Lava",
+"brands": [
+"LAV"
+],
+"models": [
+"Lava Shark 3 5G"
+],
+"released": [
+"2026-12"
+],
+"check": "Check",
+"note": "",
+"device": "Phone",
+"screens": [
+"6.75in"
+]
+},
+{
 "id": "P-LAV-3001",
 "brand": "Lava",
 "brands": [
@@ -186653,8 +186680,14 @@
 "2026-06"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "An unbranded eBay listing sells tempered glass for the Oukitel C60 and C61 under one title, with a separate option for each model: test fit. Same body size and screen specs: test before swapping",
 "device": "Phone",
+"sources": [
+[
+"eBay (unbranded): 2PCS Oukitel C61 C60 C61 Pro Tempered Glass Film Cover Guard Screen Protector",
+"https://www.ebay.de/itm/336012991749"
+]
+],
 "screens": [
 "6.88in",
 "6.88in",
@@ -186685,8 +186718,14 @@
 "2025-04"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "An unbranded eBay listing sells tempered glass for the Oukitel C60 and C61 under one title, with a separate option for each model: test fit. Same body size and screen specs: test before swapping",
 "device": "Phone",
+"sources": [
+[
+"eBay (unbranded): 2PCS Oukitel C61 C60 C61 Pro Tempered Glass Film Cover Guard Screen Protector",
+"https://www.ebay.de/itm/336012991749"
+]
+],
 "screens": [
 "6.88in",
 "6.88in"
@@ -206807,21 +206846,35 @@
 ],
 "models": [
 "Ulefone Armor 33 Pro",
+"Ulefone Armor 30 Pro",
+"Ulefone Armor 30",
 "Ulefone Armor 33"
 ],
 "released": [
 "2025-03",
+"2025-04",
+"2025-06",
 "2025-07"
 ],
 "check": "Check",
-"note": "Same body size and screen specs: test before swapping",
+"note": "Sellers confirm Ulefone Armor 30, Ulefone Armor 33. The rest match on specs: test before swapping. Ulefone's own tempered glass UF-UAS57, sold at AIO.lv, is listed for both the Armor 30 and the Armor 33",
 "device": "Phone",
+"sources": [
+[
+"AIO.lv (Ulefone): Tempered Glass Screen Protector for UleFone Armor 30 and Armor 33 \u2013 UF-UAS57",
+"https://aio.lv/en/product--ulefone-uf-uas57--11709143"
+]
+],
 "screens": [
+"6.95in",
+"6.95in",
 "6.95in",
 "6.95in"
 ],
 "dims": [
 "185.5 x 85.5 x 34 mm",
+"181.3 x 84.9 x 21.2 mm",
+"181.3 x 84.9 x 21.2 mm",
 "185.5 x 85.5 x 34 mm"
 ]
 },
@@ -206866,32 +206919,6 @@
 "ULE"
 ],
 "models": [
-"Ulefone Armor 30 Pro",
-"Ulefone Armor 30"
-],
-"released": [
-"2025-04",
-"2025-06"
-],
-"check": "Check",
-"note": "Same body size and screen specs: test before swapping",
-"device": "Phone",
-"screens": [
-"6.95in",
-"6.95in"
-],
-"dims": [
-"181.3 x 84.9 x 21.2 mm",
-"181.3 x 84.9 x 21.2 mm"
-]
-},
-{
-"id": "P-ULE-1061",
-"brand": "Ulefone",
-"brands": [
-"ULE"
-],
-"models": [
 "Ulefone Armor X32",
 "Ulefone Armor X32 Pro"
 ],
@@ -206912,7 +206939,7 @@
 ]
 },
 {
-"id": "P-ULE-1062",
+"id": "P-ULE-1061",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -206938,7 +206965,7 @@
 ]
 },
 {
-"id": "P-ULE-1063",
+"id": "P-ULE-1062",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -206964,7 +206991,7 @@
 ]
 },
 {
-"id": "P-ULE-1064",
+"id": "P-ULE-1063",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -206986,7 +207013,7 @@
 ]
 },
 {
-"id": "P-ULE-1065",
+"id": "P-ULE-1064",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -207014,7 +207041,7 @@
 ]
 },
 {
-"id": "P-ULE-1066",
+"id": "P-ULE-1065",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -207036,7 +207063,7 @@
 ]
 },
 {
-"id": "P-ULE-1067",
+"id": "P-ULE-1066",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -207058,7 +207085,7 @@
 ]
 },
 {
-"id": "P-ULE-1068",
+"id": "P-ULE-1067",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -207086,7 +207113,7 @@
 ]
 },
 {
-"id": "P-ULE-1069",
+"id": "P-ULE-1068",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -207114,7 +207141,7 @@
 ]
 },
 {
-"id": "P-ULE-1070",
+"id": "P-ULE-1069",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -207136,7 +207163,7 @@
 ]
 },
 {
-"id": "P-ULE-1071",
+"id": "P-ULE-1070",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -207158,7 +207185,7 @@
 ]
 },
 {
-"id": "P-ULE-1072",
+"id": "P-ULE-1071",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -207180,7 +207207,7 @@
 ]
 },
 {
-"id": "P-ULE-1073",
+"id": "P-ULE-1072",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -207196,7 +207223,7 @@
 "device": "Phone"
 },
 {
-"id": "P-ULE-1074",
+"id": "P-ULE-1073",
 "brand": "Ulefone",
 "brands": [
 "ULE"
@@ -207212,7 +207239,7 @@
 "device": "Phone"
 },
 {
-"id": "P-ULE-1075",
+"id": "P-ULE-1074",
 "brand": "Ulefone",
 "brands": [
 "ULE"

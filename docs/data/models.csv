@@ -6035,12 +6035,12 @@ Nothing Phone (2a) Plus,P-NTH-1003,Nothing / CMF,Phone,2024-07,A142P,6.7in,161.7
 Nothing CMF Phone 1,P-NTH-1004,Nothing / CMF,Phone,2024-07,A015,6.67in,164 x 77 x 8.2
 Nothing Phone (3a),P-NTH-1005,Nothing / CMF,Phone,2025-03,A059,6.77in,163.5 x 77.5 x 8.4
 Nothing Phone (3a) Pro,P-NTH-1005,Nothing / CMF,Phone,2025-03,A059P,6.77in,163.5 x 77.5 x 8.4
-Nothing CMF Phone 2 Pro,P-NTH-1006,Nothing / CMF,Phone,2025-04,A001,6.77in,164 x 78 x 7.8
-Nothing Phone (3),P-NTH-1007,Nothing / CMF,Phone,2025-07,A024,6.67in,160.6 x 75.6 x 9
-Nothing Phone (3a) Lite,P-NTH-1008,Nothing / CMF,Phone,2025-10,A001T,6.77in,164 x 78 x 8.3
-Nothing Phone (4a),P-NTH-1009,Nothing / CMF,Phone,2026-03,A069,6.78in,164 x 77.6 x 8.6
-Nothing Phone (4a) Pro,P-NTH-1010,Nothing / CMF,Phone,2026-03,A069P,6.83in,163.7 x 76.6 x 8
-Nothing Phone (4b),P-NTH-1011,Nothing / CMF,Phone,2026-07,A009P,6.77in,164.4 x 78.2 x 8.6
+Nothing CMF Phone 2 Pro,P-NTH-1005,Nothing / CMF,Phone,2025-04,A001,6.77in,164 x 78 x 7.8
+Nothing Phone (3a) Lite,P-NTH-1005,Nothing / CMF,Phone,2025-10,A001T,6.77in,164 x 78 x 8.3
+Nothing Phone (3),P-NTH-1006,Nothing / CMF,Phone,2025-07,A024,6.67in,160.6 x 75.6 x 9
+Nothing Phone (4a),P-NTH-1007,Nothing / CMF,Phone,2026-03,A069,6.78in,164 x 77.6 x 8.6
+Nothing Phone (4a) Pro,P-NTH-1008,Nothing / CMF,Phone,2026-03,A069P,6.83in,163.7 x 76.6 x 8
+Nothing Phone (4b),P-NTH-1009,Nothing / CMF,Phone,2026-07,A009P,6.77in,164.4 x 78.2 x 8.6
 Nothing CMF Watch Pro,P-NTH-3001,Nothing / CMF,Wearable,2023-09,D395,1.96in,46.9 x 39.9 x 11.4
 Nothing CMF Watch Pro 2,P-NTH-3002,Nothing / CMF,Wearable,2024-07,,1.32in,45 x 45 x 13.6
 Nothing CMF Watch 3 Pro,P-NTH-3003,Nothing / CMF,Wearable,2025-07,D399,1.43in,47 x 47 x 14.4
@@ -8791,6 +8791,7 @@ Lava Aura Curve,P-LAV-1162,Lava,Phone,2026-10,,6.67in,162.26 x 73.51 x 8.55
 Lava Smart 4 Pro,P-LAV-1163,Lava,Phone,2026-11,,,
 Lava Bold N4 5G,P-LAV-1164,Lava,Phone,2026-12,,,
 Lava Bold N4 Pro 4G,P-LAV-1165,Lava,Phone,2026-12,,6.75in,
+Lava Shark 3 5G,P-LAV-1166,Lava,Phone,2026-12,,6.75in,
 Lava Prowatch VN,P-LAV-3001,Lava,Wearable,2024-04,,1.96in,
 Lava Prowatch ZN,P-LAV-3002,Lava,Wearable,2024-04,,1.43in,
 Lava Prowatch V1,P-LAV-3003,Lava,Wearable,2025-01,,1.85in,
@@ -10224,31 +10225,31 @@ Ulefone Armor X31,P-ULE-1056,Ulefone,Phone,2025-04,,6.56in,173.8 x 82 x 13.7
 Ulefone Armor 28 Ultra,P-ULE-1057,Ulefone,Phone,2025-02,,6.67in,174.2 x 83.6 x 19.4
 Ulefone Armor 28 Pro,P-ULE-1057,Ulefone,Phone,2025-05,,6.67in,174.2 x 83.6 x 19.4
 Ulefone Armor 33 Pro,P-ULE-1058,Ulefone,Phone,2025-03,,6.95in,185.5 x 85.5 x 34
+Ulefone Armor 30 Pro,P-ULE-1058,Ulefone,Phone,2025-04,,6.95in,181.3 x 84.9 x 21.2
+Ulefone Armor 30,P-ULE-1058,Ulefone,Phone,2025-06,,6.95in,181.3 x 84.9 x 21.2
 Ulefone Armor 33,P-ULE-1058,Ulefone,Phone,2025-07,,6.95in,185.5 x 85.5 x 34
 Ulefone Armor 34 Pro,P-ULE-1059,Ulefone,Phone,2025-03,,6.95in,183.1 x 86.6 x 32.7
 Ulefone Armor 34,P-ULE-1059,Ulefone,Phone,2025-08,,6.95in,183.1 x 86.6 x 32.7
 Ulefone Armor 34+,P-ULE-1059,Ulefone,Phone,2025-12,,6.95in,183.1 x 86.6 x 32.7
 Ulefone Armor 34 Pro+,P-ULE-1059,Ulefone,Phone,2025-12,,6.95in,183.1 x 86.6 x 32.7
-Ulefone Armor 30 Pro,P-ULE-1060,Ulefone,Phone,2025-04,,6.95in,181.3 x 84.9 x 21.2
-Ulefone Armor 30,P-ULE-1060,Ulefone,Phone,2025-06,,6.95in,181.3 x 84.9 x 21.2
-Ulefone Armor X32,P-ULE-1061,Ulefone,Phone,2025-04,,5.65in,163.4 x 80.8 x 14.5
-Ulefone Armor X32 Pro,P-ULE-1061,Ulefone,Phone,2025-04,,5.65in,163.4 x 80.8 x 14.5
-Ulefone Armor X16,P-ULE-1062,Ulefone,Phone,2025-07,,6.56in,173.8 x 83.4 x 18
-Ulefone Armor X16 Pro,P-ULE-1062,Ulefone,Phone,2025-07,,6.56in,173.8 x 83.4 x 18
-Ulefone Armor 29 Pro,P-ULE-1063,Ulefone,Phone,2025-08,,6.67in,177.4 x 85.6 x 33.8
-Ulefone Armor 29 Pro Thermal,P-ULE-1063,Ulefone,Phone,2025-08,,6.67in,177.4 x 85.6 x 33.8
-Ulefone Armor 29 Ultra,P-ULE-1064,Ulefone,Phone,2025-08,,6.67in,177.3 x 85.6 x 33.8
-Ulefone RugKing,P-ULE-1065,Ulefone,Phone,2025-08,,5.99in,173.4 x 83.4 x 18.3
-Ulefone RugKing 2 Pro,P-ULE-1066,Ulefone,Phone,2025-11,,5.45in,159 x 80 x 15.7
-Ulefone RugKing 3 Pro,P-ULE-1067,Ulefone,Phone,2025-11,,6.56in,173.8 x 83 x 12.9
-Ulefone RugKing 4 Pro,P-ULE-1068,Ulefone,Phone,2025-11,,6.56in,178.6 x 84 x 19.2
-Ulefone RugKing 5 Pro,P-ULE-1069,Ulefone,Phone,2026-03,,6.78in,179 x 85 x 26.5
-Ulefone Armor Mini 5,P-ULE-1070,Ulefone,Phone,2026-05,,2.8in,142 x 62 x 16.5
-Ulefone Note 22,P-ULE-1071,Ulefone,Phone,2026-05,,5.0in,135.6 x 70.2 x 11.1
-Ulefone Note 23,P-ULE-1072,Ulefone,Phone,2026-07,,6.56in,165 x 76.5 x 8.8
-Ulefone Armor 22 Pro,P-ULE-1073,Ulefone,Phone,2026-08,,,
-Ulefone Armor 24 Pro,P-ULE-1074,Ulefone,Phone,2026-08,,,
-Ulefone Armor 35 Pro,P-ULE-1075,Ulefone,Phone,2026-12,,6.78in,179.6 x 84.1 x 19.8
+Ulefone Armor X32,P-ULE-1060,Ulefone,Phone,2025-04,,5.65in,163.4 x 80.8 x 14.5
+Ulefone Armor X32 Pro,P-ULE-1060,Ulefone,Phone,2025-04,,5.65in,163.4 x 80.8 x 14.5
+Ulefone Armor X16,P-ULE-1061,Ulefone,Phone,2025-07,,6.56in,173.8 x 83.4 x 18
+Ulefone Armor X16 Pro,P-ULE-1061,Ulefone,Phone,2025-07,,6.56in,173.8 x 83.4 x 18
+Ulefone Armor 29 Pro,P-ULE-1062,Ulefone,Phone,2025-08,,6.67in,177.4 x 85.6 x 33.8
+Ulefone Armor 29 Pro Thermal,P-ULE-1062,Ulefone,Phone,2025-08,,6.67in,177.4 x 85.6 x 33.8
+Ulefone Armor 29 Ultra,P-ULE-1063,Ulefone,Phone,2025-08,,6.67in,177.3 x 85.6 x 33.8
+Ulefone RugKing,P-ULE-1064,Ulefone,Phone,2025-08,,5.99in,173.4 x 83.4 x 18.3
+Ulefone RugKing 2 Pro,P-ULE-1065,Ulefone,Phone,2025-11,,5.45in,159 x 80 x 15.7
+Ulefone RugKing 3 Pro,P-ULE-1066,Ulefone,Phone,2025-11,,6.56in,173.8 x 83 x 12.9
+Ulefone RugKing 4 Pro,P-ULE-1067,Ulefone,Phone,2025-11,,6.56in,178.6 x 84 x 19.2
+Ulefone RugKing 5 Pro,P-ULE-1068,Ulefone,Phone,2026-03,,6.78in,179 x 85 x 26.5
+Ulefone Armor Mini 5,P-ULE-1069,Ulefone,Phone,2026-05,,2.8in,142 x 62 x 16.5
+Ulefone Note 22,P-ULE-1070,Ulefone,Phone,2026-05,,5.0in,135.6 x 70.2 x 11.1
+Ulefone Note 23,P-ULE-1071,Ulefone,Phone,2026-07,,6.56in,165 x 76.5 x 8.8
+Ulefone Armor 22 Pro,P-ULE-1072,Ulefone,Phone,2026-08,,,
+Ulefone Armor 24 Pro,P-ULE-1073,Ulefone,Phone,2026-08,,,
+Ulefone Armor 35 Pro,P-ULE-1074,Ulefone,Phone,2026-12,,6.78in,179.6 x 84.1 x 19.8
 Ulefone Tab A7,P-ULE-2001,Ulefone,Tablet,2021-05,,10.1in,243.6 x 162.4 x 7.9
 Ulefone Tab A8,P-ULE-2002,Ulefone,Tablet,2023-01,,10.1in,238.7 x 157.5 x 7.4
 Ulefone Armor Pad,P-ULE-2003,Ulefone,Tablet,2023-03,,8.0in,213 x 128.8 x 14
